@@ -6,13 +6,15 @@
 //
 // What goes in:
 //   - our code: engine/main.mjs (what Office loads), worker.mjs, speaker.mjs,
-//     runner.mjs, text/ and vocab.json;
+//     runner.mjs, matcha.mjs and istft.mjs (the letter-reading voices), text/
+//     and vocab.json;
 //   - ONNX Runtime 1.21.0 (MIT) for Windows x64 only: its JavaScript, the
 //     native binding and onnxruntime.dll, from the npm packages pinned below
 //     by their integrity, with ONNX Runtime's LICENSE and ThirdPartyNotices
 //     (which names Eigen, MPL-2.0) from the matching tag. DirectML.dll is left
 //     out: the first round is CPU only (owner's Q4, decided by this session).
 //     The spike checks onnxruntime.dll loads without it.
+//   - the MIT notice of Nawa, whose Urdu number words text/ur.mjs uses;
 //   - no install scripts: onnxruntime-node's postinstall and its tar and
 //     global-agent dependencies are not taken.
 //
@@ -56,7 +58,7 @@ export const SPEECH_API = 1;
 export const HOST_API = 1;
 export const READS = { model: [1], pronunciation: [1], voice: [1] };
 
-const OUR_FILES = ['main.mjs', 'worker.mjs', 'speaker.mjs', 'runner.mjs', 'vocab.json', 'text/en.mjs', 'text/en-numbers.mjs', 'text/segment.mjs'];
+const OUR_FILES = ['main.mjs', 'worker.mjs', 'speaker.mjs', 'runner.mjs', 'matcha.mjs', 'istft.mjs', 'vocab.json', 'text/en.mjs', 'text/en-numbers.mjs', 'text/segment.mjs', 'text/ur.mjs'];
 
 /** Specifiers named by import, export from, import(), require() and createRequire(...)() with a plain string. */
 const SPECIFIERS = /(?:\bimport\s*(?:[\w*{}\s,$]+\s*from\s*)?|\bexport\s*[\w*{}\s,$]+\s*from\s*|\bimport\s*\(\s*|\brequire\s*\(\s*|\bcreateRequire\((?:[^()]|\([^()]*\))*\)\s*\(\s*)(['"])([^'"\n]+)\1/g;
@@ -173,6 +175,8 @@ export async function buildEngine(out, version) {
     const { dest } = await fetchFile(ORT, f);
     copy(dest, path.join(dir, f.name === 'LICENSE' ? 'LICENSE-onnxruntime.txt' : 'ThirdPartyNotices-onnxruntime.txt'));
   }
+  // The Urdu number words come from Nawa (MIT): its notice goes with them.
+  copy(path.join(SPEECH, 'licences', 'MIT-nawa-tts.txt'), path.join(dir, 'LICENSE-nawa-tts.txt'));
   // The engine's own code is Tech Style's (the repository's LICENSE); ONNX Runtime keeps its MIT licence and notices.
   writeLicence(dir);
 
@@ -193,7 +197,7 @@ export async function buildEngine(out, version) {
     host: HOST_API,
     reads: READS,
     platform: 'win32-x64',
-    licence: ownLicence({ spdx: 'MIT', files: ['LICENSE-onnxruntime.txt', 'ThirdPartyNotices-onnxruntime.txt'] }),
+    licence: ownLicence({ spdx: 'MIT', files: ['LICENSE-nawa-tts.txt', 'LICENSE-onnxruntime.txt', 'ThirdPartyNotices-onnxruntime.txt'] }),
   };
   fs.writeFileSync(path.join(dir, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
   const allowed = (f) => /\.(mjs|js|json|node|dll|txt)$/.test(f) && !/DirectML/i.test(f);

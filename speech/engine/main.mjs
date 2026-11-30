@@ -26,6 +26,9 @@ const THREADS = 2;
 const MODEL_ORDER = ['speech-kokoro-82m-fp32', 'speech-kokoro-82m-q8', 'speech-kokoro-82m-fp16'];
 /** The languages this engine has a text step for, as voice packs name them. */
 const SPOKEN = new Set(['en-US', 'en-GB']);
+/** The same for grapheme voices (voice.family 'matcha': matcha.mjs), which need no Kokoro model. */
+const GRAPHEME = new Set(['ur']);
+const speakable = (voice) => (voice?.family === 'matcha' ? GRAPHEME.has(voice.language) : !voice?.family && SPOKEN.has(voice?.language));
 
 /**
  * @param {object} context  from the core
@@ -39,7 +42,8 @@ export function createSpeechService(context, deps = {}) {
   const idleMs = deps.idleMs ?? IDLE_MS;
 
   let child = null;
-  let loaded = null;   // { model, pronunciation: Set, voices: Set }
+  let loaded = null;   // { model, vocoder, pronunciation: Set, voices: Set }
+  let ortDir = HERE;
   let starting = null;
   let next = 1;
   const waiting = new Map();
@@ -73,10 +77,12 @@ export function createSpeechService(context, deps = {}) {
     return models[0] || null;
   }
 
+  // The utility process, and the Kokoro model when one is added: a grapheme
+  // voice speaks without it, and a Kokoro voice is refused at once without it.
   async function start() {
     const model = pickModel();
-    if (!model) throw new Error('no speech model is added: add a voice in Voices and languages');
     const engine = addons.find('speech-engine');
+    ortDir = engine?.dir || HERE;
     child = fork(path.join(HERE, 'worker.mjs'), [], { serviceName: 'Rutba Office speech', stdio: 'ignore' });
     try { setPriority(child.pid); } catch { /* the process runs at normal priority */ }
     child.on('message', (msg) => {
@@ -86,12 +92,16 @@ export function createSpeechService(context, deps = {}) {
       if (msg.ok) w.resolve(msg.result); else w.reject(new Error(msg.error));
     });
     child.on('exit', () => { if (child) stop(); });
-    await ask('load', {
-      ortDir: engine?.dir || HERE,
+    if (model) await loadModel(model);
+    loaded = { model: model?.id || null, vocoder: null, pronunciation: new Set(), voices: new Set() };
+  }
+
+  function loadModel(model) {
+    return ask('load', {
+      ortDir,
       model: { path: path.join(model.dir, 'model.onnx'), sha512: shaOf(model.manifest, 'model.onnx') },
       threads: THREADS,
     });
-    loaded = { model: model.id, pronunciation: new Set(), voices: new Set() };
   }
 
   async function ready() {
@@ -102,6 +112,14 @@ export function createSpeechService(context, deps = {}) {
   async function ensureVoice(voiceId) {
     const v = addons.find(voiceId);
     if (!v || v.kind !== 'voice') throw new Error(`the voice ${voiceId} is not added`);
+    if (v.manifest.voice?.family === 'matcha') return ensureGraphemeVoice(v);
+    if (!loaded.model) {
+      // Started for a grapheme voice: the Kokoro model is loaded at its first voice.
+      const model = pickModel();
+      if (!model) throw new Error('no speech model is added: add a voice in Voices and languages');
+      await loadModel(model);
+      loaded.model = model.id;
+    }
     const pronId = v.manifest.requires.find((r) => r.startsWith('speech-'));
     const pron = addons.find(pronId);
     if (!pron) throw new Error(`${v.manifest.name} needs ${pronId}, which is not added`);
@@ -116,11 +134,27 @@ export function createSpeechService(context, deps = {}) {
     }
   }
 
+  // A grapheme voice: the vocoder it names among what it requires, then its own acoustic model and symbols.
+  async function ensureGraphemeVoice(v) {
+    const vocId = v.manifest.requires.find((r) => r.startsWith('speech-vocos-'));
+    const voc = vocId && addons.find(vocId);
+    if (!voc || voc.kind !== 'model') throw new Error(`${v.manifest.name} needs ${vocId || 'a vocoder'}, which is not added`);
+    if (loaded.vocoder !== voc.id) {
+      await ask('vocoder', { ortDir, model: { path: path.join(voc.dir, 'model.onnx'), sha512: shaOf(voc.manifest, 'model.onnx') }, threads: THREADS });
+      loaded.vocoder = voc.id;
+    }
+    if (!loaded.voices.has(v.id)) {
+      const files = { 'voice.onnx': shaOf(v.manifest, 'voice.onnx'), 'vocab.json': shaOf(v.manifest, 'vocab.json') };
+      await ask('voice', { voice: v.id, dir: v.dir, family: 'matcha', language: v.manifest.voice.language, files });
+      loaded.voices.add(v.id);
+    }
+  }
+
   return {
     /** The voices added and speakable, for the reader's voice list. */
     async voices() {
       return addons.list()
-        .filter((a) => a.kind === 'voice' && SPOKEN.has(a.manifest.voice?.language))
+        .filter((a) => a.kind === 'voice' && speakable(a.manifest.voice))
         .filter((a) => a.manifest.requires.every((r) => addons.find(r)))
         .map((a) => ({ id: a.id, name: a.manifest.name, language: a.manifest.voice.language, also: a.manifest.voice.alsoReads || [], gender: a.manifest.voice.gender, grade: a.manifest.voice.grade, note: a.manifest.voice.note }));
     },

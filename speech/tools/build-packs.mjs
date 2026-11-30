@@ -34,7 +34,8 @@ const LICENCES = path.join(SPEECH, 'licences');
 export const ALLOWED = {
   model: (f) => f === 'model.onnx' || f === 'manifest.json',
   pronunciation: (f) => /^[a-z0-9-]+\.(dict|txt)$/.test(f) || f === 'manifest.json',
-  voice: (f) => f === 'voice.bin' || f === 'manifest.json',
+  // A Kokoro voice is voice.bin; a Matcha voice is its own acoustic model and symbols.
+  voice: (f) => f === 'voice.bin' || f === 'voice.onnx' || f === 'vocab.json' || f === 'manifest.json',
 };
 
 const sha256 = (file) => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');

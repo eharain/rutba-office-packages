@@ -19,7 +19,7 @@ import { plan } from './build-packs.mjs';
 const SPEECH = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PACKS = path.join(SPEECH, 'packs');
 const KINDS = { engine: [], model: ['provides', 'requires'], pronunciation: ['tags', 'requires'], voice: ['requires', 'voice'] };
-const ID = /^(speech-engine|speech-kokoro-82m-(fp16|fp32|q8)|speech-[a-z]{2,3}(-[a-z0-9]+)*-kokoro|voice-kokoro-[a-z]{2}-[a-z0-9]+)$/;
+const ID = /^(speech-engine|speech-kokoro-82m-(fp16|fp32|q8)|speech-vocos-22khz|speech-[a-z]{2,3}(-[a-z0-9]+)*-kokoro|voice-kokoro-[a-z]{2}-[a-z0-9]+|voice-matcha-[a-z]{2,3}-[a-z0-9]+)$/;
 
 let faults = 0;
 const fault = (where, msg) => { faults++; console.error(`${where}: ${msg}`); };
@@ -55,6 +55,13 @@ for (const id of fs.readdirSync(PACKS)) {
     if (of.some((b) => !(b.weight > 0)) || Math.abs(of.reduce((a, b) => a + (b.weight || 0), 0) - 1) > 1e-9) fault(id, 'blend weights are positive and add up to 1');
     if (!/^[0-9a-f]{64}$/.test(src.blend.sha256 || '')) fault(id, 'the blend has no pinned SHA-256');
     if (!/blend|made .* from|from two/i.test(src.licence?.credit || '')) fault(id, 'the credit does not say the voice is made from others');
+  }
+  // A voice that reads letters as written (matcha.mjs): its own acoustic model and symbols, and the vocoder it speaks through.
+  if (src.voice?.family === 'matcha') {
+    const names = (src.files || []).map((f) => f.name).sort().join(' ');
+    if (names !== 'vocab.json voice.onnx') fault(id, `a Matcha voice holds voice.onnx and vocab.json, not ${names}`);
+    if (!(src.requires || []).some((r) => r.startsWith('speech-vocos-'))) fault(id, 'a Matcha voice requires a vocoder');
+    if (!/^voice-matcha-/.test(id)) fault(id, 'a Matcha voice is named voice-matcha-*');
   }
 }
 
