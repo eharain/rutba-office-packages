@@ -1,0 +1,35 @@
+{
+  "id": "font-aran",
+  "kind": "font",
+  "name": "Noto Nastaliq Urdu",
+  "status": "source",
+  "tags": [
+    "ur"
+  ],
+  "requires": [],
+  "script": "Aran",
+  "font": {
+    "family": "Noto Nastaliq Urdu",
+    "version": "Version 3.009",
+    "test": "ےڈبی"
+  },
+  "licence": {
+    "spdx": "OFL-1.1",
+    "credit": "Noto Nastaliq Urdu, version 3.009. Copyright 2022 The Noto Project Authors (https://github.com/notofonts/nastaliq). Licensed under the SIL Open Font License, Version 1.1, given in full in OFL.txt. Taken unchanged from the ofl/notonastaliqurdu folder of github.com/google/fonts, where the file is named NotoNastaliqUrdu[wght].ttf; only the file's name differs here, as a release asset's name may not hold brackets."
+  },
+  "files": [
+    {
+      "name": "NotoNastaliqUrdu-wght.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notonastaliqurdu/NotoNastaliqUrdu%5Bwght%5D.ttf",
+      "sha256": "98a4787f34eb6fde57fb9a1121a8f216301196ab0da98ea110cad581be8abbcd",
+      "size": 690304
+    },
+    {
+      "name": "OFL.txt",
+      "licence": true,
+      "url": "https://raw.githubusercontent.com/google/fonts/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notonastaliqurdu/OFL.txt",
+      "sha256": "e90279e3fb2003c4d54f8685e25274bd7838b1b21c891520d71dbdb1d4a98907",
+      "size": 4384
+    }
+  ]
+}

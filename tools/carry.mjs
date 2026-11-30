@@ -27,7 +27,8 @@
 //      the commit), runs the languages' `npm test` against that clone (it
 //      regenerates the packs made from Office, gives X's new labels their ids
 //      and reports translations made from older English as stale; carry
-//      fails if it fails), then builds the speech packs and engine for X;
+//      fails if it fails), then builds the speech packs and engine and the
+//      font packs for X;
 //   5. gathers each kind's release folder (<kind>/dist/vX/<id>/) into one,
 //      dist/vX/, and checks every manifest there against the core and every
 //      `requires` against the others. English is the one exception: Office
@@ -54,7 +55,7 @@ import { OFFICE_FILE, officePin, compareVersions, checkManifest, checkRequires }
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 /** The folders whose dist/v<version>/ holds that kind's packs for release. */
-export const KIND_ROOTS = ['languages', 'speech'];
+export const KIND_ROOTS = ['languages', 'speech', 'fonts'];
 const VERSION = /^\d+\.\d+\.\d+$/;
 const SHA = /^[0-9a-f]{40}$/;
 
@@ -257,6 +258,8 @@ function build(pin) {
   node(path.join(ROOT, 'speech'), 'tools/fetch-sources.mjs');
   node(path.join(ROOT, 'speech'), 'tools/build-packs.mjs');
   node(path.join(ROOT, 'speech'), 'tools/build-engine.mjs');
+  node(path.join(ROOT, 'fonts'), 'tools/build-packs.mjs', '--fetch');
+  node(path.join(ROOT, 'fonts'), 'tools/build-packs.mjs');
   const g = gather(ROOT, pin.version, { office: clone });
   for (const n of g.notes) console.log(n);
   for (const k of g.empty) console.log(`${k}/dist/v${pin.version}/ holds no packs: nothing of that kind is in this release`);
