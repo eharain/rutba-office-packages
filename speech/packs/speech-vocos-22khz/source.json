@@ -1,0 +1,23 @@
+{
+  "id": "speech-vocos-22khz",
+  "kind": "model",
+  "provides": [
+    "speech-vocos-22khz"
+  ],
+  "requires": [
+    "speech-engine"
+  ],
+  "name": "Vocos vocoder, 22 kHz (for letter-reading voices)",
+  "licence": {
+    "spdx": "Apache-2.0",
+    "credit": "vocos-mel-22khz by the Language Technologies Unit of the Barcelona Supercomputing Center (BSC-LT), Apache-2.0 (https://huggingface.co/BSC-LT/vocos-mel-22khz), after Vocos by Hubert Siuzdak. Its training audio is LibriTTS-R (CC BY 4.0), LJ Speech (public domain), Festcat and OpenSLR 69 (Catalan), credited here as their licences ask."
+  },
+  "files": [
+    {
+      "name": "model.onnx",
+      "url": "https://huggingface.co/BSC-LT/vocos-mel-22khz/resolve/b4b331d85370cdd94c644b5d1922a27a0b219c15/mel_spec_22khz_univ.onnx",
+      "sha256": "8ab0744d7d49601ed8ad9be2927fcc99fb359cc90fe28bc9535c0484b3621de3",
+      "size": 53883652
+    }
+  ]
+}

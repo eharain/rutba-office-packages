@@ -50,8 +50,19 @@ test('gathering: every kind\'s release folder into one, checked; a kind with non
   const g = gather(root, '2.26.0');
   assert.deepEqual(g.faults, []);
   assert.deepEqual(g.ids, ['speech-en-kokoro', 'voice-kokoro-bf-emma']);
-  assert.deepEqual(g.empty, ['languages']);
+  assert.deepEqual(g.empty, ['languages', 'fonts']);
   assert.ok(fs.existsSync(path.join(root, 'dist/v2.26.0/speech-en-kokoro/cmudict.dict')));
+
+  // A font pack is gathered beside them, its font and licence with it.
+  write(path.join(root, 'fonts/dist/v2.26.0/font-aran/manifest.json'), manifest('font-aran', { kind: 'font', tags: ['ur'], licence: { spdx: 'OFL-1.1', files: ['OFL.txt'] } }));
+  write(path.join(root, 'fonts/dist/v2.26.0/font-aran/NotoNastaliqUrdu-wght.ttf'), 'x');
+  write(path.join(root, 'fonts/dist/v2.26.0/font-aran/OFL.txt'), 'x');
+  const withFont = gather(root, '2.26.0');
+  assert.deepEqual(withFont.faults, []);
+  assert.deepEqual(withFont.ids, ['speech-en-kokoro', 'voice-kokoro-bf-emma', 'font-aran']);
+  assert.deepEqual(withFont.empty, ['languages']);
+  assert.ok(fs.existsSync(path.join(root, 'dist/v2.26.0/font-aran/NotoNastaliqUrdu-wght.ttf')));
+  assert.ok(fs.existsSync(path.join(root, 'dist/v2.26.0/font-aran/OFL.txt')));
 
   write(path.join(root, 'languages/dist/v2.26.0/voice-kokoro-bf-emma/manifest.json'), manifest('voice-kokoro-bf-emma'));
   write(path.join(root, 'speech/dist/v2.26.0/voice-kokoro-af-heart/manifest.json'), manifest('voice-kokoro-af-heart', { version: '2.25.0', requires: ['speech-xx-kokoro'] }));

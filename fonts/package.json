@@ -1,0 +1,13 @@
+{
+  "name": "rutba-office-fonts",
+  "private": true,
+  "description": "Font packs for Rutba Office: faces for the languages a computer has none for",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "fetch": "node tools/build-packs.mjs --fetch",
+    "build": "node tools/build-packs.mjs",
+    "check": "node tools/check-fonts.mjs"
+  }
+}

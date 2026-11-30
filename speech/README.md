@@ -16,6 +16,9 @@ Everything is added separately, by the person's choice.
 | `packs/speech-kokoro-82m-<fp16\|fp32\|q8>/` | One build of the Kokoro-82M model: where it comes from, its SHA-256, its licence and the credits it asks for. The model file itself is not committed; the build fetches it and checks its hash. | the engine |
 | `packs/speech-<tag>-kokoro/` | One language's pronunciation data, word list and number spelling, named by its BCP 47 tag (for example `speech-en-gb-kokoro`). | a model |
 | `packs/voice-kokoro-<voice>/` | One voice and its details (for example `voice-kokoro-bf-emma`). | its language's pack |
+| `packs/voice-kokoro-<voice>/` with `blend` | A voice made from two of Kokoro's own, by mixing them number by number (for example `voice-kokoro-bf-rose`, half Emma and half Isabella). The voices it is made from are pinned as any file; the made voice is pinned by its SHA-256. | its language's pack |
+| `packs/speech-vocos-22khz/` | The Vocos vocoder (BSC-LT/vocos-mel-22khz) that voices reading letters as written speak through. | the engine |
+| `packs/voice-matcha-<lang>-<voice>/` | A voice that reads a language's letters as written, with no pronunciation pack: its own Matcha acoustic model (`voice.onnx`) and symbol table (`vocab.json`). The engine's text step for the language (`engine/text/ur.mjs` for Urdu) makes the text the kind it learned. | the vocoder |
 | `tools/` | Builds and checks the speech packs. | |
 
 Adding a first voice offers the other packs it needs in one step, with the

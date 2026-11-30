@@ -1,0 +1,48 @@
+{
+  "id": "voice-kokoro-bf-rose",
+  "kind": "voice",
+  "tags": [
+    "en-GB"
+  ],
+  "requires": [
+    "speech-en-kokoro"
+  ],
+  "name": "Rose (British English, female)",
+  "voice": {
+    "id": "bf_rose",
+    "name": "Rose",
+    "gender": "female",
+    "language": "en-GB"
+  },
+  "licence": {
+    "spdx": "Apache-2.0",
+    "credit": "A voice made for Rutba Office from two Kokoro-82M voices by hexgrad, Emma (bf_emma) and Isabella (bf_isabella), half of each: every number of the new voice is the mean of the same number in the two. Kokoro-82M and its voices are under the Apache License 2.0; this voice is a changed work of them under the same licence."
+  },
+  "files": [
+    {
+      "name": "bf_emma.bin",
+      "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bf_emma.bin",
+      "sha256": "669fe0647f9dd04fcab92f1439a40eeb4c8b4ab1f82e4996fe3d918ce4a63b73",
+      "size": 522240
+    },
+    {
+      "name": "bf_isabella.bin",
+      "url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/bf_isabella.bin",
+      "sha256": "3754352c4aaa46d17f27654ab7518d65b62ad6163a0f55a5f4330c2da2c4e94f",
+      "size": 522240
+    }
+  ],
+  "blend": {
+    "of": [
+      {
+        "name": "bf_emma.bin",
+        "weight": 0.5
+      },
+      {
+        "name": "bf_isabella.bin",
+        "weight": 0.5
+      }
+    ],
+    "sha256": "6344e3247c99577fde6dafa603c6677980d544b0fe352ccab65628c618404f5a"
+  }
+}

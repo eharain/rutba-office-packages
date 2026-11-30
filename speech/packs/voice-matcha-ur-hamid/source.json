@@ -1,0 +1,38 @@
+{
+  "id": "voice-matcha-ur-hamid",
+  "kind": "voice",
+  "name": "Hamid (Urdu, male)",
+  "status": "draft",
+  "tags": [
+    "ur"
+  ],
+  "requires": [
+    "speech-vocos-22khz"
+  ],
+  "voice": {
+    "id": "ur_hamid",
+    "name": "Hamid",
+    "gender": "male",
+    "language": "ur",
+    "family": "matcha",
+    "note": "Reads Urdu letters as written; English words in Latin letters are left out."
+  },
+  "licence": {
+    "spdx": "Apache-2.0",
+    "credit": "Matcha Urdu TTS by Ahsan Talal, Apache-2.0 (https://huggingface.co/AhsanTalal/urdu-matcha-tts), a Matcha-TTS model trained on UrduSpeech by humairawan (https://huggingface.co/datasets/humairawan/UrduSpeech, DOI 10.57967/hf/7224), CC BY 4.0, credited here as its licence asks. The name Hamid is ours: the model card names no speaker."
+  },
+  "files": [
+    {
+      "name": "voice.onnx",
+      "url": "https://huggingface.co/AhsanTalal/urdu-matcha-tts/resolve/d2201d251bf13bc461e7ef88ba889aa780246ee4/matcha_tts.onnx",
+      "sha256": "5d0fc22d9dac9b985e0b3a6e6e867b697997d73e790a65f4485c4ca4e231d88e",
+      "size": 75289695
+    },
+    {
+      "name": "vocab.json",
+      "url": "https://huggingface.co/AhsanTalal/urdu-matcha-tts/resolve/d2201d251bf13bc461e7ef88ba889aa780246ee4/vocab.json",
+      "sha256": "9688b078b253d6c3d5a9850501c9261f5647590062e07533cf95f5bd9c9ed0e7",
+      "size": 4423
+    }
+  ]
+}

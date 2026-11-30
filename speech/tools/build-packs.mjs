@@ -12,6 +12,11 @@
 // passes the language. A voice whose language has no pronunciation pack yet
 // is not built: it waits, and is counted.
 //
+// A voice with `blend` in its source is made here from other voices: each
+// fetched and checked as any file, then mixed number by number by the
+// weights given (blendVoices), and the result checked against the SHA-256
+// pinned in `blend`. Only the made voice goes into the pack.
+//
 // The engine pack is not built here: it is code, built against the pinned
 // Office tag and signed by Office's release tooling.
 
@@ -29,10 +34,37 @@ const LICENCES = path.join(SPEECH, 'licences');
 export const ALLOWED = {
   model: (f) => f === 'model.onnx' || f === 'manifest.json',
   pronunciation: (f) => /^[a-z0-9-]+\.(dict|txt)$/.test(f) || f === 'manifest.json',
-  voice: (f) => f === 'voice.bin' || f === 'manifest.json',
+  // A Kokoro voice is voice.bin; a Matcha voice is its own acoustic model and symbols.
+  voice: (f) => f === 'voice.bin' || f === 'voice.onnx' || f === 'vocab.json' || f === 'manifest.json',
 };
 
 const sha256 = (file) => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+
+/** A Kokoro voice file: 510 rows of 256 float32 numbers, little-endian. */
+export const VOICE_BYTES = 510 * 256 * 4;
+
+/**
+ * A new voice made from others by weight: each number of the new voice is
+ * the weighted sum of the same number in each, rounded once to float32. The
+ * weights are positive and add up to 1. The same voices and weights always
+ * give the same bytes, so a blend is pinned by its SHA-256 like a fetched file.
+ * @param {Buffer[]} voices
+ * @param {number[]} weights
+ * @returns {Buffer}
+ */
+export function blendVoices(voices, weights) {
+  if (voices.length < 2 || voices.length !== weights.length) throw new Error('a blend is of two voices or more, each with a weight');
+  if (weights.some((w) => !(w > 0)) || Math.abs(weights.reduce((a, b) => a + b, 0) - 1) > 1e-9) throw new Error('blend weights are positive and add up to 1');
+  for (const v of voices) if (v.length !== VOICE_BYTES) throw new Error(`a voice file is ${VOICE_BYTES} bytes, not ${v.length}`);
+  const out = Buffer.alloc(VOICE_BYTES);
+  for (let at = 0; at < VOICE_BYTES; at += 4) {
+    let sum = 0;
+    for (let i = 0; i < voices.length; i += 1) sum += weights[i] * voices[i].readFloatLE(at);
+    if (!Number.isFinite(sum)) throw new Error('a voice file holds a number that is not finite');
+    out.writeFloatLE(sum, at);
+  }
+  return out;
+}
 
 function manifestFor(src, version, licenceFiles) {
   const m = {
@@ -63,14 +95,28 @@ export function buildPack(src, out, version) {
   fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
   const licenceFiles = [];
+  const blendOf = new Set((src.blend?.of || []).map((b) => b.name));
   for (const f of src.files || []) {
     const from = cachedPath(src, f);
     if (!fs.existsSync(from)) throw new Error(`${src.id}/${f.name}: not in the cache; run tools/fetch-sources.mjs first`);
     if (sha256(from) !== f.sha256) throw new Error(`${src.id}/${f.name}: the cached file is not the pinned one`);
+    // A voice a blend is made from goes into the blend, not into the pack.
+    if (blendOf.has(f.name)) continue;
     // A licence fetched with the data keeps its own name, as a .txt.
     const name = /^LICENSE/.test(f.name) ? `${f.name.replace(/\./g, '-')}.txt` : f.name;
     fs.copyFileSync(from, path.join(dir, name));
     if (name !== f.name) licenceFiles.push(name);
+  }
+  if (src.blend) {
+    const inputs = src.blend.of.map((b) => {
+      const f = (src.files || []).find((x) => x.name === b.name);
+      if (!f) throw new Error(`${src.id}: the blend names ${b.name}, which is not one of its files`);
+      return fs.readFileSync(cachedPath(src, f));
+    });
+    const voice = blendVoices(inputs, src.blend.of.map((b) => b.weight));
+    const got = crypto.createHash('sha256').update(voice).digest('hex');
+    if (got !== src.blend.sha256) throw new Error(`${src.id}: the blend made ${got}, not the pinned ${src.blend.sha256}`);
+    fs.writeFileSync(path.join(dir, 'voice.bin'), voice);
   }
   for (const f of src.local || []) fs.copyFileSync(path.join(SPEECH, 'packs', src.id, f), path.join(dir, f));
   if (src.licence.spdx === 'Apache-2.0') {

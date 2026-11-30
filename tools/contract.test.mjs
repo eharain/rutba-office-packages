@@ -48,7 +48,7 @@ function pinnedClone() {
 /** Every built pack folder for the pinned version: gathered, or each kind's own. */
 function builtPacks() {
   const gathered = path.join(ROOT, 'dist', `v${pin.version}`);
-  const roots = fs.existsSync(gathered) ? [gathered] : ['languages', 'speech'].map((k) => path.join(ROOT, k, 'dist', `v${pin.version}`)).filter((d) => fs.existsSync(d));
+  const roots = fs.existsSync(gathered) ? [gathered] : ['languages', 'speech', 'fonts'].map((k) => path.join(ROOT, k, 'dist', `v${pin.version}`)).filter((d) => fs.existsSync(d));
   return roots.flatMap((r) => fs.readdirSync(r).map((id) => path.join(r, id)).filter((d) => fs.existsSync(path.join(d, 'manifest.json'))));
 }
 

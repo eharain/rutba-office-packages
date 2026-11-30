@@ -7,6 +7,7 @@ free office suite, released on their own and apart from the suite itself.
 | :-- | :-- |
 | [`languages/`](languages/) | The language packs: every label the suite shows, one pack per language, with each label's short, medium and complete versions. |
 | [`speech/`](speech/) | The speech packs: a speech model and voices for Read Aloud and narration. None is published yet. |
+| [`fonts/`](fonts/) | The font packs: a face for a language the computer has no font for, such as Urdu in Nastaliq, offered only where one is needed. None is published yet. |
 
 People add the packs they want from Settings in Rutba Office. Nothing is
 downloaded until they choose it, and every pack is signed and checked before
@@ -44,6 +45,9 @@ in. Its tests:
 node --test tools/pack-core.test.mjs
 ```
 
+The font packs are fetched, built and checked in `fonts/`, as its
+[`README.md`](fonts/README.md) says (`npm test` there needs no network).
+
 `tools/feed.mjs` makes a release's signed feed, and beside it each pack whole
 as `<id>-<version>-r<revision>.zip`: the signed envelope and the pack's
 folder, nothing else. A computer with no network adds one with Add from a file
@@ -67,4 +71,5 @@ released packs and use them with Rutba Office, free of charge; see
 [`LICENSE`](LICENSE). Parts made by others, such as a speech model or a
 runtime, keep their own licences and credits, named in each pack's manifest
 and carried in the pack. This repository does not accept outside
-contributions.
+contributions. [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) lists the parts
+made by others and their licences.
