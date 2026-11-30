@@ -559,6 +559,10 @@
     "text": "Сервер CalDAV или CardDAV: iCloud (caldav.icloud.com), Fastmail, Nextcloud, Synology, Radicale и подобные.",
     "source": "e5628c50b6ca"
   },
+  "video.export.a-jpeg-picture": {
+    "text": "Изображение JPEG",
+    "source": "7abd31e7c172"
+  },
   "mail.dialogs.a-json-file-of-accounts-address": {
     "text": "Файл JSON с учетными записями (адрес, пароль, серверы) из другого клиента или от того, кто обслуживает вашу почту. Каждая проверяется перед сохранением; уже настроенная остается без изменений.",
     "source": "8828864ce15c"
@@ -575,9 +579,17 @@
     "text": "В PDF должна остаться хотя бы одна страница. Выберите меньше страниц.",
     "source": "e2dd2692c9ac"
   },
+  "pictures.a-pdf-prints-from-the-pdf": {
+    "text": "PDF печатается из приложения PDF: выберите «В PDF».",
+    "source": "1ac4d6ab4a84"
+  },
   "engine.a-pdf-with-no-pages-is": {
     "text": "PDF без страниц не является документом. Сначала добавьте страницу.",
     "source": "df7ad0646756"
+  },
+  "video.export.a-png-picture": {
+    "text": "Изображение PNG",
+    "source": "297dfb72b717"
   },
   "video.library.a-qr-code-type-the-address": {
     "text": "QR-код: введите адрес, который он открывает.",
@@ -655,6 +667,14 @@
   "engine.a-chart-needs-a-table-with": {
     "text": "Для диаграммы нужна таблица со строкой заголовков, столбцом категорий и хотя бы одним числом.",
     "source": "a69f9014646b"
+  },
+  "studio.live-panel.a-click-puts-it": {
+    "text": "Щелчок ставит ее",
+    "source": "6ddfcf38b78d"
+  },
+  "video.inspector.a-clip-no-longer-here": {
+    "text": "Клип, которого больше нет",
+    "source": "9ab064fff7c1"
   },
   "talk.invite.a-code-a-phone-camera-reads": {
     "text": "Код для камеры телефона: ссылка",
@@ -904,6 +924,10 @@
     "text": "Текст уровня начинается не раньше номера: «Отступ текста» не меньше, чем «Выровнять на».",
     "source": "d5efdbdd2721"
   },
+  "video.spoken.a-line-that-starts-with-a": {
+    "text": "Строка, которая начинается с имени и двоеточия, например Амира:, читается голосом, выбранным для этого имени, как и следующие строки, пока не появится другое имя.",
+    "source": "beb3711c0c41"
+  },
   "studio.properties.a-line-under-it": {
     "text": "Линия под текстом",
     "source": "c22a3e13b976"
@@ -935,6 +959,14 @@
   "video.a-look-changes-the-colour-of": {
     "text": "Цветовой стиль меняет цвет всех дорожек под ним, пока идет его клип.",
     "source": "4cffcd7c35b5"
+  },
+  "video.inspector.a-look-in-a-box-changes": {
+    "text": "Вид в рамке меняет цвет внутри рамки на каждой дорожке под ней. Перемещайте рамку и меняйте ее размер на изображении.",
+    "source": "de09f2e5b5e7"
+  },
+  "video.inspector.a-look-on-one-clip-changes": {
+    "text": "Вид на одном клипе меняет цвет только этого клипа, где бы он ни был и на какой бы дорожке ни стоял.",
+    "source": "73513fa3893d"
   },
   "sheets.a-lookup-found-nothing": {
     "text": "Поиск ничего не нашел",
@@ -991,6 +1023,10 @@
   "engine.a-motion-path-needs-a-path": {
     "text": "Для пути перемещения нужна траектория",
     "source": "44f4117fac57"
+  },
+  "video.timeline.a-movement-point-at-time-drag": {
+    "text": "Точка движения в {time}: перетащите, чтобы переместить",
+    "source": "21e6703b0320"
   },
   "engine.a-name-cannot-be-empty": {
     "text": "Имя не может быть пустым.",
@@ -1145,6 +1181,10 @@
     "text": "Фото или скан вашей подписи на белой бумаге",
     "source": "7bffde39ffcd"
   },
+  "image.a-photo-size-cm": {
+    "text": "Фотография, {size} см",
+    "source": "20c3407f04b2"
+  },
   "engine.a-picture-cannot-go-inside-a": {
     "text": "Рисунок пока нельзя вставить в ячейку таблицы. Выведите курсор из таблицы.",
     "source": "ad601b2cb4ed"
@@ -1176,10 +1216,6 @@
   "locker.a-plain-copy-is-saved-that": {
     "text": "Обычная копия сохранена. Эта копия не заблокирована.",
     "source": "ffdd0baabe66"
-  },
-  "video.timeline.a-point-of-its-movement-at": {
-    "text": "Точка движения в {time}: перетащите, чтобы переместить",
-    "source": "055741b05a22"
   },
   "profiles.a-profile-can-ask-for-a": {
     "text": "Профиль может запрашивать пароль перед открытием. Тогда его сохраненные пароли, последние файлы, почта, календари, контакты и сообщения «Разговоров» (Talk) защищаются этим паролем.",
@@ -1257,6 +1293,10 @@
     "text": "Отчет с титульной страницей, оглавлением и нумерованными разделами",
     "source": "54c978a78192"
   },
+  "video.library.a-ring-or-box-drawn-round": {
+    "text": "Кольцо или рамка, нарисованные вокруг ячейки, кнопки или меню, о которых рассказывает фильм. Может увеличить изображение до себя.",
+    "source": "2f6164b79646"
+  },
   "talk.settings.a-ring-when-someone-calls-you": {
     "text": "Мелодия звонка, когда вам звонят, и короткий сигнал, когда вас приглашают в собрание.",
     "source": "18eb8c5e7649"
@@ -1318,6 +1358,10 @@
     "text": "В скрипте нужна функция с именем main(workbook)",
     "source": "10a3f56bfad8"
   },
+  "studio.record-extras.a-script-of-your-own-scrolled": {
+    "text": "Ваш собственный сценарий, прокручиваемый над изображением во время записи",
+    "source": "64363c28dff5"
+  },
   "engine.a-sender-goes-on-the-safe": {
     "text": "Отправитель добавляется в список надежных или заблокированных.",
     "source": "78ac4acd6b97"
@@ -1333,6 +1377,10 @@
   "engine.a-series-starts-from-a-number": {
     "text": "Ряд начинается с числа или даты в первой ячейке",
     "source": "37c1f1868118"
+  },
+  "image.tools.a-shape-is-leaned-by-degrees": {
+    "text": "Фигура наклоняется в градусах и остается фигурой.",
+    "source": "10781ef9dc14"
   },
   "word.envelopes.a-sheet-of-labels-each-after": {
     "text": "Лист наклеек, все после первой начинаются с «Следующая запись». Вставьте блок адреса в первую, затем «Обновить наклейки».",
@@ -1455,6 +1503,10 @@
     "text": "А–Я, первая строка: заголовок",
     "source": "0d3c4301144f"
   },
+  "pictures.a-video-or-a-sound-is": {
+    "text": "Видео и звук не печатаются. Выберите рисунок.",
+    "source": "b47d958781a4"
+  },
   "sheets.dialogs.a-view-called-name-exists-ok": {
     "text": "Представление «{name}» существует. ОК заменит его.",
     "source": "6381f126435a"
@@ -1462,6 +1514,10 @@
   "registry.a-viewer-that-opens-before-you": {
     "text": "Средство просмотра, которое открывается в мгновение ока",
     "source": "8c6db7d716a7"
+  },
+  "video.export.a-voice-no-clip-has-now": {
+    "text": "Голос, которого сейчас нет ни у одного клипа",
+    "source": "b48756a52f09"
   },
   "engine.a-watermark-picture-is-a-png": {
     "text": "Рисунок подложки должен быть в формате PNG, JPEG, GIF, BMP или WebP.",
@@ -1502,10 +1558,6 @@
   "voices-dialog.a-window-is-open-in-this": {
     "text": "Окно открыто на этом языке. Закройте его или откройте окна на другом языке, прежде чем удалять этот язык.",
     "source": "3ae5879eef89"
-  },
-  "studio.sources-column.a-window-not-chosen-yet": {
-    "text": "Окно, еще не выбранное",
-    "source": "424d57281e83"
   },
   "mail.archive.a-word-in-the-subject": {
     "text": "Слово в теме",
@@ -1795,6 +1847,10 @@
     "text": "Поперек",
     "source": "fb3b7e31308a"
   },
+  "video.inspector.across-and-down-are-where-in": {
+    "text": "По горизонтали и по вертикали задается место изображения, к которому идет увеличение. Кольцо или рамка над изображением могут увеличить его до себя.",
+    "source": "868770a1b243"
+  },
   "mail.across-every-account": {
     "text": "Во всех учетных записях",
     "source": "ee14eade26cd"
@@ -1999,6 +2055,10 @@
     "text": "Добавить контакт",
     "source": "19897b38b9d5"
   },
+  "video.export.add-a-cut": {
+    "text": "Добавить версию",
+    "source": "c5e21c2a0cb3"
+  },
   "base.documents.add-a-field": {
     "text": "Добавить поле",
     "source": "72d29bb1105c"
@@ -2083,6 +2143,10 @@
     "text": "Добавить слово",
     "source": "b9b20e5657fd"
   },
+  "video.inspector.add-a-zoom-here": {
+    "text": "Добавить увеличение здесь",
+    "source": "83d213f17f95"
+  },
   "common.add-account": {
     "text": "Добавить уч. запись",
     "source": "ee7ee5830f09"
@@ -2162,6 +2226,10 @@
   "packs-dialog.add-it-with-add-or-remove": {
     "text": "Добавьте его в «Добавить или удалить приложения»; работает после перезапуска.",
     "source": "c20c225b6f73"
+  },
+  "video.library.add-its-sound-at-the-playhead": {
+    "text": "Добавить его звук у указателя воспроизведения: из видео добавляется только звук",
+    "source": "35de573cc206"
   },
   "common.add-key": {
     "text": "Добавить ключ",
@@ -2499,6 +2567,10 @@
     "text": "Адреса через запятую. При сохранении с людьми в списке будет предложено сообщение с приглашением во вложении.",
     "source": "a3a16a162304"
   },
+  "broadcast.live-dialog.adds-two-streams-the-wide-one": {
+    "text": "Добавляет две трансляции: горизонтальную с этим ключом и вертикальную. Платформа выдает каждой свой ключ: добавьте ключ вертикальной в разделе «Мои трансляции».",
+    "source": "789084b8b111"
+  },
   "sheets.dialogs.add": {
     "text": "Добавить…",
     "source": "aa2dcdf5626f"
@@ -2594,6 +2666,10 @@
   "calendar.agenda": {
     "text": "Повестка дня",
     "source": "0fdf485f5bfd"
+  },
+  "calendar.print.agenda-from-to-to": {
+    "text": "Повестка дня, с {from} по {to}",
+    "source": "709fe3f67177"
   },
   "sheets.dialogs.aggregate-duplicates-using": {
     "text": "Агрегировать повторы с помощью",
@@ -2867,6 +2943,14 @@
     "text": "Все слайды сразу: щелкните слайд, чтобы открыть его",
     "source": "616a02ce06be"
   },
+  "video.cuts.all-the-sound": {
+    "text": "Весь звук",
+    "source": "aad3d42d861b"
+  },
+  "video.cuts.all-the-sound-every-voice": {
+    "text": "Весь звук, все голоса",
+    "source": "487c5d101a75"
+  },
   "studio.guests.all-three-seats-are-taken": {
     "text": "Все три места заняты.",
     "source": "e4160c80a1bb"
@@ -2947,6 +3031,10 @@
   "studio.settings-dialog.also-keep-the-screen-camera-and": {
     "text": "Также хранить экран, камеру и звук отдельно для правки слоями в «Видео»",
     "source": "fe0ea013eeab"
+  },
+  "studio.record-extras.also-save-the-screen-camera-and": {
+    "text": "Также сохранять экран, камеру и звук отдельными файлами, чтобы править их как слои в «Видео». Задается до записи.",
+    "source": "135a864eb7fc"
   },
   "ui.commands.alt": {
     "text": "Alt",
@@ -3079,6 +3167,10 @@
   "mail.dialogs.an-archive-opened-in-place-read": {
     "text": "Архив, открытый на месте, только для чтения",
     "source": "9fb665e5e95b"
+  },
+  "mail.archive-label.an-earlier-rutba-office-made-that": {
+    "text": "Этот ярлык создала прежняя версия Rutba Office при архивации почты. Gmail хранит архивированную почту в папке {allMail}, и команда «Архивировать» теперь помещает ее туда. Перемещение снимает ярлык с этих сообщений и оставляет их в папке {allMail}. Ничего не удаляется.",
+    "source": "9f39d09761f4"
   },
   "talk.invite.an-email-from-rutba": {
     "text": "Письмо от Rutba",
@@ -3292,6 +3384,14 @@
     "text": "Все, что не от надежного отправителя или контакта, попадает в папку «Нежелательная почта».",
     "source": "7dc221e6d899"
   },
+  "studio.keys-list.anywhere": {
+    "text": "Везде",
+    "source": "911b14a9b9ae"
+  },
+  "studio.keys-list.anywhere-while-recording": {
+    "text": "Везде, во время записи",
+    "source": "61fac0f99c85"
+  },
   "common.aperture": {
     "text": "Диафрагма",
     "source": "135435a183a4"
@@ -3496,10 +3596,6 @@
     "text": "Доставлено",
     "source": "594015196a5f"
   },
-  "video.inspector.arrives": {
-    "text": "Темп подхода",
-    "source": "72c7f155f153"
-  },
   "common.arrow": {
     "text": "Стрелка",
     "source": "05800e70aa10"
@@ -3507,6 +3603,10 @@
   "common.arrow-down": {
     "text": "Стрелка вниз",
     "source": "abfd15f94ec5"
+  },
+  "image.arrow-heads": {
+    "text": "Наконечники стрелок",
+    "source": "e06a2e7a842e"
   },
   "common.arrow-left": {
     "text": "Стрелка влево",
@@ -3628,6 +3728,10 @@
     "text": "Спросить один раз: один ответ для всех записей",
     "source": "a999a07704c8"
   },
+  "studio.guests.ask-to-mute": {
+    "text": "Попросить отключить микрофон",
+    "source": "0d9d1db715ce"
+  },
   "studio.guests.ask-up-to-three-of-your": {
     "text": "Пригласите до трех своих контактов из «Разговоров» (Talk). Каждый остается вне записи, пока вы не добавите его в сцену, и видит и слышит то, что вы записываете.",
     "source": "e9f52fe78b27"
@@ -3691,6 +3795,10 @@
   "talk.meet-lines.asking-name-to-let-you-in": {
     "text": "Запрос к пользователю {name} на вход…",
     "source": "d64535fbf5e2"
+  },
+  "studio.guests.asks-them-to-turn-their-microphone": {
+    "text": "Просит участника выключить микрофон. Участник может снова включить его.",
+    "source": "722ecd94ba51"
   },
   "contacts.asks-name-to-connect-in-talk": {
     "text": "Приглашает {name} в «Разговоры» (Talk) по электронной почте",
@@ -3776,6 +3884,10 @@
   "shell.notifier.at-time": {
     "text": "В {time}",
     "source": "c26d3282decc"
+  },
+  "video.export.at-in-seconds": {
+    "text": "Момент, в секундах",
+    "source": "88adc1ac0d94"
   },
   "word.references-index.atmosphere": {
     "text": "Атмосфера",
@@ -4044,6 +4156,10 @@
   "studio.back-soon": {
     "text": "Скоро вернется",
     "source": "98aef99c99f6"
+  },
+  "studio.properties.back-soon-and-auto": {
+    "text": "«Скоро вернется» и «Авто»",
+    "source": "af2eb248d225"
   },
   "ui.back-to-100": {
     "text": "Вернуть 100%",
@@ -4353,6 +4469,10 @@
     "text": "Заблокированные домены верхнего уровня",
     "source": "f30b5bed850e"
   },
+  "talk.settings.blocked-on-another-computer-before-talk": {
+    "text": "Заблокировано на другом компьютере, до того как «Разговоры» (Talk) стали хранить имена заблокированных.",
+    "source": "ba67b2fd3a79"
+  },
   "talk.settings.blocked-people": {
     "text": "Заблокированные пользователи",
     "source": "e11bdf7344a1"
@@ -4404,6 +4524,10 @@
   "sheets.dialogs.bold-only": {
     "text": "Только полужирный",
     "source": "7ad73ec6f1dd"
+  },
+  "video.inspector.bold-the-words-picked": {
+    "text": "Выбранное полужирным",
+    "source": "3a3a324bdfde"
   },
   "common.book": {
     "text": "Книга",
@@ -4517,10 +4641,6 @@
     "text": "Внизу справа",
     "source": "b4b7cb63bc9b"
   },
-  "video.layer-names.bottom-shade": {
-    "text": "Затемнение снизу",
-    "source": "1dffbced0f7c"
-  },
   "sheets.dialogs.bottom-count": {
     "text": "Последние {count}",
     "source": "54119ed17f6b"
@@ -4528,6 +4648,10 @@
   "sheets.dialogs.bottom-count-2": {
     "text": "Последние {count}%",
     "source": "658e45ae01eb"
+  },
+  "video.layer-names.box": {
+    "text": "Рамка",
+    "source": "512fd3c6042c"
   },
   "word.ribbon.box-dashed-line": {
     "text": "Рамка: пунктирная линия",
@@ -5267,9 +5391,9 @@
     "text": "Изменить способ",
     "source": "7d8d41039ce4"
   },
-  "video.inspector.change-it-at-another-time-and": {
-    "text": "Измените значение в другой момент времени, и там будет установлена точка.",
-    "source": "71ccbebf0a7b"
+  "video.inspector.change-it-at-another-time-and-2": {
+    "text": "Выбранное цветом",
+    "source": "a8656774ceaf"
   },
   "base.change-my-password": {
     "text": "Изменить мой пароль",
@@ -5464,6 +5588,10 @@
     "text": "Проверить занятость",
     "source": "2071664a583f"
   },
+  "studio.sources-column.check-certificate": {
+    "text": "Проверить сертификат",
+    "source": "046ea3c69750"
+  },
   "word.mailings.check-for-errors": {
     "text": "Поиск ошибок",
     "source": "a79536c2250f"
@@ -5537,6 +5665,10 @@
   "sheets.check-the-workbook-for-hidden-properties": {
     "text": "Проверьте книгу на наличие скрытых свойств или личных данных.",
     "source": "bf901bbce83d"
+  },
+  "studio.net-camera-dialog.check-this-cameras-certificate": {
+    "text": "Проверить сертификат камеры",
+    "source": "63dde551525e"
   },
   "contacts.check-what-each-column-holds-change": {
     "text": "Проверьте, что содержит каждый столбец. Измените неверно сопоставленный или исключите его.",
@@ -5746,6 +5878,10 @@
     "text": "Выбрать музыку",
     "source": "a2758f54bb45"
   },
+  "talk.meeting.choose-now-a-meeting-can-be": {
+    "text": "Решите сейчас: собрание можно записать, только если это задано в его настройках.",
+    "source": "4e209b15239c"
+  },
   "talk.meet-lines.choose-now-a-meeting-cannot-be": {
     "text": "Выберите сейчас: после создания собрания включить трансляцию нельзя.",
     "source": "4d90fc81342e"
@@ -5822,6 +5958,10 @@
     "text": "Выберите, какие из ваших адресов видят люди, с которыми вы общаетесь, и по каким из них вас находят, когда ищут по адресу. Каждый из них подтвержден вами: это адрес для входа или адрес, подтвержденный кодом, отправленным на него.",
     "source": "7f03d129af61"
   },
+  "studio.follow-pair.choose-whose-microphone-goes-with-each": {
+    "text": "Выберите, чей микрофон соответствует каждому плану. Когда человек говорит, его план выходит в эфир.",
+    "source": "1d43f7e2357a"
+  },
   "home.choose-your-apps": {
     "text": "Выбрать приложения",
     "source": "55c02affd5a4"
@@ -5833,6 +5973,10 @@
   "common.choose": {
     "text": "Выбрать…",
     "source": "7ca41615c19b"
+  },
+  "studio.sources-column.chosen-when-you-first-show-it": {
+    "text": "Выбирается при первом показе.",
+    "source": "774edbdb55ba"
   },
   "common.circle": {
     "text": "Круг",
@@ -6058,6 +6202,10 @@
     "text": "Щелкните каждый красный зрачок",
     "source": "48a6f263aabc"
   },
+  "image.click-for-the-outline-right-click": {
+    "text": "Щелчок: контур, щелчок правой кнопкой: заливка",
+    "source": "c3e2f4f013ee"
+  },
   "slides.click-into-a-text-box-first": {
     "text": "Сначала щелкните в текстовом поле. Символ вставляется в позицию курсора.",
     "source": "603bc3185279"
@@ -6073,14 +6221,6 @@
   "word.forms.click-or-tap-to-insert-a": {
     "text": "Щелкните или коснитесь, чтобы вставить рисунок.",
     "source": "0131b2b60deb"
-  },
-  "studio.live-panel.click-puts-it-in-next-1": {
-    "text": "Щелчок помещает в «Далее» · клавиши 1–9",
-    "source": "405404da300a"
-  },
-  "studio.live-panel.click-puts-it-on-air-1": {
-    "text": "Щелчок выводит в эфир · клавиши 1–9",
-    "source": "291055b10497"
   },
   "video.inspector.click-rings": {
     "text": "Кольца щелчков",
@@ -6121,6 +6261,18 @@
   "slides.click-to-select-shift-ctrl-adds": {
     "text": "Щелчок: выбор (Shift/Ctrl добавляет или убирает); двойной щелчок: переименование",
     "source": "bc84b3abb354"
+  },
+  "image.tools.click-to-zoom-in-where-you": {
+    "text": "Щелчок увеличивает в этом месте; Alt и щелчок или правая кнопка уменьшают. Ctrl с колесиком мыши тоже.",
+    "source": "4906823ecaea"
+  },
+  "video.actions-log.clicked": {
+    "text": "Щелчок",
+    "source": "cb81fe2b3b23"
+  },
+  "video.actions-log.clicked-what": {
+    "text": "Щелчок: {what}",
+    "source": "f05a81efc7a6"
   },
   "base.clients-and-sites-contracts-the-cleaners": {
     "text": "Клиенты и объекты, договоры, график уборщиков, часы, оплата и ежемесячные счета.",
@@ -6330,6 +6482,10 @@
     "text": "Цветовая шкала: красный, желтый, зеленый (от меньшего к большему)",
     "source": "854750a2c0a6"
   },
+  "video.inspector.colour-the-words-picked": {
+    "text": "Измените его в другой момент, и там появится точка движения.",
+    "source": "30948985a973"
+  },
   "image.tools.colour-to-clear": {
     "text": "Цвет в прозрачный",
     "source": "58942b6c1297"
@@ -6453,6 +6609,10 @@
   "word.forms.combo-box-properties": {
     "text": "Свойства поля со списком",
     "source": "c2cb34536d68"
+  },
+  "video.inspector.comes-in": {
+    "text": "Появление",
+    "source": "61fe0e84a6b0"
   },
   "mail.comfortable": {
     "text": "Просторный",
@@ -6868,6 +7028,10 @@
     "text": "Выделение скопировано, {width} × {height}",
     "source": "0c098363c94d"
   },
+  "video.copied": {
+    "text": "Скопировано.",
+    "source": "d249818eccab"
+  },
   "ai-tools-dialog.copied-paste-it-into-your-ai": {
     "text": "Скопировано. Вставьте в параметры MCP приложения ИИ.",
     "source": "555ffcbfb2e5"
@@ -6927,6 +7091,10 @@
   "pdf.found.copy-as-a-row-the-date": {
     "text": "Копировать строкой: дата, поставщик, номер, промежуточный итог, налог, итог и валюта для вставки в лист одной строкой",
     "source": "3200879c709e"
+  },
+  "video.inspector.copy-as-text": {
+    "text": "Копировать как текст",
+    "source": "a1e9fce48e59"
   },
   "talk.invite.copy-link": {
     "text": "Копировать ссылку",
@@ -7027,6 +7195,10 @@
   "video.inspector.corner": {
     "text": "Угол",
     "source": "adfde70bdb68"
+  },
+  "image.layers-panel.corners": {
+    "text": "Углы",
+    "source": "1d3cc47e20fd"
   },
   "word.references.corporate-author": {
     "text": "Организация-автор",
@@ -7212,6 +7384,14 @@
     "text": "Обрезать справа",
     "source": "612766258689"
   },
+  "image.crop-to-selection": {
+    "text": "Обрезать по выделению",
+    "source": "64e97c73d071"
+  },
+  "image.tools.crop-to-selection-cut-the-picture": {
+    "text": "Обрезать по выделению: рисунок обрезается по рамке вокруг выделения",
+    "source": "8b147ff3ae73"
+  },
   "video.inspector.crop-top": {
     "text": "Обрезать сверху",
     "source": "8a5103c43803"
@@ -7223,6 +7403,10 @@
   "registry.crop-correct-annotate-export": {
     "text": "Обрезка, коррекция, пометки, экспорт",
     "source": "bb8eb08ee7ad"
+  },
+  "studio.properties.crop-drag-over-the-part-of": {
+    "text": "Обрезка: перетащите по части изображения, которую нужно оставить.",
+    "source": "5016101bf491"
   },
   "common.cross": {
     "text": "Крест",
@@ -7296,6 +7480,10 @@
     "text": "Сейчас закреплено: {rows}, {cols}.",
     "source": "e166fb320c26"
   },
+  "image.curve": {
+    "text": "Кривая",
+    "source": "2a45c07314b2"
+  },
   "common.curve-down": {
     "text": "Кривая: вниз",
     "source": "4b3d1254e419"
@@ -7303,6 +7491,10 @@
   "common.curve-up": {
     "text": "Кривая: вверх",
     "source": "6815241b3fbf"
+  },
+  "image.curve-drag-a-line-then-click": {
+    "text": "Кривая: проведите линию, затем щелкните или перетащите, чтобы изогнуть ее. Щелкните еще раз для завершения.",
+    "source": "a80d936e09eb"
   },
   "image.curves": {
     "text": "Кривые",
@@ -7436,6 +7628,26 @@
     "text": "Вырезать (Ctrl+X)",
     "source": "599fa65c832e"
   },
+  "studio.guests.cut-their-sound": {
+    "text": "Убрать звук участника",
+    "source": "702f1373665e"
+  },
+  "image.cut-to-layer": {
+    "text": "Вырезать на слой",
+    "source": "658e16893704"
+  },
+  "image.tools.cut-to-layer-ctrl-shift-j": {
+    "text": "Вырезать на слой (Ctrl+Shift+J): переносит выделенное на отдельный слой, чтобы его можно было перетащить куда угодно",
+    "source": "a4c8209f72c6"
+  },
+  "video.export.cut-at-of-of-name": {
+    "text": "Версия {at} из {of}: {name}",
+    "source": "aff33201c414"
+  },
+  "video.cut-n": {
+    "text": "Версия {n}",
+    "source": "368ccf97675a"
+  },
   "smartart-dialog.cycle": {
     "text": "Цикл",
     "source": "518653530449"
@@ -7463,6 +7675,10 @@
   "slides.dark-variation": {
     "text": "Темный вариант",
     "source": "0810242c8574"
+  },
+  "video.layer-names.dark-band-at-the-bottom": {
+    "text": "Темная полоса внизу",
+    "source": "2ae7d0c0a80e"
   },
   "common.dark-blue": {
     "text": "Темно-синий",
@@ -7524,6 +7740,10 @@
     "text": "Затемнение",
     "source": "d540e5346b75"
   },
+  "video.inspector.darken-the-rest": {
+    "text": "Затемнить остальное",
+    "source": "d433a5db9fc3"
+  },
   "image.darker": {
     "text": "Темнее",
     "source": "0024bc2d042b"
@@ -7535,6 +7755,10 @@
   "common.dash": {
     "text": "Тире",
     "source": "8c3ea2ea786a"
+  },
+  "image.dash-and-dot": {
+    "text": "Штрихпунктирная",
+    "source": "a72155b457fb"
   },
   "slides.dash-dot": {
     "text": "Штрихпунктир",
@@ -8017,6 +8241,10 @@
     "text": "Удалить слой",
     "source": "2460e7097c3b"
   },
+  "image.delete-the-mark-take-it-off": {
+    "text": "Удалить метку: убрать ее с рисунка",
+    "source": "87c4adbb8e05"
+  },
   "image.layers-panel.delete-the-mask-the-whole-layer": {
     "text": "Удалить маску: слой снова виден целиком",
     "source": "e296e24ac0f9"
@@ -8285,6 +8513,10 @@
   "slides.designs": {
     "text": "Дизайны",
     "source": "b0c70a73470a"
+  },
+  "talk.settings.desk-telephone": {
+    "text": "Настольный телефон",
+    "source": "794ab175781e"
   },
   "video.detach-audio": {
     "text": "Отделить звук",
@@ -8715,6 +8947,10 @@
     "text": "Перетащите по странице, чтобы нарисовать текстовое поле.",
     "source": "ddd1137fa832"
   },
+  "image.stage.drag-on-the-picture-to-put": {
+    "text": "Перетащите по рисунку, чтобы поместить объект туда в этом размере, или щелкните место для него. Esc оставляет его по центру.",
+    "source": "2077ecd31bf4"
+  },
   "sheets.objects.drag-on-the-sheet-to-move": {
     "text": "Перетащите на листе, чтобы переместить; маркеры меняют размер и поворачивают.",
     "source": "0e0d8186b7bd"
@@ -8838,6 +9074,10 @@
   "pdf.fields.drawn": {
     "text": "От руки",
     "source": "4329cb4534f6"
+  },
+  "video.layer-names.drawn-round": {
+    "text": "Обведено вокруг",
+    "source": "c8025791fb0b"
   },
   "video.library.drop": {
     "text": "Капля",
@@ -8971,6 +9211,10 @@
     "text": "Каждая содержит вымышленные записи для обучения или может быть пустой для ваших данных.",
     "source": "18d3880c0ba2"
   },
+  "video.export.each-cut-is-written-beside-the": {
+    "text": "Каждая версия записывается рядом с указанным файлом, и к имени добавляется название версии. Версии хранятся в проекте.",
+    "source": "959f9ef0b2bd"
+  },
   "mail.accounts-bulk.each-is-set-up-as-add": {
     "text": "Каждая настраивается как в «Добавить учетную запись»: поставщик из встроенного списка сразу, а для другого домена его записи (DNS, адреса autoconfig и autodiscover) ищутся при нажатии «Добавить», без других вопросов.",
     "source": "26ee42273352"
@@ -8991,6 +9235,10 @@
     "text": "Строки читаются вслух одна за другой, текст каждой показывается, пока звучит ее голос",
     "source": "282adc866b4a"
   },
+  "video.spoken.each-line-starts-with-who-says": {
+    "text": "Каждая строка начинается с того, кто ее произносит",
+    "source": "5d1d9c22c962"
+  },
   "studio.spoken-run.each-line-types-in-letter-by": {
     "text": "Начиная со следующей произнесенной строки, каждая строка выводится побуквенно.",
     "source": "a390f5fb2388"
@@ -9010,6 +9258,10 @@
   "pdf.export.each-page-is-written-as-a": {
     "text": "Каждая страница сохраняется как рисунок в выбранную папку, всего: {count}. Этот документ не изменяется.",
     "source": "31d83723899b"
+  },
+  "print.each-page-prints-on-the-paper": {
+    "text": "Каждая страница печатается на бумаге, для которой она создана.",
+    "source": "8503d37b256c"
   },
   "talk.invite-email.each-person-gets-an-email-from": {
     "text": "Каждый получит от вас письмо с вашей запиской и ссылкой для принятия. После этого вы сможете писать и звонить друг другу.",
@@ -9034,10 +9286,6 @@
   "slides.each-slide-then-moves-on-by": {
     "text": "Затем каждый слайд сменяется сам после того времени, что он был на экране, и включается «Использовать время».",
     "source": "857b3c41e497"
-  },
-  "studio.settings-dialog.each-source-as-its-own-file": {
-    "text": "Каждый источник отдельным файлом",
-    "source": "87ba78fbecfd"
   },
   "sheets.dialogs.each-sparkline-its-own-lowest-and": {
     "text": "Свои минимум и максимум у каждого",
@@ -9154,14 +9402,6 @@
   "common.edit-comment": {
     "text": "Изменить комментарий",
     "source": "4f346f7772f1"
-  },
-  "studio.properties.edit-crop": {
-    "text": "Изменить обрезку",
-    "source": "d614bb8579cb"
-  },
-  "studio.properties.edit-crop-drag-on-the-frame": {
-    "text": "Изменить обрезку: обведите на кадре часть, которую нужно показать",
-    "source": "6299709610d9"
   },
   "word.dialogs.edit-endnote": {
     "text": "Изменить концевую сноску",
@@ -9422,6 +9662,10 @@
   "print.empty-prints-everything-with-anything-in": {
     "text": "Если пусто, печатается все, где есть содержимое.",
     "source": "256005db29f3"
+  },
+  "video.export.encoding-the-sound": {
+    "text": "Кодирование звука…",
+    "source": "3502d1573ddf"
   },
   "video.export.encoding-done-of-total": {
     "text": "Кодирование {done} из {total}",
@@ -9868,6 +10112,10 @@
     "text": "Все показанные рисунки ({count})",
     "source": "904610f6a47a"
   },
+  "image.tools.every-pixel-of-the-picture-to": {
+    "text": "Каждый пиксель рисунка в пиксель экрана",
+    "source": "93487f6651b9"
+  },
   "sheets.dialogs.every-point-line-only": {
     "text": "Все точки (только график)",
     "source": "88f8f754acf4"
@@ -9883,10 +10131,6 @@
   "studio.guests.every-seat-is-taken": {
     "text": "Все места заняты",
     "source": "45dd15b4dde5"
-  },
-  "studio.settings-dialog.every-setup": {
-    "text": "Все наборы",
-    "source": "784a10b59ae7"
   },
   "print.every-sheet-count": {
     "text": "Все листы ({count})",
@@ -9949,6 +10193,10 @@
     "text": "Все",
     "source": "da2e5dc515b1"
   },
+  "talk.meeting.everyone-asked-is-told-before-they": {
+    "text": "Всех приглашенных до входа предупреждают, что собрание будет записано. Ничего не записывается, пока вы не откроете собрание в «Средстве записи» (Recorder) и не начнете запись там.",
+    "source": "39756a992c27"
+  },
   "talk.meet-lines.everyone-asked-is-told-before-they": {
     "text": "Всех приглашенных предупредят до входа. Ничего не транслируется, пока вы не откроете собрание в приложении «Трансляция» (Live Broadcast) и не начнете там трансляцию.",
     "source": "48c2b1746439"
@@ -9976,6 +10224,10 @@
   "studio.setups-menu.everything-it-needs-was-found-here": {
     "text": "Здесь найдено все, что ему нужно.",
     "source": "21526950dfaf"
+  },
+  "video.inspector.everything-under-it": {
+    "text": "Все, что под ним",
+    "source": "fab977609714"
   },
   "word.references.example": {
     "text": "Пример:",
@@ -10113,9 +10365,17 @@
     "text": "Сводка экспорта",
     "source": "bf7373be1cb1"
   },
+  "video.export-the-cuts": {
+    "text": "Экспортировать версии",
+    "source": "f51f6b9ee89d"
+  },
   "review.export-the-dictionary": {
     "text": "Экспортировать словарь",
     "source": "18aa69a8defb"
+  },
+  "read-aloud.pronunciation.export-the-pronunciations": {
+    "text": "Экспортировать произношения",
+    "source": "09358b709b2a"
   },
   "mail.archive.export-to": {
     "text": "Экспорт в",
@@ -10140,6 +10400,15 @@
   "video.export.export-writes-the-video-as-fast-2": {
     "text": "Экспорт записывает видео так быстро, как этот компьютер может его кодировать: обычно быстрее, чем длится проект ({length}).",
     "source": "a323b3364a30"
+  },
+  "video.export.export-count-cut": {
+    "forms": {
+      "one": "Экспортировать {count} версию",
+      "few": "Экспортировать {count} версии",
+      "many": "Экспортировать {count} версий",
+      "other": "Экспортировать {count} версии"
+    },
+    "source": "f837b4b7839b"
   },
   "mail.archive.export-count-message": {
     "forms": {
@@ -10500,6 +10769,10 @@
     "text": "Цвет заливки",
     "source": "1c2981304937"
   },
+  "image.fill-colour-the-inside-of-a": {
+    "text": "Цвет заливки: внутренняя часть прямоугольника или овала",
+    "source": "d9b7af8996ba"
+  },
   "sheets.dialogs.fill-down-right": {
     "text": "Заполнить вниз / вправо",
     "source": "e9be9db77bfb"
@@ -10515,6 +10788,10 @@
   "video.inspector.fill-the-frame": {
     "text": "Заполнить кадр",
     "source": "08e852ebefc7"
+  },
+  "image.fill-the-page": {
+    "text": "Заполнить страницу",
+    "source": "87388e447461"
   },
   "video.inspector.fill-the-whole-frame": {
     "text": "Заполнить весь кадр",
@@ -10760,6 +11037,10 @@
     "text": "Более точные правила с исключениями задаются в файле .rutbalocker папки, в том же синтаксисе, что и .gitignore.",
     "source": "fbecb733be29"
   },
+  "studio.net-camera-dialog.fingerprint-sha-256": {
+    "text": "Отпечаток (SHA-256)",
+    "source": "0e6f8cf2622d"
+  },
   "common.finish": {
     "text": "Завершение",
     "source": "a6c7a84baa67"
@@ -10783,6 +11064,10 @@
   "talk.finish-your-call-first": {
     "text": "Сначала завершите звонок.",
     "source": "7bf710a0c972"
+  },
+  "video.export.finishing-the-file": {
+    "text": "Завершение файла…",
+    "source": "e0773ab115ce"
   },
   "common.fire": {
     "text": "Огонь",
@@ -10815,6 +11100,10 @@
   "sheets.queries.first-characters": {
     "text": "Первые символы…",
     "source": "42749029562a"
+  },
+  "video.library.first-item": {
+    "text": "Первый пункт",
+    "source": "d029c624dafd"
   },
   "word.ruler.first-line-indent": {
     "text": "Отступ первой строки",
@@ -10876,6 +11165,10 @@
     "text": "Вписать (размытый фон)",
     "source": "8d0a39f944b8"
   },
+  "image.fit-the-picture-to-the-window": {
+    "text": "Вписать рисунок в окно или показать его в исходном размере (Ctrl+0, Ctrl+1)",
+    "source": "d93a8e2955bd"
+  },
   "print.fit-the-sheet-on-one-page": {
     "text": "Вписать лист на одну страницу",
     "source": "b015037fc28d"
@@ -10884,9 +11177,9 @@
     "text": "По размеру окна",
     "source": "19707cae1f79"
   },
-  "image.fit-to-the-page": {
-    "text": "По размеру страницы",
-    "source": "d3813ef5da30"
+  "image.fit-to-the-page-no-larger": {
+    "text": "Вписать в страницу, не больше рисунка",
+    "source": "86384be87375"
   },
   "common.fit-to-window-2": {
     "text": "По размеру окна",
@@ -10952,6 +11245,14 @@
   "common.flat-fills-with-strong-outlines": {
     "text": "Плоские заливки с четкими контурами",
     "source": "040260aed5fe"
+  },
+  "image.flatten-marks": {
+    "text": "Свести метки",
+    "source": "044bb9d4fd63"
+  },
+  "image.flatten-marks-the-marks-become-part": {
+    "text": "Свести метки: метки становятся частью рисунка, и их больше нельзя выделить и изменить",
+    "source": "5d24ae769c08"
   },
   "video.flip": {
     "text": "Отразить",
@@ -11029,6 +11330,14 @@
     "text": "Фокус",
     "source": "9d3cab2b5efe"
   },
+  "video.inspector.focus-across": {
+    "text": "Фокус по горизонтали",
+    "source": "be636991472d"
+  },
+  "video.inspector.focus-down": {
+    "text": "Фокус по вертикали",
+    "source": "29f158921182"
+  },
   "video.fold-the-library-away": {
     "text": "Скрыть библиотеку",
     "source": "604d7545208a"
@@ -11073,9 +11382,17 @@
     "text": "Следовать за говорящим",
     "source": "4cfa66ea8839"
   },
-  "studio.window.follow-the-speaker-needs-a-microphone": {
-    "text": "«Следовать за говорящим»: каждому плану нужен микрофон; свяжите их правым щелчком в «Настройке».",
-    "source": "110f973c69b6"
+  "studio.follow-pair.follow-the-speaker-needs-a-microphone": {
+    "text": "Для функции «Следовать за говорящим» нужен микрофон для каждого человека. Сначала добавьте микрофоны в разделе «Настройка».",
+    "source": "0ed3568284a6"
+  },
+  "studio.follow-pair.follow-the-speaker-needs-a-shot": {
+    "text": "«Следовать за говорящим» требует план каждого человека. Сначала создайте его в разделе «Настройка».",
+    "source": "07fc69f3ea52"
+  },
+  "studio.tall-frame.follow-the-wide-again": {
+    "text": "Снова следовать за горизонтальным",
+    "source": "9a8a3acad623"
   },
   "design.followed-hyperlink": {
     "text": "Просмотренная гиперссылка",
@@ -11084,6 +11401,10 @@
   "studio.window.following-the-speaker": {
     "text": "Следование за говорящим",
     "source": "43585f920370"
+  },
+  "studio.tall-frame.follows-the-wide-picture-drag-a": {
+    "text": "Следует за горизонтальным изображением. Перетащите сюда изображение, чтобы задать вертикальное отдельно.",
+    "source": "c118e4ba13cc"
   },
   "common.font": {
     "text": "Шрифт",
@@ -11169,6 +11490,10 @@
     "text": "Для большой таблицы: поле, которое СУБД меняет при каждом изменении, чтобы читать только измененное.",
     "source": "357ce8049dde"
   },
+  "broadcast.live-dialog.for-a-wide-and-a-tall": {
+    "text": "Для горизонтальной и вертикальной трансляции на этой платформе выберите «Обе».",
+    "source": "d06678c73a9a"
+  },
   "word.mailings.for-each-address-field-the-address": {
     "text": "Для каждого поля адреса, нужного блоку адреса и строке приветствия, выберите столбец списка, в котором оно хранится.",
     "source": "95db2be207e8"
@@ -11197,13 +11522,9 @@
     "text": "Для инструментов",
     "source": "28b5d93196d6"
   },
-  "studio.settings-dialog.for-this-session-save-the-session": {
-    "text": "Только для этого сеанса. Чтобы сохранить их, сохраните сеанс как набор.",
-    "source": "89f7e8f9bc6d"
-  },
-  "broadcast.live-dialog.for-wide-and-tall-on-one": {
-    "text": "Для широкого и вертикального формата на одной платформе добавьте ее дважды, с ключом для каждого.",
-    "source": "02548d9679dd"
+  "studio.settings-dialog.for-this-session-the-folder-chosen": {
+    "text": "Для этого сеанса; снова используется последняя выбранная папка. Сохраните сеанс как набор, чтобы сохранить остальное.",
+    "source": "fcaabafded0b"
   },
   "mail.dialogs.for-address": {
     "text": "Для {address}",
@@ -11625,6 +11946,10 @@
     "text": "От точки входа до точки выхода",
     "source": "16cfda566616"
   },
+  "video.inspector.from-the-clicks": {
+    "text": "По щелчкам мыши",
+    "source": "af862966fa0c"
+  },
   "video.inspector.from-the-source": {
     "text": "Из источника",
     "source": "81519979cbb6"
@@ -11757,6 +12082,10 @@
     "text": "Получить почту",
     "source": "ea88f7eff00c"
   },
+  "image.getting-the-picture-ready-to-print": {
+    "text": "Подготовка рисунка к печати…",
+    "source": "2aeca8b64206"
+  },
   "common.gift": {
     "text": "Подарок",
     "source": "1a596a091cc5"
@@ -11881,6 +12210,10 @@
     "text": "Перейти к слайду",
     "source": "2d3765bac495"
   },
+  "video.inspector.go-to-this-movement-point": {
+    "text": "Перейти к этой точке движения",
+    "source": "24b2426bc608"
+  },
   "profiles.go-to-app-in-name": {
     "text": "Перейти к {app} в {name}",
     "source": "a188dd7f7d5c"
@@ -11904,6 +12237,10 @@
   "sheets.dialogs.goes-to-place-in-this-workbook": {
     "text": "Переход: {place} в этой книге.",
     "source": "dae535371664"
+  },
+  "video.going-on-from-at-where-the": {
+    "text": "Продолжение с {at}, где остановилась прошлая попытка. Фильм до этого места сохранен.",
+    "source": "3625c69c7d4e"
   },
   "common.gold": {
     "text": "Золото",
@@ -12238,6 +12575,14 @@
     "text": "Есть вложения",
     "source": "76c1f53b008f"
   },
+  "image.head-at-the-end": {
+    "text": "Стрелка в конце",
+    "source": "4fc9814a75be"
+  },
+  "image.head-at-the-start": {
+    "text": "Стрелка в начале",
+    "source": "2e59095ddd48"
+  },
   "common.header": {
     "text": "Верхний колонтитул",
     "source": "ba5caa4285a8"
@@ -12338,6 +12683,10 @@
     "text": "Заголовок",
     "source": "c5f5a4c81575"
   },
+  "image.heads-at-both-ends": {
+    "text": "Стрелки на обоих концах",
+    "source": "30ee97d1c80d"
+  },
   "image.tools.healing-brush": {
     "text": "Восстанавливающая кисть",
     "source": "caf4ca1463af"
@@ -12366,10 +12715,6 @@
     "text": "Высота",
     "source": "bfe2eca40179"
   },
-  "studio.properties.height": {
-    "text": "Высота, %",
-    "source": "86e7f4b1241b"
-  },
   "slides.slide-size.height-cm": {
     "text": "Высота (см)",
     "source": "19ce4b01c53f"
@@ -12377,6 +12722,10 @@
   "sheets.dialogs.height-px": {
     "text": "Высота (пикс.)",
     "source": "a8af39afa89d"
+  },
+  "image.tools.height-of-the-layer-in-pixels": {
+    "text": "Высота слоя в пикселях",
+    "source": "7c52604e6671"
   },
   "video.timeline.height-of-the-picture-tracks": {
     "text": "Высота дорожек с рисунками",
@@ -12562,6 +12911,10 @@
     "text": "Скрыть слой",
     "source": "ff3a9e333f37"
   },
+  "studio.prompter.hide-the-prompter": {
+    "text": "Скрыть суфлер",
+    "source": "56418a801de2"
+  },
   "calendar.hide-the-rooms": {
     "text": "Скрыть помещения",
     "source": "781e3ce8c833"
@@ -12746,9 +13099,17 @@
     "text": "Степень приближения",
     "source": "71d3586e2b3a"
   },
+  "image.tools.how-far-the-layer-is-turned": {
+    "text": "Угол поворота слоя в градусах",
+    "source": "c4eb062f0e83"
+  },
   "mail.dialogs.how-hard-the-filter-looks": {
     "text": "Насколько строго проверяет фильтр",
     "source": "5d32cffbc517"
+  },
+  "video.inspector.how-it-gets-here": {
+    "text": "Как оно попадает сюда",
+    "source": "d3b3e22e2b75"
   },
   "common.how-it-looks": {
     "text": "Внешний вид",
@@ -12786,6 +13147,10 @@
     "text": "Как часто читается таблица {table}",
     "source": "fa16ee364f59"
   },
+  "image.layers-panel.how-round-the-corners-are-none": {
+    "text": "Насколько скруглены углы: «нет» для обычного прямоугольника.",
+    "source": "ecf71dd000bb"
+  },
   "talk.invite.how-they-hear-of-it": {
     "text": "Как они узнают об этом",
     "source": "5cad9067e00b"
@@ -12801,6 +13166,10 @@
   "ui.proofing.how-would-you-describe-this-object": {
     "text": "Как бы вы описали этот объект и его контекст незрячему или слабовидящему человеку?",
     "source": "48667faea144"
+  },
+  "studio.settings-dialog.how-you-work": {
+    "text": "Как вы работаете",
+    "source": "58cb24357a74"
   },
   "mail.dialogs.how-your-name-appears-on-messages": {
     "text": "Ваше имя в отправляемых сообщениях",
@@ -13046,6 +13415,10 @@
     "text": "Импорт почты…",
     "source": "b653a1e44b98"
   },
+  "read-aloud.pronunciation.import-pronunciations": {
+    "text": "Импортировать произношения",
+    "source": "e4112b7ccc8d"
+  },
   "mail.smime.import-your-certificate": {
     "text": "Импортировать свой сертификат",
     "source": "e726f3f9a5c6"
@@ -13128,6 +13501,10 @@
     "text": "В LinkedIn Live Studio откройте «Manage streams», выберите «Prepare to go live», затем «Get URL» и скопируйте оба значения. Выходить в эфир могут только участники, отвечающие требованиям LinkedIn к доступу.",
     "source": "697e90888b07"
   },
+  "studio.live-panel.in-next": {
+    "text": "В «Далее»",
+    "source": "82baa77bb38c"
+  },
   "pictures.in-pdf": {
     "text": "В PDF",
     "source": "b42b6ea9844d"
@@ -13148,9 +13525,9 @@
     "text": "В X Live Studio создайте источник, затем скопируйте его адрес и ключ трансляции.",
     "source": "c0fab7cd0440"
   },
-  "broadcast.live-dialog.in-youtube-studio-choose-create-go": {
-    "text": "В YouTube Studio выберите «Создать», «Начать трансляцию», затем «Трансляция» и скопируйте ключ трансляции. В первый раз YouTube может разрешить это только через 24 часа.",
-    "source": "0508151fab77"
+  "broadcast.live-dialog.in-youtube-studio-choose-create-go-2": {
+    "text": "В YouTube Studio выберите «Создать», «Начать трансляцию», затем «Трансляция» и скопируйте ключ трансляции.",
+    "source": "6f470e599c05"
   },
   "mail.archive.in-a-month-or-a-year": {
     "text": "За месяц или год, либо с >, >=, < и <=",
@@ -13794,6 +14171,10 @@
     "text": "Внутренняя вертикальная граница",
     "source": "2f404bbce5d1"
   },
+  "video.inspector.inside-a-box": {
+    "text": "Внутри рамки",
+    "source": "c8d28722e984"
+  },
   "inspect.inspect": {
     "text": "Проверить",
     "source": "e0723a86a5b9"
@@ -13881,6 +14262,10 @@
   "inspect.inspects-for-worksheets-that-are-hidden": {
     "text": "Проверка листов, которые скрыты.",
     "source": "8f26fbffc7c2"
+  },
+  "broadcast.live-dialog.instagram-gives-a-new-key-each": {
+    "text": "Instagram выдает новый ключ каждый раз. Вставляйте новый ключ сюда перед каждой трансляцией.",
+    "source": "4b50cc19d9ea"
   },
   "packs-dialog.install-again": {
     "text": "Установить снова",
@@ -14133,6 +14518,10 @@
     "text": "Выдан: {issuer}, действует до {date}",
     "source": "4d08e86b0ba2"
   },
+  "studio.net-camera-dialog.issued-to": {
+    "text": "Кому выдан",
+    "source": "17b043ed1a3c"
+  },
   "locker.it-becomes-an-ordinary-file-in": {
     "text": "Файл станет обычным файлом в том же месте, а сохраненные «Сейфом» (Locker) ранее версии будут удалены. Вы можете снова заблокировать его в любое время.",
     "source": "edc5654cc244"
@@ -14220,6 +14609,10 @@
   "notify-dialog.it-stays-by-the-clock-while": {
     "text": "Значок остается у часов, пока есть что отслеживать: вход в «Разговоры» (Talk), учетная запись почты, будущее напоминание. Команда «Выход» в меню значка закрывает его.",
     "source": "10a5253e2f69"
+  },
+  "video.inspector.it-stays-on-its-part-of": {
+    "text": "Оно остается на своей части изображения, пока изображение увеличивается. Его положение соответствует месту на изображении до увеличения.",
+    "source": "c9146c827a59"
   },
   "mail.dialogs.it-uses-the-encoding-encoding-which": {
     "text": "Используется кодировка {encoding}, которую эта сборка не может декодировать.",
@@ -14523,6 +14916,10 @@
     "text": "Сохранять исходное форматирование",
     "source": "b12407462707"
   },
+  "studio.keep-sources-apart": {
+    "text": "Хранить источники раздельно",
+    "source": "15d6dc96ef02"
+  },
   "base.links.keep-the-engines": {
     "text": "Оставить версию СУБД",
     "source": "72e43bd06a36"
@@ -14595,6 +14992,10 @@
     "text": "Сохраняет",
     "source": "16aebc8dbb59"
   },
+  "studio.guests.keeps-their-sound-out-of-what": {
+    "text": "Исключает звук участника из записи и трансляции, пока вы снова его не впустите. Вы по-прежнему слышите участника.",
+    "source": "8118193add18"
+  },
   "talk.kept": {
     "text": "Сохранено",
     "source": "c159e7465c1a"
@@ -14614,6 +15015,10 @@
   "broadcast.live-dialog.kept-encrypted-on-this-computer-and": {
     "text": "Хранится в зашифрованном виде на этом компьютере и отправляется только на платформу {platform}.",
     "source": "11f2cedc762a"
+  },
+  "studio.tall-frame.kept-for-this-scene-it-no": {
+    "text": "Сохранено для этой сцены: больше не следует за горизонтальным изображением.",
+    "source": "f937e2ed260d"
   },
   "common.kept-for-you-and-used-by": {
     "text": "Сохранено для вас и используется во всех ваших заставках.",
@@ -14671,9 +15076,17 @@
     "text": "Сочетания клавиш",
     "source": "59cdaa26dd9d"
   },
+  "studio.keyboard-keys": {
+    "text": "Клавиши клавиатуры",
+    "source": "2953a23265c2"
+  },
   "common.keyboard-shortcuts-2": {
     "text": "Сочетания клавиш",
     "source": "e9bef0b0f3c2"
+  },
+  "video.inspector.keys-pressed": {
+    "text": "Нажатые клавиши",
+    "source": "5744c81370cf"
   },
   "common.kind": {
     "text": "Тип",
@@ -14987,6 +15400,22 @@
     "text": "Листок",
     "source": "b83382a973db"
   },
+  "image.tools.lean-the-picture-sideways-by-this": {
+    "text": "Наклонить рисунок вбок на столько градусов: верх смещается вправо, низ влево",
+    "source": "8e819aa2e4c7"
+  },
+  "image.tools.lean-the-picture-up-or-down": {
+    "text": "Наклонить рисунок вверх или вниз на столько градусов: правая сторона опускается, левая поднимается",
+    "source": "3e7fa21768f0"
+  },
+  "image.tools.lean-the-shape-sideways-by-this": {
+    "text": "Наклонить фигуру вбок на столько градусов: верх смещается вправо, низ влево",
+    "source": "5af93d1f5730"
+  },
+  "image.tools.lean-the-shape-up-or-down": {
+    "text": "Наклонить фигуру вверх или вниз на столько градусов: правая сторона опускается, левая поднимается",
+    "source": "bc6ba730e5cd"
+  },
   "slides.ribbon.learn-more": {
     "text": "Подробнее",
     "source": "8d8cd546b58d"
@@ -15095,10 +15524,6 @@
   "common.left": {
     "text": "Слева",
     "source": "58eb9032e3bb"
-  },
-  "studio.properties.left": {
-    "text": "Слева, %",
-    "source": "926a874c1f16"
   },
   "common.left-anti-rows-only-in-the": {
     "text": "Левое анти (строки только в первой)",
@@ -15232,6 +15657,10 @@
   "ai-tools-dialog.let-an-ai-app-on-this": {
     "text": "Разрешите приложению ИИ на этом компьютере создавать и читать документы, книги, презентации и PDF с помощью Rutba Office в выбранных вами папках и использовать разрешенные вами почту, календари, контакты и базы данных. Оно никогда не перезаписывает и не удаляет файлы.",
     "source": "dd076bb8f87e"
+  },
+  "studio.guests.let-them-be-heard": {
+    "text": "Вернуть звук участника",
+    "source": "75a201262aee"
   },
   "common.letter": {
     "text": "Письмо",
@@ -15453,6 +15882,10 @@
     "text": "Спарклайны: графики",
     "source": "45cb328220ce"
   },
+  "image.layers-panel.line-type": {
+    "text": "Тип линии",
+    "source": "5226992c391b"
+  },
   "mail.accounts-bulk.line-line": {
     "text": "Строка {line}",
     "source": "d801ea2e56ca"
@@ -15460,6 +15893,10 @@
   "mail.accounts-bulk.line-line-could-not-be-read": {
     "text": "Не удалось прочитать строку {line}: она не начинается с адреса электронной почты.",
     "source": "20e39375c26f"
+  },
+  "image.line-drag-from-one-end-to": {
+    "text": "Линия: перетащите от одного конца к другому. Удерживайте Shift для горизонтали, вертикали или угла 45 градусов.",
+    "source": "f4bd99cba8ff"
   },
   "pdf.line-drag-one-out-on-the": {
     "text": "Линия: протяните ее на странице",
@@ -15664,6 +16101,10 @@
   "studio.guests.live-broadcast-with-name": {
     "text": "Прямая трансляция: {name}",
     "source": "fed9b5301f2a"
+  },
+  "studio.live-bar.live-in-count": {
+    "text": "Эфир через {count}",
+    "source": "112674549176"
   },
   "base.links.live-reads-the-records-from-the": {
     "text": "«Напрямую» читает записи из СУБД во время работы. «Хранить копию в этом файле» хранит их и здесь: можно работать без доступа к СУБД, а ваши изменения уйдут туда, когда доступ появится. Если запись изменена в обоих местах, сохраняется версия СУБД, а ваша остается для просмотра.",
@@ -16005,10 +16446,6 @@
     "text": "Назначение",
     "source": "f05270150ac2"
   },
-  "studio.tall-frame.made-from-the-wide-layout-drag": {
-    "text": "Создано из горизонтального макета. Перетащите рисунок, чтобы изменить его.",
-    "source": "f3f3b9554ee4"
-  },
   "video.made-in-video": {
     "text": "Сделано в «Видео»",
     "source": "8703be4b258a"
@@ -16028,6 +16465,14 @@
   "image.tools.magic-wand-w-click-a-colour": {
     "text": "Волшебная палочка (W): щелкните цвет, чтобы выделить его область",
     "source": "69aa4065ebe5"
+  },
+  "image.tools.magnifier": {
+    "text": "Лупа",
+    "source": "b3a4c2cd1dae"
+  },
+  "image.tools.magnifier-z-click-to-zoom-in": {
+    "text": "Лупа (Z): щелкните, чтобы увеличить в этом месте; Alt и щелчок или правая кнопка уменьшают",
+    "source": "968d32dc01ad"
   },
   "common.mail": {
     "text": "Почта",
@@ -16172,10 +16617,6 @@
   "mail.make-folder": {
     "text": "Создать папку",
     "source": "26df238d6f9a"
-  },
-  "studio.tall-frame.make-it-again-from-the-wide": {
-    "text": "Пересоздать из горизонт.",
-    "source": "6e8367277fb0"
   },
   "locker.make-my-locker-folder": {
     "text": "Создать папку Locker",
@@ -16421,6 +16862,10 @@
   "redact.mark-what-must-not-be-read": {
     "text": "Отметьте то, что нельзя читать. Пометки видны сразу; «Применить» сохраняет копию, из всех частей которой они удалены, а на их месте черные полосы.",
     "source": "52e350ab4733"
+  },
+  "image.mark-width-height": {
+    "text": "Метка {width} × {height}",
+    "source": "ac2a17a2edd2"
   },
   "registry.markdown-md": {
     "text": "Markdown (.md)",
@@ -16846,6 +17291,10 @@
     "text": "Микрофон",
     "source": "186352a881d0"
   },
+  "studio.follow-pair.microphone-for-name": {
+    "text": "Микрофон для {name}",
+    "source": "c625535cc13e"
+  },
   "studio.media.microphone-n": {
     "text": "Микрофон {n}",
     "source": "60f81dcc3c6c"
@@ -16933,6 +17382,10 @@
   "talk.lines.missed-video-call": {
     "text": "Пропущенный видеозвонок",
     "source": "73fd69f0bfa5"
+  },
+  "video.export.mixing-the-sound": {
+    "text": "Сведение звука…",
+    "source": "ed8931abd958"
   },
   "word.ribbon.moderate": {
     "text": "Средние",
@@ -17202,9 +17655,9 @@
     "text": "Переместить дорожку вверх",
     "source": "014314a1063e"
   },
-  "video.timeline.move-a-point-of-movement": {
+  "video.timeline.move-a-movement-point": {
     "text": "Переместить точку движения",
-    "source": "456f30320217"
+    "source": "2d94b27baaa6"
   },
   "video.move-clip": {
     "text": "Переместить клип",
@@ -17241,6 +17694,10 @@
   "slides.ribbon.move-right-nudge": {
     "text": "Сдвинуть вправо на шаг",
     "source": "cccff76519ea"
+  },
+  "mail.archive-label.move-the-mail-under-label-to": {
+    "text": "Переместить почту с ярлыком {label} в папку {allMail}?",
+    "source": "94a93528a4f5"
   },
   "slides.album.move-the-picture-earlier": {
     "text": "Переместить рисунок раньше",
@@ -17294,6 +17751,15 @@
     "text": "Сдвинуть вверх на шаг",
     "source": "32f6b1351b6f"
   },
+  "mail.archive-label.move-count-message": {
+    "forms": {
+      "one": "Переместить {count} сообщение",
+      "few": "Переместить {count} сообщения",
+      "many": "Переместить {count} сообщений",
+      "other": "Переместить {count} сообщения"
+    },
+    "source": "ac8833104934"
+  },
   "base.forms.move-size-take-off-and-put": {
     "text": "Перемещать поля, менять их размер, убирать и возвращать их, а также переименовывать подписи",
     "source": "0dfa7a469a22"
@@ -17317,6 +17783,27 @@
   "video.inspector.movement": {
     "text": "Движение",
     "source": "49ba63e89af6"
+  },
+  "video.timeline.movement-point-at-time-enter-goes": {
+    "text": "Точка движения в {time}. Enter переходит к ней, клавиши со стрелками перемещают ее, Delete удаляет.",
+    "source": "5ecea47fa604"
+  },
+  "video.inspector.movement-point-n-of-count": {
+    "text": "Точка движения {n} из {count}",
+    "source": "6c8a82fa5a25"
+  },
+  "video.export.moving-the-film-into-place": {
+    "text": "Перемещение фильма на место…",
+    "source": "38798564d218"
+  },
+  "mail.moving-count-message-to-allmail": {
+    "forms": {
+      "one": "Перемещение {count} сообщения в папку {allMail}",
+      "few": "Перемещение {count} сообщений в папку {allMail}",
+      "many": "Перемещение {count} сообщений в папку {allMail}",
+      "other": "Перемещение {count} сообщения в папку {allMail}"
+    },
+    "source": "083f120d96af"
   },
   "sheets.objects.multi-select-off-a-click-shows": {
     "text": "Множественный выбор выключен: щелчок показывает только этот элемент (Ctrl+щелчок добавляет)",
@@ -17457,6 +17944,10 @@
   "common.name-of-web-site": {
     "text": "Имя веб-сайта",
     "source": "9a8a9021ffc5"
+  },
+  "video.export.name-of-the-cut": {
+    "text": "Название версии",
+    "source": "f4d2e95560ce"
   },
   "talk.groups.name-of-the-group": {
     "text": "Название группы",
@@ -17611,6 +18102,14 @@
   "sheets.ribbon.neutral": {
     "text": "Нейтральный",
     "source": "1c6ac69f1e5d"
+  },
+  "mail.archive-label.never-ask-again": {
+    "text": "Больше не спрашивать",
+    "source": "a9191f11591c"
+  },
+  "mail.archive-label.never-ask-again-leaves-the-label": {
+    "text": "«Больше не спрашивать» оставляет ярлык и его почту как есть.",
+    "source": "3fcc6db074f8"
   },
   "mail.never-block-sender": {
     "text": "Никогда не блокировать отправителя",
@@ -17824,6 +18323,14 @@
     "text": "Новая группа",
     "source": "df796c655f6f"
   },
+  "studio.live-bar.new-key": {
+    "text": "Новый ключ",
+    "source": "eda5496b306f"
+  },
+  "broadcast.live-dialog.new-key-each-time": {
+    "text": "Новый ключ каждый раз",
+    "source": "e77fdd058fd9"
+  },
   "mail.new-mail-goes-from-address": {
     "text": "Новая почта отправляется с {address}",
     "source": "75d10444c655"
@@ -18028,6 +18535,10 @@
     "text": "Следующий месяц",
     "source": "74e53211fef4"
   },
+  "video.inspector.next-movement-point": {
+    "text": "Следующая точка движения",
+    "source": "9d14ba7ba9c5"
+  },
   "common.next-page": {
     "text": "Следующая страница",
     "source": "c08ac736a5e2"
@@ -18035,10 +18546,6 @@
   "pictures.pages.next-page-page-down": {
     "text": "Следующая страница (Page Down)",
     "source": "b4b926fb53d0"
-  },
-  "video.inspector.next-point": {
-    "text": "Следующая точка",
-    "source": "ce6dcb3c9b65"
   },
   "common.next-record": {
     "text": "Следующая запись",
@@ -18196,6 +18703,10 @@
     "text": "На этом слайде нет анимации. Выделите фигуру и выберите эффект на вкладке «Анимация».",
     "source": "a972bcaeb17a"
   },
+  "image.no-arrow-heads": {
+    "text": "Без стрелок",
+    "source": "4d6a37fd59fc"
+  },
   "mail.dialogs.no-attachments-yet": {
     "text": "Вложений пока нет",
     "source": "2ffa43dd5f8a"
@@ -18276,6 +18787,10 @@
     "text": "Конфликтов не обнаружено",
     "source": "44c8018a6a25"
   },
+  "video.inspector.no-clicks-or-shortcuts-were-recorded": {
+    "text": "Щелчки и сочетания клавиш не записаны.",
+    "source": "33622da41e51"
+  },
   "video.inspector.no-clicks-were-recorded-to-zoom": {
     "text": "Не записано ни одного щелчка для увеличения.",
     "source": "9d8dad757905"
@@ -18327,6 +18842,10 @@
   "slides.custom-shows.no-custom-shows-yet-new-makes": {
     "text": "Произвольных показов пока нет. «Создать» добавит показ.",
     "source": "8b1f3e334875"
+  },
+  "video.no-cut-was-written-why": {
+    "text": "Ни одна версия не записана. {why}",
+    "source": "8c7424fd50c3"
   },
   "mail.no-delay": {
     "text": "Без задержки",
@@ -18512,6 +19031,10 @@
     "text": "Больше нет слов для переноса.",
     "source": "7852a4d0ebf8"
   },
+  "studio.net-camera-dialog.no-name-given": {
+    "text": "Имя не указано",
+    "source": "6e7071418b34"
+  },
   "sheets.ribbon.no-names-defined-yet": {
     "text": "Имена еще не определены",
     "source": "e080f99d8946"
@@ -18676,6 +19199,10 @@
     "text": "Скрытых листов нет",
     "source": "1a7a4c5de4c2"
   },
+  "talk.signin-faults.no-sign-in-came-back-within": {
+    "text": "За пять минут ответ на вход не получен. Нажмите «Войти через Rutba», чтобы повторить попытку.",
+    "source": "6483589558fa"
+  },
   "slides.no-slide-has-a-narration-to": {
     "text": "Нет слайдов с речевым сопровождением для удаления.",
     "source": "b560f020383c"
@@ -18687,6 +19214,10 @@
   "slides.ribbon.no-soft-edges": {
     "text": "Без сглаживания",
     "source": "621f57609ed4"
+  },
+  "video.cuts.no-sound": {
+    "text": "Без звука",
+    "source": "0c08def0624f"
   },
   "word.references.no-sources-in-this-document-yet": {
     "text": "В этом документе пока нет источников. Скопируйте имеющийся или создайте новый.",
@@ -18760,9 +19291,13 @@
     "text": "Нет голоса для языка: {language}.",
     "source": "9dae296f7e6e"
   },
-  "common.no-voice-has-been-added": {
-    "text": "Голос не добавлен.",
-    "source": "c163f326bf4d"
+  "spoken.voices.no-voice-has-been-added-add": {
+    "text": "Голос не добавлен. Добавьте его в меню, в разделе «Голоса и языки».",
+    "source": "eee46a3a8f3d"
+  },
+  "video.cuts.no-voice-the-other-sound": {
+    "text": "Без голоса, с остальным звуком",
+    "source": "fc477103f544"
   },
   "shell.no-window-of-this-app-is": {
     "text": "Нет скрытых окон этого приложения.",
@@ -18775,6 +19310,10 @@
   "ui.proofing.no-words-found-for-word": {
     "text": "Для «{word}» слова не найдены.",
     "source": "0497f28f33b1"
+  },
+  "read-aloud.pronunciation.no-words-on-the-list-yet": {
+    "text": "В списке еще нет слов.",
+    "source": "b69978498cb8"
   },
   "pdf.no-words-were-found-on-the": {
     "text": "На отсканированных страницах слова не найдены.",
@@ -18891,6 +19430,10 @@
   "sheets.pivot-fields.none-tick-a-field-above-or": {
     "text": "Нет. Отметьте поле выше или переместите его сюда.",
     "source": "04756fb80c46"
+  },
+  "video.inspector.none-heard-in-every-cut": {
+    "text": "Нет: звучит во всех версиях",
+    "source": "530f99d6f8d6"
   },
   "equations.norm": {
     "text": "Норма",
@@ -19077,6 +19620,10 @@
     "text": "Еще не отправлено и находится в «Исходящих»: {error}",
     "source": "d87cb0a6df2b"
   },
+  "mail.not-sent-these-are-not-whole": {
+    "text": "Не отправлено. Неполные адреса: {names}. Пишите каждый в виде name@example.com.",
+    "source": "5c5681f17a7c"
+  },
   "calendar.words.not-sent-mail-cannot-send-from": {
     "text": "Не отправлено: «Почта» не может отправить с {address}, так как у этой учетной записи нет сервера исходящей почты.",
     "source": "6f70753ecb65"
@@ -19245,6 +19792,10 @@
     "text": "В этой папке пока ничего нет",
     "source": "ea7f83de5acb"
   },
+  "studio.properties.nothing-is-cropped-yet": {
+    "text": "Пока ничего не обрезано.",
+    "source": "e5e1267d8685"
+  },
   "ai-tools.nothing-is-done-until-you-press": {
     "text": "Ничего не делается, пока вы не нажмете «{action}». «Отмена» ничего не делает.",
     "source": "9b00fa42a682"
@@ -19264,6 +19815,10 @@
   "redact.nothing-is-marked-yet": {
     "text": "Пока ничего не отмечено.",
     "source": "5c3dd15a98d2"
+  },
+  "calendar.print.nothing-is-on-the-calendar-this": {
+    "text": "В этом месяце в календаре ничего нет.",
+    "source": "ad79258a7f33"
   },
   "voices-dialog.nothing-is-removed-each-comes-back": {
     "text": "Ничего не удаляется. Каждый компонент вернется сам, как только будет готова его версия для {version}.",
@@ -19649,9 +20204,9 @@
     "text": "Включены на этот сеанс",
     "source": "054cc5462478"
   },
-  "broadcast.live-dialog.on-instagram-com-choose-add-post": {
-    "text": "На instagram.com выберите «Add post», затем «Live» и скопируйте адрес и ключ трансляции. Instagram каждый раз дает новый ключ, поэтому добавляйте его заново перед каждым эфиром.",
-    "source": "a6223e20cbb4"
+  "broadcast.live-dialog.on-instagram-com-choose-add-post-2": {
+    "text": "На instagram.com выберите «Добавить публикацию», затем «Прямой эфир» и скопируйте адрес и ключ трансляции.",
+    "source": "9332a2a55985"
   },
   "video.library.on-the-frame": {
     "text": "В кадре",
@@ -19958,6 +20513,10 @@
     "text": "В группу можно добавить только свои контакты.",
     "source": "4c15aef95595"
   },
+  "video.inspector.only-name": {
+    "text": "Только {name}",
+    "source": "ede2155e88aa"
+  },
   "common.opacity": {
     "text": "Непрозрачность",
     "source": "6062652e10dd"
@@ -19989,6 +20548,10 @@
   "shell.open-recent": {
     "text": "Открыть последние",
     "source": "d2b9f8f8baec"
+  },
+  "studio.keys-list.open-set-up": {
+    "text": "Открыть «Настройку»",
+    "source": "349b8c01374e"
   },
   "common.open-talk": {
     "text": "Открыть Talk",
@@ -20174,6 +20737,10 @@
     "text": "Открыть страницу входа в",
     "source": "571500643f5a"
   },
+  "studio.keys-list.open-the-panel-panel": {
+    "text": "Открыть панель {panel}",
+    "source": "e21d110317d1"
+  },
   "locker.open-this-folder": {
     "text": "Открыть папку",
     "source": "d79fbeb7071f"
@@ -20253,6 +20820,10 @@
   "base.trust.opening-a-network-share-makes-windows": {
     "text": "При открытии сетевой папки Windows отправляет ваши данные для входа на {server}.",
     "source": "10116ac81fc9"
+  },
+  "video.export.opening-the-file-to-write": {
+    "text": "Открытие файла для записи…",
+    "source": "aa5876bff7a4"
   },
   "video.opening-the-project": {
     "text": "Открытие проекта",
@@ -20498,6 +21069,18 @@
     "text": "Режим структуры",
     "source": "128ea82c8b51"
   },
+  "image.outline-colour": {
+    "text": "Цвет контура",
+    "source": "6dd4dd03fc5d"
+  },
+  "image.outline-colour-the-line-of-every": {
+    "text": "Цвет контура: линия каждой метки и край прямоугольника или овала",
+    "source": "029045f439b7"
+  },
+  "image.layers-panel.outline-width-in-pixels": {
+    "text": "Ширина контура в пикселях",
+    "source": "bda21363c9dc"
+  },
   "word.ribbon.outline-blue": {
     "text": "Контур: синий",
     "source": "fe98fd6126ac"
@@ -20530,10 +21113,6 @@
     "text": "Outlook, Thunderbird, Apple Mail и Почта Windows",
     "source": "275370d0b3be"
   },
-  "video.layer-names.outro-card": {
-    "text": "Финальная заставка",
-    "source": "6907a3e2ea3f"
-  },
   "word.ribbon.outside-borders": {
     "text": "Внешние границы",
     "source": "fcf90f7bf23e"
@@ -20550,13 +21129,13 @@
     "text": "По сети, с ключом.",
     "source": "cd68a4c12ca0"
   },
+  "video.library.over-the-whole-picture": {
+    "text": "Поверх всего изображения",
+    "source": "243d18fe5b24"
+  },
   "common.overlay": {
     "text": "Наложение",
     "source": "2af93aeb435d"
-  },
-  "video.library.overlays": {
-    "text": "Наложения",
-    "source": "975c5697ac19"
   },
   "mail.archive.pdf": {
     "text": "PDF",
@@ -20890,6 +21469,10 @@
     "text": "Специальная вставка…",
     "source": "4dc68adb9dcc"
   },
+  "studio.live-bar.paste-a-new-key": {
+    "text": "Вставить новый ключ",
+    "source": "73e7440f7d75"
+  },
   "shell.main.paste-as-plain-text": {
     "text": "Вставить как обычный текст",
     "source": "65c1e94717f8"
@@ -21013,6 +21596,14 @@
   "common.pencil": {
     "text": "Карандаш",
     "source": "be3435a5af5f"
+  },
+  "image.tools.pencil-p-draw-freehand-on-the": {
+    "text": "Карандаш (P): рисование от руки по рисунку тонкой четкой линией",
+    "source": "67efb28e31f6"
+  },
+  "image.pencil-draw-freehand-with-a-thin": {
+    "text": "Карандаш: рисование от руки тонкой четкой линией. С пером учитывает силу нажатия.",
+    "source": "fad3f5db6278"
   },
   "common.pentagon": {
     "text": "Пятиугольник",
@@ -21170,6 +21761,14 @@
     "text": "Выберите источник, чтобы увидеть ссылку.",
     "source": "ff34b0b10422"
   },
+  "image.pick-colour": {
+    "text": "Взять цвет",
+    "source": "135196160c67"
+  },
+  "image.pick-colour-click-the-picture-to": {
+    "text": "Взять цвет: щелкните рисунок, чтобы взять его цвет для контура. Щелчок с Shift берет цвет для заливки.",
+    "source": "55b080ebd738"
+  },
   "talk.invite-email.pick-from-contacts": {
     "text": "Выбрать из «Контактов»",
     "source": "e44028663b60"
@@ -21189,6 +21788,10 @@
   "sheets.queries.pick-this-column-for-the-next": {
     "text": "Выбрать этот столбец для следующего шага",
     "source": "73f679f49168"
+  },
+  "video.inspector.pick-words-in-the-box-to": {
+    "text": "Выделите слова в поле, чтобы сделать их полужирными или цветом акцента, или введите **bold** и ==coloured==. Эти знаки не видны в фильме.",
+    "source": "e350303713a2"
   },
   "common.picture": {
     "text": "Рисунок",
@@ -21277,6 +21880,10 @@
   "studio.setups-menu.pictures-and-music": {
     "text": "Рисунки и музыка",
     "source": "8fa4a98749d6"
+  },
+  "mail.print.pictures-from-the-web-are-not": {
+    "text": "Рисунки из Интернета не печатаются, так как сообщение их не показывает.",
+    "source": "e97c92ef0ce7"
   },
   "slides.album.pictures-in-album": {
     "text": "Рисунки в альбоме",
@@ -21546,6 +22153,10 @@
     "text": "Воспроизвести вперед",
     "source": "18d1c1674140"
   },
+  "talk.settings.play-one-ring-of-this-ringtone": {
+    "text": "Проиграть один звонок этой мелодии с этой громкостью",
+    "source": "c386692abb11"
+  },
   "spoken.voices.play-the-voice-of-this-line": {
     "text": "Воспроизвести голос этой строки",
     "source": "8e0d9567a55d"
@@ -21582,21 +22193,29 @@
     "text": "Плюс",
     "source": "8a7843789f8d"
   },
+  "video.library.point-at-a-part-of-the": {
+    "text": "Указать на часть изображения",
+    "source": "b4dd07ecfa92"
+  },
   "slides.point-one": {
     "text": "Первая точка",
     "source": "2ec0675e4836"
-  },
-  "video.inspector.point-n-of-count": {
-    "text": "Точка {n} из {count}",
-    "source": "56a4587fe6bd"
   },
   "video.pointer": {
     "text": "Указатель мыши",
     "source": "d00f1e4dc001"
   },
+  "image.pointer-x-y": {
+    "text": "Указатель {x}, {y}",
+    "source": "dadc8bcf118f"
+  },
   "common.pointers": {
     "text": "Указатели",
     "source": "eb8d609605d7"
+  },
+  "video.inspector.pointing-at-a-part": {
+    "text": "Указание на часть изображения",
+    "source": "76610821f93d"
   },
   "common.points": {
     "text": "Пункты",
@@ -21678,13 +22297,9 @@
     "text": "Предпочтительная ширина",
     "source": "5b079061e4dc"
   },
-  "pdf.preparing-to-print-page-page-of": {
-    "text": "Подготовка к печати: страница {page} из {count}…",
-    "source": "9bb1226e682b"
-  },
-  "pdf.preparing-to-print": {
-    "text": "Подготовка печати…",
-    "source": "c59a4189b115"
+  "read-aloud.bar.preparing-the-next-sentence": {
+    "text": "Подготовка следующего предложения.",
+    "source": "26f031674119"
   },
   "slides.present": {
     "text": "Показ",
@@ -21742,6 +22357,10 @@
     "text": "Ctrl+N добавляет событие, или откройте .ics.",
     "source": "e5eab9bad084"
   },
+  "video.actions-log.pressed-keys": {
+    "text": "Нажаты клавиши {keys}",
+    "source": "9cffab660992"
+  },
   "talk.lines.pretending-to-be-someone-else": {
     "text": "Выдача себя за другого",
     "source": "59f4886f4bb6"
@@ -21781,10 +22400,6 @@
   "video.preview-and-timeline-drag-to-share": {
     "text": "Просмотр и временная шкала: перетащите, чтобы распределить высоту между ними, или нажимайте стрелки; двойной щелчок возвращает как было",
     "source": "acd1b3df3d83"
-  },
-  "studio.live-panel.preview-first": {
-    "text": "Сначала просмотр",
-    "source": "1f33c57fe757"
   },
   "video.preview-on-another-screen": {
     "text": "Просмотр на другом экране",
@@ -21871,6 +22486,10 @@
     "text": "Предыдущий месяц",
     "source": "6a2769502a5d"
   },
+  "video.inspector.previous-movement-point": {
+    "text": "Предыдущая точка движения",
+    "source": "56d44acfe683"
+  },
   "common.previous-page": {
     "text": "Предыдущая страница",
     "source": "1208ec01f223"
@@ -21878,10 +22497,6 @@
   "pictures.pages.previous-page-page-up": {
     "text": "Предыдущая страница (Page Up)",
     "source": "46cf81b2cef0"
-  },
-  "video.inspector.previous-point": {
-    "text": "Предыдущая точка",
-    "source": "91cc073698f7"
   },
   "common.previous-record": {
     "text": "Предыдущая запись",
@@ -22127,6 +22742,14 @@
     "text": "Подсказка:",
     "source": "35261535449d"
   },
+  "read-aloud.pronunciation.pronunciation": {
+    "text": "Произношение",
+    "source": "75cb1e131c47"
+  },
+  "read-aloud.pronunciation.pronunciations": {
+    "text": "Произношения",
+    "source": "15cfdfbaaca6"
+  },
   "common.proofing": {
     "text": "Правописание",
     "source": "756f13b97027"
@@ -22259,6 +22882,10 @@
     "text": "Пульсация",
     "source": "f7a403c6cdf3"
   },
+  "video.layer-names.pulsing": {
+    "text": "Пульсация",
+    "source": "ff3dc7c567eb"
+  },
   "image.words.punch": {
     "text": "Сочный",
     "source": "f1bb5ec2a980"
@@ -22303,6 +22930,10 @@
     "text": "Установить приложения на этот компьютер или удалить их",
     "source": "6e7c3218e321"
   },
+  "video.inspector.put-every-clip-on-this-sound": {
+    "text": "Озвучить все клипы этой звуковой дорожки этим голосом",
+    "source": "9e8758eb29ea"
+  },
   "base.links.put-mine-back": {
     "text": "Вернуть мою версию",
     "source": "aea2c38e7970"
@@ -22335,13 +22966,17 @@
     "text": "Вернуть метки",
     "source": "58213ed57cab"
   },
-  "video.inspector.put-the-playhead-on-this-clip": {
-    "text": "Чтобы задать точку, поставьте указатель воспроизведения на этот клип.",
-    "source": "202e5c234e9a"
+  "video.inspector.put-the-playhead-on-this-clip-2": {
+    "text": "Поставьте указатель воспроизведения на клип, чтобы задать точку движения.",
+    "source": "44c09b0a9d01"
   },
   "pdf.put-the-tool-down": {
     "text": "Отложить инструмент",
     "source": "464a8f27a545"
+  },
+  "studio.keys-list.put-up-scene-1-to-9": {
+    "text": "Показать сцену от 1 до 9",
+    "source": "f97a64972198"
   },
   "sheets.dialogs.put-code-in-the-footer": {
     "text": "Вставить {code} в нижний колонтитул",
@@ -22691,6 +23326,10 @@
     "text": "Область чтения",
     "source": "dde5ae89d4de"
   },
+  "video.export.reading-sound-at-of-of": {
+    "text": "Чтение звука {at} из {of}…",
+    "source": "a1ef1a75b9dd"
+  },
   "mail.reading-stopped-the-voice-did-not": {
     "text": "Чтение остановлено: голос не прочитал это сообщение.",
     "source": "edb70b11e6c0"
@@ -22719,6 +23358,14 @@
     "text": "Чтение заметок…",
     "source": "e998148ec5f0"
   },
+  "video.export.reading-the-pictures": {
+    "text": "Чтение изображений…",
+    "source": "fb591327e844"
+  },
+  "video.export.reading-the-sound": {
+    "text": "Чтение звука…",
+    "source": "6ef1c02b2fdb"
+  },
   "sheets.queries.reading-the-source": {
     "text": "Чтение источника…",
     "source": "238278edfbce"
@@ -22727,6 +23374,10 @@
     "text": "Чтение таблицы на рисунке…",
     "source": "26061a8984b6"
   },
+  "video.export.reading-the-video": {
+    "text": "Чтение видео…",
+    "source": "ed7309ac7d42"
+  },
   "ocr-ui.reading-the-words-in-the-picture": {
     "text": "Распознавание слов на рисунке…",
     "source": "87b030981fba"
@@ -22734,6 +23385,10 @@
   "word.dialogs.reading-time": {
     "text": "Время чтения",
     "source": "7d2e3e6da34c"
+  },
+  "video.export.reading-video-at-of-of": {
+    "text": "Чтение видео {at} из {of}…",
+    "source": "28b381c14564"
   },
   "packs-dialog.reading-what-is-installed": {
     "text": "Чтение установленных компонентов…",
@@ -22955,6 +23610,10 @@
     "text": "Запись: показ с включенным микрофоном: речь каждого слайда и время его показа",
     "source": "28e29eb12cd4"
   },
+  "talk.meeting.recorded": {
+    "text": "С записью",
+    "source": "c7175fa7a0db"
+  },
   "slides.recorded-sound": {
     "text": "Записанный звук",
     "source": "8c2e2f40f4ab"
@@ -22987,6 +23646,10 @@
     "text": "Запись в {name}",
     "source": "56b02d64afc5"
   },
+  "talk.meet-lines.recording-stopped": {
+    "text": "Запись остановлена.",
+    "source": "24650b1cde2b"
+  },
   "studio.guests.recording-with-name": {
     "text": "Запись с участием: {name}",
     "source": "e6be6a2a2c15"
@@ -23002,6 +23665,10 @@
   "sheets.recording-what-you-type-and-format": {
     "text": "Запись: ввод и формат станут скриптом. Снова нажмите «Запись действий», чтобы остановить.",
     "source": "da48230bca2b"
+  },
+  "studio.record-extras.recordings": {
+    "text": "Записи",
+    "source": "60c56d66a128"
   },
   "studio.window.recordings-folder": {
     "text": "Папка записей",
@@ -23136,6 +23803,14 @@
   "common.redo-ctrl-y": {
     "text": "Вернуть (Ctrl+Y)",
     "source": "3231090430a1"
+  },
+  "studio.keys-list.redo-a-change-made-in-set": {
+    "text": "Вернуть изменение в «Настройке»",
+    "source": "1ac397a95f35"
+  },
+  "studio.window.redo-a-change-made-in-set": {
+    "text": "Вернуть изменение в «Настройке» (Ctrl+Y).",
+    "source": "1725364a13d4"
   },
   "pdf.reduce-file-size": {
     "text": "Уменьшение размера файла",
@@ -23441,6 +24116,10 @@
     "text": "Все равно удалить",
     "source": "ec52bdc0ffac"
   },
+  "studio.properties.remove-crop": {
+    "text": "Убрать обрезку",
+    "source": "15225c16382c"
+  },
   "word.mailings.remove-duplicates-untick-count-record-that": {
     "forms": {
       "few": "Удалить дубликаты: снять отметку с {count} записей, которые повторяют предыдущую поле в поле",
@@ -23573,10 +24252,6 @@
   "video.remove-this-movement-point": {
     "text": "Удалить эту точку движения",
     "source": "5b0a79929123"
-  },
-  "video.inspector.remove-this-point": {
-    "text": "Удалить точку",
-    "source": "1db17d0d592c"
   },
   "profiles.remove-this-profile": {
     "text": "Удалить этот профиль",
@@ -23730,6 +24405,10 @@
   "slides.ribbon.rename-this-masters-name": {
     "text": "Переименовать образец",
     "source": "9a6db3ab14fb"
+  },
+  "studio.scene-strip.rename-copy-update-or-delete-this": {
+    "text": "Переименовать, копировать, обновить или удалить сцену",
+    "source": "d904d3b4088c"
   },
   "sheets.queries.renamed-from-to-to": {
     "text": "Переименование «{from}» в «{to}»",
@@ -24031,6 +24710,10 @@
   "image.reset-the-pictures-quick-edits-undone": {
     "text": "Сброс: быстрые правки рисунка отменяются",
     "source": "ec7c05d8debb"
+  },
+  "image.tools.reset-the-shape-upright-again": {
+    "text": "Сбросить: вернуть фигуре прямое положение",
+    "source": "09c2b9970019"
   },
   "common.resize": {
     "text": "Изменить размер",
@@ -24380,6 +25063,10 @@
     "text": "Идет вызов…",
     "source": "7398751e32fd"
   },
+  "talk.settings.ringtone": {
+    "text": "Мелодия звонка",
+    "source": "26bf69ed1c95"
+  },
   "video.ripple": {
     "text": "Со сдвигом",
     "source": "f0e9810e9100"
@@ -24391,6 +25078,10 @@
   "video.rise": {
     "text": "Подъем",
     "source": "0de1ffd9c86f"
+  },
+  "talk.settings.rising": {
+    "text": "Нарастающая",
+    "source": "522e5549af01"
   },
   "common.rocket": {
     "text": "Ракета",
@@ -24444,6 +25135,10 @@
     "text": "Повернуть",
     "source": "c3613b1704f5"
   },
+  "image.rotate-180-degrees": {
+    "text": "Повернуть на 180 градусов",
+    "source": "4fd527c223a4"
+  },
   "common.rotate-left": {
     "text": "Повернуть влево",
     "source": "1e8977c24ee3"
@@ -24495,6 +25190,10 @@
   "common.rotate-left-2": {
     "text": "Повернуть влево",
     "source": "54c46b33d809"
+  },
+  "image.rotate-or-flip-every-turn-and": {
+    "text": "Повернуть или отразить: все повороты и отражения в одном меню",
+    "source": "3a640f1ea08a"
   },
   "common.rotate-right-2": {
     "text": "Повернуть вправо",
@@ -24551,6 +25250,10 @@
   "rotation-dialog.rotation": {
     "text": "Поворот",
     "source": "57b5e2fc1bba"
+  },
+  "image.round": {
+    "text": "Круглые",
+    "source": "cd9558acfc38"
   },
   "slides.round-dot": {
     "text": "Круглые точки",
@@ -24900,6 +25603,22 @@
     "text": "Rutba отправляет лишь несколько в день и в неделю.",
     "source": "ae479c30b406"
   },
+  "talk.signin-faults.rutba-sign-in-answered-as-somebody": {
+    "text": "Служба входа Rutba ответила от имени другого пользователя, поэтому «Разговоры» не продолжили работу.",
+    "source": "3d68e36e0134"
+  },
+  "talk.signin-faults.rutba-sign-in-answered-status": {
+    "text": "Служба входа Rutba ответила: {status}.",
+    "source": "740db7e153c3"
+  },
+  "talk.signin-faults.rutba-sign-in-could-not-be": {
+    "text": "Не удалось связаться со службой входа Rutba ({status}). Проверьте подключение и повторите попытку.",
+    "source": "45c203ebb339"
+  },
+  "talk.signin-faults.rutba-sign-in-could-not-be-2": {
+    "text": "Не удалось связаться со службой входа Rutba. Убедитесь, что компьютер подключен к сети, и снова нажмите «Войти через Rutba».",
+    "source": "551dc405a2bb"
+  },
   "talk.invite-email.rutba-from-no-reply-rutba-io": {
     "text": "Rutba, с адреса no-reply@rutba.io",
     "source": "91d0f70f6322"
@@ -24979,6 +25698,14 @@
   "common.saffron": {
     "text": "Шафран",
     "source": "6d763d187f2c"
+  },
+  "read-aloud.pronunciation.said-as-say": {
+    "text": "Произносится «{say}»",
+    "source": "444e58ec3cd7"
+  },
+  "read-aloud.pronunciation.said-as-say-where-written-exactly": {
+    "text": "Произносится «{say}», если написано так же",
+    "source": "3401de07bd3b"
   },
   "slides.sales": {
     "text": "Продажи",
@@ -25063,6 +25790,10 @@
   "pdf.save-a-copy": {
     "text": "Сохранить копию…",
     "source": "78b46a0c6551"
+  },
+  "video.export.save-a-cover-picture-beside-the": {
+    "text": "Сохранить обложку рядом с фильмом",
+    "source": "5e2c3560a303"
   },
   "template-gallery.save-a-document-as-a-template": {
     "text": "Сохраните документ как шаблон в меню приложения («Сохранить как шаблон»), и он появится здесь.",
@@ -25175,6 +25906,10 @@
   "studio.scene-strip.save-as-scene": {
     "text": "Сохранить как сцену",
     "source": "efdeca1676b4"
+  },
+  "video.save-as-text": {
+    "text": "Сохранить как текст",
+    "source": "5a6940d11353"
   },
   "sheets.save-as-format": {
     "text": "Сохранить как {format}",
@@ -25396,6 +26131,10 @@
   "talk.say-hello-to-name": {
     "text": "Поздоровайтесь с контактом {name}.",
     "source": "6535475c60ad"
+  },
+  "read-aloud.pronunciation.say-it-as": {
+    "text": "Произносить как",
+    "source": "4070d173a313"
   },
   "engine.say-where-to-copy-the-rows": {
     "text": "Укажите, куда копировать строки: ячейку, например I1",
@@ -25693,13 +26432,13 @@
     "text": "Второй цвет: где заканчивается градиент",
     "source": "014aa91028da"
   },
+  "video.library.second-item": {
+    "text": "Второй пункт",
+    "source": "91b30f613d3f"
+  },
   "video.inspector.second-line": {
     "text": "Вторая строка",
     "source": "c8b588f708d6"
-  },
-  "video.library.second-point": {
-    "text": "Вторая точка",
-    "source": "55b07a59a655"
   },
   "calendar.second-time-zone": {
     "text": "Второй часовой пояс",
@@ -25744,6 +26483,10 @@
   "base.people.see-as-role": {
     "text": "Смотреть как {role}",
     "source": "487a535a1b2b"
+  },
+  "video.see-it-tall": {
+    "text": "Показать вертикально",
+    "source": "65bb09d6b554"
   },
   "common.select": {
     "text": "Выделить",
@@ -25996,6 +26739,10 @@
   "slides.ribbon.select-put-the-pen-down-and": {
     "text": "Выбрать: отложить перо и снова работать с фигурами слайда (Esc)",
     "source": "cc760f85fe92"
+  },
+  "image.select-click-a-mark-to-move": {
+    "text": "Выделение: щелкните метку, чтобы переместить ее, изменить размер за маркеры или поменять линию и цвет. Delete удаляет ее.",
+    "source": "e209e85c4876"
   },
   "word.references-toa.selected-text": {
     "text": "Выделенный текст",
@@ -26274,10 +27021,6 @@
     "text": "Отправлено кому-то, в копии или в скрытой копии",
     "source": "d55c51982d58"
   },
-  "pdf.sent-to-the-printer": {
-    "text": "Отправлено на принтер.",
-    "source": "b35f62ca8b34"
-  },
   "print.sent-to-printer": {
     "text": "Отправлено на принтер {printer}.",
     "source": "918838f49130"
@@ -26457,13 +27200,9 @@
     "text": "Задать точку движения здесь",
     "source": "82a45446fe3a"
   },
-  "video.inspector.set-a-point-here": {
-    "text": "Задать точку здесь",
-    "source": "8d5454e6187b"
-  },
-  "video.inspector.set-a-point-here-then-move": {
-    "text": "Задайте точку здесь, затем переместите указатель воспроизведения и измените клип: он будет двигаться от одной точки к следующей.",
-    "source": "5cc1988df0dd"
+  "video.inspector.set-a-movement-point-here-then": {
+    "text": "Задайте здесь точку движения, затем переместите указатель воспроизведения и измените клип: он будет переходить от одной точки движения к другой.",
+    "source": "e6945811ebfe"
   },
   "word.ribbon.set-as-default": {
     "text": "Установить по умолчанию",
@@ -26492,6 +27231,14 @@
   "studio.window.set-up": {
     "text": "Настройка",
     "source": "4da10f1fbb17"
+  },
+  "studio.scene-strip.set-up-back-soon": {
+    "text": "Настроить «Скоро вернется»",
+    "source": "2027a7a53a6d"
+  },
+  "studio.window.set-up-back-soon-its-card": {
+    "text": "Настроить «Скоро вернется»: заставку, изображение и музыку",
+    "source": "d588f5395408"
   },
   "mail.set-up-accounts-from-a-file": {
     "text": "Настроить учетные записи из файла",
@@ -26560,6 +27307,10 @@
   "mail.dialogs.several-accounts": {
     "text": "Несколько записей…",
     "source": "865d683bbcc9"
+  },
+  "video.export.several-cuts-in-one-export": {
+    "text": "Несколько версий за один экспорт",
+    "source": "ccc20dfc48f1"
   },
   "common.shading": {
     "text": "Заливка",
@@ -26785,6 +27536,10 @@
     "text": "Магазины и еда",
     "source": "138635e246c3"
   },
+  "video.cuts.short": {
+    "text": "Короткая",
+    "source": "f5d61ead3eef"
+  },
   "common.short-title": {
     "text": "Краткое название",
     "source": "c4f277e37637"
@@ -26897,6 +27652,10 @@
   "studio.window.show-a-screen-a-window-or": {
     "text": "Покажите экран, окно или камеру из списка слева.",
     "source": "3a2d845cbab6"
+  },
+  "studio.prompter.show-above-the-picture": {
+    "text": "Показывать над изображением",
+    "source": "397cd560913f"
   },
   "locker.show-advanced-options": {
     "text": "Показать дополнительные параметры",
@@ -27017,6 +27776,10 @@
   "sheets.ribbon.show-the-row-and-column-headings": {
     "text": "Показывать заголовки строк и столбцов",
     "source": "4f7b9dcce409"
+  },
+  "studio.properties.show-the-whole-picture-again": {
+    "text": "Снова показать все изображение.",
+    "source": "c9a784a10b49"
   },
   "studio.spoken-run.show-the-words": {
     "text": "Показывать слова",
@@ -27206,6 +27969,10 @@
     "text": "Войти через Rutba",
     "source": "2fa061f2ce52"
   },
+  "talk.signin-faults.sign-in-with-rutba-to-use": {
+    "text": "Чтобы пользоваться «Разговорами» (Talk), войдите через Rutba.",
+    "source": "eea28e463011"
+  },
   "mail.dialogs.sign-in-with-provider": {
     "text": "Войти через {provider}",
     "source": "b8794f1164d2"
@@ -27214,9 +27981,17 @@
     "text": "Выйти",
     "source": "48f0d3d397d4"
   },
+  "talk.signin-faults.sign-in-did-not-finish-why": {
+    "text": "Вход не был завершен ({why}).",
+    "source": "14926121c848"
+  },
   "talk.sign-in-token": {
     "text": "Токен входа",
     "source": "d61f610bc5fa"
+  },
+  "talk.signin-faults.sign-in-was-cancelled": {
+    "text": "Вход был отменен.",
+    "source": "8cc937054849"
   },
   "mail.smime.sign-import-your-certificate-first": {
     "text": "Подпись: импортируйте сертификат",
@@ -27346,9 +28121,17 @@
     "text": "Вход через страницу {provider} (OAuth 2.0) в выбранном вами браузере; пароль здесь не хранится.",
     "source": "d550441a761a"
   },
+  "talk.silence": {
+    "text": "Без звонка",
+    "source": "6c61fe498281"
+  },
   "video.inspector.silent": {
     "text": "Без звука",
     "source": "ddbcf0672648"
+  },
+  "video.export.silent-each-voice-tall-and-a": {
+    "text": "Без звука, по каждому голосу, вертикальная и короткая из первой минуты",
+    "source": "deb6d5b86c43"
   },
   "mail.dialogs.simple": {
     "text": "Простая",
@@ -27429,6 +28212,14 @@
   "image.tools.skew": {
     "text": "Наклон",
     "source": "06598d480e82"
+  },
+  "image.tools.skew-across": {
+    "text": "Наклон по горизонтали",
+    "source": "de6a22691f5a"
+  },
+  "image.tools.skew-down": {
+    "text": "Наклон по вертикали",
+    "source": "7bf5e2e26bea"
   },
   "image.tools.skew-a-corner-slides-its-edge": {
     "text": "Наклон: угол сдвигает свою сторону, наклоняя рисунок",
@@ -27738,6 +28529,14 @@
     "text": "Плавно",
     "source": "b1660b8ad116"
   },
+  "image.tools.snap": {
+    "text": "Привязка",
+    "source": "98df9a59f064"
+  },
+  "image.tools.snap-a-layer-moved-or-sized": {
+    "text": "Привязка: перемещаемый или изменяемый слой выравнивается по другим слоям и краям рисунка. Удерживайте Ctrl, чтобы перемещать его свободно.",
+    "source": "5407e08b6855"
+  },
   "video.snapping": {
     "text": "Привязка",
     "source": "d77561a22021"
@@ -27801,6 +28600,10 @@
   "common.solid-fills-fine-lines-no-shadows": {
     "text": "Сплошные заливки, тонкие линии, без теней",
     "source": "0dc5e4644081"
+  },
+  "mail.print.some-pictures-from-the-web-could": {
+    "text": "Некоторые рисунки из Интернета не удалось загрузить, и они не печатаются.",
+    "source": "31a6e8321d8d"
   },
   "base.some-records-do-not-fit": {
     "text": "Некоторые записи не помещаются",
@@ -27973,6 +28776,10 @@
   "video.sound-clip": {
     "text": "Звуковой клип",
     "source": "556f55adc8bd"
+  },
+  "studio.guests.sound-cut": {
+    "text": "Звук убран",
+    "source": "4f1ebfa4438f"
   },
   "video.library.sound-effects": {
     "text": "Звуковые эффекты",
@@ -28403,6 +29210,10 @@
     "text": "Начать заново",
     "source": "962e64b76196"
   },
+  "video.export.start-again-from-the-beginning": {
+    "text": "Начать заново с самого начала",
+    "source": "432a3f39fef9"
+  },
   "word.list-dialog.start-at": {
     "text": "Начать с",
     "source": "334c284f438c"
@@ -28430,6 +29241,10 @@
   "home.start-something": {
     "text": "Начать работу",
     "source": "0c4b50ca224b"
+  },
+  "studio.sources-column.start-the-picture-coming-in": {
+    "text": "Начать прием изображения.",
+    "source": "56869f2e5166"
   },
   "slides.ribbon.start-the-show-at-the-first": {
     "text": "Начать показ с первого слайда (F5)",
@@ -28603,6 +29418,10 @@
     "text": "Не проверять другие правила при совпадении",
     "source": "5d5e8433dc39"
   },
+  "video.inspector.stop-following-the-picture": {
+    "text": "Перестать следовать за изображением",
+    "source": "f5092fdc070a"
+  },
   "mail.archive.stop-indexing": {
     "text": "Остановить индексацию",
     "source": "70ae90781205"
@@ -28647,17 +29466,25 @@
     "text": "Остановить показ",
     "source": "b2c78147ed57"
   },
+  "studio.sources-column.stop-the-picture-coming-in": {
+    "text": "Остановить прием изображения.",
+    "source": "ca43a20e3d0b"
+  },
+  "studio.keys-list.stop-the-recording": {
+    "text": "Остановить запись",
+    "source": "4069eae1b078"
+  },
   "studio.guests.stop-the-recording-first": {
     "text": "Сначала остановите запись.",
     "source": "bceedc4c4eda"
   },
+  "talk.stop-the-ring-the-call-still": {
+    "text": "Остановить звонок. Вызов по-прежнему ждет ответа.",
+    "source": "5e8197b527a9"
+  },
   "sheets.dialogs.stop-value": {
     "text": "Предельное значение",
     "source": "d2a2f72990d6"
-  },
-  "studio.sources-column.stopped": {
-    "text": "Остановлено",
-    "source": "1a4f630ac1b6"
   },
   "mail.archive.stopped-after-done-of-total-what": {
     "text": "Остановлено после {done} из {total}. Экспортированное сохранено, а в манифесте указано, что экспорт остановлен.",
@@ -28666,6 +29493,10 @@
   "pictures.batch.stopped": {
     "text": "Остановлено.",
     "source": "f8ec77e7a3a0"
+  },
+  "studio.sources-column.stopped-no-picture-coming-in": {
+    "text": "Остановлено: изображение не поступает.",
+    "source": "ba90ff3466c8"
   },
   "common.store": {
     "text": "Магазин",
@@ -28935,6 +29766,10 @@
     "text": "Поменять цвета (X)",
     "source": "e86402122a51"
   },
+  "image.swap-the-outline-and-fill-colours": {
+    "text": "Поменять цвета контура и заливки",
+    "source": "82ca1a933ecf"
+  },
   "slides.ribbon.switch-windows": {
     "text": "Перейти в другое окно",
     "source": "3f603340a714"
@@ -29200,6 +30035,10 @@
     "text": "Клавиша снимка",
     "source": "701b683838a6"
   },
+  "studio.shared.take-picture-of-what-and-when": {
+    "text": "Сделать снимок: чего и когда",
+    "source": "fdc73c958f9d"
+  },
   "home.take-a-picture": {
     "text": "Сделать снимок",
     "source": "3975b6ba21ee"
@@ -29248,6 +30087,10 @@
     "text": "Убрать этот блок",
     "source": "e623adc76c7f"
   },
+  "video.export.take-this-cut-away": {
+    "text": "Убрать эту версию",
+    "source": "6d9f8aab6364"
+  },
   "base.queries.take-this-field-out": {
     "text": "Убрать это поле",
     "source": "ca261a46c58c"
@@ -29288,6 +30131,10 @@
     "text": "Убрать {table} из запроса",
     "source": "3985327f80c0"
   },
+  "studio.keys-list.take-put-the-scene-in-next": {
+    "text": "Выпустить: сцена из «Далее» в эфир",
+    "source": "533f5a7004ac"
+  },
   "studio.live-panel.take-send-next-on-air": {
     "text": "В эфир: отправить «Далее» в эфир",
     "source": "71241187477e"
@@ -29299,6 +30146,10 @@
   "common.taken": {
     "text": "Дата съемки",
     "source": "c76e6790bc5b"
+  },
+  "video.taken-off-the-sound-list-name": {
+    "text": "Убрано из списка звуков: {name}",
+    "source": "068fa31af528"
   },
   "calendar.invite-card.taken-off-your-calendar": {
     "text": "Убрано из вашего календаря.",
@@ -29356,6 +30207,10 @@
     "text": "«Разговорам» (Talk) не удалось использовать ваш микрофон. Другие участники вас не слышат. Проверьте параметры конфиденциальности этого компьютера для микрофона.",
     "source": "26e36fca513a"
   },
+  "talk.settings.talk-is-not-connected-so-nobody": {
+    "text": "«Разговоры» (Talk) не подключены, поэтому сейчас никого нельзя разблокировать.",
+    "source": "fc7cd821ebe2"
+  },
   "talk.talk-is-not-connected": {
     "text": "Talk не подключен.",
     "source": "ce45e3ce7fde"
@@ -29367,6 +30222,10 @@
   "calendar.talk-is-not-installed-on-this": {
     "text": "Приложение «Разговоры» (Talk) не установлено на этом компьютере.",
     "source": "aea90ea8e986"
+  },
+  "talk.talk-now-connects-when-rutba-office": {
+    "text": "«Разговоры» (Talk) теперь подключаются при запуске Rutba Office, поэтому контакты видят, что вы доступны, и могут вам звонить. Это можно изменить в «Параметрах».",
+    "source": "83cf3b14dc42"
   },
   "talk.settings.talk-settings": {
     "text": "Параметры Talk",
@@ -29624,6 +30483,10 @@
   "word.ribbon.text-effects-an-outline-a-shadow": {
     "text": "Текстовые эффекты: контур, тень или свечение для выделенных слов",
     "source": "cd060d16a786"
+  },
+  "read-aloud.pronunciation.text-files": {
+    "text": "Текстовые файлы",
+    "source": "c5df156e6db2"
   },
   "slides.revisions.text-formatting-changed": {
     "text": "Форматирование текста изменено",
@@ -30244,13 +31107,25 @@
     "text": "Камера отказалась передавать этот поток.",
     "source": "58a3f51cddf5"
   },
-  "studio.net-camera-words.the-camera-sends-no-h-264": {
-    "text": "По этому адресу камера не передает изображение H.264.",
-    "source": "492836237144"
+  "studio.net-camera-words.the-camera-sends-h-265-at": {
+    "text": "Камера передает H.265 по этому адресу в виде, который не читается. В параметрах самой камеры задайте для видео этого потока H.264.",
+    "source": "c10cf6b19236"
+  },
+  "studio.net-camera-words.the-camera-sends-motion-jpeg-at": {
+    "text": "Камера передает Motion JPEG по этому адресу, а этот формат не читается. В параметрах самой камеры задайте для видео этого потока H.264 или H.265.",
+    "source": "48168b4a1453"
+  },
+  "studio.net-camera-words.the-camera-sends-no-h-264-2": {
+    "text": "Камера не передает видео H.264 или H.265 по этому адресу. В параметрах самой камеры задайте для видео этого потока H.264.",
+    "source": "5c2fd96084d6"
   },
   "studio.net-camera-words.the-camera-sent-office-to-another": {
     "text": "Камера перенаправила Office на другой адрес, но переход по нему не выполняется.",
     "source": "1806cd635219"
+  },
+  "studio.net-camera-dialog.the-camera-shows-a-different-certificate": {
+    "text": "Камера показывает сертификат, отличный от того, которому вы доверились. Если вы не меняли его на камере, между этим компьютером и камерой может быть посторонний: не доверяйте ему.",
+    "source": "1916141a5f74"
   },
   "studio.net-camera-find.the-camera-stopped-answering-look-again": {
     "text": "Камера перестала отвечать. Повторите поиск.",
@@ -30263,6 +31138,10 @@
   "recording.camera.the-camera-was-not-allowed": {
     "text": "Доступ к камере не разрешен.",
     "source": "432525bd7e5b"
+  },
+  "studio.net-camera-dialog.the-cameras-certificate-changed-while-it": {
+    "text": "Сертификат камеры изменился, пока он был показан здесь. Закройте это окно и снова откройте сведения о камере, чтобы увидеть новый.",
+    "source": "a5417fd88e66"
   },
   "studio.net-camera-words.the-cameras-certificate-could-not-be": {
     "text": "Не удалось проверить сертификат камеры.",
@@ -30341,6 +31220,10 @@
     "text": "Не удалось выполнить реверс клипа: {reason}",
     "source": "8fa2aa15a1ee"
   },
+  "video.inspector.the-clip-this-look-is-on": {
+    "text": "Клип, к которому применен этот вид, не показывается, пока действует вид, поэтому вид ничего не окрашивает.",
+    "source": "1ea1a388fc20"
+  },
   "slides.presenter.the-clock-is-paused": {
     "text": "Часы приостановлены",
     "source": "9e2b08937248"
@@ -30373,6 +31256,15 @@
     "text": "Соединение потеряно, и снова подключиться к собранию не удалось.",
     "source": "ecc583f6d5d1"
   },
+  "mail.print.the-conversation-count-message": {
+    "forms": {
+      "one": "Беседа: {count} сообщение.",
+      "few": "Беседа: {count} сообщения, сначала старые.",
+      "many": "Беседа: {count} сообщений, сначала старые.",
+      "other": "Беседа: {count} сообщения, сначала старые."
+    },
+    "source": "d540b252262c"
+  },
   "sheets.the-copy-has-the-cells-and": {
     "text": "Копия содержит ячейки и форматы. Диаграммы, рисунки, таблицы и сводные таблицы остаются на исходном листе.",
     "source": "dad761a634d9"
@@ -30396,6 +31288,10 @@
   "slides.the-custom-shows-could-not-be": {
     "text": "Не удалось сохранить произвольные показы.",
     "source": "9ecbaae056dd"
+  },
+  "video.the-cuts": {
+    "text": "Версии",
+    "source": "d400de075534"
   },
   "sheets.picture-data.the-data-goes-in-from-the": {
     "text": "Данные вставляются начиная с выделенной ячейки {cell}.",
@@ -30567,6 +31463,14 @@
     "text": "Файлы восстановлены",
     "source": "f7002961aa52"
   },
+  "video.the-film-is-made-but-its": {
+    "text": "Фильм создан, но обложку создать не удалось: {reason}",
+    "source": "905d96bf85f5"
+  },
+  "video.inspector.the-films-usual-face": {
+    "text": "Обычный шрифт фильма",
+    "source": "2a9267adad6b"
+  },
   "mail.dialogs.the-filter-has-learned-from-junk": {
     "text": "Фильтр обучен на {junk} нежелательных и {good} хороших сообщениях и ничего не оценивает, пока не увидит по {minimum} каждого вида. Отмечайте сообщения как «Нежелательная» и «Не нежелательная» или обучите фильтр на уже имеющейся почте.",
     "source": "1a734aca4f49"
@@ -30582,6 +31486,14 @@
   "print.the-first-page-as-it-prints": {
     "text": "Первая страница в том виде, как она будет напечатана",
     "source": "714858151c3d"
+  },
+  "video.export.the-first-seconds": {
+    "text": "Первые секунды",
+    "source": "28117245cfc7"
+  },
+  "broadcast.live-dialog.the-first-time-youtube-can-take": {
+    "text": "В первый раз на включение трансляций в YouTube может уйти до 24 часов. Запросите его за день.",
+    "source": "c22ea3616a33"
   },
   "video.the-first-try-came-out-with": {
     "text": "Первая попытка дала видео без изображения, поэтому экспорт начат заново.",
@@ -30643,6 +31555,10 @@
     "text": "Графический кодировщик завис, поэтому экспорт начат заново на процессоре. Это займет больше времени.",
     "source": "cc279d82b09a"
   },
+  "video.the-graphics-encoder-stalled-going-on": {
+    "text": "Графический кодировщик завис. Продолжение с {at} с новым кодировщиком.",
+    "source": "9a80f1a64886"
+  },
   "video.the-graphics-encoder-stopped-so-the": {
     "text": "Графический кодировщик остановился, поэтому экспорт начат заново на процессоре. Это займет больше времени.",
     "source": "12ec68b4eae1"
@@ -30682,6 +31598,10 @@
   "home.the-last-check-did-not-complete": {
     "text": "Последняя проверка не завершилась: {error}",
     "source": "c888a86560e2"
+  },
+  "video.export.the-last-export-of-this-project": {
+    "text": "Последний экспорт этого проекта остановился на {at} из {of}. Запустите экспорт снова с теми же параметрами, и он продолжится с этого места.",
+    "source": "215b526ec82d"
   },
   "image.the-layer-is-locked-unlock-it": {
     "text": "Слой заблокирован. Разблокируйте его, чтобы рисовать на нем.",
@@ -30823,6 +31743,10 @@
   "mail.parts.the-mail-server-would-not-make-2": {
     "text": "Почтовый сервер не создал папку {folder}.",
     "source": "78d16b615a81"
+  },
+  "mail.parts.the-mail-server-would-not-move-3": {
+    "text": "Почтовый сервер не переместил почту с ярлыком {folder} в {to}. Ничего не потеряно: она по-прежнему под этим ярлыком.",
+    "source": "522a19f4b063"
   },
   "mail.parts.the-mail-server-would-not-move": {
     "text": "Почтовый сервер не переместил сообщение в {folder}. Оно возвращено туда, где хранится на сервере.",
@@ -31052,9 +31976,13 @@
     "text": "Не удалось извлечь страницы: {reason}",
     "source": "f0a9f1a01c88"
   },
-  "pdf.the-pages-could-not-be-printed": {
-    "text": "Не удалось напечатать страницы: {reason}",
-    "source": "7a2ffd8c8516"
+  "print-faults.the-pages-to-print-are-given": {
+    "text": "Страницы для печати указываются номерами страниц.",
+    "source": "ecccbcb5526c"
+  },
+  "video.inspector.the-part-kept-in-view-when": {
+    "text": "Часть, остающаяся в кадре, когда кадр другой формы обрезает изображение, как в вертикальной версии 9:16. Разделите клип, чтобы задать свою часть каждой сцене.",
+    "source": "bb3e10212860"
   },
   "base.people.the-password-again": {
     "text": "Пароль еще раз",
@@ -31124,9 +32052,9 @@
     "text": "Людей впускает тот, кто создал собрание: вы сможете войти, когда этот человек подключится.",
     "source": "e3c88ab34577"
   },
-  "video.the-picked-clip-is-held-as": {
-    "text": "Выбранный клип зафиксирован в том виде, как он у указателя воспроизведения; задайте еще одну точку в другой момент, и он будет двигаться между ними",
-    "source": "3750c996d700"
+  "video.the-picked-clip-is-held-as-2": {
+    "text": "Выбранный клип удерживается таким, как у указателя воспроизведения; задайте другую точку движения в другой момент, и он будет перемещаться между ними",
+    "source": "b8f5e26b8351"
   },
   "video.the-picked-clip-no-longer-stops": {
     "text": "Выбранный клип больше не задерживается здесь на своем пути",
@@ -31236,6 +32164,10 @@
     "text": "Презентация не открыта",
     "source": "f29457024833"
   },
+  "video.the-preview-as-the-tall-9": {
+    "text": "Просмотр вертикальной версии 9:16, которую создает «Экспорт»: новая раскладка, изображения обрезаны вокруг фокуса. Сам проект не меняется, и пока показан просмотр, ничего нельзя перетаскивать.",
+    "source": "154057e1df48"
+  },
   "print.the-printer-did-not-accept-this": {
     "text": "Принтер не принял эту бумагу или эти параметры. Выберите другую бумагу или другой принтер.",
     "source": "774689bf480b"
@@ -31251,6 +32183,14 @@
   "common.the-project-could-not-be-saved": {
     "text": "Не удалось сохранить проект: {reason}",
     "source": "0b0ec9825413"
+  },
+  "read-aloud.pronunciation.the-pronunciations-could-not-be-exported": {
+    "text": "Не удалось экспортировать произношения: {reason}",
+    "source": "5b3467d69361"
+  },
+  "read-aloud.pronunciation.the-pronunciations-were-exported": {
+    "text": "Произношения экспортированы.",
+    "source": "9696488c519f"
   },
   "mail.the-provider": {
     "text": "Поставщик",
@@ -31292,6 +32232,10 @@
   "talk.meet-lines.the-recording-is-running-you-are": {
     "text": "Идет запись. Сейчас вас в ней нет.",
     "source": "4036dc31bdb1"
+  },
+  "studio.record-extras.the-recordings-made-last-to-play": {
+    "text": "Последние сделанные записи, чтобы воспроизвести, изменить или найти их",
+    "source": "ef8a958e64ab"
   },
   "base.links.the-records-of-table-could-not": {
     "text": "Не удалось прочитать таблицу {table} из {link}: {why}",
@@ -31522,6 +32466,10 @@
     "text": "Показ занял {time}. Сохранить новое время показа слайдов?",
     "source": "1c50780c3b8f"
   },
+  "talk.signin-faults.the-sign-in-answer-did-not": {
+    "text": "Ответ на вход пришел не от службы входа Rutba, поэтому «Разговоры» не стали его использовать.",
+    "source": "0addc0114009"
+  },
   "engine.the-sign-in-came-back-with": {
     "text": "Вход вернулся с неверным состоянием, поэтому отклонен.",
     "source": "f49bc9c4ad1f"
@@ -31606,6 +32554,10 @@
     "text": "Трансляция завершена.",
     "source": "d57ae372ef20"
   },
+  "talk.meet-lines.the-stream-is-off-air": {
+    "text": "Трансляция не в эфире.",
+    "source": "2a6cf18ba6e2"
+  },
   "talk.meet-lines.the-stream-is-on-air-you": {
     "text": "Трансляция в эфире. Сейчас вас в ней нет.",
     "source": "11eb1300420f"
@@ -31662,6 +32614,10 @@
     "text": "Временная шкала и значения должны быть одного размера.",
     "source": "c52ab7ff7a9e"
   },
+  "video.inspector.the-times-of-the-movement-points": {
+    "text": "Время точек движения",
+    "source": "11c3aab50600"
+  },
   "slides.the-title-in-the-middle-the": {
     "text": "Заголовок в центре, текст под ним",
     "source": "036bb5d5a882"
@@ -31702,6 +32658,10 @@
     "text": "Несохраненные изменения в {files} будут удалены навсегда. Это действие нельзя отменить.",
     "source": "90213c3ea342"
   },
+  "video.export.the-usual-cuts": {
+    "text": "Обычные версии",
+    "source": "2acd08f4c4ee"
+  },
   "slides.export-video.the-video-could-not-be-made": {
     "text": "Не удалось создать видео: {reason}",
     "source": "a10d92beb052"
@@ -31713,6 +32673,10 @@
   "video.library.the-videos-sound-and-pictures-in": {
     "text": "Видео, звук и рисунки этого проекта хранятся здесь, чтобы их можно было добавить снова.",
     "source": "4075715096b2"
+  },
+  "video.spoken.the-voice-above": {
+    "text": "Голос, указанный выше",
+    "source": "1ed34a9d32c3"
   },
   "spoken.voices.the-voice-gave-no-sound-for": {
     "text": "Для этой строки голос не дал звука.",
@@ -31726,9 +32690,22 @@
     "text": "Голос был остановлен до того, как эта строка была создана.",
     "source": "72955eafea09"
   },
+  "mail.the-whole-conversation-count-message": {
+    "forms": {
+      "one": "Вся беседа, {count} сообщение",
+      "few": "Вся беседа, {count} сообщения",
+      "many": "Вся беседа, {count} сообщений",
+      "other": "Вся беседа, {count} сообщения"
+    },
+    "source": "ee4f753cda7d"
+  },
   "video.export.the-whole-project": {
     "text": "Весь проект",
     "source": "df197888764d"
+  },
+  "video.inspector.the-whole-track": {
+    "text": "Вся дорожка",
+    "source": "a18e7132f475"
   },
   "shell.the-windows-you-open-from-now": {
     "text": "Новые окна будут на выбранном языке. Перезапустите Rutba Office, чтобы перевести все окна.",
@@ -31817,6 +32794,10 @@
     },
     "source": "20461792e6e4"
   },
+  "video.cuts.the-voice-voice-and-the-other": {
+    "text": "Голос {voice} и остальной звук",
+    "source": "94550a3f7554"
+  },
   "base.people.their-password": {
     "text": "Пароль пользователя",
     "source": "7449253a628e"
@@ -31872,6 +32853,10 @@
   "sheets.dialogs.then-by": {
     "text": "Затем по",
     "source": "98f781d860b3"
+  },
+  "mail.archive-label.then-delete-the-label-label-if": {
+    "text": "Затем удалить ярлык {label}, если под ним ничего не осталось",
+    "source": "71f53a0b89b9"
   },
   "mail.rules.then": {
     "text": "Затем:",
@@ -31977,9 +32962,22 @@
     "text": "В этом PDF нет страницы {page}.",
     "source": "0bf4198d7010"
   },
+  "print-faults.there-is-no-page-page-this": {
+    "forms": {
+      "one": "Страницы {page} нет: в этом документе для печати {count} страница.",
+      "few": "Страницы {page} нет: в этом документе для печати {count} страницы.",
+      "many": "Страницы {page} нет: в этом документе для печати {count} страниц.",
+      "other": "Страницы {page} нет: в этом документе для печати {count} страницы."
+    },
+    "source": "f8430e314f2b"
+  },
   "engine.there-is-no-paragraph-style-style": {
     "text": "Нет стиля абзаца «{style}», с которым можно связать уровень.",
     "source": "df1f84c3dd90"
+  },
+  "pictures.there-is-no-picture-here-to": {
+    "text": "Здесь нет рисунка для печати.",
+    "source": "6209f75cd77c"
   },
   "image.there-is-no-picture-on-the": {
     "text": "В буфере обмена нет рисунка для вставки.",
@@ -31988,6 +32986,10 @@
   "sheets.picture-data.there-is-no-picture-on-the": {
     "text": "В буфере обмена нет рисунка.",
     "source": "6897c93617f5"
+  },
+  "print-faults.there-is-no-picture-to-print": {
+    "text": "Нет рисунка для печати.",
+    "source": "072c51611502"
   },
   "engine.there-is-no-query-called-v1": {
     "text": "Запроса с именем «{v1}» нет",
@@ -32029,6 +33031,10 @@
     "text": "Нет текста для проверки.",
     "source": "a1dd27f7abae"
   },
+  "video.inspector.there-is-no-video-clip-or": {
+    "text": "Под ним нет видеоклипа или изображения для увеличения.",
+    "source": "f66c94614476"
+  },
   "engine.there-is-no-worksheet-called-name": {
     "text": "Листа с именем «{name}» нет",
     "source": "6c1e04a0ddb0"
@@ -32056,6 +33062,10 @@
   "video.export.there-is-nothing-to-export-yet": {
     "text": "Пока нечего экспортировать.",
     "source": "882f817d10ee"
+  },
+  "print-faults.there-is-nothing-to-print": {
+    "text": "Нечего печатать.",
+    "source": "f7979f847e18"
   },
   "studio.window.there-is-nothing-to-take-yet": {
     "text": "Пока нечего выводить в эфир.",
@@ -32206,9 +33216,9 @@
     "text": "Третий",
     "source": "5e7425d72f32"
   },
-  "video.library.third-point": {
-    "text": "Третья точка",
-    "source": "7bb2711613d0"
+  "video.library.third-item": {
+    "text": "Третий пункт",
+    "source": "e7ae365ad99c"
   },
   "slides.ribbon.this-device": {
     "text": "Это устройство…",
@@ -32254,10 +33264,6 @@
     "text": "Это действие не будет помечено как изменение.",
     "source": "7b97913a5c04"
   },
-  "studio.net-camera-words.this-address-sends-h-265-which": {
-    "text": "По этому адресу передается H.265, который пока не поддерживается. Используйте поток H.264 камеры.",
-    "source": "651ff9635aec"
-  },
   "calendar.words.this-answer-comes-from-rutba-office": {
     "text": "Этот ответ отправлен из Rutba Office, который обслуживает почтовый ящик этого помещения, пока он открыт.",
     "source": "fbd460985ab8"
@@ -32282,6 +33288,10 @@
     "text": "В этой сборке нет client id для {provider}, поэтому вход не настроен. См. docs/OAUTH.md.",
     "source": "8f52d323ebc7"
   },
+  "print-faults.this-build-holds-no-pictures-for": {
+    "text": "В этой сборке нет рисунков для принтера.",
+    "source": "833c460f60b5"
+  },
   "engine.this-calendar-comes-from-an-account": {
     "text": "Этот календарь получен из учетной записи. Удалите ее, чтобы удалить ее календари.",
     "source": "98d39bbbbd5e"
@@ -32298,6 +33308,10 @@
     "text": "Эта камера не передает изображение по подключению, которое открывает Office.",
     "source": "6fc8cbde1c5f"
   },
+  "studio.net-camera-words.this-camera-has-a-certificate-this": {
+    "text": "У этой камеры сертификат, который этот компьютер не может проверить. Проверьте его в сведениях о камере, прежде чем поток будет прочитан.",
+    "source": "d6af38679ada"
+  },
   "studio.net-camera-words.this-camera-is-not-set-up": {
     "text": "Эта камера не настроена на этом компьютере. Укажите ее адрес в окне «Сведения о камере».",
     "source": "4bed18b10e16"
@@ -32305,6 +33319,14 @@
   "studio.net-camera-dialog.this-camera-was-set-up-on": {
     "text": "Эта камера была настроена на другом компьютере. Укажите здесь ее адрес и учетные данные.",
     "source": "542ed093335d"
+  },
+  "studio.net-camera-dialog.this-cameras-certificate-has-changed": {
+    "text": "Сертификат этой камеры изменился",
+    "source": "a1b40716381a"
+  },
+  "studio.net-camera-words.this-cameras-certificate-has-changed-since": {
+    "text": "Сертификат этой камеры изменился с тех пор, как вы ему доверились. Проверьте новый в сведениях о камере.",
+    "source": "4cdaffaa1a68"
   },
   "mail.this-cannot-be-encrypted-for-names": {
     "text": "Нельзя зашифровать для {names}: здесь нет их сертификата. Попросите подписанное сообщение или импортируйте их сертификат.",
@@ -32382,6 +33404,10 @@
     "text": "Этот компьютер",
     "source": "26f9f95a152f"
   },
+  "studio.net-camera-dialog.this-computer-cannot-check-this-certificate": {
+    "text": "Этот компьютер не может проверить сертификат, так как камеры часто создают собственные. Доверяйте ему, только если отпечаток совпадает с указанным в параметрах самой камеры.",
+    "source": "605ca796b1c8"
+  },
   "broadcast.live.this-computer-cannot-make-the-aac": {
     "text": "Этот компьютер не может создать звук AAC, нужный для прямой трансляции.",
     "source": "618259296483"
@@ -32389,6 +33415,10 @@
   "broadcast.live.this-computer-cannot-make-the-h": {
     "text": "Этот компьютер не может создать изображение H.264, нужное для прямой трансляции.",
     "source": "a62cd6f5be9a"
+  },
+  "studio.net-camera-words.this-computer-cannot-show-the-cameras": {
+    "text": "Этот компьютер не может показать изображение H.265 с камеры. В параметрах самой камеры задайте для видео этого потока H.264.",
+    "source": "18b6cc5abc90"
   },
   "studio.net-camera-words.this-computer-could-not-show-the": {
     "text": "Не удалось показать изображение с камеры на этом компьютере.",
@@ -32439,6 +33469,10 @@
   "packs-dialog.this-copy-is-installed-for-everyone": {
     "text": "Эта копия установлена для всех пользователей компьютера, поэтому при перезапуске Windows запросит разрешение.",
     "source": "c2546a3ab80f"
+  },
+  "talk.signin-faults.this-copy-of-rutba-office-cannot": {
+    "text": "Эта копия Rutba Office не может открыть браузер.",
+    "source": "0b64af6ec66b"
   },
   "voices-dialog.this-copy-of-rutba-office-has": {
     "text": "В этой копии Rutba Office нет папки надстроек: голоса и языки добавляются в установленную копию.",
@@ -32551,6 +33585,10 @@
   "word.restrict.this-document-is-protected-only-comments": {
     "text": "Документ защищен: здесь можно только добавлять комментарии. Рецензирование → Ограничить редактирование покажет области, доступные для правки.",
     "source": "b908b8376d8e"
+  },
+  "video.this-encoder-cannot-go-on-from": {
+    "text": "Этот кодировщик не может продолжить с ранее созданной части, поэтому фильм начат заново с самого начала.",
+    "source": "65831a0673f4"
   },
   "sheets.this-entry-does-not-match-the": {
     "text": "Это значение не соответствует правилу, заданному для этой ячейки.",
@@ -32809,6 +33847,10 @@
     "text": "Собрание будет транслироваться в эфир",
     "source": "bcb5929f8d46"
   },
+  "mail.this-message": {
+    "text": "Это сообщение",
+    "source": "2f2e7b466ce8"
+  },
   "mail.this-message-could-not-be-opened": {
     "text": "Не удалось открыть это сообщение",
     "source": "b127fbc71257"
@@ -33013,17 +34055,9 @@
     "text": "Будет отправлено сообщение на {address}.",
     "source": "ff32e284a342"
   },
-  "studio.settings-dialog.this-session": {
-    "text": "Этот сеанс",
-    "source": "6da6530a0728"
-  },
   "studio.setups-menu.this-session-is-not-saved-save": {
     "text": "Этот сеанс не сохранен. Сохраните его как набор, чтобы открыть позже. Иначе все, что вы в нем настроили, будет потеряно.",
     "source": "47fc62aed9a4"
-  },
-  "studio.settings-dialog.this-setup": {
-    "text": "Этот набор",
-    "source": "9f15974cb5c5"
   },
   "slides.action.this-shape-runs": {
     "text": "Эта фигура запускает",
@@ -33136,10 +34170,6 @@
   "engine.this-table-has-vertically-merged-cells": {
     "text": "В этой таблице есть ячейки, объединенные по вертикали, поэтому строки через объединение пока нельзя перестроить.",
     "source": "fe0b7393c979"
-  },
-  "studio.tall-frame.this-tall-layout-is-kept-for": {
-    "text": "Вертикальный макет хранится для сцены.",
-    "source": "07645c9db00d"
   },
   "slides.this-video-plays-in-powerpoint-this": {
     "text": "Это видео воспроизводится в PowerPoint; это окно не может показать его, поэтому здесь видна обложка.",
@@ -33535,10 +34565,6 @@
     "text": "Сверху",
     "source": "d5cdfcf7ff75"
   },
-  "studio.properties.top": {
-    "text": "Сверху, %",
-    "source": "fd69b0d8036b"
-  },
   "word.ribbon.top-border": {
     "text": "Верхняя граница",
     "source": "0ae5ae6a45ef"
@@ -33863,6 +34889,10 @@
     "text": "Доверять почте от моих контактов",
     "source": "3683c2efb38e"
   },
+  "studio.net-camera-dialog.trust-this-certificate-for-this-camera": {
+    "text": "Доверять сертификату этой камеры",
+    "source": "fd40c105305d"
+  },
   "mail.smime.trusted-through": {
     "text": "Доверие через",
     "source": "4a7e00eeaa36"
@@ -34083,6 +35113,10 @@
     "text": "Введите или вставьте адреса",
     "source": "ddf091a93d83"
   },
+  "studio.prompter.type-or-paste-what-you-will": {
+    "text": "Введите или вставьте то, что скажете. Текст прокручивается во время записи с заданной вами скоростью.",
+    "source": "172a7a737cde"
+  },
   "video.type-or-paste-your-words-here": {
     "text": "Введите или вставьте текст здесь.",
     "source": "2d8717ac7291"
@@ -34218,6 +35252,14 @@
   "common.undo-redo": {
     "text": "Отменить / Вернуть",
     "source": "49c1588ef595"
+  },
+  "studio.keys-list.undo-a-change-made-in-set": {
+    "text": "Отменить изменение в «Настройке»",
+    "source": "9136f48bbaa2"
+  },
+  "studio.window.undo-a-change-made-in-set": {
+    "text": "Отменить изменение в «Настройке» (Ctrl+Z). Изменения на панели {panel} не отменяются.",
+    "source": "4d0e3104348f"
   },
   "mail.undo-window": {
     "text": "Время на отмену",
@@ -34760,6 +35802,10 @@
     "text": "Использовать ключ восстановления",
     "source": "003537f30a62"
   },
+  "studio.record-extras.use-the-screen": {
+    "text": "Использовать экран",
+    "source": "d1ee28081f95"
+  },
   "mail.use-these-servers": {
     "text": "Использовать серверы",
     "source": "6d141ab70e89"
@@ -34807,6 +35853,10 @@
   "mail.smime.valid": {
     "text": "Действует",
     "source": "f5162206318e"
+  },
+  "studio.net-camera-dialog.valid-until": {
+    "text": "Действителен до",
+    "source": "92cd054da773"
   },
   "sheets.ribbon.validation": {
     "text": "Проверка",
@@ -35036,6 +36086,10 @@
     "text": "Сначала голос",
     "source": "e03a9afde9bd"
   },
+  "video.inspector.voice-track": {
+    "text": "Дорожка голоса",
+    "source": "3e46878686aa"
+  },
   "voices-dialog.voices": {
     "text": "Голоса",
     "source": "8ead6df9cd69"
@@ -35248,6 +36302,10 @@
     "text": "Содержимое «Нежелательной почты» изучается как спам, «Входящих» как хорошая почта",
     "source": "f0f1d53224a3"
   },
+  "studio.settings-dialog.what-is-made": {
+    "text": "Что создается",
+    "source": "a4aea99cd62e"
+  },
   "mail.accounts-bulk.what-is-pasted-is-read-into": {
     "text": "Вставленный текст сразу переносится в список ниже, а поле очищается; пароли попадают только в защищенное хранилище этого компьютера.",
     "source": "270ac347a881"
@@ -35316,9 +36374,21 @@
     "text": "Что проверено",
     "source": "b3a75b558f3a"
   },
+  "video.inspector.what-was-done": {
+    "text": "Что было сделано",
+    "source": "9a2fc57bbedd"
+  },
   "mail.archive.what-was-exported": {
     "text": "Что экспортировано",
     "source": "30bb99005008"
+  },
+  "studio.record-extras.what-will-be-made": {
+    "text": "Что будет создано",
+    "source": "5ad7fe261b80"
+  },
+  "studio.record-extras.what-will-be-made-and-where": {
+    "text": "Что будет создано и где. Это можно изменить в разделе «Параметры».",
+    "source": "273f81d58814"
   },
   "common.what-you-do-in-a-line": {
     "text": "Чем вы занимаетесь, в одной строке",
@@ -35392,9 +36462,17 @@
     "text": "Где",
     "source": "1daaa38f33cd"
   },
+  "studio.live-panel.where-a-click-on-a-scene": {
+    "text": "Куда щелчок ставит сцену",
+    "source": "074291bc43e6"
+  },
   "template-gallery.where-a-project-stands-progress-milestones": {
     "text": "Состояние проекта: ход работ, вехи, риски и следующие шаги",
     "source": "39077b3adc07"
+  },
+  "video.inspector.where-it-colours": {
+    "text": "Где окрашивает",
+    "source": "171912221fea"
   },
   "studio.live-bar.where-it-goes": {
     "text": "Куда идет",
@@ -35415,6 +36493,10 @@
   "base.sources.where-the-next-address-is-empty": {
     "text": "Где следующий адрес (пусто: заголовок Link)",
     "source": "ed3d465069f9"
+  },
+  "video.inspector.where-the-pointer-clicked-most-in": {
+    "text": "Куда указатель щелкал чаще всего в этом клипе",
+    "source": "cc56c4326eb0"
   },
   "base.sources.where-the-records-are-in-the": {
     "text": "Где записи находятся в ответе",
@@ -35448,9 +36530,9 @@
     "text": "Какой экран?",
     "source": "13ec3a6ae837"
   },
-  "studio.scene-strip.which-window": {
-    "text": "Какое окно?",
-    "source": "f2ea3a65e281"
+  "studio.scene-strip.which-window-to-show-a-new": {
+    "text": "Какое окно показать? Новый сеанс спрашивает один раз.",
+    "source": "2c1f93a6ff30"
   },
   "mail.dialogs.while-rutba-office-is-running-one": {
     "text": "Пока Rutba Office запущен; ответ, срок которого наступил при закрытом приложении, уйдет при следующем получении почты.",
@@ -35528,10 +36610,6 @@
     "text": "Целое число",
     "source": "364569706dc6"
   },
-  "studio.properties.whole-picture": {
-    "text": "Весь рисунок",
-    "source": "778818dfe7d4"
-  },
   "redact.whole-words-only": {
     "text": "Только слово целиком",
     "source": "e4f22f8999e3"
@@ -35588,10 +36666,6 @@
     "text": "Ширина",
     "source": "3019947b6daf"
   },
-  "studio.properties.width": {
-    "text": "Ширина, %",
-    "source": "5753396bb221"
-  },
   "word.dialogs.width": {
     "text": "Ширина (%)",
     "source": "921891908591"
@@ -35603,6 +36677,10 @@
   "sheets.dialogs.width-px": {
     "text": "Ширина (пикс.)",
     "source": "bad5f0ee7ade"
+  },
+  "image.tools.width-of-the-layer-in-pixels": {
+    "text": "Ширина слоя в пикселях",
+    "source": "95cad5ed5bef"
   },
   "ui.width-of-the-panel": {
     "text": "Ширина панели",
@@ -35696,6 +36774,10 @@
     "text": "С примерами записей",
     "source": "e693a49b0e42"
   },
+  "video.cuts.with-sound": {
+    "text": "Со звуком",
+    "source": "1d47213a2272"
+  },
   "word.ribbon.with-text-wrapping": {
     "text": "С обтеканием текстом",
     "source": "1c19fe80875f"
@@ -35735,6 +36817,10 @@
   "word.dialogs.without-spaces": {
     "text": "Без пробелов",
     "source": "fe3e98557cd4"
+  },
+  "read-aloud.pronunciation.word": {
+    "text": "Слово",
+    "source": "3a2860ece5a4"
   },
   "word.ribbon.word-count": {
     "text": "Статистика",
@@ -35799,6 +36885,10 @@
   "video.inspector.words-alone": {
     "text": "Только текст",
     "source": "ddf082782ed5"
+  },
+  "read-aloud.pronunciation.words-every-voice-says-another-way": {
+    "text": "Слова, которые любой голос произносит иначе: в функции «Прочесть вслух», «Средстве записи» (Recorder), «Трансляции» (Live Broadcast) и «Видео». Слова на экране остаются прежними. Чтобы изменить произношение слова, добавьте его снова.",
+    "source": "419b544580be"
   },
   "ui.proofing.words-for-word": {
     "text": "Слова для «{word}»",
@@ -35981,6 +37071,15 @@
     },
     "source": "143db62cc8ed"
   },
+  "video.wrote-count-cut-names": {
+    "forms": {
+      "one": "Записана {count} версия: {names}",
+      "few": "Записаны {count} версии: {names}",
+      "many": "Записано {count} версий: {names}",
+      "other": "Записано {count} версии: {names}"
+    },
+    "source": "929c816fcb49"
+  },
   "calendar.wrote-count-event": {
     "forms": {
       "few": "Записано {count} события.",
@@ -35989,6 +37088,10 @@
       "other": "Записано {count} события."
     },
     "source": "426877f2541d"
+  },
+  "video.wrote-made-of-of-cuts-names": {
+    "text": "Записано версий: {made} из {of} ({names}). {why}",
+    "source": "5cad29d3335a"
   },
   "common.year": {
     "text": "Год",
@@ -36226,9 +37329,9 @@
     "text": "Облако видит случайные имена. Имена папок остаются видимыми.",
     "source": "02099b933215"
   },
-  "talk.settings.your-contacts-can-call-you-and": {
-    "text": "Ваши контакты могут звонить и писать вам, когда открыт Rutba Office, даже если «Разговоры» (Talk) не открыты. Если выключено, «Разговоры» подключаются при открытии.",
-    "source": "a43c2ca95c26"
+  "talk.settings.your-contacts-see-you-as-available": {
+    "text": "Ваши контакты видят, что вы доступны, и могут звонить и писать вам, когда открыт Rutba Office, даже если «Разговоры» (Talk) не открыты. Если это выключить, «Разговоры» подключаются только при открытии, начиная со следующего запуска Rutba Office.",
+    "source": "b18fe0417f17"
   },
   "registry.your-days-on-this-computer": {
     "text": "Ваши дни на этом компьютере",
@@ -36309,6 +37412,10 @@
   "locker.your-recovery-key-write-it-down": {
     "text": "Ваш ключ восстановления. Запишите его и храните в надежном месте.",
     "source": "a24c3bdd79de"
+  },
+  "studio.window.your-script": {
+    "text": "Ваш сценарий",
+    "source": "b7b581ad35ab"
   },
   "talk.address.your-sign-in-address": {
     "text": "Ваш адрес для входа",
@@ -36438,6 +37545,14 @@
     "text": "Уменьшить: сообщение в масштабе {percent}%",
     "source": "93ae01c83e23"
   },
+  "video.inspector.zoom-to-a-part": {
+    "text": "Увеличить часть изображения",
+    "source": "b62cad236bef"
+  },
+  "video.inspector.zoom-to-this": {
+    "text": "Увеличить до этого",
+    "source": "4a1db3365fba"
+  },
   "slides.ribbon.zoom-a-picture-of-a-slide": {
     "text": "Масштаб: рисунок слайда или раздела, который по щелчку переводит показ туда, а затем обратно сюда",
     "source": "be018ca74300"
@@ -36463,6 +37578,18 @@
     "text": "файл SubRip (.srt) или WebVTT (.vtt), каждый субтитр отдельным клипом на своей дорожке",
     "source": "58748db8ea1d"
   },
+  "hit-describe.a-box": {
+    "text": "поле",
+    "source": "32b6a526c559"
+  },
+  "hit-describe.a-button": {
+    "text": "кнопка",
+    "source": "13bce41d804c"
+  },
+  "hit-describe.a-choice": {
+    "text": "переключатель",
+    "source": "4ea8b791b910"
+  },
   "slides.ribbon.a-custom-ratio": {
     "text": "свои пропорции",
     "source": "ccd0b0c6d353"
@@ -36484,6 +37611,14 @@
     "text": "на месте остается пробел",
     "source": "e30487ea52c7"
   },
+  "hit-describe.a-link": {
+    "text": "ссылка",
+    "source": "5a3464444d33"
+  },
+  "hit-describe.a-list": {
+    "text": "список",
+    "source": "34d4e6513a0a"
+  },
   "video.a-logo-colours-a-font-and": {
     "text": "логотип, цвета, шрифт, имя и должность во всех сценах",
     "source": "73e5fbb8fd6b"
@@ -36491,6 +37626,10 @@
   "mail.archive.a-manifest-with-every-hash-and": {
     "text": "манифест со всеми хэшами и сводка",
     "source": "baefed27467c"
+  },
+  "hit-describe.a-menu-item": {
+    "text": "пункт меню",
+    "source": "c00e66227d85"
   },
   "word.dialogs.a-new-paragraph": {
     "text": "новый абзац",
@@ -36512,6 +37651,14 @@
     "text": "не удалось нарисовать слайд",
     "source": "fc6207c5e5e0"
   },
+  "hit-describe.a-slider": {
+    "text": "ползунок",
+    "source": "62789dccad52"
+  },
+  "hit-describe.a-tab": {
+    "text": "вкладка",
+    "source": "90fe53d8efff"
+  },
   "sheets.queries.a-table": {
     "text": "таблица",
     "source": "ad875d4bcb7f"
@@ -36519,6 +37666,10 @@
   "base.links.a-table-here-has-that-name": {
     "text": "здесь уже есть таблица с этим именем",
     "source": "4558e6a4c6ca"
+  },
+  "hit-describe.a-tick-box": {
+    "text": "флажок",
+    "source": "355cb9546992"
   },
   "video.starters.a-title-two-steps-named-on": {
     "text": "титр, два шага с подписями на рисунке, совет и финальная заставка",
@@ -36675,6 +37826,10 @@
     "text": "копия {recipients}",
     "source": "88386fab6a31"
   },
+  "sheets.cell-cell": {
+    "text": "ячейка {cell}",
+    "source": "3c8e74680b1e"
+  },
   "word.ruler.center": {
     "text": "по центру",
     "source": "f179a509d32b"
@@ -36742,10 +37897,6 @@
   "common.contains": {
     "text": "содержит",
     "source": "beeb20fbd676"
-  },
-  "studio.live-bar.could-not-connect-the-key-may": {
-    "text": "не удалось подключиться. Возможно, ключ устарел или сервер недоступен.",
-    "source": "8c76fb880706"
   },
   "sheets.queries.count": {
     "text": "количество",
@@ -37060,6 +38211,10 @@
     "text": "сохраняя копию",
     "source": "ae92d414348c"
   },
+  "studio.window.kept-for-what-opened-this-window": {
+    "text": "сохранено для того, что открыло это окно",
+    "source": "c849377f1108"
+  },
   "common.kept-in-step-with-a-server": {
     "text": "синхронизируется с сервером",
     "source": "157c71ce7c77"
@@ -37087,6 +38242,14 @@
   "word.mailings.letters": {
     "text": "письма",
     "source": "7ad8dbe5dbed"
+  },
+  "studio.window.locked-while-live": {
+    "text": "заблокировано во время эфира",
+    "source": "c3a6b6c48cbc"
+  },
+  "studio.window.locked-while-recording": {
+    "text": "заблокировано во время записи",
+    "source": "50a7d7a75f7e"
   },
   "common.lowercase-2": {
     "text": "строчные",
@@ -37243,6 +38406,10 @@
   "video.export.or": {
     "text": "или",
     "source": "7175517a370b"
+  },
+  "studio.live-panel.or-keys-1-to-9": {
+    "text": "или клавиши от 1 до 9",
+    "source": "3d55d98f6b29"
   },
   "video.or-the-space-bar-j-and": {
     "text": "или пробел; J и L перематывают назад и вперед",
@@ -37550,6 +38717,10 @@
     "text": "дорожка субтитров как файл .srt или .vtt, чтобы отправить вместе с видео",
     "source": "91526f185113"
   },
+  "hit-describe.the-choice-name": {
+    "text": "переключатель {name}",
+    "source": "309d22cc4596"
+  },
   "video.the-clip-and-its-sound-play": {
     "text": "клип и его звук воспроизводятся назад; копия создается один раз рядом с проектом",
     "source": "d4318cba8278"
@@ -37762,6 +38933,34 @@
     "text": "все изображение поверх своей размытой копии",
     "source": "8b70fe607696"
   },
+  "hit-describe.the-name-box": {
+    "text": "поле {name}",
+    "source": "8e2ec773080f"
+  },
+  "hit-describe.the-name-button": {
+    "text": "кнопка {name}",
+    "source": "b8d6fd2602aa"
+  },
+  "hit-describe.the-name-link": {
+    "text": "ссылка {name}",
+    "source": "c807b67ea166"
+  },
+  "hit-describe.the-name-list": {
+    "text": "список {name}",
+    "source": "fac6430e6e7a"
+  },
+  "hit-describe.the-name-slider": {
+    "text": "ползунок {name}",
+    "source": "b54d0d9006cc"
+  },
+  "hit-describe.the-name-tab": {
+    "text": "вкладка {name}",
+    "source": "dc2fcae966e3"
+  },
+  "hit-describe.the-name-tick-box": {
+    "text": "флажок {name}",
+    "source": "c3b53b19baea"
+  },
   "design.themes": {
     "text": "темы",
     "source": "ff582559c394"
@@ -37849,6 +39048,10 @@
   "contacts.web": {
     "text": "веб",
     "source": "4b5e57f6eb2f"
+  },
+  "video.inspector.what-was-done-2": {
+    "text": "что было сделано",
+    "source": "8463d19e1a2d"
   },
   "sheets.which-rows-and-columns-are-hidden": {
     "text": "какие строки и столбцы скрыты",
@@ -38416,6 +39619,15 @@
     },
     "source": "16390a16b661"
   },
+  "contacts.print.count-contact-matching-words": {
+    "forms": {
+      "one": "{count} контакт, соответствующий «{words}»",
+      "few": "{count} контакта, соответствующих «{words}»",
+      "many": "{count} контактов, соответствующих «{words}»",
+      "other": "{count} контакта, соответствующих «{words}»"
+    },
+    "source": "83e5d25b9782"
+  },
   "mail.count-conversation": {
     "forms": {
       "few": "{count} беседы",
@@ -38913,6 +40125,15 @@
       "other": "{count} сообщения в этой беседе"
     },
     "source": "8f3691330181"
+  },
+  "mail.archive-label.count-message-is-under-the-label": {
+    "forms": {
+      "one": "Под ярлыком {label} в учетной записи {address}: {count} сообщение.",
+      "few": "Под ярлыком {label} в учетной записи {address}: {count} сообщения.",
+      "many": "Под ярлыком {label} в учетной записи {address}: {count} сообщений.",
+      "other": "Под ярлыком {label} в учетной записи {address}: {count} сообщения."
+    },
+    "source": "cf8f16701aa9"
   },
   "mail.count-message-pasted-into-folder": {
     "forms": {
@@ -39740,6 +40961,15 @@
     },
     "source": "59befcd68f30"
   },
+  "read-aloud.pronunciation.count-word-read-from-the-file": {
+    "forms": {
+      "one": "Прочитано {count} слово из файла.",
+      "few": "Прочитано {count} слова из файла.",
+      "many": "Прочитано {count} слов из файла.",
+      "other": "Прочитано {count} слова из файла."
+    },
+    "source": "83777b2d7e5c"
+  },
   "review.count-word-saved": {
     "forms": {
       "few": "Сохранено {count} слова.",
@@ -39837,6 +41067,10 @@
     "text": "{font} (тема)",
     "source": "0016fb59bcad"
   },
+  "video.inspector.font-is-not-on-this-computer": {
+    "text": "Шрифта {font} нет на этом компьютере, поэтому слова отображаются другим шрифтом, пока его не установят.",
+    "source": "26497d1f9f62"
+  },
   "common.from-to-to": {
     "text": "От {from} до {to}",
     "source": "ba318cc195ce"
@@ -39914,6 +41148,10 @@
     "text": "{label} {number}: текст",
     "source": "cb7b7f471c0c"
   },
+  "studio.properties.label-in-percent-of-the-frame": {
+    "text": "{label}, в процентах от кадра",
+    "source": "d401d58a1156"
+  },
   "protect.label-choose-how-this-noun-is": {
     "text": "{label}: выберите способ защиты ({noun})",
     "source": "4ccd1679f263"
@@ -39986,6 +41224,10 @@
   "video.made-the-chapters-are-in-name": {
     "text": "{made} Главы сохранены в файле {name}.",
     "source": "fe36caf0e53c"
+  },
+  "video.made-the-cover-is-name": {
+    "text": "{made} Обложка: {name}.",
+    "source": "c9a78f78b938"
   },
   "video.made-the-first-go-came-out": {
     "text": "{made}. Первая попытка превысила {limit}, файл сжат сильнее.",
@@ -40121,6 +41363,10 @@
     "text": "Не удалось загрузить файл {name} из интернета.",
     "source": "d321465694e7"
   },
+  "print-faults.name-could-not-be-laid-out": {
+    "text": "Не удалось подготовить макет для печати: {name}. ({why})",
+    "source": "88148897ebeb"
+  },
   "locker.name-could-not-be-opened-again": {
     "text": "Не удалось снова открыть {name}: {why}",
     "source": "20ca380f0559"
@@ -40173,6 +41419,10 @@
     "text": "{name}: нет субтитров, которые может прочитать этот редактор.",
     "source": "992774d03cf2"
   },
+  "hit-describe.name-in-the-menu": {
+    "text": "{name} в меню",
+    "source": "8a3dba3a6787"
+  },
   "shell.notifier.name-in-group": {
     "text": "{name} в группе {group}",
     "source": "c8c9e24ee27b"
@@ -40216,6 +41466,14 @@
   "locker.name-is-in-an-older-format": {
     "text": "Файл {name} в старом формате. При сохранении рядом с ним в той же заблокированной папке появится {saved}.",
     "source": "25f899dbe396"
+  },
+  "print-locked-faults.name-is-in-the-locker-and": {
+    "text": "Файл {name} хранится в «Сейфе» (Locker): напечатать его без расшифрованной копии не удалось.",
+    "source": "76f04e9bcc00"
+  },
+  "print-locked-faults.name-is-in-the-locker-so": {
+    "text": "Файл {name} хранится в «Сейфе» (Locker), поэтому PDF вне «Сейфа» не создается. Для копии в другом месте используйте «Разблокировать» или «Отправить» в «Сейфе».",
+    "source": "1ff66a43817a"
   },
   "locker.name-is-locked-in-folder": {
     "text": "Файл {name} заблокирован в папке {folder}.",
@@ -40547,6 +41805,10 @@
     "text": "{name}, страница {page} из {count}",
     "source": "0f8439d610e0"
   },
+  "broadcast.live-dialog.name-tall": {
+    "text": "{name}, вертикальная",
+    "source": "3446911561a9"
+  },
   "locker.name-with-unsaved-changes": {
     "text": "{name}, есть несохраненные изменения",
     "source": "d3fccb2b063d"
@@ -40599,6 +41861,18 @@
     "text": "{name}: другие цвета на выбор",
     "source": "fc8456b69e0d"
   },
+  "studio.live-bar.name-the-platform-turned-the-stream": {
+    "text": "{name}: платформа отклонила ключ трансляции. Возможно, он устарел: вставьте новый.",
+    "source": "1c3d26537ceb"
+  },
+  "studio.live-bar.name-the-server-address-could-not": {
+    "text": "{name}: не удалось использовать адрес сервера. Проверьте его в разделе «Мои трансляции».",
+    "source": "519a5a481d88"
+  },
+  "studio.live-bar.name-the-server-is-not-answering": {
+    "text": "{name}: сервер не отвечает. Повторная попытка.",
+    "source": "18ca25bc1b98"
+  },
   "slides.name-used-by-every-layout": {
     "text": "{name}: используется всеми макетами",
     "source": "768f880a1b39"
@@ -40645,6 +41919,10 @@
   "slides.name-pictures-on-slides": {
     "text": "{name}: {pictures} на {slides}",
     "source": "8f69d58e266a"
+  },
+  "video.name-reason": {
+    "text": "{name}. Причина: {reason}",
+    "source": "c1e15352a360"
   },
   "video.export.n-mb": {
     "text": "{n} МБ",
@@ -40761,6 +42039,10 @@
   "defaults.ours-of-total-formats": {
     "text": "Форматов: {ours} из {total}",
     "source": "57942947a511"
+  },
+  "studio.keys-list.panel-when-a-click-puts-a": {
+    "text": "{panel}, когда щелчок ставит сцену в «Далее»",
+    "source": "48d3a48fd537"
   },
   "mail.path-is-no-longer-there": {
     "text": "{path} больше не существует",
