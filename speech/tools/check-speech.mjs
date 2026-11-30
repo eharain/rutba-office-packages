@@ -46,6 +46,16 @@ for (const id of fs.readdirSync(PACKS)) {
     if (!(f.size > 0)) fault(id, `${f.name}: no size`);
   }
   for (const f of src.local || []) if (!fs.existsSync(path.join(dir, f))) fault(id, `${f} is listed but missing`);
+  // A voice made from others: each named among its files, weights that add up to 1, the result pinned.
+  if (src.blend) {
+    const of = src.blend.of || [];
+    if (src.kind !== 'voice') fault(id, 'only a voice is made as a blend');
+    if (of.length < 2) fault(id, 'a blend is of two voices or more');
+    for (const b of of) if (!(src.files || []).some((f) => f.name === b.name)) fault(id, `the blend names ${b.name}, which is not one of its files`);
+    if (of.some((b) => !(b.weight > 0)) || Math.abs(of.reduce((a, b) => a + (b.weight || 0), 0) - 1) > 1e-9) fault(id, 'blend weights are positive and add up to 1');
+    if (!/^[0-9a-f]{64}$/.test(src.blend.sha256 || '')) fault(id, 'the blend has no pinned SHA-256');
+    if (!/blend|made .* from|from two/i.test(src.licence?.credit || '')) fault(id, 'the credit does not say the voice is made from others');
+  }
 }
 
 // A voice whose language has no pronunciation pack yet waits; anything else must have what it needs.
