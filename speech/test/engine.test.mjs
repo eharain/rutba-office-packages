@@ -7,7 +7,7 @@ import crypto from 'node:crypto';
 import { EventEmitter } from 'node:events';
 import { createSpeaker, englishData } from '../engine/speaker.mjs';
 import { createHandler } from '../engine/worker.mjs';
-import { createSpeechService } from '../engine/main.mjs';
+import { createSpeechService, threadsFor } from '../engine/main.mjs';
 import { STYLE_DIM, STYLE_ROWS } from '../engine/runner.mjs';
 
 const vocab = JSON.parse(fs.readFileSync(new URL('../engine/vocab.json', import.meta.url), 'utf8')).vocab;
@@ -77,7 +77,7 @@ test('the utility process handler checks every file it reads against the signed 
   assert.equal((await handle({ id: 7, op: 'nope' })).ok, false);
 });
 
-test('the main module: starts the process on first use, below normal priority, loads model, pronunciation and voice once, stops when idle', async () => {
+test('the main module: starts the process on first use, loads model, pronunciation and voice once, stops when idle', async () => {
   const dir = tmp();
   const model = Buffer.from('model bytes');
   fs.writeFileSync(path.join(dir, 'model.onnx'), model);
@@ -106,14 +106,12 @@ test('the main module: starts the process on first use, below normal priority, l
     forks.push(child);
     return child;
   };
-  let priority = null;
-  const svc = createSpeechService({ addons }, { fork, setPriority: (pid) => { priority = pid; }, idleMs: 30 });
+  const svc = createSpeechService({ addons }, { fork, idleMs: 30 });
 
   assert.deepEqual((await svc.voices()).map((v) => v.id), ['voice-kokoro-bf-emma'], 'only voices with a text step and what they need');
   assert.equal(forks.length, 0, 'nothing started to list voices');
   const one = await svc.say({ text: 'Hello world.', voice: 'voice-kokoro-bf-emma' });
   assert.ok(one.samples.length > 0);
-  assert.equal(priority, 4242);
   assert.equal((await svc.status()).model, 'speech-kokoro-82m-fp32', 'fp32 is chosen before q8 and fp16');
   await svc.say({ text: 'Hello again.', voice: 'voice-kokoro-bf-emma' });
   assert.deepEqual(seen, ['load', 'pronunciation', 'voice', 'say', 'say'], 'loaded once');
@@ -123,6 +121,23 @@ test('the main module: starts the process on first use, below normal priority, l
   assert.equal((await svc.status()).running, false);
   await assert.rejects(svc.say({ text: 'x', voice: 'voice-kokoro-ef-dora' }), /not added/);
   svc.stop();
+
+  // Warmed: loaded with nothing said, so the first sentence is only said. No text without it starts nothing.
+  const before = forks.length;
+  seen.length = 0;
+  assert.equal((await svc.say({ text: '', voice: 'voice-kokoro-bf-emma' })).samples.length, 0);
+  assert.equal(forks.length, before, 'nothing started for no text');
+  const warmed = await svc.say({ text: '', voice: 'voice-kokoro-bf-emma', warm: true });
+  assert.deepEqual([warmed.samples.length, warmed.rate, warmed.warmed], [0, 24000, true]);
+  assert.deepEqual(seen, ['load', 'pronunciation', 'voice'], 'the model and the voice, and no sentence');
+  await svc.say({ text: 'Hello world.', voice: 'voice-kokoro-bf-emma' });
+  assert.deepEqual(seen, ['load', 'pronunciation', 'voice', 'say'], 'the first sentence loads nothing');
+  await assert.rejects(svc.say({ text: '', voice: 'voice-kokoro-ef-dora', warm: true }), /not added/);
+  svc.stop();
+});
+
+test('the model is given half the logical processors, from two to four', () => {
+  assert.deepEqual([1, 2, 4, 6, 8, 16, 32].map(threadsFor), [2, 2, 2, 3, 4, 4, 4]);
 });
 
 test('without the core add-ons folder, the engine says so plainly', () => {

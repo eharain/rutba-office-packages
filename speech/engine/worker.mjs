@@ -1,6 +1,6 @@
 // The engine's utility process: holds the model and answers the main
 // process's requests, one message at a time. Started by main.mjs with
-// Electron's utilityProcess.fork at below normal priority; a crash here ends
+// Electron's utilityProcess.fork, at normal priority; a crash here ends
 // only speech.
 //
 // Requests ({ id, op, ... }) and answers ({ id, ok, result | error }):

@@ -2,8 +2,16 @@
 // for the `speech-engine` pack, as it loads any pack's main (register()).
 //
 // It serves the `speech` namespace (core change C6) and runs the model in an
-// Electron utility process (worker.mjs) at below normal priority with two
-// threads, started on the first request and stopped after ten minutes idle.
+// Electron utility process (worker.mjs), started on the first request and
+// stopped after ten minutes idle. A say with no text and `warm: true` is a
+// request too: the model and the voice are loaded and nothing is said, so the
+// first sentence does not wait for the loading (Office 2.30).
+//
+// The process runs at normal priority. This file asked for below normal until
+// Office 2.30 and never got it: the process has no pid until it has spawned.
+// Below normal is wrong while a person listens: on a busy PC (all eight logical
+// processors in use, 23 Dec 2026) it had 2.4 seconds of processor time in 12
+// minutes and made no sound, where normal priority was done in 26 seconds.
 // The core never sees a phoneme: the reader (C7) hands over sentences and
 // plays the samples it is answered.
 //
@@ -19,7 +27,13 @@ import { fileURLToPath } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const IDLE_MS = 10 * 60 * 1000;
-const THREADS = 2;
+/**
+ * Half the logical processors, from two to four. Measured on an i5-8350U (eight
+ * logical processors, busy, 23 Dec 2026), fp32, seconds of work for a second of
+ * sound: two threads 2.8 to 3.9, four 2.2 to 3.4, in the same memory.
+ */
+const threadsFor = (processors) => Math.max(2, Math.min(4, Math.floor(processors / 2)));
+const THREADS = threadsFor(os.cpus().length);
 /** When more than one model is added, the one used (the person's choice comes first, C5). */
 // fp32 first: the 16-bit build answers NaN for some sentence and voice pairs
 // (paritas-lab smoke, 13 Nov 2026), so it comes last and is held from the feed.
@@ -32,13 +46,12 @@ const speakable = (voice) => (voice?.family === 'matcha' ? GRAPHEME.has(voice.la
 
 /**
  * @param {object} context  from the core
- * @param {{ fork?: Function, setPriority?: Function, idleMs?: number }} [deps]  stand-ins for tests
+ * @param {{ fork?: Function, idleMs?: number }} [deps]  stand-ins for tests
  */
 export function createSpeechService(context, deps = {}) {
   const addons = context.addons;
   if (!addons?.list || !addons?.find) throw new Error('this Rutba Office has no add-ons folder; speech needs a newer Office');
   const fork = deps.fork || ((...a) => context.electron.utilityProcess.fork(...a));
-  const setPriority = deps.setPriority || ((pid) => os.setPriority(pid, os.constants.priority.PRIORITY_BELOW_NORMAL));
   const idleMs = deps.idleMs ?? IDLE_MS;
 
   let child = null;
@@ -84,7 +97,6 @@ export function createSpeechService(context, deps = {}) {
     const engine = addons.find('speech-engine');
     ortDir = engine?.dir || HERE;
     child = fork(path.join(HERE, 'worker.mjs'), [], { serviceName: 'Rutba Office speech', stdio: 'ignore' });
-    try { setPriority(child.pid); } catch { /* the process runs at normal priority */ }
     child.on('message', (msg) => {
       const w = waiting.get(msg?.id);
       if (!w) return;
@@ -158,9 +170,19 @@ export function createSpeechService(context, deps = {}) {
         .filter((a) => a.manifest.requires.every((r) => addons.find(r)))
         .map((a) => ({ id: a.id, name: a.manifest.name, language: a.manifest.voice.language, also: a.manifest.voice.alsoReads || [], gender: a.manifest.voice.gender, grade: a.manifest.voice.grade, note: a.manifest.voice.note }));
     },
-    /** One sentence as samples ({ samples: Float32Array, rate }). */
-    async say({ text, voice, speed = 1 } = {}) {
-      if (typeof text !== 'string' || !text.trim()) return { samples: new Float32Array(0), rate: 24000 };
+    /**
+     * One sentence as samples ({ samples: Float32Array, rate }). With no text and `warm`, the model and the
+     * voice are loaded and nothing is said: `warmed: true` in the answer.
+     */
+    async say({ text, voice, speed = 1, warm = false } = {}) {
+      if (typeof text !== 'string' || !text.trim()) {
+        const nothing = { samples: new Float32Array(0), rate: 24000 };
+        if (!warm) return nothing;
+        await ready();
+        await ensureVoice(voice);
+        touch();
+        return { ...nothing, warmed: true };
+      }
       await ready();
       await ensureVoice(voice);
       const out = await ask('say', { text, voice, speed });
@@ -173,6 +195,8 @@ export function createSpeechService(context, deps = {}) {
     stop,
   };
 }
+
+export { threadsFor };
 
 /** What the core calls (docs/APP-PACKS.md 5.1.2): the namespaces this pack serves. */
 export function register(context) {
