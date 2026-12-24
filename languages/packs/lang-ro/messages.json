@@ -41479,6 +41479,14 @@
     "text": "Fontul {font} nu este pe acest computer, așa că textul se afișează cu alt font până la instalarea lui.",
     "source": "26497d1f9f62"
   },
+  "common.format-cannot-hold-a-password-the": {
+    "text": "{format} nu poate păstra o parolă. Fișierul nu este criptat.",
+    "source": "d9d084baefaf"
+  },
+  "common.format-cannot-hold-everything-saving-now": {
+    "text": "{format} nu poate păstra tot. De acum, salvarea scrie fișierul {format}.",
+    "source": "47680b2a7b0a"
+  },
   "common.from-to-to": {
     "text": "De la {from} la {to}",
     "source": "ba318cc195ce"

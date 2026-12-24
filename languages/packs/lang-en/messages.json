@@ -41201,6 +41201,14 @@
     "text": "{font} is not on this computer, so the words are drawn in another face until it is.",
     "source": "26497d1f9f62"
   },
+  "common.format-cannot-hold-a-password-the": {
+    "text": "{format} cannot hold a password. The file is not encrypted.",
+    "source": "d9d084baefaf"
+  },
+  "common.format-cannot-hold-everything-saving-now": {
+    "text": "{format} cannot hold everything. Saving now writes the {format} file.",
+    "source": "47680b2a7b0a"
+  },
   "common.from-to-to": {
     "text": "{from} to {to}",
     "source": "ba318cc195ce"

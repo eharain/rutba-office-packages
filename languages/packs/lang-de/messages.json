@@ -41201,6 +41201,14 @@
     "text": "{font} ist nicht auf diesem Computer, daher werden die Wörter in einer anderen Schriftart gezeichnet, bis sie vorhanden ist.",
     "source": "26497d1f9f62"
   },
+  "common.format-cannot-hold-a-password-the": {
+    "text": "{format} kann kein Kennwort aufnehmen. Die Datei ist nicht verschlüsselt.",
+    "source": "d9d084baefaf"
+  },
+  "common.format-cannot-hold-everything-saving-now": {
+    "text": "{format} kann nicht alles aufnehmen. Beim Speichern wird ab jetzt die {format}-Datei geschrieben.",
+    "source": "47680b2a7b0a"
+  },
   "common.from-to-to": {
     "text": "{from} bis {to}",
     "source": "ba318cc195ce"

@@ -41479,6 +41479,14 @@
     "text": "A fonte {font} não está neste computador, então as palavras são desenhadas em outro tipo de letra até que ela esteja.",
     "source": "26497d1f9f62"
   },
+  "common.format-cannot-hold-a-password-the": {
+    "text": "{format} não comporta senha. O arquivo não está criptografado.",
+    "source": "d9d084baefaf"
+  },
+  "common.format-cannot-hold-everything-saving-now": {
+    "text": "{format} não comporta tudo. A partir de agora, salvar grava o arquivo {format}.",
+    "source": "47680b2a7b0a"
+  },
   "common.from-to-to": {
     "text": "{from} a {to}",
     "source": "ba318cc195ce"

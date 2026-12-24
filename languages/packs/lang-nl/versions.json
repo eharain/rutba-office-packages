@@ -10091,6 +10091,8 @@
   "mail.folder-is-deleted": {"short":"{folder} verwijderd.","complete":"{folder} is verwijderd.","source":"20926d429662"},
   "slides.ribbon.font-theme": {"short":"{font} (thema)","complete":"{font} (lettertype van het thema)","source":"0016fb59bcad"},
   "video.inspector.font-is-not-on-this-computer": {"short":"{font} ontbreekt, dus een ander lettertype wordt gebruikt.","complete":"Het lettertype {font} staat niet op deze computer, dus de woorden worden in een ander lettertype getekend tot het is geïnstalleerd.","source":"26497d1f9f62"},
+  "common.format-cannot-hold-a-password-the": {"short":"{format} kent geen wachtwoord. Het bestand is niet versleuteld.","complete":"De indeling {format} kan geen wachtwoord bevatten. Het bestand is niet versleuteld.","source":"d9d084baefaf"},
+  "common.format-cannot-hold-everything-saving-now": {"short":"{format} kan niet alles bevatten. Opslaan schrijft nu {format}.","complete":"{format} kan niet alles bevatten wat hier staat. Vanaf nu schrijft Opslaan het {format}-bestand.","source":"47680b2a7b0a"},
   "common.from-to-to": {"short":"{from} tot {to}","complete":"{from} tot {to}","source":"ba318cc195ce"},
   "slides.group-name-emphasis-trigger": {"short":"{group}: {name}, {trigger}","complete":"{group}: {name} (nadrukeffect), {trigger}","source":"f3f9f021ff43"},
   "slides.group-name-exit-trigger": {"short":"{group}: {name}, {trigger}","complete":"{group}: {name} (afsluitingseffect), {trigger}","source":"fb15756cf904"},

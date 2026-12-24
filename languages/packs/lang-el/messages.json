@@ -41201,6 +41201,14 @@
     "text": "Η γραμματοσειρά {font} δεν υπάρχει σε αυτόν τον υπολογιστή, οπότε οι λέξεις σχεδιάζονται με άλλη μέχρι να εγκατασταθεί.",
     "source": "26497d1f9f62"
   },
+  "common.format-cannot-hold-a-password-the": {
+    "text": "Η μορφή {format} δεν μπορεί να έχει κωδικό πρόσβασης. Το αρχείο δεν είναι κρυπτογραφημένο.",
+    "source": "d9d084baefaf"
+  },
+  "common.format-cannot-hold-everything-saving-now": {
+    "text": "Η μορφή {format} δεν μπορεί να περιέχει τα πάντα. Η αποθήκευση γράφει πλέον το αρχείο {format}.",
+    "source": "47680b2a7b0a"
+  },
   "common.from-to-to": {
     "text": "{from} έως {to}",
     "source": "ba318cc195ce"

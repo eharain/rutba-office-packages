@@ -41479,6 +41479,14 @@
     "text": "{font} no está en este ordenador, así que las palabras se dibujan con otra fuente hasta que lo esté.",
     "source": "26497d1f9f62"
   },
+  "common.format-cannot-hold-a-password-the": {
+    "text": "{format} no admite contraseña. El archivo no está cifrado.",
+    "source": "d9d084baefaf"
+  },
+  "common.format-cannot-hold-everything-saving-now": {
+    "text": "{format} no puede contener todo. Ahora, al guardar, se escribe el archivo {format}.",
+    "source": "47680b2a7b0a"
+  },
   "common.from-to-to": {
     "text": "De {from} a {to}",
     "source": "ba318cc195ce"

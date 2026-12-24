@@ -40923,6 +40923,14 @@
     "text": "这台电脑上没有 {font}，因此在安装之前，文字将以其他字型显示。",
     "source": "26497d1f9f62"
   },
+  "common.format-cannot-hold-a-password-the": {
+    "text": "{format} 无法保存密码。该文件未加密。",
+    "source": "d9d084baefaf"
+  },
+  "common.format-cannot-hold-everything-saving-now": {
+    "text": "{format} 无法容纳所有内容。现在保存时会写入 {format} 文件。",
+    "source": "47680b2a7b0a"
+  },
   "common.from-to-to": {
     "text": "{from} 至 {to}",
     "source": "ba318cc195ce"

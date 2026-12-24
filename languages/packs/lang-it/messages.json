@@ -41479,6 +41479,14 @@
     "text": "Il carattere {font} non è su questo computer, quindi le parole vengono disegnate con un altro carattere finché non ci sarà.",
     "source": "26497d1f9f62"
   },
+  "common.format-cannot-hold-a-password-the": {
+    "text": "{format} non può avere una password. Il file non è crittografato.",
+    "source": "d9d084baefaf"
+  },
+  "common.format-cannot-hold-everything-saving-now": {
+    "text": "{format} non può contenere tutto. Da ora il salvataggio scrive il file {format}.",
+    "source": "47680b2a7b0a"
+  },
   "common.from-to-to": {
     "text": "Da {from} a {to}",
     "source": "ba318cc195ce"

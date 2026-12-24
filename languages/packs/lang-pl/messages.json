@@ -41757,6 +41757,14 @@
     "text": "Czcionki {font} nie ma na tym komputerze, więc tekst jest rysowany innym krojem, dopóki nie zostanie zainstalowana.",
     "source": "26497d1f9f62"
   },
+  "common.format-cannot-hold-a-password-the": {
+    "text": "{format} nie może przechowywać hasła. Plik nie jest zaszyfrowany.",
+    "source": "d9d084baefaf"
+  },
+  "common.format-cannot-hold-everything-saving-now": {
+    "text": "{format} nie może przechowywać wszystkiego. Od teraz zapisywany będzie plik {format}.",
+    "source": "47680b2a7b0a"
+  },
   "common.from-to-to": {
     "text": "od {from} do {to}",
     "source": "ba318cc195ce"
