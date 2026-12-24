@@ -1,5 +1,5 @@
 {
-  "office": "../../release-2.30-frozen",
+  "office": "../.cache/office/v2.30.0",
   "places": {
     "main process": {
       "count": 585,
@@ -56,7 +56,7 @@
   "outside": {
     "release notes (docs/releases, shown in What's new)": {
       "files": 105,
-      "words": 113472
+      "words": 114074
     },
     "installer": "made from the catalogues by tools/make-installer-words.mjs, so its words are in the registry"
   }
