@@ -765,6 +765,14 @@
     "text": "此地址收到了不同的憑證。只有在對方告訴您憑證已變更時才使用它。由 {issuer} 發行，指紋 {thumbprint}。",
     "source": "03ccc7299849"
   },
+  "talk.a-draft-from-an-ai-app": {
+    "text": "有一份來自 AI 應用程式的草稿在等候。您已輸入的內容會保留。",
+    "source": "9d3ffb4148a0"
+  },
+  "talk.a-draft-from-an-ai-app-2": {
+    "text": "來自 AI 應用程式的草稿。尚未傳送：傳送前請先閱讀。",
+    "source": "d082631f3aa3"
+  },
   "engine.a-drawing-in-line-with-the": {
     "text": "與文字排列的繪圖無法組成群組。請先為每個繪圖設定文繞圖（版面配置 → 文繞圖）。",
     "source": "8743a830e6cf"
@@ -1437,6 +1445,10 @@
     "text": "靜態圖片時長",
     "source": "5072abcdd14f"
   },
+  "studio.more-panel.a-still-of-the-picture-kept": {
+    "text": "目前畫面的靜態影像，與您的錄製內容一起保存",
+    "source": "688a602cf940"
+  },
   "engine.a-style-can-be-linked-to": {
     "text": "樣式只能連結到一個層級。",
     "source": "520ee2613122"
@@ -1622,6 +1634,14 @@
   "base.ai-tools.ai-tools-for-name": {
     "text": "{name} 的 AI 工具",
     "source": "ace76f3fb0ec"
+  },
+  "ai-tools.ai-tools-may-also-ask-to": {
+    "text": "AI 工具也可以要求傳送訊息或建立會議連結。每個要求都會先給您過目。",
+    "source": "0bf8cc4fbff2"
+  },
+  "ai-tools.ai-tools-may-also-put-words": {
+    "text": "AI 工具也可以把文字作為草稿放進訊息方塊，由您閱讀後傳送。",
+    "source": "b6397d8c1cd1"
   },
   "ai-tools.ai-tools-on-for-this-session": {
     "text": "AI 工具僅在此工作階段開啟；沒有已連線的 AI 應用程式。按一下以變更。",
@@ -2211,6 +2231,14 @@
     "text": "從檔案新增…",
     "source": "ca82b661b3c0"
   },
+  "common.add-from-this-computer": {
+    "text": "從這部電腦新增",
+    "source": "d5c477d26df4"
+  },
+  "talk.add-it-below": {
+    "text": "加到下方",
+    "source": "446bd0920e1f"
+  },
   "packs-dialog.add-it-with-add-or-remove": {
     "text": "請使用「新增或移除應用程式」新增它，從下次啟動起，它就會開啟其可開啟的檔案。",
     "source": "c20c225b6f73"
@@ -2543,9 +2571,9 @@
     "text": "以逗號分隔的地址。儲存時若清單上有人員，會提供附上邀請的郵件。",
     "source": "a3a16a162304"
   },
-  "broadcast.live-dialog.adds-two-streams-the-wide-one": {
-    "text": "新增兩個串流：使用此金鑰的橫式串流，以及一個直式串流。平台會為每個串流提供各自的金鑰：請從「我的串流」新增直式串流的金鑰。",
-    "source": "789084b8b111"
+  "broadcast.live-dialog.adds-two-streams-one-wide-and": {
+    "text": "新增兩個串流，一個橫向、一個直向。{platform} 會分別提供金鑰。",
+    "source": "fffd0f4a0965"
   },
   "sheets.dialogs.add": {
     "text": "新增…",
@@ -2638,6 +2666,10 @@
   "slides.ribbon.after": {
     "text": "之後：",
     "source": "13f844407f91"
+  },
+  "studio.end-card.again": {
+    "text": "再一次",
+    "source": "f72894d8fbb3"
   },
   "calendar.agenda": {
     "text": "議程",
@@ -3001,6 +3033,10 @@
     "text": "另外",
     "source": "3edc274f12ee"
   },
+  "ai-tools.also-in-the-file": {
+    "text": "檔案中也有",
+    "source": "83fbc9bc6125"
+  },
   "studio.settings-dialog.also-keep-the-screen-camera-and": {
     "text": "同時將螢幕、相機與聲音分開保存，以便在影片中當作圖層編輯",
     "source": "fe0ea013eeab"
@@ -3089,6 +3125,10 @@
     "text": "有 AI 應用程式想執行此動作",
     "source": "eb649e8df174"
   },
+  "ai-tools.an-ai-app-wants-to-make": {
+    "text": "某個 AI 應用程式想建立會議連結",
+    "source": "c9f814edc7be"
+  },
   "ai-tools.an-ai-app-wants-to-send": {
     "text": "有 AI 應用程式想傳送此邀請",
     "source": "f323fbcb05db"
@@ -3096,6 +3136,10 @@
   "ai-tools.an-ai-app-wants-to-send-2": {
     "text": "有 AI 應用程式想傳送此郵件",
     "source": "5f36247bfc81"
+  },
+  "ai-tools.an-ai-app-wants-to-send-3": {
+    "text": "某個 AI 應用程式想在 Talk 中傳送此訊息",
+    "source": "a97181b1c425"
   },
   "ai-tools.an-ai-app-wants-to-write": {
     "text": "有 AI 應用程式想將此內容寫入資料庫引擎",
@@ -4135,6 +4179,14 @@
     "text": "回到 100%",
     "source": "89fc360f012e"
   },
+  "studio.window.back-to-live": {
+    "text": "返回直播",
+    "source": "5ae1fe13bb65"
+  },
+  "studio.window.back-to-record": {
+    "text": "返回錄製",
+    "source": "b0a0b890653f"
+  },
   "base.people.back-to-my-own-view": {
     "text": "回到我自己的檢視",
     "source": "3927a537e49f"
@@ -4146,6 +4198,10 @@
   "pictures.back-to-the-folder-esc": {
     "text": "返回資料夾 (Esc)",
     "source": "aa23bc700af4"
+  },
+  "studio.end-card.back-to-the-picture-ready-for": {
+    "text": "返回畫面，準備下一次",
+    "source": "1a1a8a62ac22"
   },
   "contacts.back-to-your-contacts": {
     "text": "返回您的連絡人",
@@ -4723,6 +4779,10 @@
     "text": "移到文字前面",
     "source": "b01fa4d5591c"
   },
+  "studio.more-panel.bring-people-in-from-a-talk": {
+    "text": "從 Talk 通話邀請人加入",
+    "source": "835df721e808"
+  },
   "common.bring-to-front": {
     "text": "移到最上層",
     "source": "ce67c6954ace"
@@ -4730,6 +4790,10 @@
   "slides.bring-to-front": {
     "text": "移到最上層",
     "source": "520cdb7e4609"
+  },
+  "studio.end-card.broadcast-ended": {
+    "text": "直播已結束",
+    "source": "f3ac3dc5ab4f"
   },
   "object-insert.browse": {
     "text": "瀏覽",
@@ -5066,6 +5130,14 @@
   "voices-dialog.can-be-added-when-this-computer": {
     "text": "可在這部電腦連上網路後新增",
     "source": "030abf4e9f18"
+  },
+  "common.can-edit": {
+    "text": "可編輯",
+    "source": "5abe9e1fbc5b"
+  },
+  "common.can-view": {
+    "text": "可檢視",
+    "source": "151dc282a69e"
   },
   "common.can-down": {
     "text": "圓柱：向下",
@@ -5685,6 +5757,10 @@
     "text": "簡體中文",
     "source": "237635fca547"
   },
+  "studio.bottom-bar.choose": {
+    "text": "選擇",
+    "source": "c7f937836f5d"
+  },
   "pdf.fields.choose-another": {
     "text": "選擇其他…",
     "source": "3963347885c9"
@@ -5696,6 +5772,10 @@
   "pdf.choose-pdfs": {
     "text": "選擇 PDF",
     "source": "92b741211dd2"
+  },
+  "common.choose-save-as-pdf-in-the": {
+    "text": "在瀏覽器的列印視窗中選擇「另存為 PDF」即可完成。",
+    "source": "cec5b7986430"
   },
   "pdf.fields.choose-a-picture": {
     "text": "選擇圖片…",
@@ -5844,6 +5924,10 @@
   "video.ribbon.choose-one": {
     "text": "選擇一項",
     "source": "0b24aed53ab6"
+  },
+  "broadcast.live-dialog.choose-one-and-paste-its-stream": {
+    "text": "選擇一個並貼上它的串流金鑰。隨時可以新增更多，它們會一起播出。",
+    "source": "e39b9a43acff"
   },
   "apps-choice.choose-one-app-at-least": {
     "text": "至少選擇一個應用程式。",
@@ -7069,6 +7153,10 @@
     "text": "將此處的格式複製到下一個選取範圍",
     "source": "385e4d1fba79"
   },
+  "common.copy-the-link": {
+    "text": "複製連結",
+    "source": "53132f004487"
+  },
   "studio.guests.copy-the-meeting-link": {
     "text": "複製會議連結",
     "source": "dcf78a0af22e"
@@ -8123,6 +8211,10 @@
     "text": "刪除資料夾…",
     "source": "1058d3b9f3b8"
   },
+  "common.delete-for-good": {
+    "text": "永久刪除",
+    "source": "1c92e637ec2b"
+  },
   "image.delete-inside-the-selection": {
     "text": "刪除選取範圍內的內容",
     "source": "753c8d4eb9ee"
@@ -8286,6 +8378,10 @@
   "sheets.delete-name": {
     "text": "刪除 {name}",
     "source": "3cf8146e529f"
+  },
+  "common.delete-name-for-good": {
+    "text": "永久刪除 {name}？",
+    "source": "47b5dc4781a8"
   },
   "studio.delete-name": {
     "text": "刪除 {name}？",
@@ -8493,6 +8589,10 @@
     "text": "開發人員工具",
     "source": "85c1562cd9ce"
   },
+  "common.development-server-no-sign-in-this": {
+    "text": "開發伺服器：無需登入，僅限這部電腦。",
+    "source": "8e164d41cb7d"
+  },
   "common.diagonal-brick": {
     "text": "斜磚紋",
     "source": "4f20dca8df66"
@@ -8557,13 +8657,33 @@
     "text": "捨棄",
     "source": "eb1a70e39274"
   },
+  "common.discard-it": {
+    "text": "捨棄",
+    "source": "b5d2509bcc41"
+  },
+  "talk.discard-the-draft": {
+    "text": "捨棄草稿",
+    "source": "9ae7e2edc7f4"
+  },
   "image.discard-the-mark": {
     "text": "捨棄標記",
     "source": "d9da8058ca46"
   },
+  "common.discard-this-copy": {
+    "text": "捨棄此複本？",
+    "source": "69ef8f12d822"
+  },
   "image.discard-the-mark-being-drawn-esc": {
     "text": "捨棄：正在繪製的標記 (Esc)",
     "source": "b470c559e7d0"
+  },
+  "ai-tools-dialog.disconnect": {
+    "text": "中斷連線",
+    "source": "acfc5be785a9"
+  },
+  "ai-tools-dialog.disconnect-every-app-listed-they-may": {
+    "text": "中斷列出的所有應用程式。只要工具處於開啟狀態，它們可以再次連線。",
+    "source": "3a03e54bba46"
   },
   "common.dismiss": {
     "text": "關閉",
@@ -9719,6 +9839,10 @@
     "text": "要為所有人結束會議嗎？",
     "source": "da7516896163"
   },
+  "ai-tools-dialog.end-this-connection-the-app-may": {
+    "text": "結束此連線。只要工具處於開啟狀態，該應用程式可以再次連線。",
+    "source": "c77ddb9acf7f"
+  },
   "calendar.end-time": {
     "text": "結束時間",
     "source": "2e46006a5eeb"
@@ -10162,6 +10286,10 @@
   "video.inspector.everything-under-it": {
     "text": "其下方的所有內容",
     "source": "fab977609714"
+  },
+  "studio.properties.exact-place": {
+    "text": "精確位置",
+    "source": "b6a552c99414"
   },
   "word.references.example": {
     "text": "範例：",
@@ -10618,6 +10746,10 @@
   "image.file-size": {
     "text": "檔案大小",
     "source": "ff0442941bd8"
+  },
+  "common.file-type": {
+    "text": "檔案類型",
+    "source": "ea1df05210c2"
   },
   "locker.file-types": {
     "text": "檔案類型",
@@ -11301,13 +11433,13 @@
     "text": "跟隨說話者",
     "source": "4cfa66ea8839"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-microphone": {
-    "text": "「跟隨說話者」需要每個人都有一支麥克風。請先在「設定」中新增麥克風。",
-    "source": "0ed3568284a6"
+  "studio.follow-pair.follow-the-speaker-needs-a-microphone-2": {
+    "text": "「跟隨發言人」需要為每個人配一支麥克風。請先在「排列」中新增麥克風。",
+    "source": "e606360ec378"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-shot": {
-    "text": "「跟隨說話者」需要每個人都有一個鏡頭。請先在「設定」中建立一個。",
-    "source": "07fc69f3ea52"
+  "studio.follow-pair.follow-the-speaker-needs-a-shot-2": {
+    "text": "「跟隨發言人」需要每個人的鏡頭。請先在「排列」中建立一個。",
+    "source": "d7f25b62a353"
   },
   "studio.tall-frame.follow-the-wide-again": {
     "text": "再次跟隨橫式畫面",
@@ -11873,6 +12005,10 @@
     "text": "依來源",
     "source": "81519979cbb6"
   },
+  "common.from-this-computer": {
+    "text": "來自這部電腦",
+    "source": "33bfa89d0595"
+  },
   "calendar.from-address": {
     "text": "來自 {address}",
     "source": "6d066bb09cc4"
@@ -12013,6 +12149,14 @@
     "text": "GitHub 暫時拒絕了檢查。請在一小時後再試一次。",
     "source": "607e298f1b12"
   },
+  "common.give-it-a-name-first": {
+    "text": "請先為它命名。",
+    "source": "22e2137ff72d"
+  },
+  "common.give-the-file-a-name": {
+    "text": "請為檔案命名。",
+    "source": "3febfed6fc17"
+  },
   "talk-words.give-the-meeting-a-name": {
     "text": "請為會議命名。",
     "source": "ca0cc479b89e"
@@ -12084,6 +12228,10 @@
   "common.go-live": {
     "text": "開始直播",
     "source": "a9f690169703"
+  },
+  "broadcast.live-dialog.go-live-on-platform": {
+    "text": "在 {platform} 上開始直播",
+    "source": "7d2c21203b97"
   },
   "home.go-live-to-the-places-you": {
     "text": "開始直播：從直播 (Live Broadcast) 串流至您的平台",
@@ -12168,6 +12316,22 @@
   "sheets.ribbon.good": {
     "text": "好",
     "source": "c939327ca16d"
+  },
+  "common.good-for-30-days": {
+    "text": "30 天內有效",
+    "source": "5c26e1e635ba"
+  },
+  "common.good-for-a-day": {
+    "text": "一天內有效",
+    "source": "f06aacca48fe"
+  },
+  "common.good-for-a-week": {
+    "text": "一週內有效",
+    "source": "dbb17bb41a52"
+  },
+  "common.good-until-date": {
+    "text": "有效期限至 {date}",
+    "source": "69c386cc4562"
   },
   "template-gallery.grade-book": {
     "text": "成績簿",
@@ -13043,6 +13207,10 @@
     "text": "每張圖片顯示的時間長度",
     "source": "9d8167990ee9"
   },
+  "common.how-long-the-link-is-good": {
+    "text": "連結的有效時間",
+    "source": "5e0a4a22de32"
+  },
   "slides.presenter.how-long-you-have-been-talking": {
     "text": "您已演講的時間",
     "source": "8fbaa3a70084"
@@ -13218,6 +13386,14 @@
   "word.mailings.if-items-in-your-address-block": {
     "text": "如果地址區塊中的項目遺漏或順序錯誤，請使用對應欄位，從清單中找出正確的欄。",
     "source": "02a498c83ad3"
+  },
+  "common.if-you-accept-who-sees-your": {
+    "text": "如果您接受，{who} 會看到您的名字。",
+    "source": "c38fc61616ad"
+  },
+  "common.if-you-dont-save-your-changes": {
+    "text": "如果不儲存，您的變更將會遺失。",
+    "source": "e8df46decb7d"
   },
   "shell.main.if-you-dont-save-your-changes": {
     "text": "如果不儲存，您的變更將會遺失。",
@@ -13520,10 +13696,6 @@
   "sheets.dialogs.in-range-a-row-that-repeats": {
     "text": "在 {range} 中，若某列在每個勾選的欄中都與前面某列重複，就會移除該列。每組重複中的第一列會保留。",
     "source": "ac1519f6f42d"
-  },
-  "studio.shared.in-seconds-s": {
-    "text": "{seconds} 秒後",
-    "source": "409d14fcc4e2"
   },
   "mail.inbox": {
     "text": "收件匣",
@@ -14421,6 +14593,10 @@
     "text": "它會在原處變成一般檔案，並移除保險箱 (Locker) 為它保留的舊版本。您隨時可以再次鎖定它。",
     "source": "edc5654cc244"
   },
+  "common.it-cannot-be-brought-back": {
+    "text": "刪除後無法復原。",
+    "source": "00c921389cb6"
+  },
   "locker.it-cannot-be-checked-or-restored": {
     "text": "無法檢查或還原它。要移除嗎？",
     "source": "e9d50f1e317d"
@@ -14861,6 +15037,10 @@
     "text": "在活頁簿中保留這些設定",
     "source": "105699cc6ad7"
   },
+  "studio.more-panel.keep-this-arrangement-under-a-name": {
+    "text": "以名稱保存此配置，或開啟已保存的配置",
+    "source": "03b9b7c2c113"
+  },
   "word.dialogs.keep-this-row-on-one-page": {
     "text": "此列保持在同一頁：不允許跨頁分割",
     "source": "770551342505"
@@ -15237,6 +15417,10 @@
     "text": "在放映中延後",
     "source": "b84ce13bd310"
   },
+  "mail.later-messages-from-entry-open-with": {
+    "text": "只要 {entry} 在您的安全的寄件者清單中，之後來自它的郵件開啟時安全防護會是關閉的。",
+    "source": "33a507d7f15e"
+  },
   "mail.compose.later-today-9pm": {
     "text": "今天稍晚，晚上 9 點",
     "source": "1c66a953a2b9"
@@ -15403,9 +15587,17 @@
     "text": "要離開此群組嗎？",
     "source": "4ed01b5a99b2"
   },
+  "common.leave-name": {
+    "text": "退出 {name}？",
+    "source": "0dc8972f0d9a"
+  },
   "talk.meeting.leave-or-end-the-meeting-for": {
     "text": "要離開，還是為所有人結束會議？",
     "source": "f2d3c9b9f154"
+  },
+  "common.leave": {
+    "text": "退出...",
+    "source": "77c42545a08f"
   },
   "common.left": {
     "text": "左方",
@@ -15861,6 +16053,14 @@
     "text": "連結到檔案或網址",
     "source": "648fd24647a0"
   },
+  "common.link-to-edit": {
+    "text": "可編輯連結",
+    "source": "40c1b1651930"
+  },
+  "common.link-to-view": {
+    "text": "可檢視連結",
+    "source": "535e2cea9b0f"
+  },
   "slides.ribbon.link-a-web-address-on-the": {
     "text": "連結：在所選圖案的文字上加入網址 (Ctrl+K)；Ctrl+按一下即可開啟",
     "source": "da8709d67bb4"
@@ -16001,6 +16201,10 @@
     "text": "載入選取範圍：建立此圖層時所用的選取範圍，讓「調整」和「濾鏡」索引標籤可再次變更它",
     "source": "7c9f71bf7487"
   },
+  "common.load-again": {
+    "text": "重新載入",
+    "source": "d62bc4a3f39c"
+  },
   "mail.accounts-bulk.load-from-a-file": {
     "text": "從檔案載入…",
     "source": "1e922b491a34"
@@ -16108,6 +16312,10 @@
   "locker.locked-folders": {
     "text": "已鎖定資料夾",
     "source": "12c075e146b9"
+  },
+  "studio.window.locked-while-you-try-it": {
+    "text": "試播期間已鎖定",
+    "source": "dc2c2b2127a0"
   },
   "locker.locked-in-n-pieces": {
     "text": "已鎖定，分成 {n} 個部分",
@@ -16505,6 +16713,14 @@
     "text": "建立我的 Locker 資料夾",
     "source": "25171aa5fd09"
   },
+  "common.make-the-folder": {
+    "text": "建立資料夾",
+    "source": "596068fa57c3"
+  },
+  "ai-tools.make-the-link": {
+    "text": "建立連結",
+    "source": "7fc4275c264a"
+  },
   "locker.make-the-locker": {
     "text": "建立保險箱",
     "source": "74f0ca821f4e"
@@ -16516,6 +16732,10 @@
   "word.ribbon.make-this-paragraph-a-heading-so": {
     "text": "將此段落設為標題，使其出現在目錄中",
     "source": "014f8a415de8"
+  },
+  "common.make-this-the-newest": {
+    "text": "設為最新版本",
+    "source": "8778ac4b134c"
   },
   "locker.make-your-locker": {
     "text": "建立您的保險箱",
@@ -17407,6 +17627,10 @@
     "text": "更正等級越高，條碼部分遭遮蔽或磨損時仍可掃描，但代價是條碼更密集。",
     "source": "584df988caa7"
   },
+  "common.more-files": {
+    "text": "更多檔案",
+    "source": "59413092d39d"
+  },
   "broadcast.live-dialog.more-for-name": {
     "text": "{name} 的更多選項",
     "source": "f608d3348f5f"
@@ -17551,6 +17775,10 @@
     "text": "向下移動（微調）",
     "source": "7be06cbf597a"
   },
+  "common.move-here": {
+    "text": "移到這裡",
+    "source": "56f124777749"
+  },
   "mail.move-it-to-drafts": {
     "text": "將它移至草稿",
     "source": "067dc5ab9955"
@@ -17637,6 +17865,14 @@
     },
     "source": "ac8833104934"
   },
+  "common.move-name": {
+    "text": "移動 {name}",
+    "source": "1b03e9d88da7"
+  },
+  "studio.window.move-size-and-add-what-is": {
+    "text": "移動、調整大小及新增畫面中的內容 (Ctrl+1)",
+    "source": "462c3aa674b3"
+  },
   "base.forms.move-size-take-off-and-put": {
     "text": "移動、調整大小、移除與放回欄位，並重新命名其標籤",
     "source": "0dfa7a469a22"
@@ -17668,6 +17904,10 @@
   "video.inspector.movement-point-n-of-count": {
     "text": "第 {n} 個移動點，共 {count} 個",
     "source": "6c8a82fa5a25"
+  },
+  "common.move-2": {
+    "text": "移動…",
+    "source": "cd799da3521d"
   },
   "video.export.moving-the-film-into-place": {
     "text": "正在將影片移到定位…",
@@ -17754,6 +17994,10 @@
   "talk.invite.my-email-app": {
     "text": "我的郵件程式",
     "source": "c7aaaf0507c4"
+  },
+  "common.my-files": {
+    "text": "我的檔案",
+    "source": "985698b7b5c4"
   },
   "studio.window.my-live-setup": {
     "text": "我的直播配置",
@@ -18415,6 +18659,10 @@
     "text": "下一頁 (Page Down)",
     "source": "b4b926fb53d0"
   },
+  "studio.flip-strip.next-picture": {
+    "text": "下一張圖片",
+    "source": "f63910e23254"
+  },
   "common.next-record": {
     "text": "下一筆記錄",
     "source": "72366533fb26"
@@ -18446,6 +18694,10 @@
   "slides.ribbon.next-there-are-no-comments-in": {
     "text": "下一個：此簡報中沒有註解",
     "source": "c7107bc05455"
+  },
+  "studio.more-panel.next-take-cut-or-fade-and": {
+    "text": "下一個、切換、剪下或淡化、自動：在場景播出前先看到它",
+    "source": "3e303ef79617"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "下一個：第 {step} 次按一下，共 {clicks} 次",
@@ -18635,6 +18887,10 @@
     "text": "沒有監看的儲存格",
     "source": "345e7ac37028"
   },
+  "mail.no-certificate-for-this-address-on": {
+    "text": "這部電腦上沒有此地址的憑證。請匯入憑證，或關閉「簽署」與「加密」後傳送。",
+    "source": "a2557a848979"
+  },
   "word.restrict.no-changes-read-only": {
     "text": "不允許任何變更（唯讀）",
     "source": "839285d44f0f"
@@ -18691,6 +18947,10 @@
     "text": "尚無註解。「新增註解」可在作用中儲存格開始一則。",
     "source": "bd616c574584"
   },
+  "common.no-connection-to-the-server-your": {
+    "text": "未連線到伺服器。連線恢復後會傳送您的變更。",
+    "source": "0fffe4f9639c"
+  },
   "contacts.no-contacts-yet": {
     "text": "尚無連絡人",
     "source": "20e708a4bf22"
@@ -18706,6 +18966,10 @@
   "studio.guests.no-copy-is-kept-while-this": {
     "text": "此會議在此期間不會保留任何複本。其與會者被告知的是會進行直播，而不是會被錄製。",
     "source": "40fd5ed74db7"
+  },
+  "studio.end-card.no-copy-was-kept-on-this": {
+    "text": "這部電腦上未保留複本。",
+    "source": "362cdae6177a"
   },
   "slides.custom-shows.no-custom-shows-yet-new-makes": {
     "text": "尚無自訂放映。「新增」可建立一個。",
@@ -18767,9 +19031,21 @@
     "text": "未指定要重新命名的檔案。",
     "source": "e3913be888bb"
   },
+  "common.no-files-here": {
+    "text": "這裡沒有檔案。",
+    "source": "6a8040c4737e"
+  },
   "locker.no-files-match-that-search": {
     "text": "沒有符合該搜尋的檔案",
     "source": "65e370db68e3"
+  },
+  "common.no-files-match": {
+    "text": "沒有相符的檔案。",
+    "source": "2ccf94bf0ca2"
+  },
+  "common.no-files-yet-start-a-new": {
+    "text": "還沒有檔案。建立新檔，或從這部電腦新增。",
+    "source": "0782d22c8014"
   },
   "common.no-fill-2": {
     "text": "無填滿",
@@ -18826,6 +19102,10 @@
   "inspect.no-items-were-found": {
     "text": "找不到任何項目。",
     "source": "8731ac39925e"
+  },
+  "studio.live-bar.no-key-yet": {
+    "text": "尚無金鑰",
+    "source": "395c854050cd"
   },
   "ui.proofing.no-language-matches": {
     "text": "沒有相符的語言。",
@@ -18963,6 +19243,10 @@
     "text": "未開啟任何圖片",
     "source": "a8f0d10fd41e"
   },
+  "studio.flip-strip.no-pictures": {
+    "text": "沒有圖片",
+    "source": "f1ceafd07826"
+  },
   "slides.album.no-pictures-yet-file-disk-adds": {
     "text": "尚無圖片。「檔案/磁碟…」可新增圖片。",
     "source": "0d22e5d1bafa"
@@ -19087,6 +19371,10 @@
     "text": "無聲音",
     "source": "0c08def0624f"
   },
+  "studio.end-card.no-sound-was-sent": {
+    "text": "未傳送任何聲音。",
+    "source": "265c621eadde"
+  },
   "word.references.no-sources-in-this-document-yet": {
     "text": "此文件中尚無來源。請複製一個過來，或建立新的來源。",
     "source": "f69b533ab84a"
@@ -19207,6 +19495,10 @@
     "text": "其他人都無法在此伺服器上舉行會議。",
     "source": "2e4dc764891f"
   },
+  "common.nobody-else-has-this": {
+    "text": "沒有其他人有。",
+    "source": "dd148b138112"
+  },
   "studio.guests.nobody-here-yet": {
     "text": "尚無人在場",
     "source": "a142ffa894ef"
@@ -19238,6 +19530,10 @@
   "mail.dialogs.nobody-yet": {
     "text": "尚無任何人",
     "source": "aca294641f54"
+  },
+  "ai-tools.nobody-the-link-is-given-to": {
+    "text": "沒有人。連結會交給提出要求的 AI 應用程式。",
+    "source": "b7aade908afb"
   },
   "image.words.noir": {
     "text": "黑色電影",
@@ -19350,6 +19646,10 @@
   "studio.not-available": {
     "text": "無法使用",
     "source": "67a926f7008e"
+  },
+  "common.not-available-to-you": {
+    "text": "您無法使用此內容。",
+    "source": "c17a2536fdf2"
   },
   "pictures.batch.not-converted": {
     "text": "未轉換",
@@ -19621,6 +19921,10 @@
     "text": "未變更任何內容。若繼續，其他所有檔案都會解除鎖定，這些檔案則保持鎖定，且金鑰檔案會留在資料夾中，以便日後仍可開啟這些檔案。",
     "source": "5a7ad732e9c1"
   },
+  "studio.live-bar.nothing-has-been-heard-in-the": {
+    "text": "直播中已有一段時間聽不到任何聲音。",
+    "source": "312ef399627e"
+  },
   "word.dialogs.nothing-has-been-marked-up-in": {
     "text": "此文件中沒有任何標記。",
     "source": "6be05f270659"
@@ -19685,6 +19989,10 @@
     "text": "本月行事曆上沒有任何內容。",
     "source": "ad79258a7f33"
   },
+  "studio.live-bar.nothing-is-reaching-names-the-internet": {
+    "text": "沒有內容送達 {names}。網路線路已中斷，會自動重試。",
+    "source": "b18ab40c3d6c"
+  },
   "voices-dialog.nothing-is-removed-each-comes-back": {
     "text": "不會移除任何項目。每一項在其適用於 {version} 的版本就緒後，都會自動恢復。",
     "source": "48739878031b"
@@ -19704,6 +20012,10 @@
   "mail.nothing-is-waiting": {
     "text": "沒有等待中的項目。",
     "source": "ca4fb9abe74f"
+  },
+  "studio.end-card.nothing-left-this-computer-so-your": {
+    "text": "沒有任何內容離開這部電腦，因此未測試您的網路線路。",
+    "source": "6a84e37c97ac"
   },
   "sheets.find-names.nothing-left-to-replace": {
     "text": "沒有其他要取代的項目。",
@@ -19816,6 +20128,10 @@
   "notify-dialog.notifications-from-rutba-office-are-turned": {
     "text": "Windows 已關閉來自 Rutba Office 的通知。請在 Windows 設定的「系統」、「通知」、「Rutba Office」中將其開啟。",
     "source": "e19167006214"
+  },
+  "common.now": {
+    "text": "目前",
+    "source": "fe18013d93d2"
   },
   "slides.slide-size.now-width-by-height-cm-everything": {
     "text": "目前為 {width} × {height} 公分。投影片上的所有內容都會縮放並置中，以符合新大小。",
@@ -20339,6 +20655,18 @@
     "text": "僅限這些類型",
     "source": "ba90201d2626"
   },
+  "mail.only-this-message-is-marked-safe": {
+    "text": "只有這封郵件被標示為安全。它未通過郵件伺服器的寄件者檢查，因此 {sender} 不會加入安全的寄件者。",
+    "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-2": {
+    "text": "只有這封郵件被標示為安全。郵件伺服器未記錄任何確認它來自 {sender} 的檢查，因此該寄件者不會加入安全的寄件者。",
+    "source": "58e01eff6153"
+  },
+  "mail.only-this-message-is-marked-safe-3": {
+    "text": "只有這封郵件被標示為安全。郵件伺服器的檢查通過的是另一個地址，因此 {sender} 不會加入安全的寄件者。",
+    "source": "78e249b21af6"
+  },
   "calendar.only-this-occurrence": {
     "text": "僅這一次",
     "source": "faa9c9e3db57"
@@ -20391,6 +20719,10 @@
     "text": "開啟 .eml 檔案…",
     "source": "5028f6c630ea"
   },
+  "studio.keys-list.open-arrange": {
+    "text": "開啟「排列」",
+    "source": "4e836aa54178"
+  },
   "broadcast.live-dialog.open-facebook-live": {
     "text": "開啟 Facebook Live",
     "source": "63e169918a9f"
@@ -20410,10 +20742,6 @@
   "shell.open-recent": {
     "text": "開啟最近使用的檔案",
     "source": "d2b9f8f8baec"
-  },
-  "studio.keys-list.open-set-up": {
-    "text": "開啟「設定」",
-    "source": "349b8c01374e"
   },
   "common.open-talk": {
     "text": "開啟 Talk",
@@ -20590,6 +20918,10 @@
   "talk.open-the-browser-again": {
     "text": "重新開啟瀏覽器",
     "source": "96e91bde168e"
+  },
+  "common.open-the-copy": {
+    "text": "開啟複本",
+    "source": "36db599e161e"
   },
   "locker.open-the-locked-folder-name": {
     "text": "開啟鎖定的資料夾 {name}",
@@ -20786,6 +21118,10 @@
   "base.orders-with-card-messages-deliveries-weddings": {
     "text": "附賀卡留言的訂單、配送、婚禮與喪禮、花材與損耗。",
     "source": "5de962e24fe3"
+  },
+  "ai-tools.organisation": {
+    "text": "組織",
+    "source": "350be3643ce7"
   },
   "pdf.organise": {
     "text": "組織",
@@ -21331,6 +21667,10 @@
     "text": "選擇性貼上…",
     "source": "4dc68adb9dcc"
   },
+  "word.paste-text-only": {
+    "text": "僅貼上文字",
+    "source": "d9f6aabc459d"
+  },
   "studio.live-bar.paste-a-new-key": {
     "text": "貼上新金鑰",
     "source": "73e7440f7d75"
@@ -21490,6 +21830,10 @@
   "calendar.people-from-contacts-and-talk": {
     "text": "連絡人與通話 (Talk) 中的人員",
     "source": "5a0150461e0e"
+  },
+  "ai-tools.people-invited": {
+    "text": "受邀人員",
+    "source": "87bdfa6b945e"
   },
   "talk.invite-email.people-to-invite": {
     "text": "要邀請的人",
@@ -21727,6 +22071,10 @@
     "text": "圖片 {n}",
     "source": "6410a33bb7d1"
   },
+  "studio.flip-strip.picture-n-of-count": {
+    "text": "圖片 {n}/{count}",
+    "source": "47c5bc0c2d2f"
+  },
   "image.insert.picture-another-picture-on-a-layer": {
     "text": "圖片：另一張圖片，位於獨立的圖層上",
     "source": "f219ed4464d1"
@@ -21742,6 +22090,10 @@
   "studio.setups-menu.pictures-and-music": {
     "text": "圖片與音樂",
     "source": "8fa4a98749d6"
+  },
+  "studio.end-card.pictures-dropped-n": {
+    "text": "遺漏畫面：{n}",
+    "source": "b5fdab0a32a8"
   },
   "mail.print.pictures-from-the-web-are-not": {
     "text": "網路上的圖片不會列印，因為郵件並未顯示這些圖片。",
@@ -22356,6 +22708,10 @@
   "pictures.pages.previous-page-page-up": {
     "text": "上一頁 (Page Up)",
     "source": "46cf81b2cef0"
+  },
+  "studio.flip-strip.previous-picture": {
+    "text": "上一張圖片",
+    "source": "e97fa98b4bcc"
   },
   "common.previous-record": {
     "text": "上一筆記錄",
@@ -23157,6 +23513,10 @@
     "text": "讀取、準備與執行",
     "source": "92e4df343a43"
   },
+  "common.read-only-2": {
+    "text": "唯讀",
+    "source": "72bb90897ab1"
+  },
   "common.readable": {
     "text": "可讀",
     "source": "bf56ee2fe334"
@@ -23657,13 +24017,13 @@
     "text": "取消復原 (Ctrl+Y)",
     "source": "3231090430a1"
   },
-  "studio.keys-list.redo-a-change-made-in-set": {
-    "text": "取消復原在「設定」中所做的變更",
-    "source": "1ac397a95f35"
+  "studio.keys-list.redo-a-change-made-in-arrange": {
+    "text": "重做「排列」中的變更",
+    "source": "d4d2b094d22b"
   },
-  "studio.window.redo-a-change-made-in-set": {
-    "text": "取消復原在「設定」中所做的變更 (Ctrl+Y)。",
-    "source": "1725364a13d4"
+  "studio.window.redo-a-change-made-in-arrange": {
+    "text": "重做「排列」中的變更 (Ctrl+Y)。",
+    "source": "9a21a88f05f0"
   },
   "pdf.reduce-file-size": {
     "text": "縮減檔案大小",
@@ -24337,6 +24697,10 @@
     "text": "從第 1 列起重複選取的列",
     "source": "df6e3c77f4b4"
   },
+  "ai-tools.repeats": {
+    "text": "重複",
+    "source": "92ee0233f013"
+  },
   "common.replace": {
     "text": "取代",
     "source": "95e154398a4b"
@@ -24810,6 +25174,10 @@
   "common.riblet": {
     "text": "細紋",
     "source": "202d7eebbc7e"
+  },
+  "registry.rich-text-rtf": {
+    "text": "RTF 格式 (.rtf)",
+    "source": "f8d5a0c5883a"
   },
   "word.forms.rich-text-content-control": {
     "text": "RTF 內容控制項",
@@ -25371,6 +25739,10 @@
     "text": "Rutba Office 只在執行期間持續留意。以「結束」關閉後，在重新開啟之前都不會通知您任何事。",
     "source": "647452751dca"
   },
+  "common.rutba-office-version": {
+    "text": "Rutba Office {version}",
+    "source": "d324647b9921"
+  },
   "voices-dialog.rutba-office-version-does-not-have": {
     "text": "Rutba Office {version} 未內建{name}：在其語言套件準備好之前，視窗將以英文顯示。",
     "source": "c954897db32a"
@@ -25479,6 +25851,10 @@
     "text": "SHA-256",
     "source": "bbd07c4fc02c"
   },
+  "studio.scene-strip.showing": {
+    "text": "顯示中",
+    "source": "a7492af560f1"
+  },
   "base.sql": {
     "text": "SQL",
     "source": "a7056a455639"
@@ -25515,9 +25891,9 @@
     "text": "安全複本",
     "source": "966a48379b73"
   },
-  "mail.safety.safety-is-off-for-this-message": {
-    "text": "此郵件的安全防護已關閉：可複製連結與圖片，並儲存附件。下一封郵件開啟時會重新開啟安全防護。",
-    "source": "dfcd4fed5228"
+  "mail.safety.safety-is-off-for-this-message-2": {
+    "text": "此郵件的安全防護已關閉：可以複製連結和圖片，也可以儲存附件。在您重新開啟之前會一直關閉。",
+    "source": "e269d55bef02"
   },
   "mail.safety-is-on-for-this-message": {
     "text": "此郵件的安全防護已開啟：請在郵件頂端將它關閉，才能複製或儲存。",
@@ -25851,6 +26227,10 @@
     "text": "儲存至檔案…",
     "source": "c19d051709e9"
   },
+  "studio.more-panel.save-what-goes-out-as-a": {
+    "text": "將送出的內容錄製保存在這部電腦上",
+    "source": "7c078df09381"
+  },
   "studio.scene-strip.save-what-the-frame-shows-as": {
     "text": "將畫面目前顯示的內容另存為新場景",
     "source": "04d539ee1ba5"
@@ -25907,9 +26287,17 @@
     "text": "需要重新輸入已儲存的密碼",
     "source": "ddf7e13701d4"
   },
+  "studio.more-panel.saved-setups": {
+    "text": "已保存的設定",
+    "source": "e56037f234d1"
+  },
   "mail.saved-to-drafts": {
     "text": "已存入草稿",
     "source": "4329a83a3992"
+  },
+  "mail.saved-to-drafts-on-this-computer": {
+    "text": "由於已加密，僅儲存到這部電腦的草稿中。",
+    "source": "bceed7ea3aae"
   },
   "mail.saved-count-file": {
     "forms": {
@@ -25948,10 +26336,6 @@
   "studio.window.saved-n-files-could-not-be": {
     "text": "已儲存。有 {n} 個檔案無法納入。",
     "source": "23a919b2efc6"
-  },
-  "studio.window.saves-to-place": {
-    "text": "儲存至 {place}",
-    "source": "15d31f5f586a"
   },
   "sheets.saving-as-format-leaves-out": {
     "text": "另存為 {format} 會略過：",
@@ -26204,6 +26588,10 @@
   "mail.search-in": {
     "text": "搜尋位置",
     "source": "fa792556a141"
+  },
+  "common.search-my-files": {
+    "text": "搜尋我的檔案",
+    "source": "248d4f082b11"
   },
   "mail.dialogs.search-people": {
     "text": "搜尋人員",
@@ -26771,6 +27159,10 @@
     "text": "將連結傳送給使用 Rutba Office 的連絡人。對方會在通話 (Talk) 中加入。",
     "source": "ec69e7a826e5"
   },
+  "common.send-the-link-to-one-person": {
+    "text": "將連結傳給一個人。它只能使用一次，使用時需要登入。",
+    "source": "b999fced9191"
+  },
   "common.send-to-back": {
     "text": "移到最下層",
     "source": "33e1c6b9be0f"
@@ -27057,10 +27449,6 @@
     "text": "全部設定",
     "source": "fc18be9e0e9f"
   },
-  "studio.window.set-up": {
-    "text": "設定",
-    "source": "4da10f1fbb17"
-  },
   "studio.scene-strip.set-up-back-soon": {
     "text": "設定「即將回來」",
     "source": "2027a7a53a6d"
@@ -27084,6 +27472,10 @@
   "broadcast.live-dialog.set-up-once-here-the-icons": {
     "text": "在此設定一次。直播面板上的圖示可選擇要輸出到哪些位置。",
     "source": "e83639fc6275"
+  },
+  "broadcast.live-dialog.set-up-the-picture-first": {
+    "text": "先設定畫面",
+    "source": "a12eaa043966"
   },
   "mail.dialogs.set-up-this-account-here-protocol": {
     "text": "在此設定這個帳戶：{protocol} {host}",
@@ -27113,17 +27505,9 @@
     "text": "設定…",
     "source": "7a04083baf8d"
   },
-  "studio.setups-menu.setup": {
-    "text": "配置：",
-    "source": "e21aff14fa33"
-  },
   "studio.setups-menu.setups": {
     "text": "配置",
     "source": "51fcfca5fa0f"
-  },
-  "studio.setups-menu.setups-can-be-changed-when-not": {
-    "text": "未在錄製或直播時，才能變更配置",
-    "source": "9d54f35c1de8"
   },
   "common.seventh-edition": {
     "text": "第七版",
@@ -27280,6 +27664,22 @@
   "talk.share-screen": {
     "text": "共用螢幕",
     "source": "5a271ba7ed24"
+  },
+  "common.share-name": {
+    "text": "共用 {name}",
+    "source": "2d3c925f1e0c"
+  },
+  "common.share-2": {
+    "text": "共用...",
+    "source": "99487a1c927e"
+  },
+  "common.shared": {
+    "text": "已共用",
+    "source": "e3c4b39d6d50"
+  },
+  "common.shared-with-me": {
+    "text": "與我共用",
+    "source": "0fd8abc26061"
   },
   "talk.meet-lines.sharing": {
     "text": "正在分享",
@@ -27491,9 +27891,13 @@
     "text": "顯示並朗讀",
     "source": "cad1b91fa8e8"
   },
-  "home.show-announcements-from-office-rutba-io": {
-    "text": "顯示來自 office.rutba.io 的公告，每天最多一次。只會傳送版本和作業系統，不含任何識別碼，因此另一端計算的只是「某處開啟了一份複本」，絕不是您本人。這也是我們得知本套件確實有人使用的唯一方式。",
-    "source": "c22ab06b6afe"
+  "home.show-announcements-from-office-rutba-io-2": {
+    "text": "顯示來自 office.rutba.io 的公告，大約每天一次。它會傳送版本和作業系統，不傳送任何識別碼，因此另一端統計的是「某處開啟了一份複本」，絕不是您本人。這也是我們得知此套件有人使用的唯一途徑。",
+    "source": "b73b9c3abba1"
+  },
+  "studio.more-panel.show-control": {
+    "text": "導播控制",
+    "source": "2d90f07f7f32"
   },
   "sheets.ribbon.show-every-formula-instead-of-its": {
     "text": "顯示每個公式，而非其結果 (Ctrl+`)",
@@ -27667,9 +28071,17 @@
     "text": "顯示：選取的檢視所保存的活頁簿",
     "source": "218714768526"
   },
+  "studio.showing": {
+    "text": "顯示中",
+    "source": "d604310a789a"
+  },
   "talk.meet-lines.showing-their-screen": {
     "text": "正在分享螢幕",
     "source": "1c428d39d527"
+  },
+  "studio.window.showing-name": {
+    "text": "顯示中：{name}",
+    "source": "d7f4ff2d6517"
   },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "僅顯示時，文字以標準速度打出。",
@@ -28026,6 +28438,10 @@
   "video.export.size-in-mb": {
     "text": "大小 (MB)",
     "source": "1ec351446cd3"
+  },
+  "studio.more-panel.size-quality-folder-and-countdown": {
+    "text": "大小、品質、資料夾和倒數",
+    "source": "1ef626dc6e82"
   },
   "mail.size-larger-or-smaller-than": {
     "text": "大小：大於或小於指定值",
@@ -28439,6 +28855,10 @@
     "text": "部分已移除的內容無法使用復原來還原。如果之後可能還需要，請先儲存複本。",
     "source": "a0c21edec972"
   },
+  "common.somebody": {
+    "text": "某人",
+    "source": "9a220ba2513a"
+  },
   "talk.meet-lines.somebody-in-the-meeting-cannot-be": {
     "text": "這裡無法聽到或看到會議中的某位與會者：其通話 (Talk) 複本持有不同的金鑰。對方需要離開後重新加入。",
     "source": "0e0076b93070"
@@ -28631,6 +29051,14 @@
     "text": "僅聲音",
     "source": "cabb0be037cd"
   },
+  "studio.end-card.sound-was-heard": {
+    "text": "聽到了聲音。",
+    "source": "214e8c504162"
+  },
+  "studio.end-card.sound-was-sent-but-nothing-was": {
+    "text": "聲音已傳送，但其中什麼也聽不到。請檢查麥克風。",
+    "source": "e93785bd865b"
+  },
   "slides.ribbon.sound-what-plays-as-this-slide": {
     "text": "聲音：此投影片進入時播放的聲音（套件內建的聲音、您自己的 WAV，或停止上一個聲音）",
     "source": "24c8333f6a54"
@@ -28654,6 +29082,10 @@
   "home.source-code": {
     "text": "原始碼",
     "source": "bf046c7395cb"
+  },
+  "common.source-code-and-licence": {
+    "text": "原始程式碼與授權",
+    "source": "5d8ad4f08dcf"
   },
   "engine.source-references-overlap-destination-area": {
     "text": "來源參照與目的地區域重疊。",
@@ -29065,9 +29497,9 @@
     "text": "開始新工作",
     "source": "0c4b50ca224b"
   },
-  "studio.sources-column.start-the-picture-coming-in": {
-    "text": "開始接收畫面。",
-    "source": "56869f2e5166"
+  "studio.sources-column.start-the-picture": {
+    "text": "啟動畫面",
+    "source": "980dfcc7c6e4"
   },
   "slides.ribbon.start-the-show-at-the-first": {
     "text": "從第一張投影片開始放映 (F5)",
@@ -29289,9 +29721,9 @@
     "text": "停止共用",
     "source": "b2c78147ed57"
   },
-  "studio.sources-column.stop-the-picture-coming-in": {
-    "text": "停止接收畫面。",
-    "source": "ca43a20e3d0b"
+  "studio.sources-column.stop-the-picture": {
+    "text": "停止畫面",
+    "source": "257b1e3885ee"
   },
   "studio.keys-list.stop-the-recording": {
     "text": "停止錄製",
@@ -29304,6 +29736,18 @@
   "talk.stop-the-ring-the-call-still": {
     "text": "停止響鈴。來電仍在等候接聽。",
     "source": "5e8197b527a9"
+  },
+  "mail.stop-trusting": {
+    "text": "不再信任",
+    "source": "acbfaacb08d5"
+  },
+  "mail.stop-trusting-entry": {
+    "text": "不再信任 {entry}？",
+    "source": "873172aa568f"
+  },
+  "studio.live-bar.stop-trying": {
+    "text": "停止重試",
+    "source": "859edf64ff53"
   },
   "sheets.dialogs.stop-value": {
     "text": "終止值",
@@ -29368,6 +29812,14 @@
   "broadcast.live-dialog.stream-key": {
     "text": "串流金鑰",
     "source": "d69b9cdd3dc4"
+  },
+  "broadcast.live-dialog.stream-key-for-the-tall-one": {
+    "text": "直向串流的串流金鑰",
+    "source": "a41fcbd2d5e3"
+  },
+  "broadcast.live-dialog.stream-key-for-the-wide-one": {
+    "text": "橫向串流的串流金鑰",
+    "source": "d0f8436505e1"
   },
   "contacts.street": {
     "text": "街道",
@@ -29843,10 +30295,6 @@
     "text": "移除",
     "source": "2f9fb8131060"
   },
-  "studio.shared.take-picture": {
-    "text": "拍照",
-    "source": "52104e8428b2"
-  },
   "studio.settings-dialog.take-picture-of": {
     "text": "拍照對象",
     "source": "f693d3770b0f"
@@ -30086,6 +30534,10 @@
   "common.tall": {
     "text": "高",
     "source": "0eeb7800d4d0"
+  },
+  "broadcast.live-dialog.tall-needs-a-key-of-its": {
+    "text": "直向需要自己的金鑰。現在沒有的話，之後可從「我的串流」新增：橫向可以單獨運作。",
+    "source": "b44a52317f7a"
   },
   "studio.live-bar.tall-streams": {
     "text": "直式串流",
@@ -30715,6 +31167,10 @@
     "text": "該時間無法用於會議。",
     "source": "82359a1b0796"
   },
+  "studio.end-card.that-was-too-short-to-say": {
+    "text": "時間太短，無法判斷效果。請再多試幾秒。",
+    "source": "ab5238760d1d"
+  },
   "engine.that-window-has-closed-since-the": {
     "text": "該視窗在清單建立後已關閉。",
     "source": "c7352c412f96"
@@ -30746,6 +31202,10 @@
   "ai-tools.the-ai-tools-may-also-ask": {
     "text": "AI 工具也可能要求傳送內容或寫入伺服器。每一項都會先在 Rutba Office 中顯示給您，只有在您按下其按鈕時才會執行。",
     "source": "1cc5468a2cc5"
+  },
+  "ai-tools.the-ai-tools-may-also-set": {
+    "text": "在未播出時，AI 工具也可以進行設定：場景、來源以及勾選了哪些串流。開始直播和結束直播仍由您決定。",
+    "source": "98986f056491"
   },
   "ai-tools.the-ai-tools-may-read-it": {
     "text": "AI 工具可以讀取它，並準備保留在這部電腦上的新項目：草稿、活動、連絡人、檔案與記錄。不會傳送任何內容。",
@@ -30874,6 +31334,14 @@
   "video.inspector.the-brand-kit-logo": {
     "text": "品牌套件標誌",
     "source": "cee5b3c1d63e"
+  },
+  "studio.live-bar.the-broadcast-has-no-sound": {
+    "text": "直播沒有聲音。",
+    "source": "15e8f181ac19"
+  },
+  "common.the-browsers-print-window": {
+    "text": "瀏覽器的列印視窗",
+    "source": "96f4b4fcd4a7"
   },
   "word.list-dialog.the-bullet-character": {
     "text": "項目符號字元。",
@@ -31066,6 +31534,10 @@
       "other": "交談：{count} 封郵件，由舊到新。"
     },
     "source": "d540b252262c"
+  },
+  "common.the-copy-did-not-work-try": {
+    "text": "複製失敗。請再試一次。",
+    "source": "c6a72c12f03f"
   },
   "sheets.the-copy-has-the-cells-and": {
     "text": "複本包含儲存格及其格式。圖表、圖片、表格和樞紐分析表會留在原本的工作表上。",
@@ -31363,6 +31835,10 @@
     "text": "索引會寫成 Word 的 INDEX 功能變數；在此螢幕上及紙本上以單欄排列，Word 則會依所選的欄數排列。",
     "source": "0982f67c44e0"
   },
+  "studio.live-bar.the-internet-line-is-too-slow": {
+    "text": "網路線路對 {names} 而言太慢。部分畫面可能會遺漏。",
+    "source": "c0f7d1de6849"
+  },
   "calendar.words.the-invitation-is-attached-a-calendar": {
     "text": "已附上邀請：行事曆程式會顯示「接受」、「暫訂」與「拒絕」。",
     "source": "916e39ce6f00"
@@ -31520,6 +31996,10 @@
   "mail.parts.the-mail-server-would-not-delete-2": {
     "text": "郵件伺服器拒絕刪除資料夾 {folder}。下次收取時它會再出現。",
     "source": "0b5a7fc882e4"
+  },
+  "mail.parts.the-mail-server-would-not-delete-3": {
+    "text": "郵件伺服器拒絕刪除此草稿在 {folder} 中的未加密複本。請自行到該處刪除。",
+    "source": "f0f263c94972"
   },
   "mail.parts.the-mail-server-would-not-keep": {
     "text": "郵件伺服器拒絕在 {folder} 保留您寄出郵件的複本。此處的複本會保留。",
@@ -31865,10 +32345,6 @@
     "text": "將被錄製的畫面",
     "source": "3192185479e5"
   },
-  "studio.live-panel.the-picture-as-it-will-go": {
-    "text": "即將輸出的畫面",
-    "source": "bc06b3ee00fb"
-  },
   "video.inspector.the-picture-comes-up-from-black": {
     "text": "畫面會在此片段開始處從黑色淡入，並在結束處淡出至黑色。",
     "source": "2181c1078bfc"
@@ -32103,6 +32579,10 @@
     "text": "{name} 的安全複本建立於 {when}。其 {n} 個檔案會以未鎖定的形式寫入您所選資料夾內的新資料夾中。不會變更其中原有的任何內容。",
     "source": "a34f0ed2f93a"
   },
+  "common.the-same-as-going-live-with": {
+    "text": "與開始直播相同，但不向外傳送任何內容。沒有人看得到。",
+    "source": "d9ad8172c191"
+  },
   "sheets.dialogs.the-same-for-all-of-them": {
     "text": "所有走勢圖相同",
     "source": "eef1cb1cfa61"
@@ -32188,6 +32668,10 @@
   "engine.the-server-answered-status-where-a": {
     "text": "要求清單時，伺服器回應 {status}。",
     "source": "5145a8cc61f8"
+  },
+  "common.the-server-closed-this-window-the": {
+    "text": "伺服器關閉了此視窗。您變更的最新複本已保留。",
+    "source": "f65b45231028"
   },
   "engine.the-server-did-not-accept-the": {
     "text": "伺服器不接受該使用者名稱和密碼。",
@@ -32313,6 +32797,14 @@
     "text": "來源僅以唯讀方式開啟；其中的任何內容都未變更。",
     "source": "86f0cb858980"
   },
+  "studio.end-card.the-speed-did-not-hold-made": {
+    "text": "速度未能維持：每秒 {asked} 個畫格中只有 {made} 個。請關閉其他程式，或在「設定」中選擇較小的尺寸。",
+    "source": "358da5a6abdb"
+  },
+  "studio.end-card.the-speed-held-made-of-asked": {
+    "text": "速度維持住了：每秒 {asked} 個畫格中達到 {made} 個，{mbps} Mb/s。",
+    "source": "1aaab719ba15"
+  },
   "review.the-spelling-check-could-not-start": {
     "text": "無法啟動拼字檢查。",
     "source": "5ed0ab131866"
@@ -32436,6 +32928,10 @@
   "video.inspector.the-transition-into-this-clip-is": {
     "text": "進入此片段的轉換，就是它的進入方式。",
     "source": "580927f3dd13"
+  },
+  "common.the-trash-is-empty": {
+    "text": "垃圾桶是空的。",
+    "source": "e4ceae891bb3"
   },
   "common.the-two-passwords-are-not-the": {
     "text": "兩次輸入的密碼不一致。",
@@ -32649,6 +33145,10 @@
     "text": "此簡報中沒有註解。",
     "source": "8c381d208a0d"
   },
+  "common.there-are-no-folders-here": {
+    "text": "這裡沒有資料夾。",
+    "source": "745abed4aab4"
+  },
   "shell.there-are-no-other-windows": {
     "text": "沒有其他視窗。",
     "source": "4f4db1f75e78"
@@ -32673,6 +33173,10 @@
     "text": "那裡已有名為 {name} 的資料夾。",
     "source": "a6b783d2a832"
   },
+  "common.there-is-a-later-copy-of": {
+    "text": "{name} 有一份較新的複本尚未儲存。",
+    "source": "044cc5ef9815"
+  },
   "image.there-is-a-selection-these-change": {
     "text": "目前有選取範圍：這些只會變更選取的內容，並放在獨立的圖層上。若要變更整張圖片，請取消選取 (Ctrl+D)。",
     "source": "dddfc8822eae"
@@ -32688,6 +33192,14 @@
   "engine.there-is-already-a-custom-show": {
     "text": "已有名為「{name}」的自訂放映。",
     "source": "f41bec4b8848"
+  },
+  "common.there-is-already-a-file-called": {
+    "text": "這裡已有名為 {name} 的檔案。",
+    "source": "35dc6a917cc1"
+  },
+  "common.there-is-already-a-folder-called": {
+    "text": "這裡已有名為 {name} 的資料夾。",
+    "source": "fbbcb10ab7d6"
   },
   "engine.there-is-already-a-worksheet-called": {
     "text": "已有名為「{n}」的工作表",
@@ -33177,13 +33689,37 @@
     "text": "這部電腦無法檢查此憑證，因為相機通常會自行建立憑證。只有在指紋與相機本身設定中的指紋相同時，才信任它。",
     "source": "605ca796b1c8"
   },
+  "studio.live-bar.this-computer-cannot-go-live-yet": {
+    "text": "這部電腦還無法開始直播",
+    "source": "388f3b63dd14"
+  },
+  "studio.live-bar.this-computer-cannot-keep-up-some": {
+    "text": "這部電腦跟不上。部分畫面會遺漏。",
+    "source": "50c5d35d29c4"
+  },
+  "broadcast.live.this-computer-cannot-make-a-live": {
+    "text": "這部電腦無法產生所選大小與速度的直播畫面。它可以產生 1280 × 720、每秒 30 個畫格的畫面。",
+    "source": "9ed1e6af372c"
+  },
   "broadcast.live.this-computer-cannot-make-the-aac": {
     "text": "這部電腦無法產生直播所需的 AAC 音訊。",
     "source": "618259296483"
   },
+  "broadcast.live.this-computer-cannot-make-the-aac-2": {
+    "text": "這部電腦無法產生直播所需的 AAC 聲音。請在 Windows 設定中開啟「選用功能」，新增 Media Feature Pack，然後重新啟動電腦。錄製功能照常運作。",
+    "source": "be072933931f"
+  },
   "broadcast.live.this-computer-cannot-make-the-h": {
     "text": "這部電腦無法產生直播所需的 H.264 影像。",
     "source": "a62cd6f5be9a"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-2": {
+    "text": "這部電腦無法產生直播所需的 H.264 畫面。請更新顯示卡驅動程式，然後重新啟動電腦。在 Windows 的 N 版本上，請先於「選用功能」新增 Media Feature Pack。錄製功能照常運作。",
+    "source": "f41d3724f320"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-3": {
+    "text": "這部電腦無法產生直播所需的 H.264 畫面。請更新顯示卡驅動程式，然後重新啟動電腦。錄製功能照常運作。",
+    "source": "fff401f6a81b"
   },
   "studio.net-camera-words.this-computer-cannot-show-the-cameras": {
     "text": "這部電腦無法顯示相機的 H.265 畫面。請在相機本身的設定中，將此串流的視訊設為 H.264。",
@@ -33201,6 +33737,10 @@
     "text": "這部電腦不會顯示 Rutba Office 的通知。待處理的項目仍會在時鐘旁的圖示上計數。",
     "source": "0946a46fa6b1"
   },
+  "broadcast.live.this-computer-has-no-aac-sound": {
+    "text": "這部電腦沒有 AAC 聲音編碼器，而每場直播都需要它。請改用另一部電腦串流。錄製功能照常運作。",
+    "source": "2c202c23e7e6"
+  },
   "studio.this-computer-has-no-keystore-to": {
     "text": "這部電腦沒有可安全保存密碼的金鑰存放區，因此新增相機時不會一併儲存密碼。",
     "source": "72d201a958d1"
@@ -33215,9 +33755,21 @@
     },
     "source": "c87bafdc6eef"
   },
+  "studio.window.this-computer-is-on-its-battery": {
+    "text": "這部電腦正在使用電池。如果時間較長，請接上電源。",
+    "source": "816f4fcbcd2b"
+  },
   "common.this-computer-only": {
     "text": "僅限這部電腦",
     "source": "601b7ae9d3a9"
+  },
+  "studio.live-bar.this-computer-stays-awake-until-you": {
+    "text": "在您停止之前，電腦會保持喚醒。闔上螢幕或電池沒電仍會結束直播。",
+    "source": "fd8f4c02d6ad"
+  },
+  "studio.window.this-computer-stays-awake-until-you": {
+    "text": "在您停止之前，電腦會保持喚醒。闔上螢幕或電池沒電仍會結束錄製。",
+    "source": "0af4adee675c"
   },
   "voices-dialog.this-computer-uses-languages-add-it": {
     "forms": {
@@ -33296,6 +33848,10 @@
   "word.ribbon.this-document-again-in-another-window": {
     "text": "在另一個視窗中再次開啟此文件",
     "source": "81b40297b357"
+  },
+  "common.this-document-had-to-be-closed": {
+    "text": "此文件必須在伺服器上關閉。您變更的最新複本已保留。",
+    "source": "add87207ebee"
   },
   "engine.this-document-has-never-been-saved": {
     "text": "此文件從未儲存過，因此需要名稱。",
@@ -33440,6 +33996,10 @@
   "locker.this-folder-is-no-longer-in": {
     "text": "這個資料夾已不在保險箱 (Locker) 中，因此沒有可與複本比對的內容。複本會被覆寫並移除。此動作無法復原。",
     "source": "016e4d7f2c7a"
+  },
+  "common.this-folder-is-read-only-choose": {
+    "text": "此資料夾是唯讀的。請選擇另一個。",
+    "source": "39ca82441bf4"
   },
   "mail.this-folder-search-only-the-folder": {
     "text": "此資料夾：僅搜尋目前開啟的資料夾",
@@ -33899,6 +34459,10 @@
     "text": "此投影片的轉換現已套用至每張投影片",
     "source": "06a8481a47e7"
   },
+  "broadcast.live-dialog.this-stream-is-part-of-the": {
+    "text": "此串流現在是本場直播的一部分。移除它會使其停止。",
+    "source": "8fe9b572cc29"
+  },
   "video.export.this-system-cannot-record-video": {
     "text": "此系統無法錄製影片。",
     "source": "5e1d9b2ef85b"
@@ -33934,6 +34498,10 @@
   "slides.this-video-plays-in-powerpoint-this": {
     "text": "此影片可在 PowerPoint 中播放；此視窗無法顯示其畫面，因此以一般封面圖顯示。",
     "source": "d7fae08ff39e"
+  },
+  "read-aloud.bar.this-voice-is-slow-on-this": {
+    "text": "此語音在這部電腦上較慢。",
+    "source": "3320630426e9"
   },
   "mail.this-week": {
     "text": "本週",
@@ -33974,6 +34542,10 @@
   "sheets.design.this-workbook-name": {
     "text": "此活頁簿：{name}",
     "source": "c3a79b4c98e7"
+  },
+  "common.this-works-in-the-rutba-office": {
+    "text": "此功能可在 Rutba Office 桌面程式中使用。線上版不包含它。",
+    "source": "2f3eb5455a03"
   },
   "calendar.room-desk.this-works-only-while-this-copy": {
     "text": "僅在這部電腦上的此 Office 開啟時有效。關閉期間，郵件會留在會議室的收件匣中，並在 Office 下次開啟時回覆。",
@@ -34567,6 +35139,10 @@
     "text": "棚架",
     "source": "ef64848a4dfe"
   },
+  "studio.end-card.trial-ended": {
+    "text": "試播已結束",
+    "source": "ca3e2ae82ec1"
+  },
   "common.triangle": {
     "text": "三角形",
     "source": "a0252691b5dc"
@@ -34663,6 +35239,10 @@
     "text": "再試一次",
     "source": "d8b8392e2c54"
   },
+  "common.try-it-first": {
+    "text": "先試試看",
+    "source": "07cff7eceeb9"
+  },
   "template-gallery.try-other-words": {
     "text": "請試試其他字詞。",
     "source": "2a5ed12cfe24"
@@ -34670,6 +35250,10 @@
   "talk.meeting.try-the-microphone-again": {
     "text": "再試一次麥克風",
     "source": "a9a9b0e3cf5e"
+  },
+  "studio.trying-nobody-can-see-this": {
+    "text": "試播：沒有人看得到",
+    "source": "aa31cd4427a6"
   },
   "image.insert.tue": {
     "text": "週二",
@@ -34735,6 +35319,18 @@
     "text": "關閉 Windows Hello",
     "source": "52ba933205f0"
   },
+  "studio.live-bar.turn-off-the-tall-streams": {
+    "text": "關閉直向串流？",
+    "source": "98ff52da21bd"
+  },
+  "studio.live-bar.turn-off-the-wide-streams": {
+    "text": "關閉橫向串流？",
+    "source": "05704c35f433"
+  },
+  "studio.live-bar.turn-off-name": {
+    "text": "關閉 {name}？",
+    "source": "855e3180196a"
+  },
   "locker.turn-on-touch-id": {
     "text": "開啟 Touch ID",
     "source": "0269040c7172"
@@ -34763,6 +35359,14 @@
     "text": "開啟網頁聲音",
     "source": "d2af1c3fd2d7"
   },
+  "studio.sources-column.turn-name-off": {
+    "text": "關閉 {name}",
+    "source": "1ad657221f37"
+  },
+  "studio.sources-column.turn-name-on": {
+    "text": "開啟 {name}",
+    "source": "52c1d65f4446"
+  },
   "word.drawings.turn-hold-shift-for-steps-of": {
     "text": "旋轉：按住 Shift 以 15° 為單位旋轉",
     "source": "33a28bd614b9"
@@ -34774,6 +35378,10 @@
   "voices-dialog.turned-off-withdrawn-by-its-makers": {
     "text": "已關閉：已被製作者撤回",
     "source": "14e4c1da3583"
+  },
+  "studio.live-bar.turning-it-off-stops-this-stream": {
+    "text": "關閉會停止此串流。本場直播維持開啟。",
+    "source": "ff02d50542da"
   },
   "colour.names.turquoise": {
     "text": "青綠色",
@@ -34923,13 +35531,13 @@
     "text": "輸入要在任何位置（包括內文）尋找的字。也可加入以下任何項目；按一下其中一個，即可將它新增至搜尋。",
     "source": "e72e37f629a5"
   },
-  "studio.spoken-run.type-words-to-show-read-aloud": {
-    "text": "隨時輸入要顯示、朗讀或既顯示又朗讀的文字",
-    "source": "ab4c38c0c662"
-  },
   "video.type-words-to-show-read-aloud": {
     "text": "在播放頭處輸入要顯示、朗讀或既顯示又朗讀的文字",
     "source": "af653107afac"
+  },
+  "studio.more-panel.type-words-and-have-them-shown": {
+    "text": "輸入文字，讓它顯示、朗讀，或兩者兼具",
+    "source": "9e53baf76278"
   },
   "slides.comments.type-your-comment-mentions-someone": {
     "text": "輸入您的註解… @ 可提及某人",
@@ -35007,13 +35615,13 @@
     "text": "復原 / 取消復原",
     "source": "49c1588ef595"
   },
-  "studio.keys-list.undo-a-change-made-in-set": {
-    "text": "復原在「設定」中所做的變更",
-    "source": "9136f48bbaa2"
+  "studio.keys-list.undo-a-change-made-in-arrange": {
+    "text": "復原「排列」中的變更",
+    "source": "1a58d737576c"
   },
-  "studio.window.undo-a-change-made-in-set": {
-    "text": "復原在「設定」中所做的變更 (Ctrl+Z)。在 {panel} 窗格中所做的變更不會復原。",
-    "source": "4d0e3104348f"
+  "studio.window.undo-a-change-made-in-arrange": {
+    "text": "復原「排列」中的變更 (Ctrl+Z)。在 {panel} 面板所做的變更不會復原。",
+    "source": "d95487210fc5"
   },
   "mail.undo-window": {
     "text": "復原傳送時限",
@@ -35457,6 +36065,10 @@
     "text": "使用",
     "source": "c36d819e7bc6"
   },
+  "studio.live-bar.use-1280-720": {
+    "text": "使用 1280 × 720",
+    "source": "3a522c3938e5"
+  },
   "sheets.queries.use-first-row-as-headers": {
     "text": "使用第一列作為標頭",
     "source": "c3facef58f6d"
@@ -35556,6 +36168,10 @@
   "studio.record-extras.use-the-screen": {
     "text": "使用螢幕",
     "source": "d1ee28081f95"
+  },
+  "read-aloud.bar.use-the-system-voice": {
+    "text": "使用系統語音",
+    "source": "53a751acc4cc"
   },
   "mail.use-these-servers": {
     "text": "使用這些伺服器",
@@ -35669,13 +36285,25 @@
     "text": "版本 {version} 已就緒。請重新啟動以更新，否則會在您結束時安裝。",
     "source": "597cef31b5bb"
   },
+  "common.version-version-running-in-your-browser": {
+    "text": "版本 {version}，在您的瀏覽器中執行。",
+    "source": "f952730af423"
+  },
   "qrcode.version-version-n-by-n-modules": {
     "text": "版本 {version}，{n} × {n} 個模組",
     "source": "062f382fbcf2"
   },
+  "common.versions": {
+    "text": "版本",
+    "source": "f89ea27036ac"
+  },
   "locker.versions-kept-of-each-file": {
     "text": "每個檔案保留的版本",
     "source": "d0dadd49eff8"
+  },
+  "common.versions-of-name": {
+    "text": "{name} 的版本",
+    "source": "498bb3f45bb8"
   },
   "common.vertical": {
     "text": "垂直",
@@ -36045,6 +36673,10 @@
     "text": "在此位址回應的並不是相機串流。正在再試一次。",
     "source": "87d5fe1b7097"
   },
+  "studio.more-panel.what-each-key-does-here": {
+    "text": "這裡每個按鍵的作用",
+    "source": "cccf049f8b53"
+  },
   "talk.report.what-happened-if-you-want-to": {
     "text": "發生了什麼事（如果您想說明）",
     "source": "ad9d5c00cb5e"
@@ -36093,6 +36725,10 @@
     "text": "文字行的作用",
     "source": "573064e5a609"
   },
+  "common.what-the-link-lets-somebody-do": {
+    "text": "連結允許他人做什麼",
+    "source": "1c063e3ceca5"
+  },
   "word.dialogs.what-the-table-is": {
     "text": "表格的內容",
     "source": "453e2e17e07c"
@@ -36133,13 +36769,9 @@
     "text": "匯出的內容",
     "source": "30bb99005008"
   },
-  "studio.record-extras.what-will-be-made": {
-    "text": "將產生的內容",
-    "source": "5ad7fe261b80"
-  },
-  "studio.record-extras.what-will-be-made-and-where": {
-    "text": "將產生的內容及其位置。請在設定中變更。",
-    "source": "273f81d58814"
+  "common.what-was-not-saved-in-it": {
+    "text": "其中未儲存的內容將會遺失。",
+    "source": "e4f5198ceeda"
   },
   "common.what-you-do-in-a-line": {
     "text": "用一行說明您的工作",
@@ -36152,6 +36784,10 @@
   "contacts.what-column-holds": {
     "text": "{column} 的內容",
     "source": "a86d67120618"
+  },
+  "common.what-name-may-do": {
+    "text": "{name} 可以做什麼",
+    "source": "d83bec152d2d"
   },
   "base.people.what-role-may-do-with-table": {
     "text": "{role} 可對 {table} 執行的動作",
@@ -36220,6 +36856,10 @@
   "template-gallery.where-a-project-stands-progress-milestones": {
     "text": "專案目前進度：進展、里程碑、風險與後續步驟",
     "source": "39077b3adc07"
+  },
+  "broadcast.live-dialog.where-do-you-want-to-go": {
+    "text": "要在哪裡直播？",
+    "source": "285a50bca73f"
   },
   "video.inspector.where-it-colours": {
     "text": "上色範圍",
@@ -36312,6 +36952,10 @@
   "base.who-is-in-the-building-passes": {
     "text": "大樓內的人員、通行證、接待人、承包商入場說明與送貨。",
     "source": "b2307ab3ac50"
+  },
+  "ai-tools.who-is-told": {
+    "text": "通知對象",
+    "source": "f6fa41911eab"
   },
   "talk.server-share.who-may-hold-meetings-on-name": {
     "text": "誰可以在 {name} 上舉行會議",
@@ -36681,6 +37325,10 @@
     "text": "在上方的應用程式內工作",
     "source": "d04fb4933f0b"
   },
+  "common.work-that-was-not-saved": {
+    "text": "未儲存的工作",
+    "source": "6e9b9ec6e1df"
+  },
   "common.workbook": {
     "text": "活頁簿",
     "source": "26b91175df9d"
@@ -36963,6 +37611,10 @@
     "text": "您已在其他電腦上加入此會議。",
     "source": "c2cb6546c29d"
   },
+  "common.you-may-no-longer-change-name": {
+    "text": "您不能再變更 {name}。請使用「另存新檔」將工作保存到新檔案。",
+    "source": "094bf7eccbc3"
+  },
   "talk.lines.you-named-this-group-title": {
     "text": "您將此群組命名為 {title}",
     "source": "83c1de004ff9"
@@ -37003,6 +37655,10 @@
     "text": "您已被移出此會議，且無法再加入。",
     "source": "1b337da7a50e"
   },
+  "common.you-will-not-see-it-any": {
+    "text": "您將無法再看到它。要重新取得，需要新的邀請。",
+    "source": "16a5a7a5a807"
+  },
   "talk-words.you-will-record-this-meeting-on": {
     "text": "您會在自己的電腦上錄製此會議，並可能分享錄製內容。",
     "source": "358da48259cf"
@@ -37042,6 +37698,10 @@
   "talk.your-browser-opens-at-auth-rutba": {
     "text": "瀏覽器會開啟 auth.rutba.io 以進行登入，與 Rutba 各處相同。",
     "source": "991246ea37de"
+  },
+  "common.your-browser-stopped-a-new-tab": {
+    "text": "您的瀏覽器阻止了開啟新分頁。",
+    "source": "f94c189f5ed7"
   },
   "calendar.invite-card.your-calendar-has-the-new-details": {
     "text": "您的行事曆已有新的詳細資料。",
@@ -37785,6 +38445,10 @@
     "text": "公式，將轉為其結果",
     "source": "87296ee2c4f6"
   },
+  "common.from-the-folder-name": {
+    "text": "來自資料夾 {name}",
+    "source": "43c13c668d72"
+  },
   "common.from-format": {
     "text": "來自 {format}",
     "source": "f7bacffaa6bc"
@@ -37796,6 +38460,10 @@
   "sheets.frozen-panes": {
     "text": "凍結窗格",
     "source": "5b02a5498472"
+  },
+  "ai-tools-dialog.going-live-stays-yours": {
+    "text": "開始直播仍由您決定",
+    "source": "ad3fb0d4d78f"
   },
   "word.drawings.group": {
     "text": "群組",
@@ -39507,6 +40175,18 @@
     },
     "source": "225195d4df31"
   },
+  "ai-tools.count-line-there-is-more-than": {
+    "forms": {
+      "other": "{count} 行。內容比這裡顯示的多：請捲動到最後閱讀全部。"
+    },
+    "source": "0d64ba83e7f7"
+  },
+  "ai-tools.count-line-you-have-reached-the": {
+    "forms": {
+      "other": "{count} 行。已到最後。"
+    },
+    "source": "b929404eedfe"
+  },
   "pdf.redact.count-link": {
     "forms": {
       "other": "{count} 個連結"
@@ -40421,6 +41101,10 @@
     "text": "{names} 不是音訊或影片檔案，因此未加入清單。",
     "source": "47fb534b82d0"
   },
+  "studio.live-bar.names-will-stop-the-broadcast-stays": {
+    "text": "{names} 將停止。本場直播維持開啟。",
+    "source": "34919fdb5cb3"
+  },
   "read-aloud.bar.name-added": {
     "text": "{name}（已新增）",
     "source": "5e0a009f158f"
@@ -40623,6 +41307,10 @@
     "text": "{name} 舉行的會議數已達設定上限。",
     "source": "39d0e214aab5"
   },
+  "common.name-is-in-my-files": {
+    "text": "{name} 在「我的檔案」中。",
+    "source": "1a8cb8cde6d6"
+  },
   "locker.name-is-in-an-older-format": {
     "text": "{name} 是較舊的格式。儲存後會在同一個已鎖定資料夾中，於其旁邊建立 {saved}。",
     "source": "25f899dbe396"
@@ -40695,6 +41383,10 @@
     "text": "{name} 已在原處開啟，唯讀。正在為其建立搜尋索引。",
     "source": "749ec97c4e3a"
   },
+  "studio.more-panel.name-is-open-open-another-or": {
+    "text": "{name} 已開啟。可以開啟另一個，或變更這一個。",
+    "source": "db011425b857"
+  },
   "talk.meet-lines.name-is-outside-the-hours-it": {
     "text": "目前不在 {name} 設定的會議時段內。",
     "source": "0fd5a4d65419"
@@ -40714,6 +41406,10 @@
   "pdf.name-is-protected-and-its-pages": {
     "text": "{name} 受保護，目前還無法插入其頁面。",
     "source": "021690ba29f1"
+  },
+  "common.name-is-read-only-give-another": {
+    "text": "{name} 是唯讀的。請換一個名稱。",
+    "source": "8121b7db3058"
   },
   "locker.name-is-ready-to-send": {
     "text": "{name} 已準備好傳送",
@@ -40756,6 +41452,10 @@
   "talk.meet-lines.name-lets-people-in-you-can": {
     "text": "由 {name} 讓與會者進入：待其進入會議後，您即可進入。",
     "source": "a94d45e86dc5"
+  },
+  "common.name-may-now-be-open-for": {
+    "text": "{name} 現在可能正在別處開啟編輯。請使用「另存新檔」將變更保存到新檔案。",
+    "source": "9e1d48e3b82d"
   },
   "talk.meet-lines.name-must-be-updated-before-it": {
     "text": "{name} 必須先更新，才能舉行會議。",
@@ -41281,6 +41981,18 @@
     "text": "{sender} 已新增至安全的寄件者",
     "source": "ba44aad0cc85"
   },
+  "mail.sender-is-a-safe-sender-but": {
+    "text": "{sender} 是安全的寄件者，但郵件伺服器未記錄任何確認此郵件來自對方的檢查，因此安全防護維持開啟。",
+    "source": "7152d3b63e81"
+  },
+  "mail.sender-is-a-safe-sender-but-2": {
+    "text": "{sender} 是安全的寄件者，但郵件伺服器的檢查通過的是另一個地址，而非該寄件者的地址，因此安全防護維持開啟。",
+    "source": "b2d28b0e5dc2"
+  },
+  "mail.sender-is-a-safe-sender-but-3": {
+    "text": "{sender} 是安全的寄件者，但此郵件未通過郵件伺服器的寄件者檢查，因此安全防護維持開啟。",
+    "source": "727f5102e117"
+  },
   "sheets.sheet-is-protected-locked-cells-take": {
     "text": "{sheet} 已受保護：鎖定的儲存格無法編輯。",
     "source": "594b0cdf2a12"
@@ -41375,6 +42087,14 @@
     "text": "{type}（以 {fallback} 播放）",
     "source": "991e681df1b4"
   },
+  "common.used-of-total-used": {
+    "text": "已使用 {used}/{total}",
+    "source": "86be292e903c"
+  },
+  "common.used-used": {
+    "text": "已使用 {used}",
+    "source": "ba2df5e9f5c2"
+  },
   "base.user-at-host-database-database": {
     "text": "{host} 上的 {user}，資料庫 {database}。",
     "source": "264f174b9c34"
@@ -41402,6 +42122,14 @@
   "talk.lines.who-cannot-be-put-in-any": {
     "text": "{who} 無法再加入更多群組。",
     "source": "0f22eeabe17d"
+  },
+  "common.who-invites-you-to-edit-name": {
+    "text": "{who} 邀請您編輯 {name}",
+    "source": "2cb41b1f6c00"
+  },
+  "common.who-invites-you-to-view-name": {
+    "text": "{who} 邀請您檢視 {name}",
+    "source": "20e72ba79254"
   },
   "talk.lines.who-left-this-group": {
     "text": "{who} 已離開此群組",

@@ -766,6 +766,14 @@
     "text": "اس پتے کے لیے ایک مختلف سرٹیفکیٹ آیا ہے۔ اسے صرف تب استعمال کریں جب انہوں نے بتایا ہو کہ یہ بدلا ہے۔ جاری کنندہ {issuer}، تھمب پرنٹ {thumbprint}۔",
     "source": "03ccc7299849"
   },
+  "talk.a-draft-from-an-ai-app": {
+    "text": "ایک AI ایپ کا مسودہ انتظار میں ہے۔ آپ نے جو لکھا ہے وہ برقرار ہے۔",
+    "source": "9d3ffb4148a0"
+  },
+  "talk.a-draft-from-an-ai-app-2": {
+    "text": "AI ایپ کا مسودہ۔ بھیجا نہیں گیا: بھیجنے سے پہلے پڑھیں۔",
+    "source": "d082631f3aa3"
+  },
   "engine.a-drawing-in-line-with-the": {
     "text": "متن کے ساتھ ایک لائن میں موجود ڈرائنگ کو گروپ نہیں کیا جا سکتا۔ پہلے ہر ایک کے لیے متن لپیٹنے کا انداز چنیں (لے آؤٹ ← متن لپیٹیں)۔",
     "source": "8743a830e6cf"
@@ -1440,6 +1448,10 @@
     "text": "ساکن تصویر کا دورانیہ",
     "source": "5072abcdd14f"
   },
+  "studio.more-panel.a-still-of-the-picture-kept": {
+    "text": "تصویر کا ایک ساکن عکس، آپ کی ریکارڈنگز کے ساتھ رکھا جاتا ہے",
+    "source": "688a602cf940"
+  },
   "engine.a-style-can-be-linked-to": {
     "text": "ایک اسٹائل صرف ایک سطح سے منسلک کیا جا سکتا ہے۔",
     "source": "520ee2613122"
@@ -1626,6 +1638,14 @@
   "base.ai-tools.ai-tools-for-name": {
     "text": "{name} کے لیے AI ٹولز",
     "source": "ace76f3fb0ec"
+  },
+  "ai-tools.ai-tools-may-also-ask-to": {
+    "text": "AI ٹولز پیغام بھیجنے یا میٹنگ کا لنک بنانے کی درخواست بھی کر سکتے ہیں۔ ہر درخواست پہلے آپ کو دکھائی جاتی ہے۔",
+    "source": "0bf8cc4fbff2"
+  },
+  "ai-tools.ai-tools-may-also-put-words": {
+    "text": "AI ٹولز پیغام کے خانے میں الفاظ بطور مسودہ بھی رکھ سکتے ہیں، تاکہ آپ پڑھ کر بھیجیں۔",
+    "source": "b6397d8c1cd1"
   },
   "ai-tools.ai-tools-on-for-this-session": {
     "text": "AI ٹولز اس سیشن کے لیے آن ہیں؛ کوئی AI ایپ جڑی نہیں۔ بدلنے کے لیے کلک کریں۔",
@@ -2215,6 +2235,14 @@
     "text": "فائل سے شامل کریں…",
     "source": "ca82b661b3c0"
   },
+  "common.add-from-this-computer": {
+    "text": "اس کمپیوٹر سے شامل کریں",
+    "source": "d5c477d26df4"
+  },
+  "talk.add-it-below": {
+    "text": "نیچے شامل کریں",
+    "source": "446bd0920e1f"
+  },
   "packs-dialog.add-it-with-add-or-remove": {
     "text": "اسے \"ایپس شامل کریں یا ہٹائیں\" سے شامل کریں، اور اگلی بار شروع ہونے سے یہ اپنی فائلیں کھولے گی۔",
     "source": "c20c225b6f73"
@@ -2551,9 +2579,9 @@
     "text": "پتے، کوموں سے الگ کیے ہوئے۔ فہرست میں لوگ موجود ہوں تو محفوظ کرنے پر دعوت نامہ منسلک کر کے ایک پیغام پیش کیا جاتا ہے۔",
     "source": "a3a16a162304"
   },
-  "broadcast.live-dialog.adds-two-streams-the-wide-one": {
-    "text": "دو اسٹریمز شامل کرتا ہے: چوڑی اس کلید کے ساتھ، اور ایک لمبی۔ پلیٹ فارم ہر ایک کو اپنی کلید دیتا ہے: لمبی اسٹریم کی کلید \"میری اسٹریمز\" سے شامل کریں۔",
-    "source": "789084b8b111"
+  "broadcast.live-dialog.adds-two-streams-one-wide-and": {
+    "text": "دو اسٹریمز شامل کرتا ہے، ایک چوڑی اور ایک لمبی۔ {platform} ہر ایک کو اپنی کی دیتا ہے۔",
+    "source": "fffd0f4a0965"
   },
   "sheets.dialogs.add": {
     "text": "شامل کریں…",
@@ -2646,6 +2674,10 @@
   "slides.ribbon.after": {
     "text": "بعد:",
     "source": "13f844407f91"
+  },
+  "studio.end-card.again": {
+    "text": "دوبارہ",
+    "source": "f72894d8fbb3"
   },
   "calendar.agenda": {
     "text": "ایجنڈا",
@@ -3010,6 +3042,10 @@
     "text": "مزید",
     "source": "3edc274f12ee"
   },
+  "ai-tools.also-in-the-file": {
+    "text": "فائل میں بھی",
+    "source": "83fbc9bc6125"
+  },
   "studio.settings-dialog.also-keep-the-screen-camera-and": {
     "text": "اسکرین، کیمرا اور آواز الگ بھی رکھیں، تاکہ ویڈیو میں تہوں کے طور پر ترمیم ہو سکے",
     "source": "fe0ea013eeab"
@@ -3098,6 +3134,10 @@
     "text": "ایک AI ایپ یہ کرنا چاہتی ہے",
     "source": "eb649e8df174"
   },
+  "ai-tools.an-ai-app-wants-to-make": {
+    "text": "ایک AI ایپ میٹنگ کا لنک بنانا چاہتی ہے",
+    "source": "c9f814edc7be"
+  },
   "ai-tools.an-ai-app-wants-to-send": {
     "text": "ایک AI ایپ یہ دعوت بھیجنا چاہتی ہے",
     "source": "f323fbcb05db"
@@ -3105,6 +3145,10 @@
   "ai-tools.an-ai-app-wants-to-send-2": {
     "text": "ایک AI ایپ یہ پیغام بھیجنا چاہتی ہے",
     "source": "5f36247bfc81"
+  },
+  "ai-tools.an-ai-app-wants-to-send-3": {
+    "text": "ایک AI ایپ Talk میں یہ پیغام بھیجنا چاہتی ہے",
+    "source": "a97181b1c425"
   },
   "ai-tools.an-ai-app-wants-to-write": {
     "text": "ایک AI ایپ یہ ڈیٹابیس انجن میں لکھنا چاہتی ہے",
@@ -4145,6 +4189,14 @@
     "text": "واپس 100% پر",
     "source": "89fc360f012e"
   },
+  "studio.window.back-to-live": {
+    "text": "لائیو پر واپس",
+    "source": "5ae1fe13bb65"
+  },
+  "studio.window.back-to-record": {
+    "text": "ریکارڈ پر واپس",
+    "source": "b0a0b890653f"
+  },
   "base.people.back-to-my-own-view": {
     "text": "اپنے منظر پر واپس",
     "source": "3927a537e49f"
@@ -4156,6 +4208,10 @@
   "pictures.back-to-the-folder-esc": {
     "text": "فولڈر پر واپس جائیں (Esc)",
     "source": "aa23bc700af4"
+  },
+  "studio.end-card.back-to-the-picture-ready-for": {
+    "text": "تصویر پر واپس، ایک اور بار کے لیے تیار",
+    "source": "1a1a8a62ac22"
   },
   "contacts.back-to-your-contacts": {
     "text": "اپنے روابط پر واپس جائیں",
@@ -4733,6 +4789,10 @@
     "text": "متن کے سامنے لائیں",
     "source": "b01fa4d5591c"
   },
+  "studio.more-panel.bring-people-in-from-a-talk": {
+    "text": "Talk کی کال سے لوگوں کو شامل کریں",
+    "source": "835df721e808"
+  },
   "common.bring-to-front": {
     "text": "سب سے آگے لائیں",
     "source": "ce67c6954ace"
@@ -4740,6 +4800,10 @@
   "slides.bring-to-front": {
     "text": "سب سے آگے لائیں",
     "source": "520cdb7e4609"
+  },
+  "studio.end-card.broadcast-ended": {
+    "text": "نشریات ختم ہو گئیں",
+    "source": "f3ac3dc5ab4f"
   },
   "object-insert.browse": {
     "text": "براؤز کریں",
@@ -5078,6 +5142,14 @@
   "voices-dialog.can-be-added-when-this-computer": {
     "text": "یہ کمپیوٹر آن لائن ہونے پر شامل کیا جا سکتا ہے",
     "source": "030abf4e9f18"
+  },
+  "common.can-edit": {
+    "text": "ترمیم کر سکتا ہے",
+    "source": "5abe9e1fbc5b"
+  },
+  "common.can-view": {
+    "text": "دیکھ سکتا ہے",
+    "source": "151dc282a69e"
   },
   "common.can-down": {
     "text": "ڈبہ: نیچے",
@@ -5700,6 +5772,10 @@
     "text": "چینی (آسان)",
     "source": "237635fca547"
   },
+  "studio.bottom-bar.choose": {
+    "text": "منتخب کریں",
+    "source": "c7f937836f5d"
+  },
   "pdf.fields.choose-another": {
     "text": "کوئی اور چنیں…",
     "source": "3963347885c9"
@@ -5711,6 +5787,10 @@
   "pdf.choose-pdfs": {
     "text": "PDF فائلیں منتخب کریں",
     "source": "92b741211dd2"
+  },
+  "common.choose-save-as-pdf-in-the": {
+    "text": "مکمل کرنے کے لیے براؤزر کی پرنٹ ونڈو میں \"PDF کے طور پر محفوظ کریں\" منتخب کریں۔",
+    "source": "cec5b7986430"
   },
   "pdf.fields.choose-a-picture": {
     "text": "تصویر چنیں…",
@@ -5859,6 +5939,10 @@
   "video.ribbon.choose-one": {
     "text": "ایک منتخب کریں",
     "source": "0b24aed53ab6"
+  },
+  "broadcast.live-dialog.choose-one-and-paste-its-stream": {
+    "text": "ایک منتخب کریں اور اس کی اسٹریم کی پیسٹ کریں۔ کسی بھی وقت مزید شامل کی جا سکتی ہیں، اور سب ایک ساتھ نشر ہوتی ہیں۔",
+    "source": "e39b9a43acff"
   },
   "apps-choice.choose-one-app-at-least": {
     "text": "کم از کم ایک ایپ چنیں۔",
@@ -7086,6 +7170,10 @@
     "text": "یہاں کی فارمیٹنگ اگلے انتخاب پر کاپی کریں",
     "source": "385e4d1fba79"
   },
+  "common.copy-the-link": {
+    "text": "لنک کاپی کریں",
+    "source": "53132f004487"
+  },
   "studio.guests.copy-the-meeting-link": {
     "text": "میٹنگ کا لنک کاپی کریں",
     "source": "dcf78a0af22e"
@@ -8141,6 +8229,10 @@
     "text": "فولڈر حذف کریں…",
     "source": "1058d3b9f3b8"
   },
+  "common.delete-for-good": {
+    "text": "مستقل حذف کریں",
+    "source": "1c92e637ec2b"
+  },
   "image.delete-inside-the-selection": {
     "text": "انتخاب کے اندر حذف کریں",
     "source": "753c8d4eb9ee"
@@ -8304,6 +8396,10 @@
   "sheets.delete-name": {
     "text": "{name} حذف کریں",
     "source": "3cf8146e529f"
+  },
+  "common.delete-name-for-good": {
+    "text": "{name} کو مستقل حذف کریں؟",
+    "source": "47b5dc4781a8"
   },
   "studio.delete-name": {
     "text": "{name} حذف کریں؟",
@@ -8512,6 +8608,10 @@
     "text": "ڈویلپر ٹولز",
     "source": "85c1562cd9ce"
   },
+  "common.development-server-no-sign-in-this": {
+    "text": "ڈیولپمنٹ سرور: سائن ان نہیں، صرف یہ کمپیوٹر۔",
+    "source": "8e164d41cb7d"
+  },
   "common.diagonal-brick": {
     "text": "ترچھی اینٹیں",
     "source": "4f20dca8df66"
@@ -8576,13 +8676,33 @@
     "text": "ترک کریں",
     "source": "eb1a70e39274"
   },
+  "common.discard-it": {
+    "text": "اسے ترک کریں",
+    "source": "b5d2509bcc41"
+  },
+  "talk.discard-the-draft": {
+    "text": "مسودہ ترک کریں",
+    "source": "9ae7e2edc7f4"
+  },
   "image.discard-the-mark": {
     "text": "نشان ترک کریں",
     "source": "d9da8058ca46"
   },
+  "common.discard-this-copy": {
+    "text": "یہ نقل ترک کریں؟",
+    "source": "69ef8f12d822"
+  },
   "image.discard-the-mark-being-drawn-esc": {
     "text": "ترک کریں: وہ نشان جو بن رہا ہے (Esc)",
     "source": "b470c559e7d0"
+  },
+  "ai-tools-dialog.disconnect": {
+    "text": "منقطع کریں",
+    "source": "acfc5be785a9"
+  },
+  "ai-tools-dialog.disconnect-every-app-listed-they-may": {
+    "text": "فہرست میں موجود ہر ایپ کو منقطع کریں۔ جب تک ٹولز آن ہیں وہ دوبارہ جڑ سکتی ہیں۔",
+    "source": "3a03e54bba46"
   },
   "common.dismiss": {
     "text": "برخاست کریں",
@@ -9739,6 +9859,10 @@
     "text": "سب کے لیے میٹنگ ختم کریں؟",
     "source": "da7516896163"
   },
+  "ai-tools-dialog.end-this-connection-the-app-may": {
+    "text": "یہ رابطہ ختم کریں۔ جب تک ٹولز آن ہیں ایپ دوبارہ جڑ سکتی ہے۔",
+    "source": "c77ddb9acf7f"
+  },
   "calendar.end-time": {
     "text": "ختم ہونے کا وقت",
     "source": "2e46006a5eeb"
@@ -10184,6 +10308,10 @@
   "video.inspector.everything-under-it": {
     "text": "اس کے نیچے سب کچھ",
     "source": "fab977609714"
+  },
+  "studio.properties.exact-place": {
+    "text": "عین جگہ",
+    "source": "b6a552c99414"
   },
   "word.references.example": {
     "text": "مثال:",
@@ -10644,6 +10772,10 @@
   "image.file-size": {
     "text": "فائل کا سائز",
     "source": "ff0442941bd8"
+  },
+  "common.file-type": {
+    "text": "فائل کی قسم",
+    "source": "ea1df05210c2"
   },
   "locker.file-types": {
     "text": "فائل کی اقسام",
@@ -11328,13 +11460,13 @@
     "text": "بولنے والے کو دکھائیں",
     "source": "4cfa66ea8839"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-microphone": {
-    "text": "\"بولنے والے کو دکھائیں\" کے لیے ہر شخص کا ایک مائیکروفون درکار ہے۔ پہلے \"سیٹ اپ\" میں مائیکروفون شامل کریں۔",
-    "source": "0ed3568284a6"
+  "studio.follow-pair.follow-the-speaker-needs-a-microphone-2": {
+    "text": "\"بولنے والے کو دکھائیں\" کے لیے ہر شخص کا ایک مائیکروفون درکار ہے۔ پہلے \"مرتب کریں\" میں مائیکروفون شامل کریں۔",
+    "source": "e606360ec378"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-shot": {
-    "text": "\"بولنے والے کو دکھائیں\" کے لیے ہر شخص کا ایک شاٹ درکار ہے۔ پہلے \"سیٹ اپ\" میں ایک بنائیں۔",
-    "source": "07fc69f3ea52"
+  "studio.follow-pair.follow-the-speaker-needs-a-shot-2": {
+    "text": "\"بولنے والے کو دکھائیں\" کے لیے ہر شخص کا ایک شاٹ درکار ہے۔ پہلے \"مرتب کریں\" میں ایک بنائیں۔",
+    "source": "d7f25b62a353"
   },
   "studio.tall-frame.follow-the-wide-again": {
     "text": "دوبارہ چوڑی تصویر کی پیروی کریں",
@@ -11900,6 +12032,10 @@
     "text": "ماخذ سے",
     "source": "81519979cbb6"
   },
+  "common.from-this-computer": {
+    "text": "اس کمپیوٹر سے",
+    "source": "33bfa89d0595"
+  },
   "calendar.from-address": {
     "text": "{address} سے",
     "source": "6d066bb09cc4"
@@ -12040,6 +12176,14 @@
     "text": "GitHub نے فی الحال جانچ قبول نہیں کی۔ ایک گھنٹے بعد دوبارہ کوشش کریں۔",
     "source": "607e298f1b12"
   },
+  "common.give-it-a-name-first": {
+    "text": "پہلے اسے نام دیں۔",
+    "source": "22e2137ff72d"
+  },
+  "common.give-the-file-a-name": {
+    "text": "فائل کو نام دیں۔",
+    "source": "3febfed6fc17"
+  },
   "talk-words.give-the-meeting-a-name": {
     "text": "میٹنگ کو نام دیں۔",
     "source": "ca0cc479b89e"
@@ -12111,6 +12255,10 @@
   "common.go-live": {
     "text": "لائیو جائیں",
     "source": "a9f690169703"
+  },
+  "broadcast.live-dialog.go-live-on-platform": {
+    "text": "{platform} پر لائیو جائیں",
+    "source": "7d2c21203b97"
   },
   "home.go-live-to-the-places-you": {
     "text": "لائیو جائیں: Live Broadcast سے ان جگہوں پر جہاں آپ نشر کرتے ہیں",
@@ -12195,6 +12343,22 @@
   "sheets.ribbon.good": {
     "text": "اچھا",
     "source": "c939327ca16d"
+  },
+  "common.good-for-30-days": {
+    "text": "30 دن کے لیے کارآمد",
+    "source": "5c26e1e635ba"
+  },
+  "common.good-for-a-day": {
+    "text": "ایک دن کے لیے کارآمد",
+    "source": "f06aacca48fe"
+  },
+  "common.good-for-a-week": {
+    "text": "ایک ہفتے کے لیے کارآمد",
+    "source": "dbb17bb41a52"
+  },
+  "common.good-until-date": {
+    "text": "{date} تک کارآمد",
+    "source": "69c386cc4562"
   },
   "template-gallery.grade-book": {
     "text": "گریڈ بک",
@@ -13071,6 +13235,10 @@
     "text": "ہر تصویر کتنی دیر دکھائی جائے",
     "source": "9d8167990ee9"
   },
+  "common.how-long-the-link-is-good": {
+    "text": "لنک کتنی دیر کارآمد رہے",
+    "source": "5e0a4a22de32"
+  },
   "slides.presenter.how-long-you-have-been-talking": {
     "text": "آپ کتنی دیر سے بول رہے ہیں",
     "source": "8fbaa3a70084"
@@ -13246,6 +13414,14 @@
   "word.mailings.if-items-in-your-address-block": {
     "text": "اگر آپ کے ایڈریس بلاک میں کچھ چیزیں موجود نہیں یا ترتیب سے ہٹ کر ہیں تو اپنی فہرست سے درست کالمز کی نشاندہی کے لیے فیلڈز ملائیں استعمال کریں۔",
     "source": "02a498c83ad3"
+  },
+  "common.if-you-accept-who-sees-your": {
+    "text": "اگر آپ قبول کریں تو {who} کو آپ کا نام نظر آئے گا۔",
+    "source": "c38fc61616ad"
+  },
+  "common.if-you-dont-save-your-changes": {
+    "text": "اگر آپ محفوظ نہیں کرتے تو آپ کی تبدیلیاں ضائع ہو جائیں گی۔",
+    "source": "e8df46decb7d"
   },
   "shell.main.if-you-dont-save-your-changes": {
     "text": "اگر آپ محفوظ نہیں کرتے تو آپ کی تبدیلیاں ضائع ہو جائیں گی۔",
@@ -13551,10 +13727,6 @@
   "sheets.dialogs.in-range-a-row-that-repeats": {
     "text": "{range} میں، جو قطار ہر نشان زدہ کالم میں کسی پچھلی قطار کو دہراتی ہے وہ ہٹا دی جاتی ہے۔ ہر ایک کی پہلی قطار باقی رہتی ہے۔",
     "source": "ac1519f6f42d"
-  },
-  "studio.shared.in-seconds-s": {
-    "text": "{seconds} سیکنڈ میں",
-    "source": "409d14fcc4e2"
   },
   "mail.inbox": {
     "text": "ان باکس",
@@ -14456,6 +14628,10 @@
     "text": "یہ اسی جگہ عام فائل بن جائے گی اور لاکر (Locker) کے رکھے پرانے ورژن ہٹا دیے جائیں گے۔ جب چاہیں اسے دوبارہ لاک کریں۔",
     "source": "edc5654cc244"
   },
+  "common.it-cannot-be-brought-back": {
+    "text": "اسے واپس نہیں لایا جا سکتا۔",
+    "source": "00c921389cb6"
+  },
   "locker.it-cannot-be-checked-or-restored": {
     "text": "اسے نہ جانچا جا سکتا ہے نہ بحال کیا جا سکتا ہے۔ اسے ہٹائیں؟",
     "source": "e9d50f1e317d"
@@ -14898,6 +15074,10 @@
     "text": "یہ ترتیبات ورک بک میں رکھیں",
     "source": "105699cc6ad7"
   },
+  "studio.more-panel.keep-this-arrangement-under-a-name": {
+    "text": "اس ترتیب کو کسی نام سے رکھیں، یا رکھی ہوئی ترتیب کھولیں",
+    "source": "03b9b7c2c113"
+  },
   "word.dialogs.keep-this-row-on-one-page": {
     "text": "اس قطار کو ایک ہی صفحے پر رکھیں: اسے صفحات میں ٹوٹنے نہ دیں",
     "source": "770551342505"
@@ -15274,6 +15454,10 @@
     "text": "شو میں بعد میں",
     "source": "b84ce13bd310"
   },
+  "mail.later-messages-from-entry-open-with": {
+    "text": "جب تک {entry} آپ کے محفوظ مرسلین میں ہے، اس کے بعد والے پیغامات حفاظت آف کے ساتھ کھلیں گے۔",
+    "source": "33a507d7f15e"
+  },
   "mail.compose.later-today-9pm": {
     "text": "آج بعد میں، رات 9 بجے",
     "source": "1c66a953a2b9"
@@ -15441,9 +15625,17 @@
     "text": "یہ گروپ چھوڑیں؟",
     "source": "4ed01b5a99b2"
   },
+  "common.leave-name": {
+    "text": "{name} چھوڑیں؟",
+    "source": "0dc8972f0d9a"
+  },
   "talk.meeting.leave-or-end-the-meeting-for": {
     "text": "میٹنگ چھوڑیں، یا سب کے لیے ختم کریں؟",
     "source": "f2d3c9b9f154"
+  },
+  "common.leave": {
+    "text": "چھوڑیں...",
+    "source": "77c42545a08f"
   },
   "common.left": {
     "text": "بائیں",
@@ -15900,6 +16092,14 @@
     "text": "کسی فائل یا ویب پتے سے جوڑیں",
     "source": "648fd24647a0"
   },
+  "common.link-to-edit": {
+    "text": "ترمیم کا لنک",
+    "source": "40c1b1651930"
+  },
+  "common.link-to-view": {
+    "text": "دیکھنے کا لنک",
+    "source": "535e2cea9b0f"
+  },
   "slides.ribbon.link-a-web-address-on-the": {
     "text": "لنک: منتخب شکل کے الفاظ پر ویب پتہ (Ctrl+K)؛ Ctrl+کلک سے اسے کھولیں",
     "source": "da8709d67bb4"
@@ -16040,6 +16240,10 @@
     "text": "انتخاب واپس لائیں: وہ انتخاب جس سے یہ پرت بنی تھی، تاکہ ایڈجسٹ اور فلٹرز ٹیب اسے دوبارہ بدل سکیں",
     "source": "7c9f71bf7487"
   },
+  "common.load-again": {
+    "text": "دوبارہ لوڈ کریں",
+    "source": "d62bc4a3f39c"
+  },
   "mail.accounts-bulk.load-from-a-file": {
     "text": "فائل سے لوڈ کریں…",
     "source": "1e922b491a34"
@@ -16147,6 +16351,10 @@
   "locker.locked-folders": {
     "text": "لاک فولڈر",
     "source": "12c075e146b9"
+  },
+  "studio.window.locked-while-you-try-it": {
+    "text": "آزمائش کے دوران مقفل",
+    "source": "dc2c2b2127a0"
   },
   "locker.locked-in-n-pieces": {
     "text": "لاک، {n} ٹکڑوں میں",
@@ -16544,6 +16752,14 @@
     "text": "میرا Locker فولڈر بنائیں",
     "source": "25171aa5fd09"
   },
+  "common.make-the-folder": {
+    "text": "فولڈر بنائیں",
+    "source": "596068fa57c3"
+  },
+  "ai-tools.make-the-link": {
+    "text": "لنک بنائیں",
+    "source": "7fc4275c264a"
+  },
   "locker.make-the-locker": {
     "text": "لاکر بنائیں",
     "source": "74f0ca821f4e"
@@ -16555,6 +16771,10 @@
   "word.ribbon.make-this-paragraph-a-heading-so": {
     "text": "اس پیراگراف کو سرخی بنائیں، تاکہ یہ فہرستِ مضامین میں نظر آئے",
     "source": "014f8a415de8"
+  },
+  "common.make-this-the-newest": {
+    "text": "اسے تازہ ترین بنائیں",
+    "source": "8778ac4b134c"
   },
   "locker.make-your-locker": {
     "text": "اپنا لاکر بنائیں",
@@ -17447,6 +17667,10 @@
     "text": "زیادہ درستگی والا کوڈ اس وقت بھی اسکین ہو جاتا ہے جب اس کا کچھ حصہ ڈھکا یا گھسا ہوا ہو، مگر کوڈ زیادہ گھنا ہو جاتا ہے۔",
     "source": "584df988caa7"
   },
+  "common.more-files": {
+    "text": "مزید فائلیں",
+    "source": "59413092d39d"
+  },
   "broadcast.live-dialog.more-for-name": {
     "text": "{name} کے لیے مزید",
     "source": "f608d3348f5f"
@@ -17591,6 +17815,10 @@
     "text": "نیچے منتقل کریں (ذرا سا)",
     "source": "7be06cbf597a"
   },
+  "common.move-here": {
+    "text": "یہاں منتقل کریں",
+    "source": "56f124777749"
+  },
   "mail.move-it-to-drafts": {
     "text": "اسے مسودوں میں منتقل کریں",
     "source": "067dc5ab9955"
@@ -17678,6 +17906,14 @@
     },
     "source": "ac8833104934"
   },
+  "common.move-name": {
+    "text": "{name} منتقل کریں",
+    "source": "1b03e9d88da7"
+  },
+  "studio.window.move-size-and-add-what-is": {
+    "text": "تصویر کی چیزیں ہلائیں، سائز بدلیں اور نئی شامل کریں (Ctrl+1)",
+    "source": "462c3aa674b3"
+  },
   "base.forms.move-size-take-off-and-put": {
     "text": "فیلڈز کو منتقل کریں، ان کا سائز بدلیں، ہٹائیں اور واپس لگائیں، اور ان کے لیبلز کے نام بدلیں",
     "source": "0dfa7a469a22"
@@ -17709,6 +17945,10 @@
   "video.inspector.movement-point-n-of-count": {
     "text": "حرکت کا نقطہ {n}، {count} میں سے",
     "source": "6c8a82fa5a25"
+  },
+  "common.move-2": {
+    "text": "منتقل کریں…",
+    "source": "cd799da3521d"
   },
   "video.export.moving-the-film-into-place": {
     "text": "فلم اپنی جگہ منتقل کی جا رہی ہے…",
@@ -17796,6 +18036,10 @@
   "talk.invite.my-email-app": {
     "text": "میری ای میل ایپ",
     "source": "c7aaaf0507c4"
+  },
+  "common.my-files": {
+    "text": "میری فائلیں",
+    "source": "985698b7b5c4"
   },
   "studio.window.my-live-setup": {
     "text": "میرا لائیو سیٹ اپ",
@@ -18459,6 +18703,10 @@
     "text": "اگلا صفحہ (Page Down)",
     "source": "b4b926fb53d0"
   },
+  "studio.flip-strip.next-picture": {
+    "text": "اگلی تصویر",
+    "source": "f63910e23254"
+  },
   "common.next-record": {
     "text": "اگلا ریکارڈ",
     "source": "72366533fb26"
@@ -18490,6 +18738,10 @@
   "slides.ribbon.next-there-are-no-comments-in": {
     "text": "اگلا: اس پریزنٹیشن میں کوئی تبصرہ نہیں",
     "source": "c7107bc05455"
+  },
+  "studio.more-panel.next-take-cut-or-fade-and": {
+    "text": "اگلا، نشر کریں، کاٹیں یا مدھم، اور خودکار: منظر کے نشر ہونے سے پہلے اسے دیکھیں",
+    "source": "3e303ef79617"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "اگلا: {clicks} میں سے کلک {step}",
@@ -18679,6 +18931,10 @@
     "text": "کسی سیل پر نظر نہیں رکھی جا رہی",
     "source": "345e7ac37028"
   },
+  "mail.no-certificate-for-this-address-on": {
+    "text": "اس کمپیوٹر پر اس پتے کا کوئی سرٹیفکیٹ نہیں۔ اسے درآمد کریں، یا بھیجنے کے لیے \"دستخط\" اور \"خفیہ کریں\" بند کریں۔",
+    "source": "a2557a848979"
+  },
   "word.restrict.no-changes-read-only": {
     "text": "کوئی تبدیلی نہیں (صرف پڑھنے کے لیے)",
     "source": "839285d44f0f"
@@ -18735,6 +18991,10 @@
     "text": "ابھی کوئی تبصرہ نہیں۔ \"نیا تبصرہ\" فعال سیل پر ایک تبصرہ شروع کرتا ہے۔",
     "source": "bd616c574584"
   },
+  "common.no-connection-to-the-server-your": {
+    "text": "سرور سے رابطہ نہیں۔ رابطہ بحال ہونے پر آپ کی تبدیلیاں بھیج دی جائیں گی۔",
+    "source": "0fffe4f9639c"
+  },
   "contacts.no-contacts-yet": {
     "text": "ابھی کوئی رابطہ نہیں",
     "source": "20e708a4bf22"
@@ -18750,6 +19010,10 @@
   "studio.guests.no-copy-is-kept-while-this": {
     "text": "جب تک یہ میٹنگ یہاں ہے، کوئی کاپی نہیں رکھی جاتی۔ اس کے لوگوں کو بتایا گیا تھا کہ یہ لائیو نشر ہوگی، یہ نہیں کہ ریکارڈ ہوگی۔",
     "source": "40fd5ed74db7"
+  },
+  "studio.end-card.no-copy-was-kept-on-this": {
+    "text": "اس کمپیوٹر پر کوئی نقل نہیں رکھی گئی۔",
+    "source": "362cdae6177a"
   },
   "slides.custom-shows.no-custom-shows-yet-new-makes": {
     "text": "ابھی کوئی حسبِ ضرورت شو نہیں۔ \"نیا\" دبانے سے ایک بن جاتا ہے۔",
@@ -18811,9 +19075,21 @@
     "text": "نام تبدیل کرنے کے لیے کوئی فائل نہیں دی گئی۔",
     "source": "e3913be888bb"
   },
+  "common.no-files-here": {
+    "text": "یہاں کوئی فائل نہیں۔",
+    "source": "6a8040c4737e"
+  },
   "locker.no-files-match-that-search": {
     "text": "اس تلاش سے کوئی فائل نہیں ملی",
     "source": "65e370db68e3"
+  },
+  "common.no-files-match": {
+    "text": "کوئی فائل نہیں ملی۔",
+    "source": "2ccf94bf0ca2"
+  },
+  "common.no-files-yet-start-a-new": {
+    "text": "ابھی کوئی فائل نہیں۔ نئی شروع کریں، یا اس کمپیوٹر سے شامل کریں۔",
+    "source": "0782d22c8014"
   },
   "common.no-fill-2": {
     "text": "کوئی بھرائی نہیں",
@@ -18870,6 +19146,10 @@
   "inspect.no-items-were-found": {
     "text": "کوئی آئٹم نہیں ملا۔",
     "source": "8731ac39925e"
+  },
+  "studio.live-bar.no-key-yet": {
+    "text": "ابھی کوئی کی نہیں",
+    "source": "395c854050cd"
   },
   "ui.proofing.no-language-matches": {
     "text": "کوئی زبان مماثل نہیں۔",
@@ -19007,6 +19287,10 @@
     "text": "کوئی تصویر کھلی نہیں",
     "source": "a8f0d10fd41e"
   },
+  "studio.flip-strip.no-pictures": {
+    "text": "کوئی تصویر نہیں",
+    "source": "f1ceafd07826"
+  },
   "slides.album.no-pictures-yet-file-disk-adds": {
     "text": "ابھی کوئی تصویر نہیں۔ فائل/ڈسک… سے انہیں شامل کریں۔",
     "source": "0d22e5d1bafa"
@@ -19131,6 +19415,10 @@
     "text": "بغیر آڈیو",
     "source": "0c08def0624f"
   },
+  "studio.end-card.no-sound-was-sent": {
+    "text": "کوئی آواز نہیں بھیجی گئی۔",
+    "source": "265c621eadde"
+  },
   "word.references.no-sources-in-this-document-yet": {
     "text": "اس دستاویز میں ابھی کوئی ماخذ نہیں۔ کوئی ماخذ یہاں کاپی کریں، یا نیا بنائیں۔",
     "source": "f69b533ab84a"
@@ -19251,6 +19539,10 @@
     "text": "کوئی اور اس پر میٹنگ منعقد نہیں کر سکتا۔",
     "source": "2e4dc764891f"
   },
+  "common.nobody-else-has-this": {
+    "text": "یہ کسی اور کے پاس نہیں۔",
+    "source": "dd148b138112"
+  },
   "studio.guests.nobody-here-yet": {
     "text": "ابھی یہاں کوئی نہیں",
     "source": "a142ffa894ef"
@@ -19282,6 +19574,10 @@
   "mail.dialogs.nobody-yet": {
     "text": "ابھی کوئی نہیں",
     "source": "aca294641f54"
+  },
+  "ai-tools.nobody-the-link-is-given-to": {
+    "text": "کوئی نہیں۔ لنک اسی AI ایپ کو دیا جاتا ہے جس نے مانگا تھا۔",
+    "source": "b7aade908afb"
   },
   "image.words.noir": {
     "text": "نوآر",
@@ -19394,6 +19690,10 @@
   "studio.not-available": {
     "text": "دستیاب نہیں",
     "source": "67a926f7008e"
+  },
+  "common.not-available-to-you": {
+    "text": "آپ کو دستیاب نہیں۔",
+    "source": "c17a2536fdf2"
   },
   "pictures.batch.not-converted": {
     "text": "تبدیل نہیں ہوئی",
@@ -19666,6 +19966,10 @@
     "text": "کچھ نہیں بدلا۔ جاری رکھنے پر باقی ہر فائل ان لاک ہوگی، یہ لاک رہیں گی، اور کی فائل فولڈر میں رہے گی تاکہ یہ بعد میں کھل سکیں۔",
     "source": "5a7ad732e9c1"
   },
+  "studio.live-bar.nothing-has-been-heard-in-the": {
+    "text": "کچھ دیر سے نشریات میں کچھ سنائی نہیں دیا۔",
+    "source": "312ef399627e"
+  },
   "word.dialogs.nothing-has-been-marked-up-in": {
     "text": "اس دستاویز میں کوئی مارک اپ نہیں کیا گیا۔",
     "source": "6be05f270659"
@@ -19730,6 +20034,10 @@
     "text": "اس مہینے کیلنڈر میں کچھ نہیں ہے۔",
     "source": "ad79258a7f33"
   },
+  "studio.live-bar.nothing-is-reaching-names-the-internet": {
+    "text": "{names} تک کچھ نہیں پہنچ رہا۔ انٹرنیٹ لائن رک گئی ہے، خود دوبارہ کوشش ہو رہی ہے۔",
+    "source": "b18ab40c3d6c"
+  },
   "voices-dialog.nothing-is-removed-each-comes-back": {
     "text": "کچھ نہیں ہٹایا جاتا۔ ہر ایک خود بخود واپس آ جائے گا جب اس کا {version} والا ورژن تیار ہو جائے۔",
     "source": "48739878031b"
@@ -19749,6 +20057,10 @@
   "mail.nothing-is-waiting": {
     "text": "کچھ بھی منتظر نہیں۔",
     "source": "ca4fb9abe74f"
+  },
+  "studio.end-card.nothing-left-this-computer-so-your": {
+    "text": "اس کمپیوٹر سے کچھ باہر نہیں گیا، اس لیے آپ کی انٹرنیٹ لائن نہیں آزمائی گئی۔",
+    "source": "6a84e37c97ac"
   },
   "sheets.find-names.nothing-left-to-replace": {
     "text": "تبدیل کرنے کے لیے کچھ باقی نہیں۔",
@@ -19861,6 +20173,10 @@
   "notify-dialog.notifications-from-rutba-office-are-turned": {
     "text": "رتبہ آفس (Rutba Office) کی اطلاعات Windows میں بند ہیں۔ انہیں Windows کی ترتیبات میں سسٹم، اطلاعات، Rutba Office کے تحت چلائیں۔",
     "source": "e19167006214"
+  },
+  "common.now": {
+    "text": "موجودہ",
+    "source": "fe18013d93d2"
   },
   "slides.slide-size.now-width-by-height-cm-everything": {
     "text": "ابھی {width} x {height} cm۔ سلائیڈز پر سب کچھ نئے سائز کے مطابق چھوٹا بڑا اور درمیان میں کیا جاتا ہے۔",
@@ -20385,6 +20701,18 @@
     "text": "صرف یہ اقسام",
     "source": "ba90201d2626"
   },
+  "mail.only-this-message-is-marked-safe": {
+    "text": "صرف اس پیغام کو محفوظ نشان زد کیا گیا ہے۔ یہ میل سرور کی مرسل جانچ میں کامیاب نہیں ہوا، اس لیے {sender} کو محفوظ مرسلین میں شامل نہیں کیا گیا۔",
+    "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-2": {
+    "text": "صرف اس پیغام کو محفوظ نشان زد کیا گیا ہے۔ میل سرور نے ایسی کوئی جانچ درج نہیں کی کہ یہ {sender} ہی سے آیا، اس لیے مرسل کو محفوظ مرسلین میں شامل نہیں کیا گیا۔",
+    "source": "58e01eff6153"
+  },
+  "mail.only-this-message-is-marked-safe-3": {
+    "text": "صرف اس پیغام کو محفوظ نشان زد کیا گیا ہے۔ میل سرور کی جانچ کسی اور پتے کے لیے کامیاب ہوئی، اس لیے {sender} کو محفوظ مرسلین میں شامل نہیں کیا گیا۔",
+    "source": "78e249b21af6"
+  },
   "calendar.only-this-occurrence": {
     "text": "صرف یہ موقع",
     "source": "faa9c9e3db57"
@@ -20437,6 +20765,10 @@
     "text": ".eml فائلیں کھولیں…",
     "source": "5028f6c630ea"
   },
+  "studio.keys-list.open-arrange": {
+    "text": "\"مرتب کریں\" کھولیں",
+    "source": "4e836aa54178"
+  },
   "broadcast.live-dialog.open-facebook-live": {
     "text": "Facebook Live کھولیں",
     "source": "63e169918a9f"
@@ -20456,10 +20788,6 @@
   "shell.open-recent": {
     "text": "حالیہ کھولیں",
     "source": "d2b9f8f8baec"
-  },
-  "studio.keys-list.open-set-up": {
-    "text": "\"سیٹ اپ\" کھولیں",
-    "source": "349b8c01374e"
   },
   "common.open-talk": {
     "text": "Talk کھولیں",
@@ -20636,6 +20964,10 @@
   "talk.open-the-browser-again": {
     "text": "براؤزر دوبارہ کھولیں",
     "source": "96e91bde168e"
+  },
+  "common.open-the-copy": {
+    "text": "نقل کھولیں",
+    "source": "36db599e161e"
   },
   "locker.open-the-locked-folder-name": {
     "text": "لاک فولڈر {name} کھولیں",
@@ -20832,6 +21164,10 @@
   "base.orders-with-card-messages-deliveries-weddings": {
     "text": "کارڈ پیغامات والے آرڈرز، ترسیلات، شادیاں اور جنازے، پھول اور ضیاع۔",
     "source": "5de962e24fe3"
+  },
+  "ai-tools.organisation": {
+    "text": "تنظیم",
+    "source": "350be3643ce7"
   },
   "pdf.organise": {
     "text": "ترتیب دیں",
@@ -21377,6 +21713,10 @@
     "text": "خصوصی پیسٹ…",
     "source": "4dc68adb9dcc"
   },
+  "word.paste-text-only": {
+    "text": "صرف متن پیسٹ کریں",
+    "source": "d9f6aabc459d"
+  },
   "studio.live-bar.paste-a-new-key": {
     "text": "نئی کلید پیسٹ کریں",
     "source": "73e7440f7d75"
@@ -21536,6 +21876,10 @@
   "calendar.people-from-contacts-and-talk": {
     "text": "روابط اور ٹاک (Talk) سے لوگ",
     "source": "5a0150461e0e"
+  },
+  "ai-tools.people-invited": {
+    "text": "مدعو افراد",
+    "source": "87bdfa6b945e"
   },
   "talk.invite-email.people-to-invite": {
     "text": "مدعو کیے جانے والے لوگ",
@@ -21773,6 +22117,10 @@
     "text": "تصویر {n}",
     "source": "6410a33bb7d1"
   },
+  "studio.flip-strip.picture-n-of-count": {
+    "text": "تصویر {n} از {count}",
+    "source": "47c5bc0c2d2f"
+  },
   "image.insert.picture-another-picture-on-a-layer": {
     "text": "تصویر: ایک اور تصویر، اپنی الگ پرت پر",
     "source": "f219ed4464d1"
@@ -21788,6 +22136,10 @@
   "studio.setups-menu.pictures-and-music": {
     "text": "تصاویر اور موسیقی",
     "source": "8fa4a98749d6"
+  },
+  "studio.end-card.pictures-dropped-n": {
+    "text": "چھوٹ جانے والی تصاویر: {n}",
+    "source": "b5fdab0a32a8"
   },
   "mail.print.pictures-from-the-web-are-not": {
     "text": "ویب سے آنے والی تصاویر پرنٹ نہیں کی جاتیں، کیونکہ پیغام انہیں نہیں دکھاتا۔",
@@ -22403,6 +22755,10 @@
   "pictures.pages.previous-page-page-up": {
     "text": "پچھلا صفحہ (Page Up)",
     "source": "46cf81b2cef0"
+  },
+  "studio.flip-strip.previous-picture": {
+    "text": "پچھلی تصویر",
+    "source": "e97fa98b4bcc"
   },
   "common.previous-record": {
     "text": "پچھلا ریکارڈ",
@@ -23204,6 +23560,10 @@
     "text": "پڑھنا، تیار کرنا اور عمل کرنا",
     "source": "92e4df343a43"
   },
+  "common.read-only-2": {
+    "text": "صرف پڑھنا",
+    "source": "72bb90897ab1"
+  },
   "common.readable": {
     "text": "پڑھنے میں آسان",
     "source": "bf56ee2fe334"
@@ -23706,13 +24066,13 @@
     "text": "دوبارہ کریں (Ctrl+Y)",
     "source": "3231090430a1"
   },
-  "studio.keys-list.redo-a-change-made-in-set": {
-    "text": "\"سیٹ اپ\" میں کی گئی تبدیلی دوبارہ کریں",
-    "source": "1ac397a95f35"
+  "studio.keys-list.redo-a-change-made-in-arrange": {
+    "text": "\"مرتب کریں\" کی تبدیلی دوبارہ کریں",
+    "source": "d4d2b094d22b"
   },
-  "studio.window.redo-a-change-made-in-set": {
-    "text": "\"سیٹ اپ\" میں کی گئی تبدیلی دوبارہ کریں (Ctrl+Y)۔",
-    "source": "1725364a13d4"
+  "studio.window.redo-a-change-made-in-arrange": {
+    "text": "\"مرتب کریں\" کی تبدیلی دوبارہ کریں (Ctrl+Y)۔",
+    "source": "9a21a88f05f0"
   },
   "pdf.reduce-file-size": {
     "text": "فائل کا سائز کم کریں",
@@ -24388,6 +24748,10 @@
     "text": "قطار 1 سے شروع کر کے منتخب قطاریں دہرائیں",
     "source": "df6e3c77f4b4"
   },
+  "ai-tools.repeats": {
+    "text": "دہرائی",
+    "source": "92ee0233f013"
+  },
   "common.replace": {
     "text": "تبدیل کریں",
     "source": "95e154398a4b"
@@ -24862,6 +25226,10 @@
   "common.riblet": {
     "text": "رِبلیٹ",
     "source": "202d7eebbc7e"
+  },
+  "registry.rich-text-rtf": {
+    "text": "رچ ٹیکسٹ (.rtf)",
+    "source": "f8d5a0c5883a"
   },
   "word.forms.rich-text-content-control": {
     "text": "رچ ٹیکسٹ مواد کنٹرول",
@@ -25423,6 +25791,10 @@
     "text": "رتبہ آفس (Rutba Office) صرف چلتے ہوئے نگرانی کرتا ہے۔ \"بند کریں\" سے بند ہونے پر یہ دوبارہ کھلنے تک آپ کو کسی چیز کی اطلاع نہیں دیتا۔",
     "source": "647452751dca"
   },
+  "common.rutba-office-version": {
+    "text": "Rutba Office {version}",
+    "source": "d324647b9921"
+  },
   "voices-dialog.rutba-office-version-does-not-have": {
     "text": "Rutba Office {version} میں {name} پہلے سے موجود نہیں ہوتی: جب تک اس کا زبان پیک تیار نہ ہو جائے، ونڈوز انگریزی میں رہیں گی۔",
     "source": "c954897db32a"
@@ -25531,6 +25903,10 @@
     "text": "SHA-256 ہیش",
     "source": "bbd07c4fc02c"
   },
+  "studio.scene-strip.showing": {
+    "text": "دکھایا جا رہا ہے",
+    "source": "a7492af560f1"
+  },
   "base.sql": {
     "text": "SQL",
     "source": "a7056a455639"
@@ -25567,9 +25943,9 @@
     "text": "حفاظتی نقل",
     "source": "966a48379b73"
   },
-  "mail.safety.safety-is-off-for-this-message": {
-    "text": "اس پیغام کے لیے حفاظت بند ہے: لنک اور تصاویر کاپی اور منسلکات محفوظ کیے جا سکتے ہیں۔ اگلا پیغام حفاظت آن کے ساتھ کھلے گا۔",
-    "source": "dfcd4fed5228"
+  "mail.safety.safety-is-off-for-this-message-2": {
+    "text": "اس پیغام کے لیے حفاظت آف ہے: لنک اور تصاویر کاپی اور منسلکات محفوظ ہو سکتے ہیں۔ جب تک آپ دوبارہ آن نہ کریں، آف رہے گی۔",
+    "source": "e269d55bef02"
   },
   "mail.safety-is-on-for-this-message": {
     "text": "اس پیغام کے لیے حفاظت آن ہے: کاپی یا محفوظ کرنے کے لیے پیغام کے اوپر اسے بند کریں۔",
@@ -25903,6 +26279,10 @@
     "text": "فائل میں محفوظ کریں…",
     "source": "c19d051709e9"
   },
+  "studio.more-panel.save-what-goes-out-as-a": {
+    "text": "جو باہر جا رہا ہے اسے اس کمپیوٹر پر ریکارڈنگ کی صورت محفوظ کریں",
+    "source": "7c078df09381"
+  },
   "studio.scene-strip.save-what-the-frame-shows-as": {
     "text": "فریم کا منظر نئے منظر کے طور پر محفوظ کریں",
     "source": "04d539ee1ba5"
@@ -25959,9 +26339,17 @@
     "text": "محفوظ پاس ورڈ دوبارہ لکھنے ہوں گے",
     "source": "ddf7e13701d4"
   },
+  "studio.more-panel.saved-setups": {
+    "text": "محفوظ سیٹ اپ",
+    "source": "e56037f234d1"
+  },
   "mail.saved-to-drafts": {
     "text": "مسودوں میں محفوظ ہو گیا",
     "source": "4329a83a3992"
+  },
+  "mail.saved-to-drafts-on-this-computer": {
+    "text": "صرف اسی کمپیوٹر کے مسودوں میں محفوظ کیا گیا، کیونکہ یہ خفیہ کیا ہوا ہے۔",
+    "source": "bceed7ea3aae"
   },
   "mail.saved-count-file": {
     "forms": {
@@ -26001,10 +26389,6 @@
   "studio.window.saved-n-files-could-not-be": {
     "text": "محفوظ ہو گیا۔ {n} فائلیں شامل نہ ہو سکیں۔",
     "source": "23a919b2efc6"
-  },
-  "studio.window.saves-to-place": {
-    "text": "{place} میں محفوظ ہوگا",
-    "source": "15d31f5f586a"
   },
   "sheets.saving-as-format-leaves-out": {
     "text": "{format} کے طور پر محفوظ کرنے سے یہ چیزیں رہ جائیں گی:",
@@ -26257,6 +26641,10 @@
   "mail.search-in": {
     "text": "یہاں تلاش کریں",
     "source": "fa792556a141"
+  },
+  "common.search-my-files": {
+    "text": "میری فائلیں تلاش کریں",
+    "source": "248d4f082b11"
   },
   "mail.dialogs.search-people": {
     "text": "لوگ تلاش کریں",
@@ -26825,6 +27213,10 @@
     "text": "لنک کسی ایسے رابطے کو بھیجیں جو رتبہ آفس (Rutba Office) استعمال کرتا ہو۔ وہ ٹاک (Talk) میں شامل ہوتے ہیں۔",
     "source": "ec69e7a826e5"
   },
+  "common.send-the-link-to-one-person": {
+    "text": "لنک ایک شخص کو بھیجیں۔ یہ ایک بار کام کرتا ہے، اور استعمال کے لیے سائن ان کرنا ہوتا ہے۔",
+    "source": "b999fced9191"
+  },
   "common.send-to-back": {
     "text": "سب سے پیچھے بھیجیں",
     "source": "33e1c6b9be0f"
@@ -27114,10 +27506,6 @@
     "text": "سب سیٹ کریں",
     "source": "fc18be9e0e9f"
   },
-  "studio.window.set-up": {
-    "text": "سیٹ اپ",
-    "source": "4da10f1fbb17"
-  },
   "studio.scene-strip.set-up-back-soon": {
     "text": "\"جلد واپس آتے ہیں\" ترتیب دیں",
     "source": "2027a7a53a6d"
@@ -27141,6 +27529,10 @@
   "broadcast.live-dialog.set-up-once-here-the-icons": {
     "text": "یہاں ایک بار سیٹ اپ کریں۔ لائیو پینل کے آئیکن چنتے ہیں کہ کون سی اسٹریم جائے گی۔",
     "source": "e83639fc6275"
+  },
+  "broadcast.live-dialog.set-up-the-picture-first": {
+    "text": "پہلے تصویر ترتیب دیں",
+    "source": "a12eaa043966"
   },
   "mail.dialogs.set-up-this-account-here-protocol": {
     "text": "یہ اکاؤنٹ یہاں سیٹ اپ کریں: {protocol} {host}",
@@ -27170,17 +27562,9 @@
     "text": "ترتیبات…",
     "source": "7a04083baf8d"
   },
-  "studio.setups-menu.setup": {
-    "text": "سیٹ اپ:",
-    "source": "e21aff14fa33"
-  },
   "studio.setups-menu.setups": {
     "text": "سیٹ اپس",
     "source": "51fcfca5fa0f"
-  },
-  "studio.setups-menu.setups-can-be-changed-when-not": {
-    "text": "ریکارڈنگ یا لائیو نہ ہونے پر ہی سیٹ اپ بدلے جا سکتے ہیں",
-    "source": "9d54f35c1de8"
   },
   "common.seventh-edition": {
     "text": "ساتواں ایڈیشن",
@@ -27337,6 +27721,22 @@
   "talk.share-screen": {
     "text": "اسکرین شیئر کریں",
     "source": "5a271ba7ed24"
+  },
+  "common.share-name": {
+    "text": "{name} شیئر کریں",
+    "source": "2d3c925f1e0c"
+  },
+  "common.share-2": {
+    "text": "شیئر...",
+    "source": "99487a1c927e"
+  },
+  "common.shared": {
+    "text": "شیئر شدہ",
+    "source": "e3c4b39d6d50"
+  },
+  "common.shared-with-me": {
+    "text": "میرے ساتھ شیئر کردہ",
+    "source": "0fd8abc26061"
   },
   "talk.meet-lines.sharing": {
     "text": "اشتراک جاری",
@@ -27549,9 +27949,13 @@
     "text": "دکھائیں اور بلند آواز سے پڑھیں",
     "source": "cad1b91fa8e8"
   },
-  "home.show-announcements-from-office-rutba-io": {
-    "text": "office.rutba.io سے اعلانات دکھائیں، دن میں زیادہ سے زیادہ ایک بار۔ یہ ورژن اور آپریٹنگ سسٹم بھیجتا ہے، اور کسی بھی قسم کی کوئی شناخت نہیں، اس لیے دوسری طرف جو گنا جاتا ہے وہ \"کہیں کھولی گئی ایک کاپی\" ہے، آپ کبھی نہیں۔ ہمارے پاس یہ جاننے کا بھی یہی واحد طریقہ ہے کہ سوٹ استعمال ہو بھی رہا ہے یا نہیں۔",
-    "source": "c22ab06b6afe"
+  "home.show-announcements-from-office-rutba-io-2": {
+    "text": "office.rutba.io سے اعلانات دکھائیں، دن میں تقریباً ایک بار۔ یہ ورژن اور آپریٹنگ سسٹم بھیجتا ہے، اور کسی بھی قسم کی کوئی شناخت نہیں، اس لیے دوسری طرف جو گنا جاتا ہے وہ \"کہیں کھولی گئی ایک کاپی\" ہے، آپ کبھی نہیں۔ ہمارے پاس یہ جاننے کا بھی یہی واحد طریقہ ہے کہ سوٹ استعمال ہو بھی رہا ہے یا نہیں۔",
+    "source": "b73b9c3abba1"
+  },
+  "studio.more-panel.show-control": {
+    "text": "شو کنٹرول",
+    "source": "2d90f07f7f32"
   },
   "sheets.ribbon.show-every-formula-instead-of-its": {
     "text": "ہر فارمولا اس کے نتیجے کے بجائے دکھائیں (Ctrl+`)",
@@ -27725,9 +28129,17 @@
     "text": "دکھائیں: ورک بک اسی طرح جیسے منتخب منظر نے اسے محفوظ رکھا تھا",
     "source": "218714768526"
   },
+  "studio.showing": {
+    "text": "دکھایا جا رہا ہے",
+    "source": "d604310a789a"
+  },
   "talk.meet-lines.showing-their-screen": {
     "text": "اپنی اسکرین دکھا رہے ہیں",
     "source": "1c428d39d527"
+  },
+  "studio.window.showing-name": {
+    "text": "دکھایا جا رہا ہے: {name}",
+    "source": "d7f4ff2d6517"
   },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "صرف دکھانے پر، الفاظ معیاری رفتار سے ٹائپ ہوتے ہیں۔",
@@ -28084,6 +28496,10 @@
   "video.export.size-in-mb": {
     "text": "سائز MB میں",
     "source": "1ec351446cd3"
+  },
+  "studio.more-panel.size-quality-folder-and-countdown": {
+    "text": "سائز، معیار، فولڈر اور الٹی گنتی",
+    "source": "1ef626dc6e82"
   },
   "mail.size-larger-or-smaller-than": {
     "text": "سائز: اس سے بڑا یا چھوٹا",
@@ -28497,6 +28913,10 @@
     "text": "ہٹایا گیا کچھ مواد کالعدم کریں سے واپس نہیں لایا جا سکتا۔ اگر دوبارہ ضرورت ہو تو پہلے ایک نقل محفوظ کر لیں۔",
     "source": "a0c21edec972"
   },
+  "common.somebody": {
+    "text": "کوئی",
+    "source": "9a220ba2513a"
+  },
   "talk.meet-lines.somebody-in-the-meeting-cannot-be": {
     "text": "میٹنگ میں کسی شخص کو یہاں سنا یا دیکھا نہیں جا سکتا: ان کے ٹاک (Talk) کی کاپی میں مختلف کلید ہے۔ انہیں میٹنگ چھوڑ کر دوبارہ شامل ہونا ہوگا۔",
     "source": "0e0076b93070"
@@ -28689,6 +29109,14 @@
     "text": "صرف آواز",
     "source": "cabb0be037cd"
   },
+  "studio.end-card.sound-was-heard": {
+    "text": "آواز سنی گئی۔",
+    "source": "214e8c504162"
+  },
+  "studio.end-card.sound-was-sent-but-nothing-was": {
+    "text": "آواز بھیجی گئی، مگر اس میں کچھ سنائی نہیں دیا۔ اپنا مائیکروفون جانچیں۔",
+    "source": "e93785bd865b"
+  },
   "slides.ribbon.sound-what-plays-as-this-slide": {
     "text": "آواز: اس سلائیڈ کے آنے پر کیا بجے (سوئٹ کی آوازوں میں سے کوئی، آپ کی اپنی WAV، یا وہ جو پچھلی آواز کو روک دے)",
     "source": "24c8333f6a54"
@@ -28712,6 +29140,10 @@
   "home.source-code": {
     "text": "سورس کوڈ",
     "source": "bf046c7395cb"
+  },
+  "common.source-code-and-licence": {
+    "text": "سورس کوڈ اور لائسنس",
+    "source": "5d8ad4f08dcf"
   },
   "engine.source-references-overlap-destination-area": {
     "text": "ماخذ کے حوالے منزل کے علاقے پر چڑھے ہوئے ہیں۔",
@@ -29124,9 +29556,9 @@
     "text": "کچھ شروع کریں",
     "source": "0c4b50ca224b"
   },
-  "studio.sources-column.start-the-picture-coming-in": {
-    "text": "آنے والی تصویر شروع کریں۔",
-    "source": "56869f2e5166"
+  "studio.sources-column.start-the-picture": {
+    "text": "تصویر شروع کریں",
+    "source": "980dfcc7c6e4"
   },
   "slides.ribbon.start-the-show-at-the-first": {
     "text": "شو پہلی سلائیڈ سے شروع کریں (F5)",
@@ -29348,9 +29780,9 @@
     "text": "شیئر کرنا بند کریں",
     "source": "b2c78147ed57"
   },
-  "studio.sources-column.stop-the-picture-coming-in": {
-    "text": "آنے والی تصویر روکیں۔",
-    "source": "ca43a20e3d0b"
+  "studio.sources-column.stop-the-picture": {
+    "text": "تصویر روکیں",
+    "source": "257b1e3885ee"
   },
   "studio.keys-list.stop-the-recording": {
     "text": "ریکارڈنگ بند کریں",
@@ -29363,6 +29795,18 @@
   "talk.stop-the-ring-the-call-still": {
     "text": "گھنٹی روکیں۔ کال پھر بھی جواب کا انتظار کرتی ہے۔",
     "source": "5e8197b527a9"
+  },
+  "mail.stop-trusting": {
+    "text": "اعتماد ختم کریں",
+    "source": "acbfaacb08d5"
+  },
+  "mail.stop-trusting-entry": {
+    "text": "{entry} پر اعتماد ختم کریں؟",
+    "source": "873172aa568f"
+  },
+  "studio.live-bar.stop-trying": {
+    "text": "کوشش بند کریں",
+    "source": "859edf64ff53"
   },
   "sheets.dialogs.stop-value": {
     "text": "اختتامی قدر",
@@ -29427,6 +29871,14 @@
   "broadcast.live-dialog.stream-key": {
     "text": "اسٹریم کی",
     "source": "d69b9cdd3dc4"
+  },
+  "broadcast.live-dialog.stream-key-for-the-tall-one": {
+    "text": "لمبی والی کی اسٹریم کی",
+    "source": "a41fcbd2d5e3"
+  },
+  "broadcast.live-dialog.stream-key-for-the-wide-one": {
+    "text": "چوڑی والی کی اسٹریم کی",
+    "source": "d0f8436505e1"
   },
   "contacts.street": {
     "text": "گلی",
@@ -29903,10 +30355,6 @@
     "text": "ہٹائیں",
     "source": "2f9fb8131060"
   },
-  "studio.shared.take-picture": {
-    "text": "تصویر لیں",
-    "source": "52104e8428b2"
-  },
   "studio.settings-dialog.take-picture-of": {
     "text": "تصویر کس کی لیں",
     "source": "f693d3770b0f"
@@ -30146,6 +30594,10 @@
   "common.tall": {
     "text": "لمبا",
     "source": "0eeb7800d4d0"
+  },
+  "broadcast.live-dialog.tall-needs-a-key-of-its": {
+    "text": "لمبی والی کو اپنی الگ کی درکار ہے۔ اب نہیں ہے تو بعد میں \"میری اسٹریمز\" سے شامل کریں: چوڑی والی اکیلی بھی چلتی ہے۔",
+    "source": "b44a52317f7a"
   },
   "studio.live-bar.tall-streams": {
     "text": "لمبی اسٹریمز",
@@ -30779,6 +31231,10 @@
     "text": "یہ وقت میٹنگ کے لیے استعمال نہیں کیا جا سکتا۔",
     "source": "82359a1b0796"
   },
+  "studio.end-card.that-was-too-short-to-say": {
+    "text": "یہ اتنا مختصر تھا کہ اندازہ نہیں ہو سکتا۔ چند سیکنڈ اور آزمائیں۔",
+    "source": "ab5238760d1d"
+  },
   "engine.that-window-has-closed-since-the": {
     "text": "فہرست بننے کے بعد سے یہ ونڈو بند ہو چکی ہے۔",
     "source": "c7352c412f96"
@@ -30810,6 +31266,10 @@
   "ai-tools.the-ai-tools-may-also-ask": {
     "text": "AI ٹولز بھیجنے، یا سرور پر لکھنے کی درخواست بھی کر سکتے ہیں۔ ہر ایک پہلے آپ کو رتبہ آفس (Rutba Office) میں دکھایا جاتا ہے اور صرف تب کیا جاتا ہے جب آپ اس کا بٹن دبائیں۔",
     "source": "1cc5468a2cc5"
+  },
+  "ai-tools.the-ai-tools-may-also-set": {
+    "text": "جب تک نشر نہ ہو رہا ہو، AI ٹولز اسے ترتیب بھی دے سکتے ہیں: منظر، ماخذ اور کون سی اسٹریمز منتخب ہیں۔ لائیو جانا اور ختم کرنا آپ ہی کے پاس رہتا ہے۔",
+    "source": "98986f056491"
   },
   "ai-tools.the-ai-tools-may-read-it": {
     "text": "AI ٹولز اسے پڑھ سکتے ہیں اور اس کمپیوٹر پر رکھی جانے والی نئی چیزیں تیار کر سکتے ہیں: مسودے، ایونٹس، روابط، فائلیں اور ریکارڈز۔ کچھ نہیں بھیجا جاتا۔",
@@ -30938,6 +31398,14 @@
   "video.inspector.the-brand-kit-logo": {
     "text": "برانڈ کٹ کا لوگو",
     "source": "cee5b3c1d63e"
+  },
+  "studio.live-bar.the-broadcast-has-no-sound": {
+    "text": "نشریات میں آواز نہیں ہے۔",
+    "source": "15e8f181ac19"
+  },
+  "common.the-browsers-print-window": {
+    "text": "براؤزر کی پرنٹ ونڈو",
+    "source": "96f4b4fcd4a7"
   },
   "word.list-dialog.the-bullet-character": {
     "text": "بلٹ کا حرف۔",
@@ -31132,6 +31600,10 @@
       "other": "گفتگو: {count} پیغامات، سب سے پرانا پہلے۔"
     },
     "source": "d540b252262c"
+  },
+  "common.the-copy-did-not-work-try": {
+    "text": "کاپی نہیں ہو سکی۔ دوبارہ کوشش کریں۔",
+    "source": "c6a72c12f03f"
   },
   "sheets.the-copy-has-the-cells-and": {
     "text": "کاپی میں سیلز اور ان کے فارمیٹس ہیں۔ چارٹس، تصاویر، ٹیبلز اور PivotTables پہلی شیٹ پر ہی رہتے ہیں۔",
@@ -31431,6 +31903,10 @@
     "text": "اشاریہ Word کے INDEX فیلڈ کے طور پر لکھا جاتا ہے؛ اس اسکرین پر اور کاغذ پر یہ ایک کالم میں رکھا جاتا ہے، اور Word اسے منتخب کردہ کالمز میں رکھتا ہے۔",
     "source": "0982f67c44e0"
   },
+  "studio.live-bar.the-internet-line-is-too-slow": {
+    "text": "انٹرنیٹ لائن {names} کے لیے بہت سست ہے۔ تصویر کا کچھ حصہ چھوٹ سکتا ہے۔",
+    "source": "c0f7d1de6849"
+  },
   "calendar.words.the-invitation-is-attached-a-calendar": {
     "text": "دعوت نامہ منسلک ہے: کیلنڈر پروگرام اسے قبول کریں، عارضی اور انکار کریں کے ساتھ دکھاتا ہے۔",
     "source": "916e39ce6f00"
@@ -31589,6 +32065,10 @@
   "mail.parts.the-mail-server-would-not-delete-2": {
     "text": "میل سرور نے فولڈر {folder} حذف نہیں کیا۔ یہ اگلی بار میل حاصل کرنے پر واپس آ جائے گا۔",
     "source": "0b5a7fc882e4"
+  },
+  "mail.parts.the-mail-server-would-not-delete-3": {
+    "text": "میل سرور نے {folder} میں اس مسودے کی غیر خفیہ نقل حذف کرنے سے انکار کیا۔ اسے وہاں خود حذف کریں۔",
+    "source": "f0f263c94972"
   },
   "mail.parts.the-mail-server-would-not-keep": {
     "text": "میل سرور نے آپ کے بھیجے گئے پیغام کی کاپی {folder} میں نہیں رکھی۔ یہاں والی کاپی رکھی گئی ہے۔",
@@ -31934,10 +32414,6 @@
     "text": "تصویر جیسی ریکارڈ ہوگی",
     "source": "3192185479e5"
   },
-  "studio.live-panel.the-picture-as-it-will-go": {
-    "text": "تصویر جیسی نشر ہوگی",
-    "source": "bc06b3ee00fb"
-  },
   "video.inspector.the-picture-comes-up-from-black": {
     "text": "تصویر اس کلپ کے شروع میں سیاہ سے ابھرتی ہے اور اس کے آخر میں سیاہ میں مدھم ہو جاتی ہے۔",
     "source": "2181c1078bfc"
@@ -32173,6 +32649,10 @@
     "text": "{name} کی حفاظتی نقل {when} بنی تھی۔ اس کی {n} فائلیں ان لاک حالت میں، آپ کے چنے فولڈر کے اندر ایک نئے فولڈر میں لکھی جاتی ہیں۔ وہاں پہلے سے موجود کچھ نہیں بدلتا۔",
     "source": "a34f0ed2f93a"
   },
+  "common.the-same-as-going-live-with": {
+    "text": "لائیو جانے جیسا ہی، مگر باہر کچھ نہیں بھیجا جاتا۔ اسے کوئی نہیں دیکھ سکتا۔",
+    "source": "d9ad8172c191"
+  },
   "sheets.dialogs.the-same-for-all-of-them": {
     "text": "سب کے لیے یکساں",
     "source": "eef1cb1cfa61"
@@ -32259,6 +32739,10 @@
   "engine.the-server-answered-status-where-a": {
     "text": "فہرست مانگی گئی تھی، لیکن سرور نے جواب میں {status} دیا۔",
     "source": "5145a8cc61f8"
+  },
+  "common.the-server-closed-this-window-the": {
+    "text": "سرور نے یہ ونڈو بند کر دی۔ آپ کی تبدیلیوں کی تازہ ترین نقل رکھ لی گئی ہے۔",
+    "source": "f65b45231028"
   },
   "engine.the-server-did-not-accept-the": {
     "text": "سرور نے صارف نام اور پاس ورڈ قبول نہیں کیا۔",
@@ -32384,6 +32868,14 @@
     "text": "ماخذ صرف پڑھنے کے لیے کھولے گئے؛ ان میں کچھ نہیں بدلا گیا۔",
     "source": "86f0cb858980"
   },
+  "studio.end-card.the-speed-did-not-hold-made": {
+    "text": "رفتار برقرار نہیں رہی: {asked} میں سے {made} تصاویر فی سیکنڈ۔ دوسرے پروگرام بند کریں، یا ترتیبات میں چھوٹا سائز منتخب کریں۔",
+    "source": "358da5a6abdb"
+  },
+  "studio.end-card.the-speed-held-made-of-asked": {
+    "text": "رفتار برقرار رہی: {asked} میں سے {made} تصاویر فی سیکنڈ، {mbps} Mb/s پر۔",
+    "source": "1aaab719ba15"
+  },
   "review.the-spelling-check-could-not-start": {
     "text": "ہجے کی جانچ شروع نہیں ہو سکی۔",
     "source": "5ed0ab131866"
@@ -32507,6 +32999,10 @@
   "video.inspector.the-transition-into-this-clip-is": {
     "text": "اس کلپ میں آنے والی ٹرانزیشن اس کے داخلے کا راستہ ہے۔",
     "source": "580927f3dd13"
+  },
+  "common.the-trash-is-empty": {
+    "text": "ردی خالی ہے۔",
+    "source": "e4ceae891bb3"
   },
   "common.the-two-passwords-are-not-the": {
     "text": "دونوں پاس ورڈ ایک جیسے نہیں ہیں۔",
@@ -32724,6 +33220,10 @@
     "text": "اس پریزنٹیشن میں کوئی تبصرہ نہیں ہے۔",
     "source": "8c381d208a0d"
   },
+  "common.there-are-no-folders-here": {
+    "text": "یہاں کوئی فولڈر نہیں۔",
+    "source": "745abed4aab4"
+  },
   "shell.there-are-no-other-windows": {
     "text": "کوئی اور ونڈو نہیں ہے۔",
     "source": "4f4db1f75e78"
@@ -32748,6 +33248,10 @@
     "text": "وہاں {name} نام کا فولڈر پہلے سے موجود ہے۔",
     "source": "a6b783d2a832"
   },
+  "common.there-is-a-later-copy-of": {
+    "text": "{name} کی ایک بعد والی نقل ہے جو محفوظ نہیں ہوئی تھی۔",
+    "source": "044cc5ef9815"
+  },
   "image.there-is-a-selection-these-change": {
     "text": "ایک انتخاب موجود ہے: یہ صرف منتخب حصے کو بدلتے ہیں، اپنی الگ پرت پر۔ پوری تصویر بدلنے کے لیے انتخاب ختم کریں (Ctrl+D)۔",
     "source": "dddfc8822eae"
@@ -32763,6 +33267,14 @@
   "engine.there-is-already-a-custom-show": {
     "text": "\"{name}\" نام کا حسبِ ضرورت شو پہلے سے موجود ہے۔",
     "source": "f41bec4b8848"
+  },
+  "common.there-is-already-a-file-called": {
+    "text": "یہاں {name} نام کی فائل پہلے سے ہے۔",
+    "source": "35dc6a917cc1"
+  },
+  "common.there-is-already-a-folder-called": {
+    "text": "یہاں {name} نام کا فولڈر پہلے سے ہے۔",
+    "source": "fbbcb10ab7d6"
   },
   "engine.there-is-already-a-worksheet-called": {
     "text": "\"{n}\" نام کی ورک شیٹ پہلے سے موجود ہے",
@@ -33254,13 +33766,37 @@
     "text": "یہ کمپیوٹر اس سرٹیفکیٹ کو نہیں جانچ سکتا، کیونکہ کیمرے اکثر اپنا سرٹیفکیٹ خود بناتے ہیں۔ اس پر صرف تب بھروسہ کریں جب فنگر پرنٹ وہی ہو جو کیمرے کی اپنی ترتیبات میں ہے۔",
     "source": "605ca796b1c8"
   },
+  "studio.live-bar.this-computer-cannot-go-live-yet": {
+    "text": "یہ کمپیوٹر ابھی لائیو نہیں جا سکتا",
+    "source": "388f3b63dd14"
+  },
+  "studio.live-bar.this-computer-cannot-keep-up-some": {
+    "text": "یہ کمپیوٹر ساتھ نہیں دے پا رہا۔ تصویر کا کچھ حصہ چھوٹ رہا ہے۔",
+    "source": "50c5d35d29c4"
+  },
+  "broadcast.live.this-computer-cannot-make-a-live": {
+    "text": "یہ کمپیوٹر منتخب سائز اور رفتار کی لائیو تصویر نہیں بنا سکتا۔ یہ 1280 × 720 کی تصویر 30 فریم فی سیکنڈ پر بنا سکتا ہے۔",
+    "source": "9ed1e6af372c"
+  },
   "broadcast.live.this-computer-cannot-make-the-aac": {
     "text": "یہ کمپیوٹر وہ AAC آواز نہیں بنا سکتا جو لائیو اسٹریم کو درکار ہے۔",
     "source": "618259296483"
   },
+  "broadcast.live.this-computer-cannot-make-the-aac-2": {
+    "text": "یہ کمپیوٹر لائیو نشریات کے لیے درکار AAC آواز نہیں بنا سکتا۔ Windows کی ترتیبات میں اختیاری خصوصیات کھول کر Media Feature Pack شامل کریں اور کمپیوٹر دوبارہ چلائیں۔ ریکارڈنگ پہلے کی طرح چلتی ہے۔",
+    "source": "be072933931f"
+  },
   "broadcast.live.this-computer-cannot-make-the-h": {
     "text": "یہ کمپیوٹر وہ H.264 تصویر نہیں بنا سکتا جو لائیو اسٹریم کو درکار ہے۔",
     "source": "a62cd6f5be9a"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-2": {
+    "text": "یہ کمپیوٹر لائیو نشریات کے لیے درکار H.264 تصویر نہیں بنا سکتا۔ گرافکس کارڈ کا ڈرائیور اپ ڈیٹ کر کے دوبارہ چلائیں۔ Windows کے N ایڈیشن پر پہلے Media Feature Pack شامل کریں۔ ریکارڈنگ پہلے کی طرح چلتی ہے۔",
+    "source": "f41d3724f320"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-3": {
+    "text": "یہ کمپیوٹر لائیو نشریات کے لیے درکار H.264 تصویر نہیں بنا سکتا۔ گرافکس کارڈ کا ڈرائیور اپ ڈیٹ کر کے دوبارہ چلائیں۔ ریکارڈنگ پہلے کی طرح چلتی ہے۔",
+    "source": "fff401f6a81b"
   },
   "studio.net-camera-words.this-computer-cannot-show-the-cameras": {
     "text": "یہ کمپیوٹر کیمرے کی H.265 تصویر نہیں دکھا سکتا۔ کیمرے کی اپنی ترتیبات میں اس اسٹریم کی ویڈیو H.264 پر سیٹ کریں۔",
@@ -33278,6 +33814,10 @@
     "text": "یہ کمپیوٹر رتبہ آفس (Rutba Office) کی اطلاعات نہیں دکھاتا۔ منتظر چیزیں پھر بھی گھڑی کے پاس اس کے آئکن پر گنی جاتی ہیں۔",
     "source": "0946a46fa6b1"
   },
+  "broadcast.live.this-computer-has-no-aac-sound": {
+    "text": "اس کمپیوٹر میں AAC آواز کا انکوڈر نہیں، جو ہر لائیو نشریات کو درکار ہے۔ کسی دوسرے کمپیوٹر سے اسٹریم کریں۔ ریکارڈنگ پہلے کی طرح چلتی ہے۔",
+    "source": "2c202c23e7e6"
+  },
   "studio.this-computer-has-no-keystore-to": {
     "text": "اس کمپیوٹر میں پاس ورڈ محفوظ رکھنے کے لیے کوئی کی اسٹور نہیں، اس لیے کیمرہ پاس ورڈ کے ساتھ شامل نہیں کیا جاتا۔",
     "source": "72d201a958d1"
@@ -33293,9 +33833,21 @@
     },
     "source": "c87bafdc6eef"
   },
+  "studio.window.this-computer-is-on-its-battery": {
+    "text": "یہ کمپیوٹر بیٹری پر ہے۔ اگر دیر لگے گی تو اسے بجلی سے جوڑ لیں۔",
+    "source": "816f4fcbcd2b"
+  },
   "common.this-computer-only": {
     "text": "صرف یہ کمپیوٹر",
     "source": "601b7ae9d3a9"
+  },
+  "studio.live-bar.this-computer-stays-awake-until-you": {
+    "text": "جب تک آپ نہ روکیں یہ کمپیوٹر جاگتا رہتا ہے۔ ڈھکن بند کرنے یا بیٹری ختم ہونے سے نشریات پھر بھی ختم ہو جائیں گی۔",
+    "source": "fd8f4c02d6ad"
+  },
+  "studio.window.this-computer-stays-awake-until-you": {
+    "text": "جب تک آپ نہ روکیں یہ کمپیوٹر جاگتا رہتا ہے۔ ڈھکن بند کرنے یا بیٹری ختم ہونے سے ریکارڈنگ پھر بھی ختم ہو جائے گی۔",
+    "source": "0af4adee675c"
   },
   "voices-dialog.this-computer-uses-languages-add-it": {
     "forms": {
@@ -33375,6 +33927,10 @@
   "word.ribbon.this-document-again-in-another-window": {
     "text": "یہی دستاویز دوبارہ، ایک اور ونڈو میں",
     "source": "81b40297b357"
+  },
+  "common.this-document-had-to-be-closed": {
+    "text": "یہ دستاویز سرور پر بند کرنی پڑی۔ آپ کی تبدیلیوں کی تازہ ترین نقل رکھ لی گئی ہے۔",
+    "source": "add87207ebee"
   },
   "engine.this-document-has-never-been-saved": {
     "text": "یہ دستاویز کبھی محفوظ نہیں کی گئی، اس لیے اسے ایک نام درکار ہے۔",
@@ -33519,6 +34075,10 @@
   "locker.this-folder-is-no-longer-in": {
     "text": "یہ فولڈر اب لاکر میں نہیں، اس لیے نقل کو جانچنے کے لیے کچھ نہیں۔ اس پر لکھ کر اسے ہٹا دیا جائے گا۔ اسے واپس نہیں کیا جا سکتا۔",
     "source": "016e4d7f2c7a"
+  },
+  "common.this-folder-is-read-only-choose": {
+    "text": "یہ فولڈر صرف پڑھنے کے لیے ہے۔ کوئی اور چنیں۔",
+    "source": "39ca82441bf4"
   },
   "mail.this-folder-search-only-the-folder": {
     "text": "یہ فولڈر: صرف کھلے ہوئے فولڈر میں تلاش کریں",
@@ -33979,6 +34539,10 @@
     "text": "اس سلائیڈ کی ٹرانزیشن اب ہر سلائیڈ پر ہے",
     "source": "06a8481a47e7"
   },
+  "broadcast.live-dialog.this-stream-is-part-of-the": {
+    "text": "یہ اسٹریم اب نشریات کا حصہ ہے۔ اسے ہٹانے سے یہ رک جائے گی۔",
+    "source": "8fe9b572cc29"
+  },
   "video.export.this-system-cannot-record-video": {
     "text": "یہ سسٹم ویڈیو ریکارڈ نہیں کر سکتا۔",
     "source": "5e1d9b2ef85b"
@@ -34014,6 +34578,10 @@
   "slides.this-video-plays-in-powerpoint-this": {
     "text": "یہ ویڈیو PowerPoint میں چلتی ہے؛ یہ ونڈو اس کی تصویر نہیں دکھا سکتی، اس لیے یہ ایک سادہ پوسٹر کی صورت میں نظر آتی ہے۔",
     "source": "d7fae08ff39e"
+  },
+  "read-aloud.bar.this-voice-is-slow-on-this": {
+    "text": "یہ آواز اس کمپیوٹر پر سست ہے۔",
+    "source": "3320630426e9"
   },
   "mail.this-week": {
     "text": "اس ہفتے",
@@ -34054,6 +34622,10 @@
   "sheets.design.this-workbook-name": {
     "text": "یہ ورک بک: {name}",
     "source": "c3a79b4c98e7"
+  },
+  "common.this-works-in-the-rutba-office": {
+    "text": "یہ Rutba Office ڈیسک ٹاپ پروگرام میں کام کرتا ہے۔ یہ آن لائن ورژن کا حصہ نہیں۔",
+    "source": "2f3eb5455a03"
   },
   "calendar.room-desk.this-works-only-while-this-copy": {
     "text": "یہ تبھی کام کرتا ہے جب Office کی یہ کاپی اس کمپیوٹر پر کھلی ہو۔ بند رہنے پر میل کمرے کے ان باکس میں رکی رہتی ہے اور Office اگلی بار کھلنے پر اس کا جواب دیا جاتا ہے۔",
@@ -34649,6 +35221,10 @@
     "text": "جالی",
     "source": "ef64848a4dfe"
   },
+  "studio.end-card.trial-ended": {
+    "text": "آزمائش ختم ہوئی",
+    "source": "ca3e2ae82ec1"
+  },
   "common.triangle": {
     "text": "مثلث",
     "source": "a0252691b5dc"
@@ -34745,6 +35321,10 @@
     "text": "دوبارہ کوشش کریں",
     "source": "d8b8392e2c54"
   },
+  "common.try-it-first": {
+    "text": "پہلے آزما لیں",
+    "source": "07cff7eceeb9"
+  },
   "template-gallery.try-other-words": {
     "text": "دوسرے الفاظ آزمائیں۔",
     "source": "2a5ed12cfe24"
@@ -34752,6 +35332,10 @@
   "talk.meeting.try-the-microphone-again": {
     "text": "مائیکروفون دوبارہ آزمائیں",
     "source": "a9a9b0e3cf5e"
+  },
+  "studio.trying-nobody-can-see-this": {
+    "text": "آزمائش: اسے کوئی نہیں دیکھ سکتا",
+    "source": "aa31cd4427a6"
   },
   "image.insert.tue": {
     "text": "منگل",
@@ -34817,6 +35401,18 @@
     "text": "Windows Hello بند کریں",
     "source": "52ba933205f0"
   },
+  "studio.live-bar.turn-off-the-tall-streams": {
+    "text": "لمبی اسٹریمز بند کریں؟",
+    "source": "98ff52da21bd"
+  },
+  "studio.live-bar.turn-off-the-wide-streams": {
+    "text": "چوڑی اسٹریمز بند کریں؟",
+    "source": "05704c35f433"
+  },
+  "studio.live-bar.turn-off-name": {
+    "text": "{name} بند کریں؟",
+    "source": "855e3180196a"
+  },
   "locker.turn-on-touch-id": {
     "text": "Touch ID آن کریں",
     "source": "0269040c7172"
@@ -34845,6 +35441,14 @@
     "text": "صفحے کی آواز چالو کریں",
     "source": "d2af1c3fd2d7"
   },
+  "studio.sources-column.turn-name-off": {
+    "text": "{name} بند کریں",
+    "source": "1ad657221f37"
+  },
+  "studio.sources-column.turn-name-on": {
+    "text": "{name} چلائیں",
+    "source": "52c1d65f4446"
+  },
   "word.drawings.turn-hold-shift-for-steps-of": {
     "text": "گھمائیں: 15° کے وقفوں کے لیے Shift دبائے رکھیں",
     "source": "33a28bd614b9"
@@ -34856,6 +35460,10 @@
   "voices-dialog.turned-off-withdrawn-by-its-makers": {
     "text": "بند: بنانے والوں نے واپس لے لیا",
     "source": "14e4c1da3583"
+  },
+  "studio.live-bar.turning-it-off-stops-this-stream": {
+    "text": "اسے بند کرنے سے یہ اسٹریم رک جاتی ہے۔ نشریات کھلی رہتی ہیں۔",
+    "source": "ff02d50542da"
   },
   "colour.names.turquoise": {
     "text": "فیروزی",
@@ -35005,13 +35613,13 @@
     "text": "الفاظ لکھیں تو وہ کہیں بھی مل جائیں گے، متن سمیت۔ ان میں سے کوئی بھی شامل کریں؛ تلاش میں شامل کرنے کے لیے کسی پر کلک کریں۔",
     "source": "e72e37f629a5"
   },
-  "studio.spoken-run.type-words-to-show-read-aloud": {
-    "text": "ساتھ ساتھ الفاظ لکھیں: دکھانے، بلند آواز سے پڑھنے یا دونوں کے لیے",
-    "source": "ab4c38c0c662"
-  },
   "video.type-words-to-show-read-aloud": {
     "text": "پلے ہیڈ پر الفاظ لکھیں: دکھانے، بلند آواز سے پڑھنے یا دونوں کے لیے",
     "source": "af653107afac"
+  },
+  "studio.more-panel.type-words-and-have-them-shown": {
+    "text": "الفاظ لکھیں، اور انہیں دکھائیں، بلند آواز میں پڑھوائیں، یا دونوں",
+    "source": "9e53baf76278"
   },
   "slides.comments.type-your-comment-mentions-someone": {
     "text": "اپنا تبصرہ لکھیں… @ سے کسی کا ذکر ہوتا ہے",
@@ -35089,13 +35697,13 @@
     "text": "کالعدم کریں / دوبارہ کریں",
     "source": "49c1588ef595"
   },
-  "studio.keys-list.undo-a-change-made-in-set": {
-    "text": "\"سیٹ اپ\" میں کی گئی تبدیلی کالعدم کریں",
-    "source": "9136f48bbaa2"
+  "studio.keys-list.undo-a-change-made-in-arrange": {
+    "text": "\"مرتب کریں\" کی تبدیلی کالعدم کریں",
+    "source": "1a58d737576c"
   },
-  "studio.window.undo-a-change-made-in-set": {
-    "text": "\"سیٹ اپ\" میں کی گئی تبدیلی کالعدم کریں (Ctrl+Z)۔ {panel} پینل پر کی گئی تبدیلیاں کالعدم نہیں ہوتیں۔",
-    "source": "4d0e3104348f"
+  "studio.window.undo-a-change-made-in-arrange": {
+    "text": "\"مرتب کریں\" کی تبدیلی کالعدم کریں (Ctrl+Z)۔ {panel} پینل کی تبدیلیاں کالعدم نہیں ہوتیں۔",
+    "source": "d95487210fc5"
   },
   "mail.undo-window": {
     "text": "کالعدم کرنے کی مہلت",
@@ -35540,6 +36148,10 @@
     "text": "استعمال کریں",
     "source": "c36d819e7bc6"
   },
+  "studio.live-bar.use-1280-720": {
+    "text": "1280 × 720 استعمال کریں",
+    "source": "3a522c3938e5"
+  },
   "sheets.queries.use-first-row-as-headers": {
     "text": "پہلی قطار کو ہیڈرز کے طور پر استعمال کریں",
     "source": "c3facef58f6d"
@@ -35639,6 +36251,10 @@
   "studio.record-extras.use-the-screen": {
     "text": "اسکرین استعمال کریں",
     "source": "d1ee28081f95"
+  },
+  "read-aloud.bar.use-the-system-voice": {
+    "text": "سسٹم کی آواز استعمال کریں",
+    "source": "53a751acc4cc"
   },
   "mail.use-these-servers": {
     "text": "یہ سرور استعمال کریں",
@@ -35752,13 +36368,25 @@
     "text": "ورژن {version} تیار ہے۔ اپ ڈیٹ کے لیے دوبارہ شروع کریں، ورنہ ایپ بند کرنے پر یہ انسٹال ہو جائے گا۔",
     "source": "597cef31b5bb"
   },
+  "common.version-version-running-in-your-browser": {
+    "text": "ورژن {version}، آپ کے براؤزر میں چل رہا ہے۔",
+    "source": "f952730af423"
+  },
   "qrcode.version-version-n-by-n-modules": {
     "text": "ورژن {version}، {n} ضرب {n} ماڈیول",
     "source": "062f382fbcf2"
   },
+  "common.versions": {
+    "text": "ورژن",
+    "source": "f89ea27036ac"
+  },
   "locker.versions-kept-of-each-file": {
     "text": "ہر فائل کے رکھے گئے ورژن",
     "source": "d0dadd49eff8"
+  },
+  "common.versions-of-name": {
+    "text": "{name} کے ورژن",
+    "source": "498bb3f45bb8"
   },
   "common.vertical": {
     "text": "عمودی",
@@ -36128,6 +36756,10 @@
     "text": "اس پتے پر جواب دینے والی چیز کیمرے کی اسٹریم نہیں ہے۔ دوبارہ کوشش کی جا رہی ہے۔",
     "source": "87d5fe1b7097"
   },
+  "studio.more-panel.what-each-key-does-here": {
+    "text": "یہاں ہر کلید کیا کرتی ہے",
+    "source": "cccf049f8b53"
+  },
   "talk.report.what-happened-if-you-want-to": {
     "text": "کیا ہوا، اگر آپ بتانا چاہیں",
     "source": "ad9d5c00cb5e"
@@ -36176,6 +36808,10 @@
     "text": "سطروں کا کام",
     "source": "573064e5a609"
   },
+  "common.what-the-link-lets-somebody-do": {
+    "text": "لنک کیا کرنے دیتا ہے",
+    "source": "1c063e3ceca5"
+  },
   "word.dialogs.what-the-table-is": {
     "text": "یہ ٹیبل کیا ہے",
     "source": "453e2e17e07c"
@@ -36216,13 +36852,9 @@
     "text": "کیا برآمد کیا گیا",
     "source": "30bb99005008"
   },
-  "studio.record-extras.what-will-be-made": {
-    "text": "کیا بنایا جائے گا",
-    "source": "5ad7fe261b80"
-  },
-  "studio.record-extras.what-will-be-made-and-where": {
-    "text": "کیا بنایا جائے گا، اور کہاں۔ اسے ترتیبات میں بدلیں۔",
-    "source": "273f81d58814"
+  "common.what-was-not-saved-in-it": {
+    "text": "اس میں جو محفوظ نہیں ہوا وہ ضائع ہو جائے گا۔",
+    "source": "e4f5198ceeda"
   },
   "common.what-you-do-in-a-line": {
     "text": "آپ کیا کرتے ہیں، ایک سطر میں",
@@ -36235,6 +36867,10 @@
   "contacts.what-column-holds": {
     "text": "{column} میں کیا ہے",
     "source": "a86d67120618"
+  },
+  "common.what-name-may-do": {
+    "text": "{name} کیا کر سکتا ہے",
+    "source": "d83bec152d2d"
   },
   "base.people.what-role-may-do-with-table": {
     "text": "{role} {table} کے ساتھ کیا کر سکتا ہے",
@@ -36303,6 +36939,10 @@
   "template-gallery.where-a-project-stands-progress-milestones": {
     "text": "منصوبہ کہاں کھڑا ہے: پیش رفت، سنگ میل، خطرات اور اگلے اقدامات",
     "source": "39077b3adc07"
+  },
+  "broadcast.live-dialog.where-do-you-want-to-go": {
+    "text": "آپ کہاں لائیو جانا چاہتے ہیں؟",
+    "source": "285a50bca73f"
   },
   "video.inspector.where-it-colours": {
     "text": "یہ کہاں رنگ بدلتا ہے",
@@ -36395,6 +37035,10 @@
   "base.who-is-in-the-building-passes": {
     "text": "عمارت میں کون ہے، پاس، میزبان، ٹھیکیداروں کا تعارفی تربیتی عمل اور ترسیلات۔",
     "source": "b2307ab3ac50"
+  },
+  "ai-tools.who-is-told": {
+    "text": "کس کو اطلاع دی جاتی ہے",
+    "source": "f6fa41911eab"
   },
   "talk.server-share.who-may-hold-meetings-on-name": {
     "text": "{name}: کون میٹنگز منعقد کر سکتا ہے",
@@ -36764,6 +37408,10 @@
     "text": "اوپر کی ایپس کے اندر کام کرتے ہیں",
     "source": "d04fb4933f0b"
   },
+  "common.work-that-was-not-saved": {
+    "text": "غیر محفوظ کام",
+    "source": "6e9b9ec6e1df"
+  },
   "common.workbook": {
     "text": "ورک بک",
     "source": "26b91175df9d"
@@ -37049,6 +37697,10 @@
     "text": "آپ اس میٹنگ میں دوسرے کمپیوٹر پر شامل ہو چکے ہیں۔",
     "source": "c2cb6546c29d"
   },
+  "common.you-may-no-longer-change-name": {
+    "text": "آپ اب {name} کو نہیں بدل سکتے۔ اپنا کام نئی فائل میں رکھنے کے لیے \"بطور محفوظ کریں\" استعمال کریں۔",
+    "source": "094bf7eccbc3"
+  },
   "talk.lines.you-named-this-group-title": {
     "text": "آپ نے اس گروپ کا نام {title} رکھا",
     "source": "83c1de004ff9"
@@ -37089,6 +37741,10 @@
     "text": "آپ کو اس میٹنگ سے نکال دیا گیا ہے اور آپ اس میں دوبارہ شامل نہیں ہو سکتے۔",
     "source": "1b337da7a50e"
   },
+  "common.you-will-not-see-it-any": {
+    "text": "یہ آپ کو پھر نظر نہیں آئے گی۔ دوبارہ پانے کے لیے نئی دعوت درکار ہوگی۔",
+    "source": "16a5a7a5a807"
+  },
   "talk-words.you-will-record-this-meeting-on": {
     "text": "آپ یہ میٹنگ اپنے کمپیوٹر پر ریکارڈ کریں گے اور ریکارڈنگ کا اشتراک کر سکتے ہیں۔",
     "source": "358da48259cf"
@@ -37128,6 +37784,10 @@
   "talk.your-browser-opens-at-auth-rutba": {
     "text": "سائن ان کے لیے آپ کا براؤزر auth.rutba.io پر کھلتا ہے، جیسے رتبہ (Rutba) پر ہر جگہ۔",
     "source": "991246ea37de"
+  },
+  "common.your-browser-stopped-a-new-tab": {
+    "text": "آپ کے براؤزر نے نیا ٹیب کھلنے سے روک دیا۔",
+    "source": "f94c189f5ed7"
   },
   "calendar.invite-card.your-calendar-has-the-new-details": {
     "text": "آپ کے کیلنڈر میں نئی تفصیلات ہیں۔",
@@ -37876,6 +38536,10 @@
     "text": "فارمولے، جن کی جگہ ان کے نتائج آ جائیں گے",
     "source": "87296ee2c4f6"
   },
+  "common.from-the-folder-name": {
+    "text": "فولڈر {name} سے",
+    "source": "43c13c668d72"
+  },
   "common.from-format": {
     "text": "{format} سے",
     "source": "f7bacffaa6bc"
@@ -37887,6 +38551,10 @@
   "sheets.frozen-panes": {
     "text": "منجمد پینز",
     "source": "5b02a5498472"
+  },
+  "ai-tools-dialog.going-live-stays-yours": {
+    "text": "لائیو جانا آپ ہی کے ہاتھ میں رہتا ہے",
+    "source": "ad3fb0d4d78f"
   },
   "word.drawings.group": {
     "text": "گروپ",
@@ -39679,6 +40347,20 @@
     },
     "source": "225195d4df31"
   },
+  "ai-tools.count-line-there-is-more-than": {
+    "forms": {
+      "one": "{count} سطر۔ یہاں جتنا نظر آ رہا ہے اس سے زیادہ ہے: پورا پڑھنے کے لیے آخر تک اسکرول کریں۔",
+      "other": "{count} سطریں۔ یہاں جتنا نظر آ رہا ہے اس سے زیادہ ہے: پورا پڑھنے کے لیے آخر تک اسکرول کریں۔"
+    },
+    "source": "0d64ba83e7f7"
+  },
+  "ai-tools.count-line-you-have-reached-the": {
+    "forms": {
+      "one": "{count} سطر۔ آپ آخر تک پہنچ گئے ہیں۔",
+      "other": "{count} سطریں۔ آپ آخر تک پہنچ گئے ہیں۔"
+    },
+    "source": "b929404eedfe"
+  },
   "pdf.redact.count-link": {
     "forms": {
       "one": "{count} لنک",
@@ -40700,6 +41382,10 @@
     "text": "{names} آواز یا ویڈیو فائل نہیں ہے، اس لیے اسے فہرست میں شامل نہیں کیا گیا۔",
     "source": "47fb534b82d0"
   },
+  "studio.live-bar.names-will-stop-the-broadcast-stays": {
+    "text": "{names} رک جائے گا۔ نشریات کھلی رہیں گی۔",
+    "source": "34919fdb5cb3"
+  },
   "read-aloud.bar.name-added": {
     "text": "{name} (شامل کردہ)",
     "source": "5e0a009f158f"
@@ -40903,6 +41589,10 @@
     "text": "{name} اتنی میٹنگز منعقد کر رہا ہے جتنی کے لیے اسے ترتیب دیا گیا ہے۔",
     "source": "39d0e214aab5"
   },
+  "common.name-is-in-my-files": {
+    "text": "{name} \"میری فائلیں\" میں ہے۔",
+    "source": "1a8cb8cde6d6"
+  },
   "locker.name-is-in-an-older-format": {
     "text": "{name} ایک پرانے فارمیٹ میں ہے۔ اسے محفوظ کرنے پر اسی لاک فولڈر میں اس کے ساتھ {saved} بن جاتی ہے۔",
     "source": "25f899dbe396"
@@ -40975,6 +41665,10 @@
     "text": "{name} اپنی جگہ پر کھلا ہے، صرف پڑھنے کے لیے۔ تلاش کے لیے اس کی اشاریہ سازی ہو رہی ہے۔",
     "source": "749ec97c4e3a"
   },
+  "studio.more-panel.name-is-open-open-another-or": {
+    "text": "{name} کھلا ہے۔ دوسرا کھولیں، یا اسے بدلیں۔",
+    "source": "db011425b857"
+  },
   "talk.meet-lines.name-is-outside-the-hours-it": {
     "text": "{name} ان اوقات سے باہر ہے جن میں اسے میٹنگز کے لیے ترتیب دیا گیا ہے۔",
     "source": "0fd5a4d65419"
@@ -40994,6 +41688,10 @@
   "pdf.name-is-protected-and-its-pages": {
     "text": "{name} محفوظ شدہ ہے، اور اس کے صفحات ابھی داخل نہیں کیے جا سکتے۔",
     "source": "021690ba29f1"
+  },
+  "common.name-is-read-only-give-another": {
+    "text": "{name} صرف پڑھنے کے لیے ہے۔ کوئی اور نام دیں۔",
+    "source": "8121b7db3058"
   },
   "locker.name-is-ready-to-send": {
     "text": "{name} بھیجنے کے لیے تیار ہے",
@@ -41037,6 +41735,10 @@
   "talk.meet-lines.name-lets-people-in-you-can": {
     "text": "{name} کی اجازت سے لوگ اندر آتے ہیں: ان کے میٹنگ میں آنے کے بعد آپ کا داخلہ ہو سکے گا۔",
     "source": "a94d45e86dc5"
+  },
+  "common.name-may-now-be-open-for": {
+    "text": "ہو سکتا ہے {name} اب کہیں اور ترمیم کے لیے کھلا ہو۔ اپنی تبدیلیاں نئی فائل میں رکھنے کے لیے \"بطور محفوظ کریں\" استعمال کریں۔",
+    "source": "9e1d48e3b82d"
   },
   "talk.meet-lines.name-must-be-updated-before-it": {
     "text": "{name} اپ ڈیٹ ہونے کے بعد ہی میٹنگز منعقد کر سکے گا۔",
@@ -41566,6 +42268,18 @@
     "text": "{sender} کو محفوظ بھیجنے والوں میں شامل کیا گیا",
     "source": "ba44aad0cc85"
   },
+  "mail.sender-is-a-safe-sender-but": {
+    "text": "{sender} محفوظ مرسل ہے، مگر میل سرور نے ایسی کوئی جانچ درج نہیں کی کہ یہ پیغام اسی سے آیا، اس لیے حفاظت آن رہتی ہے۔",
+    "source": "7152d3b63e81"
+  },
+  "mail.sender-is-a-safe-sender-but-2": {
+    "text": "{sender} محفوظ مرسل ہے، مگر میل سرور کی جانچ اس کے بجائے کسی اور پتے کے لیے کامیاب ہوئی، اس لیے حفاظت آن رہتی ہے۔",
+    "source": "b2d28b0e5dc2"
+  },
+  "mail.sender-is-a-safe-sender-but-3": {
+    "text": "{sender} محفوظ مرسل ہے، مگر یہ پیغام میل سرور کی مرسل جانچ میں کامیاب نہیں ہوا، اس لیے حفاظت آن رہتی ہے۔",
+    "source": "727f5102e117"
+  },
   "sheets.sheet-is-protected-locked-cells-take": {
     "text": "{sheet} محفوظ ہے: مقفل سیلز میں ترمیم نہیں ہو سکتی۔",
     "source": "594b0cdf2a12"
@@ -41661,6 +42375,14 @@
     "text": "{type} ({fallback} کے طور پر چلایا گیا)",
     "source": "991e681df1b4"
   },
+  "common.used-of-total-used": {
+    "text": "{total} میں سے {used} استعمال",
+    "source": "86be292e903c"
+  },
+  "common.used-used": {
+    "text": "{used} استعمال",
+    "source": "ba2df5e9f5c2"
+  },
   "base.user-at-host-database-database": {
     "text": "{host} پر {user}، ڈیٹا بیس {database}۔",
     "source": "264f174b9c34"
@@ -41688,6 +42410,14 @@
   "talk.lines.who-cannot-be-put-in-any": {
     "text": "{who} کو مزید گروپس میں نہیں ڈالا جا سکتا۔",
     "source": "0f22eeabe17d"
+  },
+  "common.who-invites-you-to-edit-name": {
+    "text": "{who} آپ کو {name} میں ترمیم کی دعوت دیتا ہے",
+    "source": "2cb41b1f6c00"
+  },
+  "common.who-invites-you-to-view-name": {
+    "text": "{who} آپ کو {name} دیکھنے کی دعوت دیتا ہے",
+    "source": "20e72ba79254"
   },
   "talk.lines.who-left-this-group": {
     "text": "{who} نے یہ گروپ چھوڑ دیا",

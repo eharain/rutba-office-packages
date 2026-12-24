@@ -766,6 +766,14 @@
     "text": "Ήρθε άλλο πιστοποιητικό για αυτή τη διεύθυνση. Δεχτείτε το μόνο αν ξέρετε ότι άλλαξε. Εκδότης {issuer}, αποτύπωμα {thumbprint}.",
     "source": "03ccc7299849"
   },
+  "talk.a-draft-from-an-ai-app": {
+    "text": "Περιμένει ένα πρόχειρο από εφαρμογή AI. Ό,τι έχετε πληκτρολογήσει διατηρείται.",
+    "source": "9d3ffb4148a0"
+  },
+  "talk.a-draft-from-an-ai-app-2": {
+    "text": "Πρόχειρο από εφαρμογή AI. Δεν στάλθηκε: διαβάστε το πριν το στείλετε.",
+    "source": "d082631f3aa3"
+  },
   "engine.a-drawing-in-line-with-the": {
     "text": "Ένα σχέδιο στη γραμμή του κειμένου δεν ομαδοποιείται. Δώστε πρώτα σε καθένα αναδίπλωση (Διάταξη → Αναδίπλωση κειμένου).",
     "source": "8743a830e6cf"
@@ -1440,6 +1448,10 @@
     "text": "Διάρκεια στατικής εικόνας",
     "source": "5072abcdd14f"
   },
+  "studio.more-panel.a-still-of-the-picture-kept": {
+    "text": "Στιγμιότυπο της εικόνας, μαζί με τις εγγραφές",
+    "source": "688a602cf940"
+  },
   "engine.a-style-can-be-linked-to": {
     "text": "Ένα στυλ μπορεί να συνδεθεί με ένα μόνο επίπεδο.",
     "source": "520ee2613122"
@@ -1626,6 +1638,14 @@
   "base.ai-tools.ai-tools-for-name": {
     "text": "Εργαλεία AI για {name}",
     "source": "ace76f3fb0ec"
+  },
+  "ai-tools.ai-tools-may-also-ask-to": {
+    "text": "Τα εργαλεία AI μπορούν επίσης να ζητήσουν να στείλουν μήνυμα ή να φτιάξουν σύνδεσμο σύσκεψης. Κάθε αίτημα το βλέπετε πρώτα.",
+    "source": "0bf8cc4fbff2"
+  },
+  "ai-tools.ai-tools-may-also-put-words": {
+    "text": "Τα εργαλεία AI μπορούν επίσης να βάλουν κείμενο σε πλαίσιο μηνύματος ως πρόχειρο, για να το διαβάσετε και να το στείλετε εσείς.",
+    "source": "b6397d8c1cd1"
   },
   "ai-tools.ai-tools-on-for-this-session": {
     "text": "Εργαλεία AI ενεργά σε αυτή τη συνεδρία· καμία εφαρμογή AI συνδεδεμένη. Κάντε κλικ για αλλαγή.",
@@ -2215,6 +2235,14 @@
     "text": "Προσθήκη από αρχείο…",
     "source": "ca82b661b3c0"
   },
+  "common.add-from-this-computer": {
+    "text": "Προσθήκη από αυτόν τον υπολογιστή",
+    "source": "d5c477d26df4"
+  },
+  "talk.add-it-below": {
+    "text": "Προσθήκη από κάτω",
+    "source": "446bd0920e1f"
+  },
   "packs-dialog.add-it-with-add-or-remove": {
     "text": "Προσθέστε το με Προσθήκη ή κατάργηση εφαρμογών, ανοίγει στην επόμενη εκκίνηση.",
     "source": "c20c225b6f73"
@@ -2551,9 +2579,9 @@
     "text": "Διευθύνσεις, χωρισμένες με κόμμα. Η αποθήκευση με άτομα στη λίστα προτείνει μήνυμα με συνημμένη την πρόσκληση.",
     "source": "a3a16a162304"
   },
-  "broadcast.live-dialog.adds-two-streams-the-wide-one": {
-    "text": "Προστίθενται δύο ροές: η οριζόντια με αυτό το κλειδί και μια κάθετη. Η πλατφόρμα δίνει σε καθεμία δικό της κλειδί: προσθέστε το κλειδί της κάθετης από τις «Οι ροές μου».",
-    "source": "789084b8b111"
+  "broadcast.live-dialog.adds-two-streams-one-wide-and": {
+    "text": "Προσθέτει δύο ροές, μία πλατιά και μία ψηλή. Το {platform} δίνει στην καθεμία δικό της κλειδί.",
+    "source": "fffd0f4a0965"
   },
   "sheets.dialogs.add": {
     "text": "Προσθήκη…",
@@ -2646,6 +2674,10 @@
   "slides.ribbon.after": {
     "text": "Μετά:",
     "source": "13f844407f91"
+  },
+  "studio.end-card.again": {
+    "text": "Ξανά",
+    "source": "f72894d8fbb3"
   },
   "calendar.agenda": {
     "text": "Ατζέντα",
@@ -3010,6 +3042,10 @@
     "text": "Επίσης",
     "source": "3edc274f12ee"
   },
+  "ai-tools.also-in-the-file": {
+    "text": "Και στο αρχείο",
+    "source": "83fbc9bc6125"
+  },
   "studio.settings-dialog.also-keep-the-screen-camera-and": {
     "text": "Χωριστά και οθόνη, κάμερα και ήχος, ως επίπεδα στο Βίντεο",
     "source": "fe0ea013eeab"
@@ -3098,6 +3134,10 @@
     "text": "Μια εφαρμογή AI θέλει να το κάνει",
     "source": "eb649e8df174"
   },
+  "ai-tools.an-ai-app-wants-to-make": {
+    "text": "Μια εφαρμογή AI θέλει να φτιάξει σύνδεσμο σύσκεψης",
+    "source": "c9f814edc7be"
+  },
   "ai-tools.an-ai-app-wants-to-send": {
     "text": "Μια εφαρμογή AI θέλει να στείλει την πρόσκληση",
     "source": "f323fbcb05db"
@@ -3105,6 +3145,10 @@
   "ai-tools.an-ai-app-wants-to-send-2": {
     "text": "Μια εφαρμογή AI θέλει να στείλει το μήνυμα",
     "source": "5f36247bfc81"
+  },
+  "ai-tools.an-ai-app-wants-to-send-3": {
+    "text": "Μια εφαρμογή AI θέλει να στείλει αυτό το μήνυμα στο Talk",
+    "source": "a97181b1c425"
   },
   "ai-tools.an-ai-app-wants-to-write": {
     "text": "Μια εφαρμογή AI θέλει να γράψει σε μηχανή βάσης δεδομένων",
@@ -4145,6 +4189,14 @@
     "text": "Επαναφορά στο 100%",
     "source": "89fc360f012e"
   },
+  "studio.window.back-to-live": {
+    "text": "Πίσω στο Live",
+    "source": "5ae1fe13bb65"
+  },
+  "studio.window.back-to-record": {
+    "text": "Πίσω στην Εγγραφή",
+    "source": "b0a0b890653f"
+  },
   "base.people.back-to-my-own-view": {
     "text": "Πίσω στη δική μου προβολή",
     "source": "3927a537e49f"
@@ -4156,6 +4208,10 @@
   "pictures.back-to-the-folder-esc": {
     "text": "Πίσω στον φάκελο (Esc)",
     "source": "aa23bc700af4"
+  },
+  "studio.end-card.back-to-the-picture-ready-for": {
+    "text": "Πίσω στην εικόνα, έτοιμη για άλλη",
+    "source": "1a1a8a62ac22"
   },
   "contacts.back-to-your-contacts": {
     "text": "Πίσω στις επαφές σας",
@@ -4733,6 +4789,10 @@
     "text": "Μπροστά από το κείμενο",
     "source": "b01fa4d5591c"
   },
+  "studio.more-panel.bring-people-in-from-a-talk": {
+    "text": "Φέρτε άτομα από κλήση Talk",
+    "source": "835df721e808"
+  },
   "common.bring-to-front": {
     "text": "Μεταφορά σε πρώτο πλάνο",
     "source": "ce67c6954ace"
@@ -4740,6 +4800,10 @@
   "slides.bring-to-front": {
     "text": "Μεταφορά μπροστά",
     "source": "520cdb7e4609"
+  },
+  "studio.end-card.broadcast-ended": {
+    "text": "Η μετάδοση τελείωσε",
+    "source": "f3ac3dc5ab4f"
   },
   "object-insert.browse": {
     "text": "Περιήγηση",
@@ -5078,6 +5142,14 @@
   "voices-dialog.can-be-added-when-this-computer": {
     "text": "Μπορεί να προστεθεί όταν ο υπολογιστής είναι συνδεδεμένος",
     "source": "030abf4e9f18"
+  },
+  "common.can-edit": {
+    "text": "Επεξεργασία",
+    "source": "5abe9e1fbc5b"
+  },
+  "common.can-view": {
+    "text": "Μόνο προβολή",
+    "source": "151dc282a69e"
   },
   "common.can-down": {
     "text": "Δοχείο: κάτω",
@@ -5700,6 +5772,10 @@
     "text": "Κινεζικά (απλοποιημένα)",
     "source": "237635fca547"
   },
+  "studio.bottom-bar.choose": {
+    "text": "Επιλογή",
+    "source": "c7f937836f5d"
+  },
   "pdf.fields.choose-another": {
     "text": "Επιλογή άλλης…",
     "source": "3963347885c9"
@@ -5711,6 +5787,10 @@
   "pdf.choose-pdfs": {
     "text": "Επιλογή PDF",
     "source": "92b741211dd2"
+  },
+  "common.choose-save-as-pdf-in-the": {
+    "text": "Επιλέξτε Αποθήκευση ως PDF στο παράθυρο εκτύπωσης του προγράμματος περιήγησης για να τελειώσετε.",
+    "source": "cec5b7986430"
   },
   "pdf.fields.choose-a-picture": {
     "text": "Επιλογή εικόνας…",
@@ -5859,6 +5939,10 @@
   "video.ribbon.choose-one": {
     "text": "Επιλέξτε ένα",
     "source": "0b24aed53ab6"
+  },
+  "broadcast.live-dialog.choose-one-and-paste-its-stream": {
+    "text": "Επιλέξτε μία και επικολλήστε το κλειδί ροής της. Μπορείτε να προσθέσετε κι άλλες οποτεδήποτε, και βγαίνουν όλες μαζί.",
+    "source": "e39b9a43acff"
   },
   "apps-choice.choose-one-app-at-least": {
     "text": "Επιλέξτε τουλάχιστον μία εφαρμογή.",
@@ -7086,6 +7170,10 @@
     "text": "Αντιγραφή της μορφοποίησης από εδώ στην επόμενη επιλογή",
     "source": "385e4d1fba79"
   },
+  "common.copy-the-link": {
+    "text": "Αντιγραφή συνδέσμου",
+    "source": "53132f004487"
+  },
   "studio.guests.copy-the-meeting-link": {
     "text": "Αντιγραφή σύνδεσης σύσκεψης",
     "source": "dcf78a0af22e"
@@ -8141,6 +8229,10 @@
     "text": "Διαγραφή φακέλου…",
     "source": "1058d3b9f3b8"
   },
+  "common.delete-for-good": {
+    "text": "Οριστική διαγραφή",
+    "source": "1c92e637ec2b"
+  },
   "image.delete-inside-the-selection": {
     "text": "Διαγραφή μέσα στην επιλογή",
     "source": "753c8d4eb9ee"
@@ -8304,6 +8396,10 @@
   "sheets.delete-name": {
     "text": "Διαγραφή ονόματος {name}",
     "source": "3cf8146e529f"
+  },
+  "common.delete-name-for-good": {
+    "text": "Οριστική διαγραφή του {name};",
+    "source": "47b5dc4781a8"
   },
   "studio.delete-name": {
     "text": "Να διαγραφεί: {name};",
@@ -8512,6 +8608,10 @@
     "text": "Εργαλεία προγραμματιστή",
     "source": "85c1562cd9ce"
   },
+  "common.development-server-no-sign-in-this": {
+    "text": "Διακομιστής ανάπτυξης: χωρίς σύνδεση, μόνο αυτός ο υπολογιστής.",
+    "source": "8e164d41cb7d"
+  },
   "common.diagonal-brick": {
     "text": "Διαγώνια τούβλα",
     "source": "4f20dca8df66"
@@ -8576,13 +8676,33 @@
     "text": "Απόρριψη",
     "source": "eb1a70e39274"
   },
+  "common.discard-it": {
+    "text": "Απόρριψη",
+    "source": "b5d2509bcc41"
+  },
+  "talk.discard-the-draft": {
+    "text": "Απόρριψη προχείρου",
+    "source": "9ae7e2edc7f4"
+  },
   "image.discard-the-mark": {
     "text": "Απόρριψη του σημαδιού",
     "source": "d9da8058ca46"
   },
+  "common.discard-this-copy": {
+    "text": "Απόρριψη αυτού του αντιγράφου;",
+    "source": "69ef8f12d822"
+  },
   "image.discard-the-mark-being-drawn-esc": {
     "text": "Απόρριψη: το σημάδι που σχεδιάζεται (Esc)",
     "source": "b470c559e7d0"
+  },
+  "ai-tools-dialog.disconnect": {
+    "text": "Αποσύνδεση",
+    "source": "acfc5be785a9"
+  },
+  "ai-tools-dialog.disconnect-every-app-listed-they-may": {
+    "text": "Αποσύνδεση όλων των εφαρμογών της λίστας. Μπορούν να ξανασυνδεθούν όσο τα εργαλεία είναι ενεργά.",
+    "source": "3a03e54bba46"
   },
   "common.dismiss": {
     "text": "Παράβλεψη",
@@ -9739,6 +9859,10 @@
     "text": "Να λήξει η σύσκεψη για όλους;",
     "source": "da7516896163"
   },
+  "ai-tools-dialog.end-this-connection-the-app-may": {
+    "text": "Τερματισμός αυτής της σύνδεσης. Η εφαρμογή μπορεί να ξανασυνδεθεί όσο τα εργαλεία είναι ενεργά.",
+    "source": "c77ddb9acf7f"
+  },
   "calendar.end-time": {
     "text": "Ώρα λήξης",
     "source": "2e46006a5eeb"
@@ -10184,6 +10308,10 @@
   "video.inspector.everything-under-it": {
     "text": "Όλα όσα είναι από κάτω",
     "source": "fab977609714"
+  },
+  "studio.properties.exact-place": {
+    "text": "Ακριβής θέση",
+    "source": "b6a552c99414"
   },
   "word.references.example": {
     "text": "Παράδειγμα:",
@@ -10644,6 +10772,10 @@
   "image.file-size": {
     "text": "Μέγεθος αρχείου",
     "source": "ff0442941bd8"
+  },
+  "common.file-type": {
+    "text": "Τύπος αρχείου",
+    "source": "ea1df05210c2"
   },
   "locker.file-types": {
     "text": "Τύποι αρχείων",
@@ -11328,13 +11460,13 @@
     "text": "Ακολούθηση ομιλητή",
     "source": "4cfa66ea8839"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-microphone": {
-    "text": "Η Ακολούθηση ομιλητή χρειάζεται ένα μικρόφωνο για κάθε άτομο. Προσθέστε πρώτα τα μικρόφωνα στη Ρύθμιση.",
-    "source": "0ed3568284a6"
+  "studio.follow-pair.follow-the-speaker-needs-a-microphone-2": {
+    "text": "Η Ακολούθηση ομιλητή χρειάζεται μικρόφωνο για κάθε άτομο. Προσθέστε πρώτα τα μικρόφωνα στην Τακτοποίηση.",
+    "source": "e606360ec378"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-shot": {
-    "text": "Η Ακολούθηση ομιλητή χρειάζεται ένα πλάνο για κάθε άτομο. Δημιουργήστε το πρώτα στη Ρύθμιση.",
-    "source": "07fc69f3ea52"
+  "studio.follow-pair.follow-the-speaker-needs-a-shot-2": {
+    "text": "Η Ακολούθηση ομιλητή χρειάζεται πλάνο για κάθε άτομο. Δημιουργήστε το πρώτα στην Τακτοποίηση.",
+    "source": "d7f25b62a353"
   },
   "studio.tall-frame.follow-the-wide-again": {
     "text": "Ξανά όπως η φαρδιά εικόνα",
@@ -11900,6 +12032,10 @@
     "text": "Από την προέλευση",
     "source": "81519979cbb6"
   },
+  "common.from-this-computer": {
+    "text": "Από αυτόν τον υπολογιστή",
+    "source": "33bfa89d0595"
+  },
   "calendar.from-address": {
     "text": "Από {address}",
     "source": "6d066bb09cc4"
@@ -12040,6 +12176,14 @@
     "text": "Το GitHub απέρριψε τον έλεγχο προς το παρόν. Δοκιμάστε ξανά σε μία ώρα.",
     "source": "607e298f1b12"
   },
+  "common.give-it-a-name-first": {
+    "text": "Δώστε πρώτα ένα όνομα.",
+    "source": "22e2137ff72d"
+  },
+  "common.give-the-file-a-name": {
+    "text": "Δώστε όνομα στο αρχείο.",
+    "source": "3febfed6fc17"
+  },
   "talk-words.give-the-meeting-a-name": {
     "text": "Δώστε ένα όνομα στη σύσκεψη.",
     "source": "ca0cc479b89e"
@@ -12111,6 +12255,10 @@
   "common.go-live": {
     "text": "Ζωντανή μετάδοση",
     "source": "a9f690169703"
+  },
+  "broadcast.live-dialog.go-live-on-platform": {
+    "text": "Μετάδοση στο {platform}",
+    "source": "7d2c21203b97"
   },
   "home.go-live-to-the-places-you": {
     "text": "Ζωντανή μετάδοση: προς τα κανάλια σας, από τη Μετάδοση (Live Broadcast)",
@@ -12195,6 +12343,22 @@
   "sheets.ribbon.good": {
     "text": "Καλό",
     "source": "c939327ca16d"
+  },
+  "common.good-for-30-days": {
+    "text": "Ισχύει 30 ημέρες",
+    "source": "5c26e1e635ba"
+  },
+  "common.good-for-a-day": {
+    "text": "Ισχύει μία ημέρα",
+    "source": "f06aacca48fe"
+  },
+  "common.good-for-a-week": {
+    "text": "Ισχύει μία εβδομάδα",
+    "source": "dbb17bb41a52"
+  },
+  "common.good-until-date": {
+    "text": "Ισχύει έως {date}",
+    "source": "69c386cc4562"
   },
   "template-gallery.grade-book": {
     "text": "Βαθμολόγιο",
@@ -13071,6 +13235,10 @@
     "text": "Πόση ώρα φαίνεται κάθε εικόνα",
     "source": "9d8167990ee9"
   },
+  "common.how-long-the-link-is-good": {
+    "text": "Πόσο ισχύει ο σύνδεσμος",
+    "source": "5e0a4a22de32"
+  },
   "slides.presenter.how-long-you-have-been-talking": {
     "text": "Πόση ώρα μιλάτε",
     "source": "8fbaa3a70084"
@@ -13246,6 +13414,14 @@
   "word.mailings.if-items-in-your-address-block": {
     "text": "Αν στοιχεία του μπλοκ διεύθυνσης λείπουν ή δεν είναι στη σωστή σειρά, χρησιμοποιήστε την Αντιστοίχιση πεδίων για να ορίσετε τις σωστές στήλες της λίστας σας.",
     "source": "02a498c83ad3"
+  },
+  "common.if-you-accept-who-sees-your": {
+    "text": "Αν δεχτείτε, ο {who} θα δει το όνομά σας.",
+    "source": "c38fc61616ad"
+  },
+  "common.if-you-dont-save-your-changes": {
+    "text": "Αν δεν αποθηκεύσετε, οι αλλαγές σας θα χαθούν.",
+    "source": "e8df46decb7d"
   },
   "shell.main.if-you-dont-save-your-changes": {
     "text": "Αν δεν αποθηκεύσετε, οι αλλαγές σας θα χαθούν.",
@@ -13551,10 +13727,6 @@
   "sheets.dialogs.in-range-a-row-that-repeats": {
     "text": "Στην περιοχή {range}, καταργείται κάθε γραμμή που επαναλαμβάνει μια προηγούμενη σε όλες τις επιλεγμένες στήλες. Η πρώτη από κάθε ομάδα μένει.",
     "source": "ac1519f6f42d"
-  },
-  "studio.shared.in-seconds-s": {
-    "text": "Σε {seconds} δευτ.",
-    "source": "409d14fcc4e2"
   },
   "mail.inbox": {
     "text": "Εισερχόμενα",
@@ -14456,6 +14628,10 @@
     "text": "Γίνεται κανονικό αρχείο στην ίδια θέση και οι προηγούμενες εκδόσεις του που κράτησε η Θυρίδα (Locker) διαγράφονται. Μπορείτε να το κλειδώσετε ξανά όποτε θέλετε.",
     "source": "edc5654cc244"
   },
+  "common.it-cannot-be-brought-back": {
+    "text": "Δεν μπορεί να ανακτηθεί.",
+    "source": "00c921389cb6"
+  },
   "locker.it-cannot-be-checked-or-restored": {
     "text": "Δεν μπορεί να ελεγχθεί ή να επαναφερθεί. Να καταργηθεί;",
     "source": "e9d50f1e317d"
@@ -14898,6 +15074,10 @@
     "text": "Διατήρηση αυτών των ρυθμίσεων στο βιβλίο εργασίας",
     "source": "105699cc6ad7"
   },
+  "studio.more-panel.keep-this-arrangement-under-a-name": {
+    "text": "Κρατήστε τη διάταξη με ένα όνομα ή ανοίξτε μια φυλαγμένη",
+    "source": "03b9b7c2c113"
+  },
   "word.dialogs.keep-this-row-on-one-page": {
     "text": "Αυτή η γραμμή μένει σε μία σελίδα: δεν κόβεται σε σελίδες",
     "source": "770551342505"
@@ -15274,6 +15454,10 @@
     "text": "Αργότερα στην προβολή",
     "source": "b84ce13bd310"
   },
+  "mail.later-messages-from-entry-open-with": {
+    "text": "Τα επόμενα μηνύματα από {entry} ανοίγουν με την Ασφάλεια ανενεργή όσο είναι στους ασφαλείς αποστολείς.",
+    "source": "33a507d7f15e"
+  },
   "mail.compose.later-today-9pm": {
     "text": "Αργότερα σήμερα, 21:00",
     "source": "1c66a953a2b9"
@@ -15441,9 +15625,17 @@
     "text": "Να γίνει αποχώρηση από την ομάδα;",
     "source": "4ed01b5a99b2"
   },
+  "common.leave-name": {
+    "text": "Αποχώρηση από {name};",
+    "source": "0dc8972f0d9a"
+  },
   "talk.meeting.leave-or-end-the-meeting-for": {
     "text": "Αποχώρηση ή τερματισμός της σύσκεψης για όλους;",
     "source": "f2d3c9b9f154"
+  },
+  "common.leave": {
+    "text": "Αποχώρηση...",
+    "source": "77c42545a08f"
   },
   "common.left": {
     "text": "Αριστερά",
@@ -15900,6 +16092,14 @@
     "text": "Σύνδεση με αρχείο ή διεύθυνση web",
     "source": "648fd24647a0"
   },
+  "common.link-to-edit": {
+    "text": "Σύνδεσμος για επεξεργασία",
+    "source": "40c1b1651930"
+  },
+  "common.link-to-view": {
+    "text": "Σύνδεσμος για προβολή",
+    "source": "535e2cea9b0f"
+  },
   "slides.ribbon.link-a-web-address-on-the": {
     "text": "Σύνδεση: διεύθυνση web στις λέξεις του σχήματος (Ctrl+K). Ctrl+κλικ για μετάβαση",
     "source": "da8709d67bb4"
@@ -16040,6 +16240,10 @@
     "text": "Φόρτωση επιλογής: η επιλογή από την οποία έγινε αυτό το επίπεδο, ώστε οι καρτέλες Ρύθμιση και Φίλτρα να το αλλάξουν ξανά",
     "source": "7c9f71bf7487"
   },
+  "common.load-again": {
+    "text": "Νέα φόρτωση",
+    "source": "d62bc4a3f39c"
+  },
   "mail.accounts-bulk.load-from-a-file": {
     "text": "Φόρτωση από αρχείο…",
     "source": "1e922b491a34"
@@ -16147,6 +16351,10 @@
   "locker.locked-folders": {
     "text": "Κλειδωμένοι φάκελοι",
     "source": "12c075e146b9"
+  },
+  "studio.window.locked-while-you-try-it": {
+    "text": "Κλειδωμένο όσο δοκιμάζετε",
+    "source": "dc2c2b2127a0"
   },
   "locker.locked-in-n-pieces": {
     "text": "Κλειδωμένο, σε {n} τμήματα",
@@ -16544,6 +16752,14 @@
     "text": "Νέος φάκελος Locker",
     "source": "25171aa5fd09"
   },
+  "common.make-the-folder": {
+    "text": "Δημιουργία φακέλου",
+    "source": "596068fa57c3"
+  },
+  "ai-tools.make-the-link": {
+    "text": "Δημιουργία συνδέσμου",
+    "source": "7fc4275c264a"
+  },
   "locker.make-the-locker": {
     "text": "Δημιουργία θυρίδας",
     "source": "74f0ca821f4e"
@@ -16555,6 +16771,10 @@
   "word.ribbon.make-this-paragraph-a-heading-so": {
     "text": "Κάντε αυτή την παράγραφο επικεφαλίδα, ώστε να εμφανίζεται στον πίνακα περιεχομένων",
     "source": "014f8a415de8"
+  },
+  "common.make-this-the-newest": {
+    "text": "Να γίνει η νεότερη",
+    "source": "8778ac4b134c"
   },
   "locker.make-your-locker": {
     "text": "Δημιουργία θυρίδας",
@@ -17447,6 +17667,10 @@
     "text": "Με περισσότερη διόρθωση ο κώδικας σαρώνεται ακόμη κι όταν ένα μέρος του είναι καλυμμένο ή φθαρμένο, αλλά γίνεται πιο πυκνός.",
     "source": "584df988caa7"
   },
+  "common.more-files": {
+    "text": "Περισσότερα αρχεία",
+    "source": "59413092d39d"
+  },
   "broadcast.live-dialog.more-for-name": {
     "text": "Περισσότερα για {name}",
     "source": "f608d3348f5f"
@@ -17591,6 +17815,10 @@
     "text": "Μετακίνηση κάτω",
     "source": "7be06cbf597a"
   },
+  "common.move-here": {
+    "text": "Μετακίνηση εδώ",
+    "source": "56f124777749"
+  },
   "mail.move-it-to-drafts": {
     "text": "Μετακίνηση στα Πρόχειρα",
     "source": "067dc5ab9955"
@@ -17678,6 +17906,14 @@
     },
     "source": "ac8833104934"
   },
+  "common.move-name": {
+    "text": "Μετακίνηση {name}",
+    "source": "1b03e9d88da7"
+  },
+  "studio.window.move-size-and-add-what-is": {
+    "text": "Μετακίνηση, αλλαγή μεγέθους και προσθήκη στην εικόνα (Ctrl+1)",
+    "source": "462c3aa674b3"
+  },
   "base.forms.move-size-take-off-and-put": {
     "text": "Μετακίνηση, αλλαγή μεγέθους, αφαίρεση και επαναφορά πεδίων, και μετονομασία ετικετών",
     "source": "0dfa7a469a22"
@@ -17709,6 +17945,10 @@
   "video.inspector.movement-point-n-of-count": {
     "text": "Σημείο κίνησης {n} από {count}",
     "source": "6c8a82fa5a25"
+  },
+  "common.move-2": {
+    "text": "Μετακίνηση…",
+    "source": "cd799da3521d"
   },
   "video.export.moving-the-film-into-place": {
     "text": "Μεταφορά της ταινίας στη θέση της…",
@@ -17796,6 +18036,10 @@
   "talk.invite.my-email-app": {
     "text": "Η εφαρμογή email μου",
     "source": "c7aaaf0507c4"
+  },
+  "common.my-files": {
+    "text": "Τα αρχεία μου",
+    "source": "985698b7b5c4"
   },
   "studio.window.my-live-setup": {
     "text": "Η ζωντανή διαμόρφωσή μου",
@@ -18459,6 +18703,10 @@
     "text": "Επόμενη σελίδα (Page Down)",
     "source": "b4b926fb53d0"
   },
+  "studio.flip-strip.next-picture": {
+    "text": "Επόμενη εικόνα",
+    "source": "f63910e23254"
+  },
   "common.next-record": {
     "text": "Επόμενη εγγραφή",
     "source": "72366533fb26"
@@ -18490,6 +18738,10 @@
   "slides.ribbon.next-there-are-no-comments-in": {
     "text": "Επόμενο: δεν υπάρχουν σχόλια στην παρουσίαση",
     "source": "c7107bc05455"
+  },
+  "studio.more-panel.next-take-cut-or-fade-and": {
+    "text": "Επόμενο, Εκπομπή, Αποκοπή ή Εξασθένιση και Αυτόματο: δείτε τη σκηνή πριν βγει στον αέρα",
+    "source": "3e303ef79617"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "Επόμενο: κλικ {step} από {clicks}",
@@ -18679,6 +18931,10 @@
     "text": "Κανένα κελί σε παρακολούθηση",
     "source": "345e7ac37028"
   },
+  "mail.no-certificate-for-this-address-on": {
+    "text": "Δεν υπάρχει πιστοποιητικό για αυτή τη διεύθυνση στον υπολογιστή. Εισαγάγετέ το ή απενεργοποιήστε την Υπογραφή και την Κρυπτογράφηση για αποστολή.",
+    "source": "a2557a848979"
+  },
   "word.restrict.no-changes-read-only": {
     "text": "Χωρίς αλλαγές (Μόνο για ανάγνωση)",
     "source": "839285d44f0f"
@@ -18735,6 +18991,10 @@
     "text": "Κανένα σχόλιο ακόμη. Το Νέο σχόλιο ξεκινά ένα στο ενεργό κελί.",
     "source": "bd616c574584"
   },
+  "common.no-connection-to-the-server-your": {
+    "text": "Δεν υπάρχει σύνδεση με τον διακομιστή. Οι αλλαγές θα σταλούν όταν επανέλθει.",
+    "source": "0fffe4f9639c"
+  },
   "contacts.no-contacts-yet": {
     "text": "Καμία επαφή ακόμη",
     "source": "20e708a4bf22"
@@ -18750,6 +19010,10 @@
   "studio.guests.no-copy-is-kept-while-this": {
     "text": "Δεν κρατείται αντίγραφο όσο αυτή η σύσκεψη είναι εδώ. Οι συμμετέχοντες ενημερώθηκαν για ζωντανή μετάδοση, όχι για εγγραφή.",
     "source": "40fd5ed74db7"
+  },
+  "studio.end-card.no-copy-was-kept-on-this": {
+    "text": "Δεν κρατήθηκε αντίγραφο σε αυτό το PC.",
+    "source": "362cdae6177a"
   },
   "slides.custom-shows.no-custom-shows-yet-new-makes": {
     "text": "Καμία προσαρμοσμένη προβολή. Η Δημιουργία φτιάχνει μία.",
@@ -18811,9 +19075,21 @@
     "text": "Δεν δόθηκε αρχείο για μετονομασία.",
     "source": "e3913be888bb"
   },
+  "common.no-files-here": {
+    "text": "Δεν υπάρχουν αρχεία εδώ.",
+    "source": "6a8040c4737e"
+  },
   "locker.no-files-match-that-search": {
     "text": "Κανένα αρχείο δεν ταιριάζει",
     "source": "65e370db68e3"
+  },
+  "common.no-files-match": {
+    "text": "Κανένα αρχείο δεν ταιριάζει.",
+    "source": "2ccf94bf0ca2"
+  },
+  "common.no-files-yet-start-a-new": {
+    "text": "Κανένα αρχείο ακόμη. Ξεκινήστε ένα νέο ή προσθέστε από αυτόν τον υπολογιστή.",
+    "source": "0782d22c8014"
   },
   "common.no-fill-2": {
     "text": "Χωρίς γέμισμα",
@@ -18870,6 +19146,10 @@
   "inspect.no-items-were-found": {
     "text": "Δεν βρέθηκαν στοιχεία.",
     "source": "8731ac39925e"
+  },
+  "studio.live-bar.no-key-yet": {
+    "text": "Χωρίς κλειδί ακόμη",
+    "source": "395c854050cd"
   },
   "ui.proofing.no-language-matches": {
     "text": "Καμία γλώσσα δεν ταιριάζει.",
@@ -19007,6 +19287,10 @@
     "text": "Δεν είναι ανοιχτή εικόνα",
     "source": "a8f0d10fd41e"
   },
+  "studio.flip-strip.no-pictures": {
+    "text": "Καμία εικόνα",
+    "source": "f1ceafd07826"
+  },
   "slides.album.no-pictures-yet-file-disk-adds": {
     "text": "Καμία εικόνα ακόμη. Το Αρχείο/Δίσκος… τις προσθέτει.",
     "source": "0d22e5d1bafa"
@@ -19131,6 +19415,10 @@
     "text": "Χωρίς ήχο",
     "source": "0c08def0624f"
   },
+  "studio.end-card.no-sound-was-sent": {
+    "text": "Δεν στάλθηκε ήχος.",
+    "source": "265c621eadde"
+  },
   "word.references.no-sources-in-this-document-yet": {
     "text": "Δεν υπάρχουν ακόμη προελεύσεις στο έγγραφο. Αντιγράψτε μία ή δημιουργήστε νέα.",
     "source": "f69b533ab84a"
@@ -19251,6 +19539,10 @@
     "text": "Κανείς άλλος δεν μπορεί να κάνει σύσκεψη σε αυτόν.",
     "source": "2e4dc764891f"
   },
+  "common.nobody-else-has-this": {
+    "text": "Δεν το έχει κανείς άλλος.",
+    "source": "dd148b138112"
+  },
   "studio.guests.nobody-here-yet": {
     "text": "Δεν είναι κανείς εδώ ακόμη",
     "source": "a142ffa894ef"
@@ -19282,6 +19574,10 @@
   "mail.dialogs.nobody-yet": {
     "text": "Κανείς ακόμη",
     "source": "aca294641f54"
+  },
+  "ai-tools.nobody-the-link-is-given-to": {
+    "text": "Κανείς. Ο σύνδεσμος δίνεται στην εφαρμογή AI που τον ζήτησε.",
+    "source": "b7aade908afb"
   },
   "image.words.noir": {
     "text": "Νουάρ",
@@ -19394,6 +19690,10 @@
   "studio.not-available": {
     "text": "Μη διαθέσιμο",
     "source": "67a926f7008e"
+  },
+  "common.not-available-to-you": {
+    "text": "Δεν είναι διαθέσιμο σε εσάς.",
+    "source": "c17a2536fdf2"
   },
   "pictures.batch.not-converted": {
     "text": "Δεν μετατράπηκαν",
@@ -19666,6 +19966,10 @@
     "text": "Δεν άλλαξε τίποτα. Αν συνεχίσετε, κάθε άλλο αρχείο ξεκλειδώνεται, αυτά μένουν κλειδωμένα και το αρχείο κλειδιού μένει στον φάκελο, ώστε να ανοίγουν και αργότερα.",
     "source": "5a7ad732e9c1"
   },
+  "studio.live-bar.nothing-has-been-heard-in-the": {
+    "text": "Εδώ και λίγη ώρα δεν ακούγεται τίποτα στη μετάδοση.",
+    "source": "312ef399627e"
+  },
   "word.dialogs.nothing-has-been-marked-up-in": {
     "text": "Τίποτα δεν έχει σημειωθεί στο έγγραφο.",
     "source": "6be05f270659"
@@ -19730,6 +20034,10 @@
     "text": "Δεν υπάρχει τίποτα στο ημερολόγιο αυτόν τον μήνα.",
     "source": "ad79258a7f33"
   },
+  "studio.live-bar.nothing-is-reaching-names-the-internet": {
+    "text": "Τίποτα δεν φτάνει σε {names}. Η γραμμή internet κόπηκε και γίνεται αυτόματα νέα προσπάθεια.",
+    "source": "b18ab40c3d6c"
+  },
   "voices-dialog.nothing-is-removed-each-comes-back": {
     "text": "Τίποτα δεν αφαιρείται. Κάθε στοιχείο επιστρέφει μόνο του μόλις είναι έτοιμη η έκδοσή του για {version}.",
     "source": "48739878031b"
@@ -19749,6 +20057,10 @@
   "mail.nothing-is-waiting": {
     "text": "Τίποτα σε αναμονή.",
     "source": "ca4fb9abe74f"
+  },
+  "studio.end-card.nothing-left-this-computer-so-your": {
+    "text": "Τίποτα δεν έφυγε από τον υπολογιστή, άρα η γραμμή internet δεν δοκιμάστηκε.",
+    "source": "6a84e37c97ac"
   },
   "sheets.find-names.nothing-left-to-replace": {
     "text": "Δεν έμεινε τίποτα για αντικατάσταση.",
@@ -19861,6 +20173,10 @@
   "notify-dialog.notifications-from-rutba-office-are-turned": {
     "text": "Οι ειδοποιήσεις του Rutba Office είναι απενεργοποιημένες στα Windows. Ενεργοποιήστε τις στις Ρυθμίσεις των Windows, στην ενότητα Σύστημα, Ειδοποιήσεις, Rutba Office.",
     "source": "e19167006214"
+  },
+  "common.now": {
+    "text": "Τώρα",
+    "source": "fe18013d93d2"
   },
   "slides.slide-size.now-width-by-height-cm-everything": {
     "text": "Τώρα {width} επί {height} cm. Όλα στις διαφάνειες κλιμακώνονται και κεντράρονται για το νέο μέγεθος.",
@@ -20385,6 +20701,18 @@
     "text": "Μόνο αυτοί οι τύποι",
     "source": "ba90201d2626"
   },
+  "mail.only-this-message-is-marked-safe": {
+    "text": "Μόνο αυτό το μήνυμα σημειώνεται ασφαλές. Δεν πέρασε τους ελέγχους αποστολέα του διακομιστή αλληλογραφίας, οπότε ο {sender} δεν προστίθεται στους ασφαλείς αποστολείς.",
+    "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-2": {
+    "text": "Μόνο αυτό το μήνυμα σημειώνεται ασφαλές. Ο διακομιστής δεν κατέγραψε κανέναν έλεγχο ότι ήρθε από τον {sender}, οπότε ο αποστολέας δεν προστίθεται στους ασφαλείς.",
+    "source": "58e01eff6153"
+  },
+  "mail.only-this-message-is-marked-safe-3": {
+    "text": "Μόνο αυτό το μήνυμα σημειώνεται ασφαλές. Οι έλεγχοι του διακομιστή πέρασαν για άλλη διεύθυνση, οπότε ο {sender} δεν προστίθεται στους ασφαλείς αποστολείς.",
+    "source": "78e249b21af6"
+  },
   "calendar.only-this-occurrence": {
     "text": "Μόνο αυτή η εμφάνιση",
     "source": "faa9c9e3db57"
@@ -20437,6 +20765,10 @@
     "text": "Άνοιγμα .eml…",
     "source": "5028f6c630ea"
   },
+  "studio.keys-list.open-arrange": {
+    "text": "Άνοιγμα Τακτοποίησης",
+    "source": "4e836aa54178"
+  },
   "broadcast.live-dialog.open-facebook-live": {
     "text": "Άνοιγμα Facebook Live",
     "source": "63e169918a9f"
@@ -20456,10 +20788,6 @@
   "shell.open-recent": {
     "text": "Άνοιγμα πρόσφατου",
     "source": "d2b9f8f8baec"
-  },
-  "studio.keys-list.open-set-up": {
-    "text": "Άνοιγμα Ρύθμισης",
-    "source": "349b8c01374e"
   },
   "common.open-talk": {
     "text": "Άνοιγμα Talk",
@@ -20636,6 +20964,10 @@
   "talk.open-the-browser-again": {
     "text": "Άνοιγμα προγράμματος περιήγησης",
     "source": "96e91bde168e"
+  },
+  "common.open-the-copy": {
+    "text": "Άνοιγμα αντιγράφου",
+    "source": "36db599e161e"
   },
   "locker.open-the-locked-folder-name": {
     "text": "Άνοιγμα του κλειδωμένου φακέλου {name}",
@@ -20832,6 +21164,10 @@
   "base.orders-with-card-messages-deliveries-weddings": {
     "text": "Παραγγελίες με κάρτες, διανομές, γάμοι και κηδείες, βλαστοί και φύρα.",
     "source": "5de962e24fe3"
+  },
+  "ai-tools.organisation": {
+    "text": "Οργανισμός",
+    "source": "350be3643ce7"
   },
   "pdf.organise": {
     "text": "Οργάνωση",
@@ -21377,6 +21713,10 @@
     "text": "Ειδική επικόλληση…",
     "source": "4dc68adb9dcc"
   },
+  "word.paste-text-only": {
+    "text": "Επικόλληση μόνο κειμένου",
+    "source": "d9f6aabc459d"
+  },
   "studio.live-bar.paste-a-new-key": {
     "text": "Επικόλληση νέου κλειδιού",
     "source": "73e7440f7d75"
@@ -21536,6 +21876,10 @@
   "calendar.people-from-contacts-and-talk": {
     "text": "Άτομα από τις Επαφές και τις Κλήσεις (Talk)",
     "source": "5a0150461e0e"
+  },
+  "ai-tools.people-invited": {
+    "text": "Προσκεκλημένοι",
+    "source": "87bdfa6b945e"
   },
   "talk.invite-email.people-to-invite": {
     "text": "Άτομα για πρόσκληση",
@@ -21773,6 +22117,10 @@
     "text": "Εικόνα {n}",
     "source": "6410a33bb7d1"
   },
+  "studio.flip-strip.picture-n-of-count": {
+    "text": "Εικόνα {n} από {count}",
+    "source": "47c5bc0c2d2f"
+  },
   "image.insert.picture-another-picture-on-a-layer": {
     "text": "Εικόνα: άλλη μια εικόνα, σε δικό της επίπεδο",
     "source": "f219ed4464d1"
@@ -21788,6 +22136,10 @@
   "studio.setups-menu.pictures-and-music": {
     "text": "Εικόνες και μουσική",
     "source": "8fa4a98749d6"
+  },
+  "studio.end-card.pictures-dropped-n": {
+    "text": "Καρέ που χάθηκαν: {n}",
+    "source": "b5fdab0a32a8"
   },
   "mail.print.pictures-from-the-web-are-not": {
     "text": "Οι εικόνες από το web δεν εκτυπώνονται, επειδή το μήνυμα δεν τις εμφανίζει.",
@@ -22403,6 +22755,10 @@
   "pictures.pages.previous-page-page-up": {
     "text": "Προηγούμενη σελίδα (Page Up)",
     "source": "46cf81b2cef0"
+  },
+  "studio.flip-strip.previous-picture": {
+    "text": "Προηγούμενη εικόνα",
+    "source": "e97fa98b4bcc"
   },
   "common.previous-record": {
     "text": "Προηγούμενη εγγραφή",
@@ -23204,6 +23560,10 @@
     "text": "Ανάγνωση, προετοιμασία, ενέργεια",
     "source": "92e4df343a43"
   },
+  "common.read-only-2": {
+    "text": "Μόνο για ανάγνωση",
+    "source": "72bb90897ab1"
+  },
   "common.readable": {
     "text": "Αναγνώσιμο",
     "source": "bf56ee2fe334"
@@ -23706,13 +24066,13 @@
     "text": "Ακύρωση αναίρεσης (Ctrl+Y)",
     "source": "3231090430a1"
   },
-  "studio.keys-list.redo-a-change-made-in-set": {
-    "text": "Ακύρωση αναίρεσης αλλαγής στη Ρύθμιση",
-    "source": "1ac397a95f35"
+  "studio.keys-list.redo-a-change-made-in-arrange": {
+    "text": "Επανάληψη αλλαγής της Τακτοποίησης",
+    "source": "d4d2b094d22b"
   },
-  "studio.window.redo-a-change-made-in-set": {
-    "text": "Ακύρωση αναίρεσης μιας αλλαγής στη Ρύθμιση (Ctrl+Y).",
-    "source": "1725364a13d4"
+  "studio.window.redo-a-change-made-in-arrange": {
+    "text": "Επανάληψη μιας αλλαγής της Τακτοποίησης (Ctrl+Y).",
+    "source": "9a21a88f05f0"
   },
   "pdf.reduce-file-size": {
     "text": "Μείωση μεγέθους αρχείου",
@@ -24388,6 +24748,10 @@
     "text": "Επανάληψη επιλεγμένων, από γραμμή 1",
     "source": "df6e3c77f4b4"
   },
+  "ai-tools.repeats": {
+    "text": "Επαναλήψεις",
+    "source": "92ee0233f013"
+  },
   "common.replace": {
     "text": "Αντικατάσταση",
     "source": "95e154398a4b"
@@ -24862,6 +25226,10 @@
   "common.riblet": {
     "text": "Νεύρωση",
     "source": "202d7eebbc7e"
+  },
+  "registry.rich-text-rtf": {
+    "text": "Εμπλουτισμένο κείμενο (.rtf)",
+    "source": "f8d5a0c5883a"
   },
   "word.forms.rich-text-content-control": {
     "text": "Στοιχείο ελέγχου εμπλουτισμένου κειμένου",
@@ -25423,6 +25791,10 @@
     "text": "Το Rutba Office παρακολουθεί μόνο όσο εκτελείται. Αν κλείσει με Έξοδο, δεν σας ειδοποιεί για τίποτα μέχρι να ανοίξει ξανά.",
     "source": "647452751dca"
   },
+  "common.rutba-office-version": {
+    "text": "Rutba Office {version}",
+    "source": "d324647b9921"
+  },
   "voices-dialog.rutba-office-version-does-not-have": {
     "text": "Το Rutba Office {version} δεν έχει ενσωματωμένη τη γλώσσα {name}: τα παράθυρα θα είναι στα αγγλικά μέχρι να είναι έτοιμο το πακέτο γλώσσας της.",
     "source": "c954897db32a"
@@ -25531,6 +25903,10 @@
     "text": "SHA-256",
     "source": "bbd07c4fc02c"
   },
+  "studio.scene-strip.showing": {
+    "text": "ΠΡΟΒΑΛΛΕΤΑΙ",
+    "source": "a7492af560f1"
+  },
   "base.sql": {
     "text": "SQL",
     "source": "a7056a455639"
@@ -25567,9 +25943,9 @@
     "text": "Αντίγραφο ασφαλείας",
     "source": "966a48379b73"
   },
-  "mail.safety.safety-is-off-for-this-message": {
-    "text": "Η Ασφάλεια είναι ανενεργή για αυτό το μήνυμα: οι συνδέσεις και οι εικόνες αντιγράφονται και τα συνημμένα αποθηκεύονται. Το επόμενο ανοίγει με αυτήν ενεργή.",
-    "source": "dfcd4fed5228"
+  "mail.safety.safety-is-off-for-this-message-2": {
+    "text": "Η Ασφάλεια είναι ανενεργή για αυτό το μήνυμα: σύνδεσμοι και εικόνες αντιγράφονται και συνημμένα αποθηκεύονται. Μένει ανενεργή μέχρι να την ενεργοποιήσετε ξανά.",
+    "source": "e269d55bef02"
   },
   "mail.safety-is-on-for-this-message": {
     "text": "Ασφάλεια ενεργή: απενεργοποιήστε την πάνω στο μήνυμα για αντιγραφή ή αποθήκευση.",
@@ -25903,6 +26279,10 @@
     "text": "Αποθήκευση σε αρχείο…",
     "source": "c19d051709e9"
   },
+  "studio.more-panel.save-what-goes-out-as-a": {
+    "text": "Αποθήκευση όσων μεταδίδονται ως εγγραφή σε αυτόν τον υπολογιστή",
+    "source": "7c078df09381"
+  },
   "studio.scene-strip.save-what-the-frame-shows-as": {
     "text": "Αποθήκευση όσων δείχνει το πλαίσιο ως νέας σκηνής",
     "source": "04d539ee1ba5"
@@ -25959,9 +26339,17 @@
     "text": "Οι αποθηκευμένοι κωδικοί θέλουν νέα πληκτρολόγηση",
     "source": "ddf7e13701d4"
   },
+  "studio.more-panel.saved-setups": {
+    "text": "Αποθηκευμένες διατάξεις",
+    "source": "e56037f234d1"
+  },
   "mail.saved-to-drafts": {
     "text": "Αποθηκεύτηκε στα Πρόχειρα",
     "source": "4329a83a3992"
+  },
+  "mail.saved-to-drafts-on-this-computer": {
+    "text": "Αποθηκεύτηκε στα Πρόχειρα μόνο σε αυτόν τον υπολογιστή, επειδή είναι κρυπτογραφημένο.",
+    "source": "bceed7ea3aae"
   },
   "mail.saved-count-file": {
     "forms": {
@@ -26001,10 +26389,6 @@
   "studio.window.saved-n-files-could-not-be": {
     "text": "Αποθηκεύτηκε. Δεν ήταν δυνατό να συμπεριληφθούν {n} αρχεία.",
     "source": "23a919b2efc6"
-  },
-  "studio.window.saves-to-place": {
-    "text": "Αποθήκευση σε: {place}",
-    "source": "15d31f5f586a"
   },
   "sheets.saving-as-format-leaves-out": {
     "text": "Η αποθήκευση ως {format} παραλείπει:",
@@ -26257,6 +26641,10 @@
   "mail.search-in": {
     "text": "Αναζήτηση σε",
     "source": "fa792556a141"
+  },
+  "common.search-my-files": {
+    "text": "Αναζήτηση στα αρχεία μου",
+    "source": "248d4f082b11"
   },
   "mail.dialogs.search-people": {
     "text": "Αναζήτηση ατόμων",
@@ -26825,6 +27213,10 @@
     "text": "Στείλτε τη σύνδεση σε μια επαφή που χρησιμοποιεί το Rutba Office. Η συμμετοχή γίνεται στις Κλήσεις (Talk).",
     "source": "ec69e7a826e5"
   },
+  "common.send-the-link-to-one-person": {
+    "text": "Στείλτε τον σύνδεσμο σε ένα άτομο. Δουλεύει μία φορά και χρειάζεται σύνδεση.",
+    "source": "b999fced9191"
+  },
   "common.send-to-back": {
     "text": "Μεταφορά στο φόντο",
     "source": "33e1c6b9be0f"
@@ -27114,10 +27506,6 @@
     "text": "Ορισμός όλων",
     "source": "fc18be9e0e9f"
   },
-  "studio.window.set-up": {
-    "text": "Ρύθμιση",
-    "source": "4da10f1fbb17"
-  },
   "studio.scene-strip.set-up-back-soon": {
     "text": "Ρύθμιση «Σύντομα ξανά»",
     "source": "2027a7a53a6d"
@@ -27141,6 +27529,10 @@
   "broadcast.live-dialog.set-up-once-here-the-icons": {
     "text": "Ορίστε τα μία φορά εδώ. Τα εικονίδια στο παράθυρο Live επιλέγουν ποια μεταδίδονται.",
     "source": "e83639fc6275"
+  },
+  "broadcast.live-dialog.set-up-the-picture-first": {
+    "text": "Πρώτα στήστε την εικόνα",
+    "source": "a12eaa043966"
   },
   "mail.dialogs.set-up-this-account-here-protocol": {
     "text": "Ρύθμιση αυτού του λογαριασμού εδώ: {protocol} {host}",
@@ -27170,17 +27562,9 @@
     "text": "Ρυθμίσεις…",
     "source": "7a04083baf8d"
   },
-  "studio.setups-menu.setup": {
-    "text": "Διαμόρφωση:",
-    "source": "e21aff14fa33"
-  },
   "studio.setups-menu.setups": {
     "text": "Διαμορφώσεις",
     "source": "51fcfca5fa0f"
-  },
-  "studio.setups-menu.setups-can-be-changed-when-not": {
-    "text": "Οι διαμορφώσεις αλλάζουν όταν δεν γίνεται εγγραφή ή μετάδοση",
-    "source": "9d54f35c1de8"
   },
   "common.seventh-edition": {
     "text": "Έβδομη έκδοση",
@@ -27337,6 +27721,22 @@
   "talk.share-screen": {
     "text": "Κοινή χρήση οθόνης",
     "source": "5a271ba7ed24"
+  },
+  "common.share-name": {
+    "text": "Κοινή χρήση {name}",
+    "source": "2d3c925f1e0c"
+  },
+  "common.share-2": {
+    "text": "Κοινή χρήση...",
+    "source": "99487a1c927e"
+  },
+  "common.shared": {
+    "text": "Σε κοινή χρήση",
+    "source": "e3c4b39d6d50"
+  },
+  "common.shared-with-me": {
+    "text": "Κοινόχρηστα με εμένα",
+    "source": "0fd8abc26061"
   },
   "talk.meet-lines.sharing": {
     "text": "Κοινή χρήση",
@@ -27549,9 +27949,13 @@
     "text": "Εμφάνιση και ανάγνωση φωναχτά",
     "source": "cad1b91fa8e8"
   },
-  "home.show-announcements-from-office-rutba-io": {
-    "text": "Εμφάνιση ανακοινώσεων από το office.rutba.io, το πολύ μία φορά την ημέρα. Στέλνει την έκδοση και το λειτουργικό σύστημα, και κανένα αναγνωριστικό, οπότε μετριέται «ένα αντίγραφο που άνοιξε κάπου», ποτέ εσείς. Είναι και ο μόνος τρόπος να ξέρουμε ότι η σουίτα χρησιμοποιείται.",
-    "source": "c22ab06b6afe"
+  "home.show-announcements-from-office-rutba-io-2": {
+    "text": "Εμφάνιση ανακοινώσεων από το office.rutba.io, περίπου μία φορά την ημέρα. Στέλνει την έκδοση και το λειτουργικό σύστημα, και κανένα αναγνωριστικό, οπότε μετριέται «ένα αντίγραφο που άνοιξε κάπου», ποτέ εσείς. Είναι και ο μόνος τρόπος να ξέρουμε ότι η σουίτα χρησιμοποιείται.",
+    "source": "b73b9c3abba1"
+  },
+  "studio.more-panel.show-control": {
+    "text": "Σκηνοθεσία",
+    "source": "2d90f07f7f32"
   },
   "sheets.ribbon.show-every-formula-instead-of-its": {
     "text": "Εμφάνιση κάθε τύπου αντί για το αποτέλεσμά του (Ctrl+`)",
@@ -27725,9 +28129,17 @@
     "text": "Εμφάνιση: το βιβλίο εργασίας όπως το κράτησε η επιλεγμένη προβολή",
     "source": "218714768526"
   },
+  "studio.showing": {
+    "text": "Προβάλλεται",
+    "source": "d604310a789a"
+  },
   "talk.meet-lines.showing-their-screen": {
     "text": "Κοινή χρήση οθόνης",
     "source": "1c428d39d527"
+  },
+  "studio.window.showing-name": {
+    "text": "Προβάλλεται: {name}",
+    "source": "d7f4ff2d6517"
   },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "Μόνο εμφάνιση: οι λέξεις γράφονται με την κανονική ταχύτητα.",
@@ -28084,6 +28496,10 @@
   "video.export.size-in-mb": {
     "text": "Μέγεθος σε MB",
     "source": "1ec351446cd3"
+  },
+  "studio.more-panel.size-quality-folder-and-countdown": {
+    "text": "Μέγεθος, ποιότητα, φάκελος και αντίστροφη μέτρηση",
+    "source": "1ef626dc6e82"
   },
   "mail.size-larger-or-smaller-than": {
     "text": "Μέγεθος: μεγαλύτερο ή μικρότερο από",
@@ -28497,6 +28913,10 @@
     "text": "Κάποιο περιεχόμενο που αφαιρείται δεν επανέρχεται με Αναίρεση. Κρατήστε πρώτα αντίγραφο.",
     "source": "a0c21edec972"
   },
+  "common.somebody": {
+    "text": "Κάποιος",
+    "source": "9a220ba2513a"
+  },
   "talk.meet-lines.somebody-in-the-meeting-cannot-be": {
     "text": "Κάποιος στη σύσκεψη δεν ακούγεται ούτε φαίνεται εδώ: το αντίγραφο των Κλήσεων (Talk) που χρησιμοποιεί έχει άλλο κλειδί. Πρέπει να αποχωρήσει και να συμμετάσχει ξανά.",
     "source": "0e0076b93070"
@@ -28689,6 +29109,14 @@
     "text": "Μόνο ήχος",
     "source": "cabb0be037cd"
   },
+  "studio.end-card.sound-was-heard": {
+    "text": "Ακούστηκε ήχος.",
+    "source": "214e8c504162"
+  },
+  "studio.end-card.sound-was-sent-but-nothing-was": {
+    "text": "Στάλθηκε ήχος, αλλά δεν ακούστηκε τίποτα. Ελέγξτε το μικρόφωνο.",
+    "source": "e93785bd865b"
+  },
   "slides.ribbon.sound-what-plays-as-this-slide": {
     "text": "Ήχος: τι παίζει όταν μπαίνει αυτή η διαφάνεια (ένας από τους ήχους της σουίτας, δικό σας WAV ή ένας που σταματά τον προηγούμενο)",
     "source": "24c8333f6a54"
@@ -28712,6 +29140,10 @@
   "home.source-code": {
     "text": "Πηγαίος κώδικας",
     "source": "bf046c7395cb"
+  },
+  "common.source-code-and-licence": {
+    "text": "Πηγαίος κώδικας και άδεια",
+    "source": "5d8ad4f08dcf"
   },
   "engine.source-references-overlap-destination-area": {
     "text": "Οι αναφορές προέλευσης επικαλύπτουν την περιοχή προορισμού.",
@@ -29124,9 +29556,9 @@
     "text": "Ξεκινήστε κάτι",
     "source": "0c4b50ca224b"
   },
-  "studio.sources-column.start-the-picture-coming-in": {
-    "text": "Έναρξη εισερχόμενης εικόνας.",
-    "source": "56869f2e5166"
+  "studio.sources-column.start-the-picture": {
+    "text": "Έναρξη εικόνας",
+    "source": "980dfcc7c6e4"
   },
   "slides.ribbon.start-the-show-at-the-first": {
     "text": "Έναρξη της προβολής από την πρώτη διαφάνεια (F5)",
@@ -29348,9 +29780,9 @@
     "text": "Διακοπή κοινής χρήσης",
     "source": "b2c78147ed57"
   },
-  "studio.sources-column.stop-the-picture-coming-in": {
-    "text": "Διακοπή εισερχόμενης εικόνας.",
-    "source": "ca43a20e3d0b"
+  "studio.sources-column.stop-the-picture": {
+    "text": "Διακοπή εικόνας",
+    "source": "257b1e3885ee"
   },
   "studio.keys-list.stop-the-recording": {
     "text": "Διακοπή εγγραφής",
@@ -29363,6 +29795,18 @@
   "talk.stop-the-ring-the-call-still": {
     "text": "Διακοπή του κουδουνίσματος. Η κλήση εξακολουθεί να περιμένει απάντηση.",
     "source": "5e8197b527a9"
+  },
+  "mail.stop-trusting": {
+    "text": "Άρση εμπιστοσύνης",
+    "source": "acbfaacb08d5"
+  },
+  "mail.stop-trusting-entry": {
+    "text": "Άρση εμπιστοσύνης για {entry};",
+    "source": "873172aa568f"
+  },
+  "studio.live-bar.stop-trying": {
+    "text": "Τέλος προσπαθειών",
+    "source": "859edf64ff53"
   },
   "sheets.dialogs.stop-value": {
     "text": "Τιμή διακοπής",
@@ -29427,6 +29871,14 @@
   "broadcast.live-dialog.stream-key": {
     "text": "Κλειδί ροής",
     "source": "d69b9cdd3dc4"
+  },
+  "broadcast.live-dialog.stream-key-for-the-tall-one": {
+    "text": "Κλειδί ροής για την ψηλή",
+    "source": "a41fcbd2d5e3"
+  },
+  "broadcast.live-dialog.stream-key-for-the-wide-one": {
+    "text": "Κλειδί ροής για την πλατιά",
+    "source": "d0f8436505e1"
   },
   "contacts.street": {
     "text": "Οδός",
@@ -29903,10 +30355,6 @@
     "text": "Αφαίρεση",
     "source": "2f9fb8131060"
   },
-  "studio.shared.take-picture": {
-    "text": "Λήψη εικόνας",
-    "source": "52104e8428b2"
-  },
   "studio.settings-dialog.take-picture-of": {
     "text": "Λήψη εικόνας από",
     "source": "f693d3770b0f"
@@ -30146,6 +30594,10 @@
   "common.tall": {
     "text": "Ψηλό",
     "source": "0eeb7800d4d0"
+  },
+  "broadcast.live-dialog.tall-needs-a-key-of-its": {
+    "text": "Η ψηλή θέλει δικό της κλειδί. Αν δεν το έχετε τώρα, προσθέστε την αργότερα από «Οι ροές μου»: η πλατιά δουλεύει και μόνη.",
+    "source": "b44a52317f7a"
   },
   "studio.live-bar.tall-streams": {
     "text": "Κάθετες ροές",
@@ -30779,6 +31231,10 @@
     "text": "Αυτή η ώρα δεν μπορεί να χρησιμοποιηθεί για σύσκεψη.",
     "source": "82359a1b0796"
   },
+  "studio.end-card.that-was-too-short-to-say": {
+    "text": "Ήταν πολύ σύντομο για να κριθεί. Δοκιμάστε μερικά δευτερόλεπτα ακόμη.",
+    "source": "ab5238760d1d"
+  },
   "engine.that-window-has-closed-since-the": {
     "text": "Αυτό το παράθυρο έκλεισε μετά τη δημιουργία της λίστας.",
     "source": "c7352c412f96"
@@ -30810,6 +31266,10 @@
   "ai-tools.the-ai-tools-may-also-ask": {
     "text": "Τα εργαλεία AI μπορεί επίσης να ζητήσουν αποστολή ή εγγραφή σε διακομιστή. Κάθε αίτημα εμφανίζεται πρώτα στο Rutba Office και γίνεται μόνο όταν πατήσετε το κουμπί του.",
     "source": "1cc5468a2cc5"
+  },
+  "ai-tools.the-ai-tools-may-also-set": {
+    "text": "Τα εργαλεία AI μπορούν επίσης να τη στήνουν όσο δεν είναι στον αέρα: σκηνές, πηγές και ποιες ροές είναι επιλεγμένες. Η έναρξη και ο τερματισμός μένουν σε εσάς.",
+    "source": "98986f056491"
   },
   "ai-tools.the-ai-tools-may-read-it": {
     "text": "Τα εργαλεία AI μπορούν να το διαβάζουν και να προετοιμάζουν νέα στοιχεία σε αυτόν τον υπολογιστή: πρόχειρα, συμβάντα, επαφές, αρχεία και εγγραφές. Τίποτα δεν στέλνεται.",
@@ -30938,6 +31398,14 @@
   "video.inspector.the-brand-kit-logo": {
     "text": "Το λογότυπο του κιτ μάρκας",
     "source": "cee5b3c1d63e"
+  },
+  "studio.live-bar.the-broadcast-has-no-sound": {
+    "text": "Η μετάδοση δεν έχει ήχο.",
+    "source": "15e8f181ac19"
+  },
+  "common.the-browsers-print-window": {
+    "text": "Το παράθυρο εκτύπωσης του προγράμματος περιήγησης",
+    "source": "96f4b4fcd4a7"
   },
   "word.list-dialog.the-bullet-character": {
     "text": "Ο χαρακτήρας κουκκίδας.",
@@ -31132,6 +31600,10 @@
       "other": "Η συζήτηση: {count} μηνύματα, πρώτα τα παλαιότερα."
     },
     "source": "d540b252262c"
+  },
+  "common.the-copy-did-not-work-try": {
+    "text": "Η αντιγραφή δεν έγινε. Δοκιμάστε ξανά.",
+    "source": "c6a72c12f03f"
   },
   "sheets.the-copy-has-the-cells-and": {
     "text": "Το αντίγραφο έχει τα κελιά και τις μορφές τους. Γραφήματα, εικόνες, πίνακες και συγκεντρωτικοί πίνακες μένουν στο πρώτο φύλλο.",
@@ -31431,6 +31903,10 @@
     "text": "Το ευρετήριο γράφεται ως πεδίο INDEX του Word. Στην οθόνη και στο χαρτί εμφανίζεται σε μία στήλη και το Word το τοποθετεί στις στήλες που επιλέχθηκαν.",
     "source": "0982f67c44e0"
   },
+  "studio.live-bar.the-internet-line-is-too-slow": {
+    "text": "Η γραμμή internet είναι πολύ αργή για {names}. Μέρος της εικόνας μπορεί να λείπει.",
+    "source": "c0f7d1de6849"
+  },
   "calendar.words.the-invitation-is-attached-a-calendar": {
     "text": "Η πρόσκληση είναι συνημμένη: ένα πρόγραμμα ημερολογίου την εμφανίζει με Αποδοχή, Με επιφύλαξη και Απόρριψη.",
     "source": "916e39ce6f00"
@@ -31589,6 +32065,10 @@
   "mail.parts.the-mail-server-would-not-delete-2": {
     "text": "Ο διακομιστής αλληλογραφίας δεν διέγραψε τον φάκελο {folder}. Θα επανέλθει στην επόμενη λήψη.",
     "source": "0b5a7fc882e4"
+  },
+  "mail.parts.the-mail-server-would-not-delete-3": {
+    "text": "Ο διακομιστής αλληλογραφίας δεν δέχτηκε να διαγράψει το μη κρυπτογραφημένο αντίγραφο αυτού του προχείρου στον φάκελο {folder}. Διαγράψτε το εκεί μόνοι σας.",
+    "source": "f0f263c94972"
   },
   "mail.parts.the-mail-server-would-not-keep": {
     "text": "Ο διακομιστής αλληλογραφίας δεν κράτησε αντίγραφο του απεσταλμένου στον φάκελο {folder}. Το αντίγραφο εδώ διατηρείται.",
@@ -31934,10 +32414,6 @@
     "text": "Η εικόνα όπως θα εγγραφεί",
     "source": "3192185479e5"
   },
-  "studio.live-panel.the-picture-as-it-will-go": {
-    "text": "Η εικόνα όπως θα εκπεμφθεί",
-    "source": "bc06b3ee00fb"
-  },
   "video.inspector.the-picture-comes-up-from-black": {
     "text": "Η εικόνα εμφανίζεται σταδιακά από το μαύρο εκεί όπου ξεκινά αυτό το κλιπ και σβήνει στο μαύρο εκεί όπου τελειώνει.",
     "source": "2181c1078bfc"
@@ -32173,6 +32649,10 @@
     "text": "Το αντίγραφο ασφαλείας του φακέλου {name} δημιουργήθηκε {when}. Τα {n} αρχεία του γράφονται ξεκλείδωτα σε νέο φάκελο μέσα σε αυτόν που επιλέγετε. Τίποτα από όσα υπάρχουν ήδη εκεί δεν αλλάζει.",
     "source": "a34f0ed2f93a"
   },
+  "common.the-same-as-going-live-with": {
+    "text": "Όπως η ζωντανή μετάδοση, αλλά δεν στέλνεται τίποτα έξω. Κανείς δεν το βλέπει.",
+    "source": "d9ad8172c191"
+  },
   "sheets.dialogs.the-same-for-all-of-them": {
     "text": "Το ίδιο για όλα τα γραφήματα",
     "source": "eef1cb1cfa61"
@@ -32259,6 +32739,10 @@
   "engine.the-server-answered-status-where-a": {
     "text": "Ο διακομιστής απάντησε {status} εκεί που ζητήθηκε λίστα.",
     "source": "5145a8cc61f8"
+  },
+  "common.the-server-closed-this-window-the": {
+    "text": "Ο διακομιστής έκλεισε το παράθυρο. Κρατήθηκε το τελευταίο αντίγραφο των αλλαγών σας.",
+    "source": "f65b45231028"
   },
   "engine.the-server-did-not-accept-the": {
     "text": "Ο διακομιστής δεν δέχτηκε το όνομα χρήστη και τον κωδικό πρόσβασης.",
@@ -32384,6 +32868,14 @@
     "text": "Οι προελεύσεις άνοιξαν μόνο για ανάγνωση. Τίποτα μέσα τους δεν άλλαξε.",
     "source": "86f0cb858980"
   },
+  "studio.end-card.the-speed-did-not-hold-made": {
+    "text": "Η ταχύτητα δεν κράτησε: {made} από {asked} καρέ το δευτερόλεπτο. Κλείστε άλλα προγράμματα ή επιλέξτε μικρότερο μέγεθος στις Ρυθμίσεις.",
+    "source": "358da5a6abdb"
+  },
+  "studio.end-card.the-speed-held-made-of-asked": {
+    "text": "Η ταχύτητα κράτησε: {made} από {asked} καρέ το δευτερόλεπτο, στα {mbps} Mb/s.",
+    "source": "1aaab719ba15"
+  },
   "review.the-spelling-check-could-not-start": {
     "text": "Δεν ήταν δυνατή η έναρξη του ορθογραφικού ελέγχου.",
     "source": "5ed0ab131866"
@@ -32507,6 +32999,10 @@
   "video.inspector.the-transition-into-this-clip-is": {
     "text": "Η μετάβαση σε αυτό το κλιπ είναι η είσοδός του.",
     "source": "580927f3dd13"
+  },
+  "common.the-trash-is-empty": {
+    "text": "Ο κάδος είναι άδειος.",
+    "source": "e4ceae891bb3"
   },
   "common.the-two-passwords-are-not-the": {
     "text": "Οι δύο κωδικοί πρόσβασης δεν είναι ίδιοι.",
@@ -32724,6 +33220,10 @@
     "text": "Δεν υπάρχουν σχόλια σε αυτή την παρουσίαση.",
     "source": "8c381d208a0d"
   },
+  "common.there-are-no-folders-here": {
+    "text": "Δεν υπάρχουν φάκελοι εδώ.",
+    "source": "745abed4aab4"
+  },
   "shell.there-are-no-other-windows": {
     "text": "Δεν υπάρχουν άλλα παράθυρα.",
     "source": "4f4db1f75e78"
@@ -32748,6 +33248,10 @@
     "text": "Υπάρχει ήδη εκεί φάκελος με το όνομα {name}.",
     "source": "a6b783d2a832"
   },
+  "common.there-is-a-later-copy-of": {
+    "text": "Υπάρχει νεότερο αντίγραφο του {name} που δεν αποθηκεύτηκε.",
+    "source": "044cc5ef9815"
+  },
   "image.there-is-a-selection-these-change": {
     "text": "Υπάρχει επιλογή: αυτά αλλάζουν μόνο ό,τι είναι επιλεγμένο, σε δικό του επίπεδο. Κάντε αποεπιλογή (Ctrl+D) για να αλλάξει όλη η εικόνα.",
     "source": "dddfc8822eae"
@@ -32763,6 +33267,14 @@
   "engine.there-is-already-a-custom-show": {
     "text": "Υπάρχει ήδη προσαρμοσμένη παρουσίαση με όνομα «{name}».",
     "source": "f41bec4b8848"
+  },
+  "common.there-is-already-a-file-called": {
+    "text": "Υπάρχει ήδη εδώ αρχείο με όνομα {name}.",
+    "source": "35dc6a917cc1"
+  },
+  "common.there-is-already-a-folder-called": {
+    "text": "Υπάρχει ήδη εδώ φάκελος με όνομα {name}.",
+    "source": "fbbcb10ab7d6"
   },
   "engine.there-is-already-a-worksheet-called": {
     "text": "Υπάρχει ήδη φύλλο εργασίας με όνομα «{n}»",
@@ -33254,13 +33766,37 @@
     "text": "Αυτός ο υπολογιστής δεν μπορεί να ελέγξει αυτό το πιστοποιητικό, καθώς οι κάμερες συχνά δημιουργούν δικά τους. Εμπιστευτείτε το μόνο αν το αποτύπωμα είναι ίδιο με αυτό στις ρυθμίσεις της κάμερας.",
     "source": "605ca796b1c8"
   },
+  "studio.live-bar.this-computer-cannot-go-live-yet": {
+    "text": "Ο υπολογιστής δεν μπορεί ακόμη να μεταδώσει",
+    "source": "388f3b63dd14"
+  },
+  "studio.live-bar.this-computer-cannot-keep-up-some": {
+    "text": "Ο υπολογιστής δεν προλαβαίνει. Μέρος της εικόνας παραλείπεται.",
+    "source": "50c5d35d29c4"
+  },
+  "broadcast.live.this-computer-cannot-make-a-live": {
+    "text": "Ο υπολογιστής δεν μπορεί να φτιάξει ζωντανή εικόνα τόσο μεγάλη και γρήγορη όσο η επιλεγμένη. Μπορεί μία 1280 × 720 στα 30 καρέ το δευτερόλεπτο.",
+    "source": "9ed1e6af372c"
+  },
   "broadcast.live.this-computer-cannot-make-the-aac": {
     "text": "Αυτός ο υπολογιστής δεν μπορεί να παράγει τον ήχο AAC που χρειάζεται η ζωντανή ροή.",
     "source": "618259296483"
   },
+  "broadcast.live.this-computer-cannot-make-the-aac-2": {
+    "text": "Ο υπολογιστής δεν μπορεί να φτιάξει τον ήχο AAC της ζωντανής μετάδοσης. Στις Ρυθμίσεις των Windows ανοίξτε τις προαιρετικές δυνατότητες, προσθέστε το Media Feature Pack και κάντε επανεκκίνηση. Η εγγραφή δουλεύει όπως πριν.",
+    "source": "be072933931f"
+  },
   "broadcast.live.this-computer-cannot-make-the-h": {
     "text": "Αυτός ο υπολογιστής δεν μπορεί να παράγει την εικόνα H.264 που χρειάζεται η ζωντανή ροή.",
     "source": "a62cd6f5be9a"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-2": {
+    "text": "Ο υπολογιστής δεν μπορεί να φτιάξει την εικόνα H.264 της ζωντανής μετάδοσης. Ενημερώστε το πρόγραμμα οδήγησης της κάρτας γραφικών και κάντε επανεκκίνηση. Σε έκδοση N των Windows προσθέστε πρώτα το Media Feature Pack. Η εγγραφή δουλεύει όπως πριν.",
+    "source": "f41d3724f320"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-3": {
+    "text": "Ο υπολογιστής δεν μπορεί να φτιάξει την εικόνα H.264 της ζωντανής μετάδοσης. Ενημερώστε το πρόγραμμα οδήγησης της κάρτας γραφικών και κάντε επανεκκίνηση. Η εγγραφή δουλεύει όπως πριν.",
+    "source": "fff401f6a81b"
   },
   "studio.net-camera-words.this-computer-cannot-show-the-cameras": {
     "text": "Αυτός ο υπολογιστής δεν μπορεί να εμφανίσει την εικόνα H.265 της κάμερας. Στις ρυθμίσεις της κάμερας, ορίστε το βίντεο αυτής της ροής σε H.264.",
@@ -33278,6 +33814,10 @@
     "text": "Αυτός ο υπολογιστής δεν εμφανίζει ειδοποιήσεις του Rutba Office. Ό,τι περιμένει μετριέται στο εικονίδιο δίπλα στο ρολόι.",
     "source": "0946a46fa6b1"
   },
+  "broadcast.live.this-computer-has-no-aac-sound": {
+    "text": "Ο υπολογιστής δεν έχει κωδικοποιητή ήχου AAC, που τον χρειάζεται κάθε ζωντανή μετάδοση. Μεταδώστε από άλλον υπολογιστή. Η εγγραφή δουλεύει όπως πριν.",
+    "source": "2c202c23e7e6"
+  },
   "studio.this-computer-has-no-keystore-to": {
     "text": "Αυτός ο υπολογιστής δεν έχει χώρο αποθήκευσης κλειδιών για να φυλάξει με ασφάλεια έναν κωδικό, οπότε η κάμερα προστίθεται χωρίς κωδικό.",
     "source": "72d201a958d1"
@@ -33293,9 +33833,21 @@
     },
     "source": "c87bafdc6eef"
   },
+  "studio.window.this-computer-is-on-its-battery": {
+    "text": "Ο υπολογιστής δουλεύει με μπαταρία. Συνδέστε τον στο ρεύμα αν θα αργήσει.",
+    "source": "816f4fcbcd2b"
+  },
   "common.this-computer-only": {
     "text": "Μόνο αυτός ο υπολογιστής",
     "source": "601b7ae9d3a9"
+  },
+  "studio.live-bar.this-computer-stays-awake-until-you": {
+    "text": "Ο υπολογιστής μένει ξύπνιος μέχρι να σταματήσετε. Το κλείσιμο του καπακιού ή η άδεια μπαταρία τελειώνουν και πάλι τη μετάδοση.",
+    "source": "fd8f4c02d6ad"
+  },
+  "studio.window.this-computer-stays-awake-until-you": {
+    "text": "Ο υπολογιστής μένει ξύπνιος μέχρι να σταματήσετε. Το κλείσιμο του καπακιού ή η άδεια μπαταρία τελειώνουν και πάλι την εγγραφή.",
+    "source": "0af4adee675c"
   },
   "voices-dialog.this-computer-uses-languages-add-it": {
     "forms": {
@@ -33375,6 +33927,10 @@
   "word.ribbon.this-document-again-in-another-window": {
     "text": "Αυτό το έγγραφο ξανά, σε άλλο παράθυρο",
     "source": "81b40297b357"
+  },
+  "common.this-document-had-to-be-closed": {
+    "text": "Το έγγραφο έπρεπε να κλείσει στον διακομιστή. Κρατήθηκε το τελευταίο αντίγραφο των αλλαγών σας.",
+    "source": "add87207ebee"
   },
   "engine.this-document-has-never-been-saved": {
     "text": "Αυτό το έγγραφο δεν έχει αποθηκευτεί ποτέ, άρα χρειάζεται όνομα.",
@@ -33519,6 +34075,10 @@
   "locker.this-folder-is-no-longer-in": {
     "text": "Αυτός ο φάκελος δεν βρίσκεται πια στη Θυρίδα (Locker), οπότε δεν υπάρχει τίποτα για σύγκριση με το αντίγραφο. Τα δεδομένα του αντιγράφου αντικαθίστανται και το αντίγραφο καταργείται. Η ενέργεια αυτή δεν μπορεί να αναιρεθεί.",
     "source": "016e4d7f2c7a"
+  },
+  "common.this-folder-is-read-only-choose": {
+    "text": "Ο φάκελος είναι μόνο για ανάγνωση. Επιλέξτε άλλον.",
+    "source": "39ca82441bf4"
   },
   "mail.this-folder-search-only-the-folder": {
     "text": "Αυτός ο φάκελος: αναζήτηση μόνο στον ανοιχτό φάκελο",
@@ -33979,6 +34539,10 @@
     "text": "Η μετάβαση αυτής της διαφάνειας είναι τώρα σε κάθε διαφάνεια",
     "source": "06a8481a47e7"
   },
+  "broadcast.live-dialog.this-stream-is-part-of-the": {
+    "text": "Αυτή η ροή είναι τώρα μέρος της μετάδοσης. Αν την αφαιρέσετε, σταματά.",
+    "source": "8fe9b572cc29"
+  },
   "video.export.this-system-cannot-record-video": {
     "text": "Το σύστημα δεν εγγράφει βίντεο.",
     "source": "5e1d9b2ef85b"
@@ -34014,6 +34578,10 @@
   "slides.this-video-plays-in-powerpoint-this": {
     "text": "Το βίντεο παίζει στο PowerPoint. Εδώ η εικόνα του δεν φαίνεται, οπότε μένει ως απλή αφίσα.",
     "source": "d7fae08ff39e"
+  },
+  "read-aloud.bar.this-voice-is-slow-on-this": {
+    "text": "Αυτή η φωνή είναι αργή σε αυτόν τον υπολογιστή.",
+    "source": "3320630426e9"
   },
   "mail.this-week": {
     "text": "Αυτή την εβδομάδα",
@@ -34054,6 +34622,10 @@
   "sheets.design.this-workbook-name": {
     "text": "Αυτό το βιβλίο εργασίας: {name}",
     "source": "c3a79b4c98e7"
+  },
+  "common.this-works-in-the-rutba-office": {
+    "text": "Αυτό λειτουργεί στο πρόγραμμα Rutba Office για υπολογιστή. Δεν υπάρχει στην online έκδοση.",
+    "source": "2f3eb5455a03"
   },
   "calendar.room-desk.this-works-only-while-this-copy": {
     "text": "Λειτουργεί μόνο όσο αυτό το Office είναι ανοιχτό σε αυτόν τον υπολογιστή. Όσο είναι κλειστό, η αλληλογραφία περιμένει στα Εισερχόμενα της αίθουσας και απαντιέται όταν ανοίξει ξανά.",
@@ -34649,6 +35221,10 @@
     "text": "Καφασωτό",
     "source": "ef64848a4dfe"
   },
+  "studio.end-card.trial-ended": {
+    "text": "Η δοκιμή τελείωσε",
+    "source": "ca3e2ae82ec1"
+  },
   "common.triangle": {
     "text": "Τρίγωνο",
     "source": "a0252691b5dc"
@@ -34745,6 +35321,10 @@
     "text": "Νέα δοκιμή",
     "source": "d8b8392e2c54"
   },
+  "common.try-it-first": {
+    "text": "Πρώτα δοκιμή",
+    "source": "07cff7eceeb9"
+  },
   "template-gallery.try-other-words": {
     "text": "Δοκιμάστε άλλες λέξεις.",
     "source": "2a5ed12cfe24"
@@ -34752,6 +35332,10 @@
   "talk.meeting.try-the-microphone-again": {
     "text": "Νέα δοκιμή μικροφώνου",
     "source": "a9a9b0e3cf5e"
+  },
+  "studio.trying-nobody-can-see-this": {
+    "text": "Δοκιμή: δεν το βλέπει κανείς",
+    "source": "aa31cd4427a6"
   },
   "image.insert.tue": {
     "text": "Τρι",
@@ -34817,6 +35401,18 @@
     "text": "Απενεργ. Windows Hello",
     "source": "52ba933205f0"
   },
+  "studio.live-bar.turn-off-the-tall-streams": {
+    "text": "Απενεργοποίηση των ψηλών ροών;",
+    "source": "98ff52da21bd"
+  },
+  "studio.live-bar.turn-off-the-wide-streams": {
+    "text": "Απενεργοποίηση των πλατιών ροών;",
+    "source": "05704c35f433"
+  },
+  "studio.live-bar.turn-off-name": {
+    "text": "Απενεργοποίηση {name};",
+    "source": "855e3180196a"
+  },
   "locker.turn-on-touch-id": {
     "text": "Ενεργοποίηση Touch ID",
     "source": "0269040c7172"
@@ -34845,6 +35441,14 @@
     "text": "Άνοιγμα ήχου σελίδας",
     "source": "d2af1c3fd2d7"
   },
+  "studio.sources-column.turn-name-off": {
+    "text": "Απενεργοποίηση {name}",
+    "source": "1ad657221f37"
+  },
+  "studio.sources-column.turn-name-on": {
+    "text": "Ενεργοποίηση {name}",
+    "source": "52c1d65f4446"
+  },
   "word.drawings.turn-hold-shift-for-steps-of": {
     "text": "Περιστροφή: κρατήστε το Shift για βήματα 15°",
     "source": "33a28bd614b9"
@@ -34856,6 +35460,10 @@
   "voices-dialog.turned-off-withdrawn-by-its-makers": {
     "text": "Ανενεργό: αποσύρθηκε από τους δημιουργούς",
     "source": "14e4c1da3583"
+  },
+  "studio.live-bar.turning-it-off-stops-this-stream": {
+    "text": "Η απενεργοποίηση σταματά αυτή τη ροή. Η μετάδοση μένει ανοιχτή.",
+    "source": "ff02d50542da"
   },
   "colour.names.turquoise": {
     "text": "Τιρκουάζ",
@@ -35005,13 +35613,13 @@
     "text": "Πληκτρολογήστε λέξεις για να τις βρείτε οπουδήποτε, και στο σώμα. Κάντε κλικ σε ένα για να μπει στην αναζήτηση.",
     "source": "e72e37f629a5"
   },
-  "studio.spoken-run.type-words-to-show-read-aloud": {
-    "text": "Πληκτρολογήστε λέξεις για εμφάνιση, ανάγνωση φωναχτά ή και τα δύο, καθώς προχωράτε",
-    "source": "ab4c38c0c662"
-  },
   "video.type-words-to-show-read-aloud": {
     "text": "Λέξεις για εμφάνιση, ανάγνωση φωναχτά ή και τα δύο, στην κεφαλή αναπαραγωγής",
     "source": "af653107afac"
+  },
+  "studio.more-panel.type-words-and-have-them-shown": {
+    "text": "Πληκτρολογήστε λέξεις για να εμφανιστούν, να διαβαστούν ή και τα δύο",
+    "source": "9e53baf76278"
   },
   "slides.comments.type-your-comment-mentions-someone": {
     "text": "Γράψτε το σχόλιό σας… το @ κάνει αναφορά",
@@ -35089,13 +35697,13 @@
     "text": "Αναίρεση/Ακύρωση αναίρεσης",
     "source": "49c1588ef595"
   },
-  "studio.keys-list.undo-a-change-made-in-set": {
-    "text": "Αναίρεση αλλαγής στη Ρύθμιση",
-    "source": "9136f48bbaa2"
+  "studio.keys-list.undo-a-change-made-in-arrange": {
+    "text": "Αναίρεση αλλαγής της Τακτοποίησης",
+    "source": "1a58d737576c"
   },
-  "studio.window.undo-a-change-made-in-set": {
-    "text": "Αναίρεση μιας αλλαγής στη Ρύθμιση (Ctrl+Z). Οι αλλαγές στο τμήμα {panel} δεν αναιρούνται.",
-    "source": "4d0e3104348f"
+  "studio.window.undo-a-change-made-in-arrange": {
+    "text": "Αναίρεση μιας αλλαγής της Τακτοποίησης (Ctrl+Z). Οι αλλαγές στον πίνακα {panel} δεν αναιρούνται.",
+    "source": "d95487210fc5"
   },
   "mail.undo-window": {
     "text": "Χρόνος αναίρεσης",
@@ -35540,6 +36148,10 @@
     "text": "Χρήση",
     "source": "c36d819e7bc6"
   },
+  "studio.live-bar.use-1280-720": {
+    "text": "Χρήση 1280 × 720",
+    "source": "3a522c3938e5"
+  },
   "sheets.queries.use-first-row-as-headers": {
     "text": "Χρήση πρώτης γραμμής ως κεφαλίδων",
     "source": "c3facef58f6d"
@@ -35639,6 +36251,10 @@
   "studio.record-extras.use-the-screen": {
     "text": "Χρήση της οθόνης",
     "source": "d1ee28081f95"
+  },
+  "read-aloud.bar.use-the-system-voice": {
+    "text": "Χρήση της φωνής συστήματος",
+    "source": "53a751acc4cc"
   },
   "mail.use-these-servers": {
     "text": "Χρήση των διακομιστών",
@@ -35752,13 +36368,25 @@
     "text": "Η έκδοση {version} είναι έτοιμη. Κάντε επανεκκίνηση για ενημέρωση ή εγκαθίσταται όταν κλείσετε.",
     "source": "597cef31b5bb"
   },
+  "common.version-version-running-in-your-browser": {
+    "text": "Έκδοση {version}, εκτελείται στο πρόγραμμα περιήγησης.",
+    "source": "f952730af423"
+  },
   "qrcode.version-version-n-by-n-modules": {
     "text": "Έκδοση {version}, {n} επί {n} μονάδες",
     "source": "062f382fbcf2"
   },
+  "common.versions": {
+    "text": "Εκδόσεις",
+    "source": "f89ea27036ac"
+  },
   "locker.versions-kept-of-each-file": {
     "text": "Εκδόσεις που κρατιούνται ανά αρχείο",
     "source": "d0dadd49eff8"
+  },
+  "common.versions-of-name": {
+    "text": "Εκδόσεις του {name}",
+    "source": "498bb3f45bb8"
   },
   "common.vertical": {
     "text": "Κατακόρυφο",
@@ -36128,6 +36756,10 @@
     "text": "Αυτό που απαντά σε αυτή τη διεύθυνση δεν είναι ροή κάμερας. Γίνεται νέα προσπάθεια.",
     "source": "87d5fe1b7097"
   },
+  "studio.more-panel.what-each-key-does-here": {
+    "text": "Τι κάνει εδώ κάθε πλήκτρο",
+    "source": "cccf049f8b53"
+  },
   "talk.report.what-happened-if-you-want-to": {
     "text": "Τι συνέβη, αν θέλετε να το πείτε",
     "source": "ad9d5c00cb5e"
@@ -36176,6 +36808,10 @@
     "text": "Τι κάνουν οι γραμμές",
     "source": "573064e5a609"
   },
+  "common.what-the-link-lets-somebody-do": {
+    "text": "Τι επιτρέπει ο σύνδεσμος",
+    "source": "1c063e3ceca5"
+  },
   "word.dialogs.what-the-table-is": {
     "text": "Τι είναι ο πίνακας",
     "source": "453e2e17e07c"
@@ -36216,13 +36852,9 @@
     "text": "Τι εξήχθη",
     "source": "30bb99005008"
   },
-  "studio.record-extras.what-will-be-made": {
-    "text": "Τι θα δημιουργηθεί",
-    "source": "5ad7fe261b80"
-  },
-  "studio.record-extras.what-will-be-made-and-where": {
-    "text": "Τι θα δημιουργηθεί και πού. Αλλάξτε το στις Ρυθμίσεις.",
-    "source": "273f81d58814"
+  "common.what-was-not-saved-in-it": {
+    "text": "Ό,τι δεν αποθηκεύτηκε σε αυτό θα χαθεί.",
+    "source": "e4f5198ceeda"
   },
   "common.what-you-do-in-a-line": {
     "text": "Τι κάνετε, σε μια γραμμή",
@@ -36235,6 +36867,10 @@
   "contacts.what-column-holds": {
     "text": "Τι περιέχει η στήλη {column}",
     "source": "a86d67120618"
+  },
+  "common.what-name-may-do": {
+    "text": "Τι μπορεί να κάνει ο {name}",
+    "source": "d83bec152d2d"
   },
   "base.people.what-role-may-do-with-table": {
     "text": "Τι κάνει ο ρόλος {role} με {table}",
@@ -36303,6 +36939,10 @@
   "template-gallery.where-a-project-stands-progress-milestones": {
     "text": "Πού βρίσκεται ένα έργο: πρόοδος, ορόσημα, κίνδυνοι και επόμενα βήματα",
     "source": "39077b3adc07"
+  },
+  "broadcast.live-dialog.where-do-you-want-to-go": {
+    "text": "Πού θέλετε να μεταδώσετε ζωντανά;",
+    "source": "285a50bca73f"
   },
   "video.inspector.where-it-colours": {
     "text": "Πού χρωματίζει",
@@ -36395,6 +37035,10 @@
   "base.who-is-in-the-building-passes": {
     "text": "Ποιος είναι στο κτίριο, κάρτες εισόδου, οικοδεσπότες, ενημέρωση εργολάβων και παραδόσεις.",
     "source": "b2307ab3ac50"
+  },
+  "ai-tools.who-is-told": {
+    "text": "Ποιος ειδοποιείται",
+    "source": "f6fa41911eab"
   },
   "talk.server-share.who-may-hold-meetings-on-name": {
     "text": "Ποιοι μπορούν να κάνουν συσκέψεις στον διακομιστή {name}",
@@ -36764,6 +37408,10 @@
     "text": "Εργασία μέσα στις παραπάνω εφαρμογές",
     "source": "d04fb4933f0b"
   },
+  "common.work-that-was-not-saved": {
+    "text": "Μη αποθηκευμένη εργασία",
+    "source": "6e9b9ec6e1df"
+  },
   "common.workbook": {
     "text": "Βιβλίο εργασίας",
     "source": "26b91175df9d"
@@ -37049,6 +37697,10 @@
     "text": "Συμμετέχετε σε αυτή τη σύσκεψη από άλλον υπολογιστή.",
     "source": "c2cb6546c29d"
   },
+  "common.you-may-no-longer-change-name": {
+    "text": "Δεν μπορείτε πια να αλλάξετε το {name}. Με το Αποθήκευση ως κρατήστε τη δουλειά σας σε νέο αρχείο.",
+    "source": "094bf7eccbc3"
+  },
   "talk.lines.you-named-this-group-title": {
     "text": "Δώσατε στην ομάδα το όνομα {title}",
     "source": "83c1de004ff9"
@@ -37089,6 +37741,10 @@
     "text": "Αφαιρεθήκατε από αυτή τη σύσκεψη και δεν μπορείτε να συμμετάσχετε ξανά.",
     "source": "1b337da7a50e"
   },
+  "common.you-will-not-see-it-any": {
+    "text": "Δεν θα το βλέπετε πια. Για να το ξαναέχετε χρειάζεστε νέα πρόσκληση.",
+    "source": "16a5a7a5a807"
+  },
   "talk-words.you-will-record-this-meeting-on": {
     "text": "Θα καταγράψετε αυτή τη σύσκεψη στον υπολογιστή σας και μπορείτε να μοιραστείτε την εγγραφή.",
     "source": "358da48259cf"
@@ -37128,6 +37784,10 @@
   "talk.your-browser-opens-at-auth-rutba": {
     "text": "Το πρόγραμμα περιήγησης ανοίγει στο auth.rutba.io για σύνδεση, όπως παντού στη Rutba.",
     "source": "991246ea37de"
+  },
+  "common.your-browser-stopped-a-new-tab": {
+    "text": "Το πρόγραμμα περιήγησης εμπόδισε το άνοιγμα νέας καρτέλας.",
+    "source": "f94c189f5ed7"
   },
   "calendar.invite-card.your-calendar-has-the-new-details": {
     "text": "Το ημερολόγιό σας έχει τα νέα στοιχεία.",
@@ -37876,6 +38536,10 @@
     "text": "τύποι, που γίνονται τα αποτελέσματά τους",
     "source": "87296ee2c4f6"
   },
+  "common.from-the-folder-name": {
+    "text": "από τον φάκελο {name}",
+    "source": "43c13c668d72"
+  },
   "common.from-format": {
     "text": "από {format}",
     "source": "f7bacffaa6bc"
@@ -37887,6 +38551,10 @@
   "sheets.frozen-panes": {
     "text": "σταθεροποιημένα παράθυρα",
     "source": "5b02a5498472"
+  },
+  "ai-tools-dialog.going-live-stays-yours": {
+    "text": "η έναρξη της μετάδοσης μένει σε εσάς",
+    "source": "ad3fb0d4d78f"
   },
   "word.drawings.group": {
     "text": "ομάδα",
@@ -39679,6 +40347,20 @@
     },
     "source": "225195d4df31"
   },
+  "ai-tools.count-line-there-is-more-than": {
+    "forms": {
+      "one": "{count} γραμμή. Υπάρχουν περισσότερα απ’ όσα φαίνονται: κάντε κύλιση ως το τέλος για να το διαβάσετε όλο.",
+      "other": "{count} γραμμές. Υπάρχουν περισσότερα απ’ όσα φαίνονται: κάντε κύλιση ως το τέλος για να το διαβάσετε όλο."
+    },
+    "source": "0d64ba83e7f7"
+  },
+  "ai-tools.count-line-you-have-reached-the": {
+    "forms": {
+      "one": "{count} γραμμή. Φτάσατε στο τέλος.",
+      "other": "{count} γραμμές. Φτάσατε στο τέλος."
+    },
+    "source": "b929404eedfe"
+  },
   "pdf.redact.count-link": {
     "forms": {
       "one": "{count} σύνδεση",
@@ -40700,6 +41382,10 @@
     "text": "{names}: δεν είναι αρχείο ήχου ή βίντεο, οπότε δεν προστέθηκε στη λίστα.",
     "source": "47fb534b82d0"
   },
+  "studio.live-bar.names-will-stop-the-broadcast-stays": {
+    "text": "{names}: θα σταματήσει. Η μετάδοση μένει ανοιχτή.",
+    "source": "34919fdb5cb3"
+  },
   "read-aloud.bar.name-added": {
     "text": "{name} (προστέθηκε)",
     "source": "5e0a009f158f"
@@ -40903,6 +41589,10 @@
     "text": "Ο διακομιστής {name} φιλοξενεί ήδη όσες συσκέψεις έχει οριστεί.",
     "source": "39d0e214aab5"
   },
+  "common.name-is-in-my-files": {
+    "text": "Το {name} βρίσκεται στα Αρχεία μου.",
+    "source": "1a8cb8cde6d6"
+  },
   "locker.name-is-in-an-older-format": {
     "text": "Το αρχείο {name} έχει παλαιότερη μορφή. Η αποθήκευση δημιουργεί το αρχείο {saved} δίπλα του, στον ίδιο κλειδωμένο φάκελο.",
     "source": "25f899dbe396"
@@ -40975,6 +41665,10 @@
     "text": "{name}: ανοιχτό εκεί που βρίσκεται, μόνο για ανάγνωση. Γίνεται ευρετηρίαση.",
     "source": "749ec97c4e3a"
   },
+  "studio.more-panel.name-is-open-open-another-or": {
+    "text": "Ανοιχτό: {name}. Ανοίξτε άλλο ή αλλάξτε αυτό.",
+    "source": "db011425b857"
+  },
   "talk.meet-lines.name-is-outside-the-hours-it": {
     "text": "Ο διακομιστής {name} είναι εκτός των ωρών που έχει οριστεί για συσκέψεις.",
     "source": "0fd5a4d65419"
@@ -40994,6 +41688,10 @@
   "pdf.name-is-protected-and-its-pages": {
     "text": "Το αρχείο {name} είναι προστατευμένο και οι σελίδες του δεν μπορούν ακόμη να εισαχθούν.",
     "source": "021690ba29f1"
+  },
+  "common.name-is-read-only-give-another": {
+    "text": "Το {name} είναι μόνο για ανάγνωση. Δώστε άλλο όνομα.",
+    "source": "8121b7db3058"
   },
   "locker.name-is-ready-to-send": {
     "text": "Έτοιμο για αποστολή: {name}",
@@ -41037,6 +41735,10 @@
   "talk.meet-lines.name-lets-people-in-you-can": {
     "text": "{name} επιτρέπει την είσοδο: μπορείτε να μπείτε μόλις συνδεθεί στη σύσκεψη.",
     "source": "a94d45e86dc5"
+  },
+  "common.name-may-now-be-open-for": {
+    "text": "Το {name} ίσως είναι τώρα ανοιχτό για επεξεργασία αλλού. Με το Αποθήκευση ως κρατήστε τις αλλαγές σας σε νέο αρχείο.",
+    "source": "9e1d48e3b82d"
   },
   "talk.meet-lines.name-must-be-updated-before-it": {
     "text": "Ο διακομιστής {name} πρέπει να ενημερωθεί για να φιλοξενεί συσκέψεις.",
@@ -41566,6 +42268,18 @@
     "text": "{sender}: στους Ασφαλείς αποστολείς",
     "source": "ba44aad0cc85"
   },
+  "mail.sender-is-a-safe-sender-but": {
+    "text": "Ο {sender} είναι ασφαλής αποστολέας, αλλά ο διακομιστής δεν κατέγραψε έλεγχο ότι το μήνυμα ήρθε από αυτόν, οπότε η Ασφάλεια μένει ενεργή.",
+    "source": "7152d3b63e81"
+  },
+  "mail.sender-is-a-safe-sender-but-2": {
+    "text": "Ο {sender} είναι ασφαλής αποστολέας, αλλά οι έλεγχοι του διακομιστή πέρασαν για άλλη διεύθυνση και όχι για αυτόν, οπότε η Ασφάλεια μένει ενεργή.",
+    "source": "b2d28b0e5dc2"
+  },
+  "mail.sender-is-a-safe-sender-but-3": {
+    "text": "Ο {sender} είναι ασφαλής αποστολέας, αλλά το μήνυμα δεν πέρασε τους ελέγχους αποστολέα του διακομιστή, οπότε η Ασφάλεια μένει ενεργή.",
+    "source": "727f5102e117"
+  },
   "sheets.sheet-is-protected-locked-cells-take": {
     "text": "Φύλλο {sheet}: προστατεύεται. Τα κλειδωμένα κελιά δεν αλλάζουν.",
     "source": "594b0cdf2a12"
@@ -41661,6 +42375,14 @@
     "text": "{type} (παίζει ως {fallback})",
     "source": "991e681df1b4"
   },
+  "common.used-of-total-used": {
+    "text": "Σε χρήση {used} από {total}",
+    "source": "86be292e903c"
+  },
+  "common.used-used": {
+    "text": "Σε χρήση {used}",
+    "source": "ba2df5e9f5c2"
+  },
   "base.user-at-host-database-database": {
     "text": "{user} στο {host}, βάση {database}.",
     "source": "264f174b9c34"
@@ -41688,6 +42410,14 @@
   "talk.lines.who-cannot-be-put-in-any": {
     "text": "Ο χρήστης {who} δεν μπορεί να προστεθεί σε άλλες ομάδες.",
     "source": "0f22eeabe17d"
+  },
+  "common.who-invites-you-to-edit-name": {
+    "text": "{who}: πρόσκληση να επεξεργαστείτε το {name}",
+    "source": "2cb41b1f6c00"
+  },
+  "common.who-invites-you-to-view-name": {
+    "text": "{who}: πρόσκληση να δείτε το {name}",
+    "source": "20e72ba79254"
   },
   "talk.lines.who-left-this-group": {
     "text": "{who} αποχώρησε από αυτή την ομάδα",

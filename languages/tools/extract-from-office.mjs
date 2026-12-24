@@ -21,6 +21,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { ownLicence, writeLicence } from './licence.mjs';
+import { officePin } from '../../tools/pack-core.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 if (!process.argv[2]) { console.error('usage: node tools/extract-from-office.mjs <office copy> (tools/build.mjs gives it)'); process.exit(2); }
@@ -29,7 +30,10 @@ const PACK_FORMAT = 1;
 
 const read = (rel) => fs.readFileSync(path.join(office, rel), 'utf8');
 const load = async (rel) => import(pathToFileURL(path.join(office, rel)).href);
-const officeVersion = JSON.parse(read('package.json')).version;
+// The release the packs are for is the pin's (office.json): every kind of pack
+// carries it. The copy's own package.json may still name the release before,
+// until Office raises its number at the release.
+const officeVersion = officePin().version;
 
 /** The suite's apps: a label used only inside one of them is named after it. */
 const APPS = ['word', 'sheets', 'slides', 'video', 'mail', 'base', 'pdf', 'image', 'pictures', 'calendar', 'contacts',

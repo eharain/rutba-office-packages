@@ -766,6 +766,14 @@
     "text": "Ehhez a címhez új tanúsítvány jött. Csak akkor használja, ha szóltak, hogy változott. Kiállító: {issuer}, ujjlenyomat: {thumbprint}.",
     "source": "03ccc7299849"
   },
+  "talk.a-draft-from-an-ai-app": {
+    "text": "Egy MI-alkalmazás piszkozata vár. Amit beírt, megmarad.",
+    "source": "9d3ffb4148a0"
+  },
+  "talk.a-draft-from-an-ai-app-2": {
+    "text": "MI-alkalmazás piszkozata. Nincs elküldve: olvassa el, mielőtt elküldi.",
+    "source": "d082631f3aa3"
+  },
   "engine.a-drawing-in-line-with-the": {
     "text": "A szövegbe ágyazott rajz nem csoportosítható. Előbb állítsa be a körbefuttatásukat (Elrendezés → Szöveg körbefuttatása).",
     "source": "8743a830e6cf"
@@ -1440,6 +1448,10 @@
     "text": "Állókép hossza",
     "source": "5072abcdd14f"
   },
+  "studio.more-panel.a-still-of-the-picture-kept": {
+    "text": "Állókép a képről, a felvételek mellé mentve",
+    "source": "688a602cf940"
+  },
   "engine.a-style-can-be-linked-to": {
     "text": "Egy stílus csak egy szinthez kapcsolható.",
     "source": "520ee2613122"
@@ -1626,6 +1638,14 @@
   "base.ai-tools.ai-tools-for-name": {
     "text": "MI-eszközök: {name}",
     "source": "ace76f3fb0ec"
+  },
+  "ai-tools.ai-tools-may-also-ask-to": {
+    "text": "Az MI-eszközök üzenet küldését vagy értekezlethivatkozás készítését is kérhetik. Minden kérést előbb Ön lát.",
+    "source": "0bf8cc4fbff2"
+  },
+  "ai-tools.ai-tools-may-also-put-words": {
+    "text": "Az MI-eszközök piszkozatként szöveget is írhatnak egy üzenetmezőbe, amelyet Ön olvas el és küld el.",
+    "source": "b6397d8c1cd1"
   },
   "ai-tools.ai-tools-on-for-this-session": {
     "text": "Az MI-eszközök erre a munkamenetre bekapcsolva; nincs csatlakozott MI-alkalmazás. Módosításhoz kattintson.",
@@ -2215,6 +2235,14 @@
     "text": "Hozzáadás fájlból…",
     "source": "ca82b661b3c0"
   },
+  "common.add-from-this-computer": {
+    "text": "Hozzáadás erről a számítógépről",
+    "source": "d5c477d26df4"
+  },
+  "talk.add-it-below": {
+    "text": "Hozzáadás alá",
+    "source": "446bd0920e1f"
+  },
   "packs-dialog.add-it-with-add-or-remove": {
     "text": "Adja hozzá az Alkalmazások ablakban; a következő indítástól nyitja a fájljait.",
     "source": "c20c225b6f73"
@@ -2551,9 +2579,9 @@
     "text": "Vesszővel elválasztott címek. Mentéskor, ha vannak személyek a listán, felajánl egy üzenetet a meghívóval mellékletként.",
     "source": "a3a16a162304"
   },
-  "broadcast.live-dialog.adds-two-streams-the-wide-one": {
-    "text": "Két streamet ad hozzá: a széleset ezzel a kulccsal, és egy állót. A platform mindkettőnek saját kulcsot ad: az álló kulcsát a Saját közvetítések között adja meg.",
-    "source": "789084b8b111"
+  "broadcast.live-dialog.adds-two-streams-one-wide-and": {
+    "text": "Két streamet ad hozzá, egy fekvőt és egy állót. A {platform} mindegyiknek saját kulcsot ad.",
+    "source": "fffd0f4a0965"
   },
   "sheets.dialogs.add": {
     "text": "Hozzáadás…",
@@ -2646,6 +2674,10 @@
   "slides.ribbon.after": {
     "text": "Után:",
     "source": "13f844407f91"
+  },
+  "studio.end-card.again": {
+    "text": "Újra",
+    "source": "f72894d8fbb3"
   },
   "calendar.agenda": {
     "text": "Napirend",
@@ -3010,6 +3042,10 @@
     "text": "Továbbá",
     "source": "3edc274f12ee"
   },
+  "ai-tools.also-in-the-file": {
+    "text": "A fájlban is",
+    "source": "83fbc9bc6125"
+  },
   "studio.settings-dialog.also-keep-the-screen-camera-and": {
     "text": "A képernyő, a kamera és a hang külön tartása is, rétegenkénti szerkesztéshez a Videóban",
     "source": "fe0ea013eeab"
@@ -3098,6 +3134,10 @@
     "text": "Egy MI-alkalmazás ezt szeretné megtenni",
     "source": "eb649e8df174"
   },
+  "ai-tools.an-ai-app-wants-to-make": {
+    "text": "Egy MI-alkalmazás értekezlethivatkozást szeretne készíteni",
+    "source": "c9f814edc7be"
+  },
   "ai-tools.an-ai-app-wants-to-send": {
     "text": "Egy MI-alkalmazás el szeretné küldeni ezt a meghívót",
     "source": "f323fbcb05db"
@@ -3105,6 +3145,10 @@
   "ai-tools.an-ai-app-wants-to-send-2": {
     "text": "Egy MI-alkalmazás el szeretné küldeni ezt az üzenetet",
     "source": "5f36247bfc81"
+  },
+  "ai-tools.an-ai-app-wants-to-send-3": {
+    "text": "Egy MI-alkalmazás el szeretné küldeni ezt az üzenetet a Talkban",
+    "source": "a97181b1c425"
   },
   "ai-tools.an-ai-app-wants-to-write": {
     "text": "Egy MI-alkalmazás ezt szeretné beírni egy adatbázismotorba",
@@ -4145,6 +4189,14 @@
     "text": "Vissza 100%-ra",
     "source": "89fc360f012e"
   },
+  "studio.window.back-to-live": {
+    "text": "Vissza az Élő módhoz",
+    "source": "5ae1fe13bb65"
+  },
+  "studio.window.back-to-record": {
+    "text": "Vissza a Felvételhez",
+    "source": "b0a0b890653f"
+  },
   "base.people.back-to-my-own-view": {
     "text": "Vissza a saját nézethez",
     "source": "3927a537e49f"
@@ -4156,6 +4208,10 @@
   "pictures.back-to-the-folder-esc": {
     "text": "Vissza a mappához (Esc)",
     "source": "aa23bc700af4"
+  },
+  "studio.end-card.back-to-the-picture-ready-for": {
+    "text": "Vissza a képhez, jöhet a következő",
+    "source": "1a1a8a62ac22"
   },
   "contacts.back-to-your-contacts": {
     "text": "Vissza a névjegyeihez",
@@ -4733,6 +4789,10 @@
     "text": "Szöveg elé hozás",
     "source": "b01fa4d5591c"
   },
+  "studio.more-panel.bring-people-in-from-a-talk": {
+    "text": "Hozzon be embereket egy Talk-hívásból",
+    "source": "835df721e808"
+  },
   "common.bring-to-front": {
     "text": "Előrehozás",
     "source": "ce67c6954ace"
@@ -4740,6 +4800,10 @@
   "slides.bring-to-front": {
     "text": "Előrehozás",
     "source": "520cdb7e4609"
+  },
+  "studio.end-card.broadcast-ended": {
+    "text": "A közvetítés véget ért",
+    "source": "f3ac3dc5ab4f"
   },
   "object-insert.browse": {
     "text": "Tallózás",
@@ -5078,6 +5142,14 @@
   "voices-dialog.can-be-added-when-this-computer": {
     "text": "Hozzáadható, amikor a számítógép online van",
     "source": "030abf4e9f18"
+  },
+  "common.can-edit": {
+    "text": "Szerkesztheti",
+    "source": "5abe9e1fbc5b"
+  },
+  "common.can-view": {
+    "text": "Megtekintheti",
+    "source": "151dc282a69e"
   },
   "common.can-down": {
     "text": "Henger: lefelé",
@@ -5700,6 +5772,10 @@
     "text": "Kínai (egyszerűsített)",
     "source": "237635fca547"
   },
+  "studio.bottom-bar.choose": {
+    "text": "Válasszon",
+    "source": "c7f937836f5d"
+  },
   "pdf.fields.choose-another": {
     "text": "Másik választása…",
     "source": "3963347885c9"
@@ -5711,6 +5787,10 @@
   "pdf.choose-pdfs": {
     "text": "PDF-ek választása",
     "source": "92b741211dd2"
+  },
+  "common.choose-save-as-pdf-in-the": {
+    "text": "A befejezéshez válassza a böngésző nyomtatási ablakában a Mentés PDF-ként lehetőséget.",
+    "source": "cec5b7986430"
   },
   "pdf.fields.choose-a-picture": {
     "text": "Kép választása…",
@@ -5859,6 +5939,10 @@
   "video.ribbon.choose-one": {
     "text": "Válasszon",
     "source": "0b24aed53ab6"
+  },
+  "broadcast.live-dialog.choose-one-and-paste-its-stream": {
+    "text": "Válasszon egyet, és illessze be a streamkulcsát. Bármikor adhat hozzá többet, és mind egyszerre mennek.",
+    "source": "e39b9a43acff"
   },
   "apps-choice.choose-one-app-at-least": {
     "text": "Válasszon legalább egy alkalmazást.",
@@ -7086,6 +7170,10 @@
     "text": "Az itteni formázás másolása a következő kijelölésre",
     "source": "385e4d1fba79"
   },
+  "common.copy-the-link": {
+    "text": "Hivatkozás másolása",
+    "source": "53132f004487"
+  },
   "studio.guests.copy-the-meeting-link": {
     "text": "Hivatkozás másolása",
     "source": "dcf78a0af22e"
@@ -8141,6 +8229,10 @@
     "text": "Mappa törlése…",
     "source": "1058d3b9f3b8"
   },
+  "common.delete-for-good": {
+    "text": "Végleges törlés",
+    "source": "1c92e637ec2b"
+  },
   "image.delete-inside-the-selection": {
     "text": "Törlés a kijelölésen belül",
     "source": "753c8d4eb9ee"
@@ -8304,6 +8396,10 @@
   "sheets.delete-name": {
     "text": "{name} törlése",
     "source": "3cf8146e529f"
+  },
+  "common.delete-name-for-good": {
+    "text": "Véglegesen törli: {name}?",
+    "source": "47b5dc4781a8"
   },
   "studio.delete-name": {
     "text": "Törli: {name}?",
@@ -8512,6 +8608,10 @@
     "text": "Fejlesztőeszközök",
     "source": "85c1562cd9ce"
   },
+  "common.development-server-no-sign-in-this": {
+    "text": "Fejlesztői kiszolgáló: nincs bejelentkezés, csak ez a számítógép.",
+    "source": "8e164d41cb7d"
+  },
   "common.diagonal-brick": {
     "text": "Átlós tégla",
     "source": "4f20dca8df66"
@@ -8576,13 +8676,33 @@
     "text": "Elvetés",
     "source": "eb1a70e39274"
   },
+  "common.discard-it": {
+    "text": "Elvetés",
+    "source": "b5d2509bcc41"
+  },
+  "talk.discard-the-draft": {
+    "text": "A piszkozat elvetése",
+    "source": "9ae7e2edc7f4"
+  },
   "image.discard-the-mark": {
     "text": "A jel elvetése",
     "source": "d9da8058ca46"
   },
+  "common.discard-this-copy": {
+    "text": "Elveti ezt a példányt?",
+    "source": "69ef8f12d822"
+  },
   "image.discard-the-mark-being-drawn-esc": {
     "text": "Elvetés: a rajzolás alatt álló jel (Esc)",
     "source": "b470c559e7d0"
+  },
+  "ai-tools-dialog.disconnect": {
+    "text": "Leválasztás",
+    "source": "acfc5be785a9"
+  },
+  "ai-tools-dialog.disconnect-every-app-listed-they-may": {
+    "text": "A felsorolt alkalmazások mindegyikének leválasztása. Amíg az eszközök be vannak kapcsolva, újra csatlakozhatnak.",
+    "source": "3a03e54bba46"
   },
   "common.dismiss": {
     "text": "Bezárás",
@@ -9739,6 +9859,10 @@
     "text": "Befejezi az értekezletet mindenki számára?",
     "source": "da7516896163"
   },
+  "ai-tools-dialog.end-this-connection-the-app-may": {
+    "text": "A kapcsolat bontása. Amíg az eszközök be vannak kapcsolva, az alkalmazás újra csatlakozhat.",
+    "source": "c77ddb9acf7f"
+  },
   "calendar.end-time": {
     "text": "Befejezés időpontja",
     "source": "2e46006a5eeb"
@@ -10184,6 +10308,10 @@
   "video.inspector.everything-under-it": {
     "text": "Minden, ami alatta van",
     "source": "fab977609714"
+  },
+  "studio.properties.exact-place": {
+    "text": "Pontos hely",
+    "source": "b6a552c99414"
   },
   "word.references.example": {
     "text": "Példa:",
@@ -10644,6 +10772,10 @@
   "image.file-size": {
     "text": "Fájlméret",
     "source": "ff0442941bd8"
+  },
+  "common.file-type": {
+    "text": "Fájltípus",
+    "source": "ea1df05210c2"
   },
   "locker.file-types": {
     "text": "Fájltípusok",
@@ -11328,13 +11460,13 @@
     "text": "A beszélő követése",
     "source": "4cfa66ea8839"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-microphone": {
-    "text": "A beszélő követéséhez minden személynek mikrofon kell. Előbb adja hozzá a mikrofonokat a Beállítás részben.",
-    "source": "0ed3568284a6"
+  "studio.follow-pair.follow-the-speaker-needs-a-microphone-2": {
+    "text": "A beszélő követéséhez minden személynek mikrofon kell. Előbb adja hozzá a mikrofonokat az Elrendezés részben.",
+    "source": "e606360ec378"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-shot": {
-    "text": "A beszélő követéséhez mindenkiről kell egy plán. Előbb hozzon létre egyet a Beállítás részben.",
-    "source": "07fc69f3ea52"
+  "studio.follow-pair.follow-the-speaker-needs-a-shot-2": {
+    "text": "A beszélő követéséhez mindenkiről kell egy plán. Előbb hozzon létre egyet az Elrendezés részben.",
+    "source": "d7f25b62a353"
   },
   "studio.tall-frame.follow-the-wide-again": {
     "text": "Széles kép követése újra",
@@ -11900,6 +12032,10 @@
     "text": "A forrásból",
     "source": "81519979cbb6"
   },
+  "common.from-this-computer": {
+    "text": "Erről a számítógépről",
+    "source": "33bfa89d0595"
+  },
   "calendar.from-address": {
     "text": "Feladó: {address}",
     "source": "6d066bb09cc4"
@@ -12040,6 +12176,14 @@
     "text": "A GitHub egyelőre elutasította az ellenőrzést. Próbálja újra egy óra múlva.",
     "source": "607e298f1b12"
   },
+  "common.give-it-a-name-first": {
+    "text": "Előbb adjon nevet.",
+    "source": "22e2137ff72d"
+  },
+  "common.give-the-file-a-name": {
+    "text": "Adjon nevet a fájlnak.",
+    "source": "3febfed6fc17"
+  },
   "talk-words.give-the-meeting-a-name": {
     "text": "Adjon nevet az értekezletnek.",
     "source": "ca0cc479b89e"
@@ -12111,6 +12255,10 @@
   "common.go-live": {
     "text": "Élő adás indítása",
     "source": "a9f690169703"
+  },
+  "broadcast.live-dialog.go-live-on-platform": {
+    "text": "Élő adás itt: {platform}",
+    "source": "7d2c21203b97"
   },
   "home.go-live-to-the-places-you": {
     "text": "Élő adás a streamelési célhelyekre, az Élő közvetítésből (Live Broadcast)",
@@ -12195,6 +12343,22 @@
   "sheets.ribbon.good": {
     "text": "Jó",
     "source": "c939327ca16d"
+  },
+  "common.good-for-30-days": {
+    "text": "30 napig érvényes",
+    "source": "5c26e1e635ba"
+  },
+  "common.good-for-a-day": {
+    "text": "Egy napig érvényes",
+    "source": "f06aacca48fe"
+  },
+  "common.good-for-a-week": {
+    "text": "Egy hétig érvényes",
+    "source": "dbb17bb41a52"
+  },
+  "common.good-until-date": {
+    "text": "Érvényes eddig: {date}",
+    "source": "69c386cc4562"
   },
   "template-gallery.grade-book": {
     "text": "Osztályzási napló",
@@ -13071,6 +13235,10 @@
     "text": "Mennyi ideig látszik egy kép",
     "source": "9d8167990ee9"
   },
+  "common.how-long-the-link-is-good": {
+    "text": "Meddig érvényes a hivatkozás",
+    "source": "5e0a4a22de32"
+  },
   "slides.presenter.how-long-you-have-been-talking": {
     "text": "Mennyi ideje beszél",
     "source": "8fbaa3a70084"
@@ -13246,6 +13414,14 @@
   "word.mailings.if-items-in-your-address-block": {
     "text": "Ha a címblokk elemei hiányoznak vagy rossz sorrendben vannak, a Mezők egyeztetése paranccsal adja meg a lista megfelelő oszlopait.",
     "source": "02a498c83ad3"
+  },
+  "common.if-you-accept-who-sees-your": {
+    "text": "Ha elfogadja, {who} látni fogja a nevét.",
+    "source": "c38fc61616ad"
+  },
+  "common.if-you-dont-save-your-changes": {
+    "text": "Ha nem ment, a módosításai elvesznek.",
+    "source": "e8df46decb7d"
   },
   "shell.main.if-you-dont-save-your-changes": {
     "text": "Ha nem ment, a módosításai elvesznek.",
@@ -13551,10 +13727,6 @@
   "sheets.dialogs.in-range-a-row-that-repeats": {
     "text": "A(z) {range} tartományban törlődik minden sor, amely minden bejelölt oszlopban megismétel egy korábbi sort. Mindegyikből az első marad meg.",
     "source": "ac1519f6f42d"
-  },
-  "studio.shared.in-seconds-s": {
-    "text": "{seconds} mp múlva",
-    "source": "409d14fcc4e2"
   },
   "mail.inbox": {
     "text": "Beérkezett",
@@ -14456,6 +14628,10 @@
     "text": "Ugyanott szokásos fájl lesz belőle, és a Széf (Locker) által megőrzött korábbi változatai törlődnek. Bármikor újra zárolhatja.",
     "source": "edc5654cc244"
   },
+  "common.it-cannot-be-brought-back": {
+    "text": "Nem állítható vissza.",
+    "source": "00c921389cb6"
+  },
   "locker.it-cannot-be-checked-or-restored": {
     "text": "Nem ellenőrizhető és nem állítható vissza. Eltávolítja?",
     "source": "e9d50f1e317d"
@@ -14898,6 +15074,10 @@
     "text": "Ezeknek a beállításoknak a megőrzése a munkafüzetben",
     "source": "105699cc6ad7"
   },
+  "studio.more-panel.keep-this-arrangement-under-a-name": {
+    "text": "Mentse ezt az elrendezést néven, vagy nyisson meg egy mentettet",
+    "source": "03b9b7c2c113"
+  },
   "word.dialogs.keep-this-row-on-one-page": {
     "text": "Sor egy oldalon tartása: ne törhessen át több oldalra",
     "source": "770551342505"
@@ -15274,6 +15454,10 @@
     "text": "Később a vetítésben",
     "source": "b84ce13bd310"
   },
+  "mail.later-messages-from-entry-open-with": {
+    "text": "A(z) {entry} későbbi üzenetei kikapcsolt Védelemmel nyílnak meg, amíg a biztonságos feladók listáján van.",
+    "source": "33a507d7f15e"
+  },
   "mail.compose.later-today-9pm": {
     "text": "Ma később, 21:00",
     "source": "1c66a953a2b9"
@@ -15441,9 +15625,17 @@
     "text": "Kilép ebből a csoportból?",
     "source": "4ed01b5a99b2"
   },
+  "common.leave-name": {
+    "text": "Kilép innen: {name}?",
+    "source": "0dc8972f0d9a"
+  },
   "talk.meeting.leave-or-end-the-meeting-for": {
     "text": "Kilép, vagy mindenki számára befejezi az értekezletet?",
     "source": "f2d3c9b9f154"
+  },
+  "common.leave": {
+    "text": "Kilépés...",
+    "source": "77c42545a08f"
   },
   "common.left": {
     "text": "Balra",
@@ -15900,6 +16092,14 @@
     "text": "Csatolás fájlhoz vagy webcímhez",
     "source": "648fd24647a0"
   },
+  "common.link-to-edit": {
+    "text": "Szerkesztési hivatkozás",
+    "source": "40c1b1651930"
+  },
+  "common.link-to-view": {
+    "text": "Megtekintési hivatkozás",
+    "source": "535e2cea9b0f"
+  },
   "slides.ribbon.link-a-web-address-on-the": {
     "text": "Hivatkozás: webcím a kijelölt alakzat szövegén (Ctrl+K); Ctrl+kattintással követhető",
     "source": "da8709d67bb4"
@@ -16040,6 +16240,10 @@
     "text": "Kijelölés betöltése: a kijelölés, amelyből a réteg készült, hogy a Korrekciók és a Szűrők lap újra módosíthassa",
     "source": "7c9f71bf7487"
   },
+  "common.load-again": {
+    "text": "Újratöltés",
+    "source": "d62bc4a3f39c"
+  },
   "mail.accounts-bulk.load-from-a-file": {
     "text": "Betöltés fájlból…",
     "source": "1e922b491a34"
@@ -16147,6 +16351,10 @@
   "locker.locked-folders": {
     "text": "Zárolt mappák",
     "source": "12c075e146b9"
+  },
+  "studio.window.locked-while-you-try-it": {
+    "text": "Próba közben zárolva",
+    "source": "dc2c2b2127a0"
   },
   "locker.locked-in-n-pieces": {
     "text": "Zárolva, {n} részben",
@@ -16544,6 +16752,14 @@
     "text": "Locker-mappa létrehozása",
     "source": "25171aa5fd09"
   },
+  "common.make-the-folder": {
+    "text": "Mappa létrehozása",
+    "source": "596068fa57c3"
+  },
+  "ai-tools.make-the-link": {
+    "text": "Hivatkozás készítése",
+    "source": "7fc4275c264a"
+  },
   "locker.make-the-locker": {
     "text": "Széf létrehozása",
     "source": "74f0ca821f4e"
@@ -16555,6 +16771,10 @@
   "word.ribbon.make-this-paragraph-a-heading-so": {
     "text": "A bekezdés címsorrá alakítása, hogy megjelenjen a tartalomjegyzékben",
     "source": "014f8a415de8"
+  },
+  "common.make-this-the-newest": {
+    "text": "Legyen ez a legújabb",
+    "source": "8778ac4b134c"
   },
   "locker.make-your-locker": {
     "text": "Saját széf létrehozása",
@@ -17447,6 +17667,10 @@
     "text": "A nagyobb hibajavítással a kód akkor is beolvasható, ha egy része takarva van vagy elkopott, de a kód sűrűbb lesz.",
     "source": "584df988caa7"
   },
+  "common.more-files": {
+    "text": "További fájlok",
+    "source": "59413092d39d"
+  },
   "broadcast.live-dialog.more-for-name": {
     "text": "Továbbiak: {name}",
     "source": "f608d3348f5f"
@@ -17591,6 +17815,10 @@
     "text": "Mozgatás lefelé (léptetés)",
     "source": "7be06cbf597a"
   },
+  "common.move-here": {
+    "text": "Áthelyezés ide",
+    "source": "56f124777749"
+  },
   "mail.move-it-to-drafts": {
     "text": "Áthelyezés a Piszkozatokba",
     "source": "067dc5ab9955"
@@ -17678,6 +17906,14 @@
     },
     "source": "ac8833104934"
   },
+  "common.move-name": {
+    "text": "{name} áthelyezése",
+    "source": "1b03e9d88da7"
+  },
+  "studio.window.move-size-and-add-what-is": {
+    "text": "Mozgatás, átméretezés és hozzáadás a képhez (Ctrl+1)",
+    "source": "462c3aa674b3"
+  },
   "base.forms.move-size-take-off-and-put": {
     "text": "A mezők mozgatása, méretezése, levétele és visszatétele, valamint a címkéik átnevezése",
     "source": "0dfa7a469a22"
@@ -17709,6 +17945,10 @@
   "video.inspector.movement-point-n-of-count": {
     "text": "{n}. mozgáspont ({count} közül)",
     "source": "6c8a82fa5a25"
+  },
+  "common.move-2": {
+    "text": "Áthelyezés…",
+    "source": "cd799da3521d"
   },
   "video.export.moving-the-film-into-place": {
     "text": "A film áthelyezése a helyére…",
@@ -17796,6 +18036,10 @@
   "talk.invite.my-email-app": {
     "text": "Saját levelezőm",
     "source": "c7aaaf0507c4"
+  },
+  "common.my-files": {
+    "text": "Saját fájlok",
+    "source": "985698b7b5c4"
   },
   "studio.window.my-live-setup": {
     "text": "Élő összeállításom",
@@ -18459,6 +18703,10 @@
     "text": "Következő oldal (Page Down)",
     "source": "b4b926fb53d0"
   },
+  "studio.flip-strip.next-picture": {
+    "text": "Következő kép",
+    "source": "f63910e23254"
+  },
   "common.next-record": {
     "text": "Következő rekord",
     "source": "72366533fb26"
@@ -18490,6 +18738,10 @@
   "slides.ribbon.next-there-are-no-comments-in": {
     "text": "Következő: ebben a bemutatóban nincs megjegyzés",
     "source": "c7107bc05455"
+  },
+  "studio.more-panel.next-take-cut-or-fade-and": {
+    "text": "Tovább, Adásba, Kivágás vagy Fakulás és Automatikus: lássa a jelenetet adás előtt",
+    "source": "3e303ef79617"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "Következő: kattintás {step} / {clicks}",
@@ -18679,6 +18931,10 @@
     "text": "Nincs figyelt cella",
     "source": "345e7ac37028"
   },
+  "mail.no-certificate-for-this-address-on": {
+    "text": "Ehhez a címhez nincs tanúsítvány ezen a számítógépen. Importálja, vagy a küldéshez kapcsolja ki az Aláírást és a Titkosítást.",
+    "source": "a2557a848979"
+  },
   "word.restrict.no-changes-read-only": {
     "text": "Nincs módosítás (csak olvasható)",
     "source": "839285d44f0f"
@@ -18735,6 +18991,10 @@
     "text": "Még nincs megjegyzés. Az Új megjegyzés indít egyet az aktív cellán.",
     "source": "bd616c574584"
   },
+  "common.no-connection-to-the-server-your": {
+    "text": "Nincs kapcsolat a kiszolgálóval. A módosítások elküldése a kapcsolat helyreállásakor történik.",
+    "source": "0fffe4f9639c"
+  },
   "contacts.no-contacts-yet": {
     "text": "Még nincsenek névjegyek",
     "source": "20e708a4bf22"
@@ -18750,6 +19010,10 @@
   "studio.guests.no-copy-is-kept-while-this": {
     "text": "Amíg ez az értekezlet itt van, nem készül másolat. A résztvevőit élő közvetítésről tájékoztatták, nem rögzítésről.",
     "source": "40fd5ed74db7"
+  },
+  "studio.end-card.no-copy-was-kept-on-this": {
+    "text": "Ezen a gépen nem maradt másolat.",
+    "source": "362cdae6177a"
   },
   "slides.custom-shows.no-custom-shows-yet-new-makes": {
     "text": "Még nincs egyéni vetítés. Az Új készít egyet.",
@@ -18811,9 +19075,21 @@
     "text": "Nincs megadva átnevezendő fájl.",
     "source": "e3913be888bb"
   },
+  "common.no-files-here": {
+    "text": "Itt nincsenek fájlok.",
+    "source": "6a8040c4737e"
+  },
   "locker.no-files-match-that-search": {
     "text": "Egy fájl sem felel meg a keresésnek",
     "source": "65e370db68e3"
+  },
+  "common.no-files-match": {
+    "text": "Egy fájl sem felel meg.",
+    "source": "2ccf94bf0ca2"
+  },
+  "common.no-files-yet-start-a-new": {
+    "text": "Még nincsenek fájlok. Kezdjen újat, vagy adjon hozzá erről a számítógépről.",
+    "source": "0782d22c8014"
   },
   "common.no-fill-2": {
     "text": "Nincs kitöltés",
@@ -18870,6 +19146,10 @@
   "inspect.no-items-were-found": {
     "text": "Nem található elem.",
     "source": "8731ac39925e"
+  },
+  "studio.live-bar.no-key-yet": {
+    "text": "Még nincs kulcs",
+    "source": "395c854050cd"
   },
   "ui.proofing.no-language-matches": {
     "text": "Nincs egyező nyelv.",
@@ -19007,6 +19287,10 @@
     "text": "Nincs megnyitott kép",
     "source": "a8f0d10fd41e"
   },
+  "studio.flip-strip.no-pictures": {
+    "text": "Nincsenek képek",
+    "source": "f1ceafd07826"
+  },
   "slides.album.no-pictures-yet-file-disk-adds": {
     "text": "Még nincs kép. A Fájl/lemez… hozzáad.",
     "source": "0d22e5d1bafa"
@@ -19131,6 +19415,10 @@
     "text": "Nincs hang",
     "source": "0c08def0624f"
   },
+  "studio.end-card.no-sound-was-sent": {
+    "text": "Nem ment ki hang.",
+    "source": "265c621eadde"
+  },
   "word.references.no-sources-in-this-document-yet": {
     "text": "A dokumentumban még nincs forrás. Másoljon át egyet, vagy hozzon létre újat.",
     "source": "f69b533ab84a"
@@ -19251,6 +19539,10 @@
     "text": "Senki más nem tarthat rajta értekezletet.",
     "source": "2e4dc764891f"
   },
+  "common.nobody-else-has-this": {
+    "text": "Senki más nem rendelkezik vele.",
+    "source": "dd148b138112"
+  },
   "studio.guests.nobody-here-yet": {
     "text": "Még nincs itt senki",
     "source": "a142ffa894ef"
@@ -19282,6 +19574,10 @@
   "mail.dialogs.nobody-yet": {
     "text": "Még senki",
     "source": "aca294641f54"
+  },
+  "ai-tools.nobody-the-link-is-given-to": {
+    "text": "Senki. A hivatkozást az azt kérő MI-alkalmazás kapja meg.",
+    "source": "b7aade908afb"
   },
   "image.words.noir": {
     "text": "Noir",
@@ -19394,6 +19690,10 @@
   "studio.not-available": {
     "text": "Nem érhető el",
     "source": "67a926f7008e"
+  },
+  "common.not-available-to-you": {
+    "text": "Önnek nem érhető el.",
+    "source": "c17a2536fdf2"
   },
   "pictures.batch.not-converted": {
     "text": "Nincs konvertálva",
@@ -19666,6 +19966,10 @@
     "text": "Semmi sem változott. Ha folytatja, minden más fájl zárolása feloldódik, ezek zárolva maradnak, és a kulcsfájl a mappában marad, így később is megnyithatók.",
     "source": "5a7ad732e9c1"
   },
+  "studio.live-bar.nothing-has-been-heard-in-the": {
+    "text": "Egy ideje semmi sem hallatszik a közvetítésben.",
+    "source": "312ef399627e"
+  },
   "word.dialogs.nothing-has-been-marked-up-in": {
     "text": "A dokumentumban nincs megjelölt változás.",
     "source": "6be05f270659"
@@ -19730,6 +20034,10 @@
     "text": "Ebben a hónapban nincs semmi a naptárban.",
     "source": "ad79258a7f33"
   },
+  "studio.live-bar.nothing-is-reaching-names-the-internet": {
+    "text": "Semmi nem ér el ide: {names}. Megszakadt az internet, magától újrapróbálja.",
+    "source": "b18ab40c3d6c"
+  },
   "voices-dialog.nothing-is-removed-each-comes-back": {
     "text": "Semmi sem törlődik. Mindegyik magától visszatér, amint elkészül a(z) {version} verzióhoz.",
     "source": "48739878031b"
@@ -19749,6 +20057,10 @@
   "mail.nothing-is-waiting": {
     "text": "Semmi sem vár.",
     "source": "ca4fb9abe74f"
+  },
+  "studio.end-card.nothing-left-this-computer-so-your": {
+    "text": "Semmi sem hagyta el a számítógépet, így az internetkapcsolat nem lett kipróbálva.",
+    "source": "6a84e37c97ac"
   },
   "sheets.find-names.nothing-left-to-replace": {
     "text": "Nem maradt mit cserélni.",
@@ -19861,6 +20173,10 @@
   "notify-dialog.notifications-from-rutba-office-are-turned": {
     "text": "A Rutba Office értesítései ki vannak kapcsolva a Windowsban. Kapcsolja be őket a Windows Gépházában, a Rendszer, Értesítések, Rutba Office részben.",
     "source": "e19167006214"
+  },
+  "common.now": {
+    "text": "Most",
+    "source": "fe18013d93d2"
   },
   "slides.slide-size.now-width-by-height-cm-everything": {
     "text": "Most {width} × {height} cm. A diákon minden át lett méretezve és középre igazítva az új mérethez.",
@@ -20385,6 +20701,18 @@
     "text": "Csak ezek a típusok",
     "source": "ba90201d2626"
   },
+  "mail.only-this-message-is-marked-safe": {
+    "text": "Csak ez az üzenet lett biztonságosnak jelölve. Nem ment át a levelezőkiszolgáló feladóellenőrzésein, ezért {sender} nem kerül a biztonságos feladók közé.",
+    "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-2": {
+    "text": "Csak ez az üzenet lett biztonságosnak jelölve. A levelezőkiszolgáló nem rögzített ellenőrzést arról, hogy {sender} küldte, ezért a feladó nem kerül a biztonságosak közé.",
+    "source": "58e01eff6153"
+  },
+  "mail.only-this-message-is-marked-safe-3": {
+    "text": "Csak ez az üzenet lett biztonságosnak jelölve. A levelezőkiszolgáló ellenőrzései másik címre sikerültek, ezért {sender} nem kerül a biztonságos feladók közé.",
+    "source": "78e249b21af6"
+  },
   "calendar.only-this-occurrence": {
     "text": "Csak ez az előfordulás",
     "source": "faa9c9e3db57"
@@ -20437,6 +20765,10 @@
     "text": ".eml fájlok megnyitása…",
     "source": "5028f6c630ea"
   },
+  "studio.keys-list.open-arrange": {
+    "text": "Elrendezés megnyitása",
+    "source": "4e836aa54178"
+  },
   "broadcast.live-dialog.open-facebook-live": {
     "text": "Facebook Live megnyitása",
     "source": "63e169918a9f"
@@ -20456,10 +20788,6 @@
   "shell.open-recent": {
     "text": "Legutóbbi megnyitása",
     "source": "d2b9f8f8baec"
-  },
-  "studio.keys-list.open-set-up": {
-    "text": "Beállítás megnyitása",
-    "source": "349b8c01374e"
   },
   "common.open-talk": {
     "text": "Talk megnyitása",
@@ -20636,6 +20964,10 @@
   "talk.open-the-browser-again": {
     "text": "A böngésző újbóli megnyitása",
     "source": "96e91bde168e"
+  },
+  "common.open-the-copy": {
+    "text": "Másolat megnyitása",
+    "source": "36db599e161e"
   },
   "locker.open-the-locked-folder-name": {
     "text": "A(z) {name} zárolt mappa megnyitása",
@@ -20832,6 +21164,10 @@
   "base.orders-with-card-messages-deliveries-weddings": {
     "text": "Rendelések kártyaüzenetekkel, kiszállítások, esküvők és temetések, szálvirágok és hulladék.",
     "source": "5de962e24fe3"
+  },
+  "ai-tools.organisation": {
+    "text": "Szervezet",
+    "source": "350be3643ce7"
   },
   "pdf.organise": {
     "text": "Rendezés",
@@ -21377,6 +21713,10 @@
     "text": "Irányított beillesztés…",
     "source": "4dc68adb9dcc"
   },
+  "word.paste-text-only": {
+    "text": "Csak a szöveg beillesztése",
+    "source": "d9f6aabc459d"
+  },
   "studio.live-bar.paste-a-new-key": {
     "text": "Új kulcs beillesztése",
     "source": "73e7440f7d75"
@@ -21536,6 +21876,10 @@
   "calendar.people-from-contacts-and-talk": {
     "text": "Személyek a Névjegyekből és a Beszélgetésből (Talk)",
     "source": "5a0150461e0e"
+  },
+  "ai-tools.people-invited": {
+    "text": "Meghívottak",
+    "source": "87bdfa6b945e"
   },
   "talk.invite-email.people-to-invite": {
     "text": "Meghívandó személyek",
@@ -21773,6 +22117,10 @@
     "text": "Kép {n}",
     "source": "6410a33bb7d1"
   },
+  "studio.flip-strip.picture-n-of-count": {
+    "text": "{n}. kép, összesen {count}",
+    "source": "47c5bc0c2d2f"
+  },
   "image.insert.picture-another-picture-on-a-layer": {
     "text": "Kép: egy másik kép, saját rétegen",
     "source": "f219ed4464d1"
@@ -21788,6 +22136,10 @@
   "studio.setups-menu.pictures-and-music": {
     "text": "Képek és zene",
     "source": "8fa4a98749d6"
+  },
+  "studio.end-card.pictures-dropped-n": {
+    "text": "Kimaradt képkockák: {n}",
+    "source": "b5fdab0a32a8"
   },
   "mail.print.pictures-from-the-web-are-not": {
     "text": "A webes képek nem kerülnek nyomtatásra, mert az üzenet nem jeleníti meg őket.",
@@ -22403,6 +22755,10 @@
   "pictures.pages.previous-page-page-up": {
     "text": "Előző oldal (Page Up)",
     "source": "46cf81b2cef0"
+  },
+  "studio.flip-strip.previous-picture": {
+    "text": "Előző kép",
+    "source": "e97fa98b4bcc"
   },
   "common.previous-record": {
     "text": "Előző rekord",
@@ -23204,6 +23560,10 @@
     "text": "Olvasás, előkészítés és végrehajtás",
     "source": "92e4df343a43"
   },
+  "common.read-only-2": {
+    "text": "Csak olvasható",
+    "source": "72bb90897ab1"
+  },
   "common.readable": {
     "text": "Olvasható",
     "source": "bf56ee2fe334"
@@ -23706,13 +24066,13 @@
     "text": "Mégis (Ctrl+Y)",
     "source": "3231090430a1"
   },
-  "studio.keys-list.redo-a-change-made-in-set": {
-    "text": "Módosítás ismétlése a Beállításban",
-    "source": "1ac397a95f35"
+  "studio.keys-list.redo-a-change-made-in-arrange": {
+    "text": "Elrendezés-módosítás ismétlése",
+    "source": "d4d2b094d22b"
   },
-  "studio.window.redo-a-change-made-in-set": {
-    "text": "A Beállítás részen tett módosítás ismétlése (Ctrl+Y).",
-    "source": "1725364a13d4"
+  "studio.window.redo-a-change-made-in-arrange": {
+    "text": "Elrendezés-módosítás ismétlése (Ctrl+Y).",
+    "source": "9a21a88f05f0"
   },
   "pdf.reduce-file-size": {
     "text": "Fájlméret csökkentése",
@@ -24388,6 +24748,10 @@
     "text": "A kijelölt sorok ismétlése az 1. sortól",
     "source": "df6e3c77f4b4"
   },
+  "ai-tools.repeats": {
+    "text": "Ismétlődés",
+    "source": "92ee0233f013"
+  },
   "common.replace": {
     "text": "Csere",
     "source": "95e154398a4b"
@@ -24862,6 +25226,10 @@
   "common.riblet": {
     "text": "Bordázat",
     "source": "202d7eebbc7e"
+  },
+  "registry.rich-text-rtf": {
+    "text": "Formázott szöveg (.rtf)",
+    "source": "f8d5a0c5883a"
   },
   "word.forms.rich-text-content-control": {
     "text": "Formázott szöveges tartalomvezérlő",
@@ -25423,6 +25791,10 @@
     "text": "A Rutba Office csak futás közben figyel. Ha a Kilépés paranccsal bezárja, semmiről sem értesít, amíg újra meg nem nyitja.",
     "source": "647452751dca"
   },
+  "common.rutba-office-version": {
+    "text": "Rutba Office {version}",
+    "source": "d324647b9921"
+  },
   "voices-dialog.rutba-office-version-does-not-have": {
     "text": "A Rutba Office {version} verziójába nincs beépítve: {name}. Az ablakok angolul jelennek meg, amíg el nem készül a nyelvi csomagja.",
     "source": "c954897db32a"
@@ -25531,6 +25903,10 @@
     "text": "SHA-256",
     "source": "bbd07c4fc02c"
   },
+  "studio.scene-strip.showing": {
+    "text": "LÁTHATÓ",
+    "source": "a7492af560f1"
+  },
   "base.sql": {
     "text": "SQL",
     "source": "a7056a455639"
@@ -25567,9 +25943,9 @@
     "text": "Biztonsági másolat",
     "source": "966a48379b73"
   },
-  "mail.safety.safety-is-off-for-this-message": {
-    "text": "Ennél az üzenetnél a Védelem ki van kapcsolva: a hivatkozások és képek másolhatók, a mellékletek menthetők. A következő üzenet bekapcsolt Védelemmel nyílik.",
-    "source": "dfcd4fed5228"
+  "mail.safety.safety-is-off-for-this-message-2": {
+    "text": "A Védelem ki van kapcsolva ennél az üzenetnél: a hivatkozások és képek másolhatók, a mellékletek menthetők. Így marad, amíg újra be nem kapcsolja.",
+    "source": "e269d55bef02"
   },
   "mail.safety-is-on-for-this-message": {
     "text": "A Védelem be van kapcsolva: másoláshoz vagy mentéshez kapcsolja ki az üzenet tetején.",
@@ -25903,6 +26279,10 @@
     "text": "Mentés fájlba…",
     "source": "c19d051709e9"
   },
+  "studio.more-panel.save-what-goes-out-as-a": {
+    "text": "A kimenő adás mentése felvételként ezen a számítógépen",
+    "source": "7c078df09381"
+  },
   "studio.scene-strip.save-what-the-frame-shows-as": {
     "text": "A keret tartalmának mentése új jelenetként",
     "source": "04d539ee1ba5"
@@ -25959,9 +26339,17 @@
     "text": "A mentett jelszavakat újra be kell írni",
     "source": "ddf7e13701d4"
   },
+  "studio.more-panel.saved-setups": {
+    "text": "Mentett beállítások",
+    "source": "e56037f234d1"
+  },
   "mail.saved-to-drafts": {
     "text": "Mentve a Piszkozatok közé",
     "source": "4329a83a3992"
+  },
+  "mail.saved-to-drafts-on-this-computer": {
+    "text": "Csak ezen a számítógépen, a Piszkozatok közé mentve, mert titkosított.",
+    "source": "bceed7ea3aae"
   },
   "mail.saved-count-file": {
     "forms": {
@@ -26001,10 +26389,6 @@
   "studio.window.saved-n-files-could-not-be": {
     "text": "Mentve. {n} fájlt nem sikerült belefoglalni.",
     "source": "23a919b2efc6"
-  },
-  "studio.window.saves-to-place": {
-    "text": "Mentés helye: {place}",
-    "source": "15d31f5f586a"
   },
   "sheets.saving-as-format-leaves-out": {
     "text": "{format} formátumú mentéskor kimarad:",
@@ -26257,6 +26641,10 @@
   "mail.search-in": {
     "text": "Keresés itt",
     "source": "fa792556a141"
+  },
+  "common.search-my-files": {
+    "text": "Keresés a saját fájlok között",
+    "source": "248d4f082b11"
   },
   "mail.dialogs.search-people": {
     "text": "Személyek keresése",
@@ -26825,6 +27213,10 @@
     "text": "Küldje el a hivatkozást egy Rutba Office-t használó névjegyének. A Beszélgetésben (Talk) csatlakozik.",
     "source": "ec69e7a826e5"
   },
+  "common.send-the-link-to-one-person": {
+    "text": "Küldje el a hivatkozást egy személynek. Egyszer működik, és be kell jelentkezni a használatához.",
+    "source": "b999fced9191"
+  },
   "common.send-to-back": {
     "text": "Hátraküldés",
     "source": "33e1c6b9be0f"
@@ -27114,10 +27506,6 @@
     "text": "Az összes beállítása",
     "source": "fc18be9e0e9f"
   },
-  "studio.window.set-up": {
-    "text": "Beállítás",
-    "source": "4da10f1fbb17"
-  },
   "studio.scene-strip.set-up-back-soon": {
     "text": "„Hamarosan visszatér” beállítása",
     "source": "2027a7a53a6d"
@@ -27141,6 +27529,10 @@
   "broadcast.live-dialog.set-up-once-here-the-icons": {
     "text": "Egyszer állítsa be itt. Az Élő panel ikonjai döntik el, melyek mennek adásba.",
     "source": "e83639fc6275"
+  },
+  "broadcast.live-dialog.set-up-the-picture-first": {
+    "text": "Előbb állítsa be a képet",
+    "source": "a12eaa043966"
   },
   "mail.dialogs.set-up-this-account-here-protocol": {
     "text": "A fiók beállítása itt: {protocol} {host}",
@@ -27170,17 +27562,9 @@
     "text": "Beállítások…",
     "source": "7a04083baf8d"
   },
-  "studio.setups-menu.setup": {
-    "text": "Összeállítás:",
-    "source": "e21aff14fa33"
-  },
   "studio.setups-menu.setups": {
     "text": "Összeállítások",
     "source": "51fcfca5fa0f"
-  },
-  "studio.setups-menu.setups-can-be-changed-when-not": {
-    "text": "Az összeállítások felvételen és élő adáson kívül módosíthatók",
-    "source": "9d54f35c1de8"
   },
   "common.seventh-edition": {
     "text": "Hetedik kiadás",
@@ -27337,6 +27721,22 @@
   "talk.share-screen": {
     "text": "Képernyő megosztása",
     "source": "5a271ba7ed24"
+  },
+  "common.share-name": {
+    "text": "{name} megosztása",
+    "source": "2d3c925f1e0c"
+  },
+  "common.share-2": {
+    "text": "Megosztás...",
+    "source": "99487a1c927e"
+  },
+  "common.shared": {
+    "text": "Megosztott",
+    "source": "e3c4b39d6d50"
+  },
+  "common.shared-with-me": {
+    "text": "Velem megosztott",
+    "source": "0fd8abc26061"
   },
   "talk.meet-lines.sharing": {
     "text": "Megosztás",
@@ -27549,9 +27949,13 @@
     "text": "Megjelenítés és felolvasás",
     "source": "cad1b91fa8e8"
   },
-  "home.show-announcements-from-office-rutba-io": {
-    "text": "Közlemények megjelenítése innen: office.rutba.io, legfeljebb naponta egyszer. A verziót és az operációs rendszert küldi, azonosítót nem, így a túloldalon „valahol megnyitott egy példány” számít, sosem a felhasználó. Csak így tudjuk, hogy a csomagot egyáltalán használják.",
-    "source": "c22ab06b6afe"
+  "home.show-announcements-from-office-rutba-io-2": {
+    "text": "Közlemények megjelenítése innen: office.rutba.io, naponta körülbelül egyszer. A verziót és az operációs rendszert küldi, azonosítót nem, így a túloldalon „valahol megnyitott egy példány” számít, sosem Ön. Csak így tudjuk, hogy a csomagot egyáltalán használják.",
+    "source": "b73b9c3abba1"
+  },
+  "studio.more-panel.show-control": {
+    "text": "Adásrendezés",
+    "source": "2d90f07f7f32"
   },
   "sheets.ribbon.show-every-formula-instead-of-its": {
     "text": "Minden képlet megjelenítése az eredménye helyett (Ctrl+`)",
@@ -27725,9 +28129,17 @@
     "text": "Megjelenítés: a munkafüzet a választott nézet szerint",
     "source": "218714768526"
   },
+  "studio.showing": {
+    "text": "Látható",
+    "source": "d604310a789a"
+  },
   "talk.meet-lines.showing-their-screen": {
     "text": "Megosztja a képernyőjét",
     "source": "1c428d39d527"
+  },
+  "studio.window.showing-name": {
+    "text": "Látható: {name}",
+    "source": "d7f4ff2d6517"
   },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "Csak kiírva: a szavak normál sebességgel jelennek meg.",
@@ -28084,6 +28496,10 @@
   "video.export.size-in-mb": {
     "text": "Méret MB-ban",
     "source": "1ec351446cd3"
+  },
+  "studio.more-panel.size-quality-folder-and-countdown": {
+    "text": "Méret, minőség, mappa és visszaszámlálás",
+    "source": "1ef626dc6e82"
   },
   "mail.size-larger-or-smaller-than": {
     "text": "Méret: ennél nagyobb vagy kisebb",
@@ -28497,6 +28913,10 @@
     "text": "Egyes eltávolított tartalmak nem vonhatók vissza. Ha még kellhetnek, előbb mentsen másolatot.",
     "source": "a0c21edec972"
   },
+  "common.somebody": {
+    "text": "Valaki",
+    "source": "9a220ba2513a"
+  },
   "talk.meet-lines.somebody-in-the-meeting-cannot-be": {
     "text": "Az értekezlet egyik résztvevője itt nem hallható és nem látható: az ő Beszélgetés (Talk) példánya más kulcsot használ. Ki kell lépnie, majd újra csatlakoznia.",
     "source": "0e0076b93070"
@@ -28689,6 +29109,14 @@
     "text": "Csak hang",
     "source": "cabb0be037cd"
   },
+  "studio.end-card.sound-was-heard": {
+    "text": "Hallatszott hang.",
+    "source": "214e8c504162"
+  },
+  "studio.end-card.sound-was-sent-but-nothing-was": {
+    "text": "A hang kiment, de semmi sem hallatszott benne. Ellenőrizze a mikrofont.",
+    "source": "e93785bd865b"
+  },
   "slides.ribbon.sound-what-plays-as-this-slide": {
     "text": "Hang: ami a dia megjelenésekor szól (a programcsomag egyik hangja, egy saját WAV-fájl, vagy egy, amely leállítja az előzőt)",
     "source": "24c8333f6a54"
@@ -28712,6 +29140,10 @@
   "home.source-code": {
     "text": "Forráskód",
     "source": "bf046c7395cb"
+  },
+  "common.source-code-and-licence": {
+    "text": "Forráskód és licenc",
+    "source": "5d8ad4f08dcf"
   },
   "engine.source-references-overlap-destination-area": {
     "text": "A forráshivatkozások átfedik a célterületet.",
@@ -29124,9 +29556,9 @@
     "text": "Kezdjen bele valamibe",
     "source": "0c4b50ca224b"
   },
-  "studio.sources-column.start-the-picture-coming-in": {
-    "text": "A bejövő kép indítása.",
-    "source": "56869f2e5166"
+  "studio.sources-column.start-the-picture": {
+    "text": "A kép indítása",
+    "source": "980dfcc7c6e4"
   },
   "slides.ribbon.start-the-show-at-the-first": {
     "text": "A vetítés indítása az első diától (F5)",
@@ -29348,9 +29780,9 @@
     "text": "Megosztás leállítása",
     "source": "b2c78147ed57"
   },
-  "studio.sources-column.stop-the-picture-coming-in": {
-    "text": "A bejövő kép leállítása.",
-    "source": "ca43a20e3d0b"
+  "studio.sources-column.stop-the-picture": {
+    "text": "A kép leállítása",
+    "source": "257b1e3885ee"
   },
   "studio.keys-list.stop-the-recording": {
     "text": "Felvétel leállítása",
@@ -29363,6 +29795,18 @@
   "talk.stop-the-ring-the-call-still": {
     "text": "A csengés leállítása. A hívás továbbra is fogadásra vár.",
     "source": "5e8197b527a9"
+  },
+  "mail.stop-trusting": {
+    "text": "Bizalom visszavonása",
+    "source": "acbfaacb08d5"
+  },
+  "mail.stop-trusting-entry": {
+    "text": "Visszavonja a bizalmat: {entry}?",
+    "source": "873172aa568f"
+  },
+  "studio.live-bar.stop-trying": {
+    "text": "Próbálkozás leállítása",
+    "source": "859edf64ff53"
   },
   "sheets.dialogs.stop-value": {
     "text": "Végérték",
@@ -29427,6 +29871,14 @@
   "broadcast.live-dialog.stream-key": {
     "text": "Streamkulcs",
     "source": "d69b9cdd3dc4"
+  },
+  "broadcast.live-dialog.stream-key-for-the-tall-one": {
+    "text": "Az álló stream kulcsa",
+    "source": "a41fcbd2d5e3"
+  },
+  "broadcast.live-dialog.stream-key-for-the-wide-one": {
+    "text": "A fekvő stream kulcsa",
+    "source": "d0f8436505e1"
   },
   "contacts.street": {
     "text": "Utca",
@@ -29903,10 +30355,6 @@
     "text": "Levétel",
     "source": "2f9fb8131060"
   },
-  "studio.shared.take-picture": {
-    "text": "Kép készítése",
-    "source": "52104e8428b2"
-  },
   "studio.settings-dialog.take-picture-of": {
     "text": "Kép készítése:",
     "source": "f693d3770b0f"
@@ -30146,6 +30594,10 @@
   "common.tall": {
     "text": "Magas",
     "source": "0eeb7800d4d0"
+  },
+  "broadcast.live-dialog.tall-needs-a-key-of-its": {
+    "text": "Az állóhoz külön kulcs kell. Ha most nincs, adja hozzá később a Saját közvetítések közül: a fekvő egyedül is működik.",
+    "source": "b44a52317f7a"
   },
   "studio.live-bar.tall-streams": {
     "text": "Álló streamek",
@@ -30779,6 +31231,10 @@
     "text": "Ez az időpont nem használható értekezlethez.",
     "source": "82359a1b0796"
   },
+  "studio.end-card.that-was-too-short-to-say": {
+    "text": "Ez túl rövid volt ahhoz, hogy megítélhető legyen. Próbálja néhány másodperccel tovább.",
+    "source": "ab5238760d1d"
+  },
   "engine.that-window-has-closed-since-the": {
     "text": "Az az ablak a lista elkészülte óta bezárult.",
     "source": "c7352c412f96"
@@ -30810,6 +31266,10 @@
   "ai-tools.the-ai-tools-may-also-ask": {
     "text": "Az MI-eszközök küldést vagy kiszolgálóra írást is kérhetnek. Mindegyik először megjelenik a Rutba Office-ban, és csak akkor történik meg, amikor megnyomja a gombját.",
     "source": "1cc5468a2cc5"
+  },
+  "ai-tools.the-ai-tools-may-also-set": {
+    "text": "Az MI-eszközök elő is készíthetik, amíg nincs adásban: jeleneteket, forrásokat és a bejelölt streameket. Az élő adás indítása és befejezése az Öné marad.",
+    "source": "98986f056491"
   },
   "ai-tools.the-ai-tools-may-read-it": {
     "text": "Az MI-eszközök olvashatják, és új elemeket készíthetnek ezen a számítógépen: piszkozatokat, eseményeket, névjegyeket, fájlokat és rekordokat. Nem küldenek semmit.",
@@ -30938,6 +31398,14 @@
   "video.inspector.the-brand-kit-logo": {
     "text": "A márkakészlet logója",
     "source": "cee5b3c1d63e"
+  },
+  "studio.live-bar.the-broadcast-has-no-sound": {
+    "text": "A közvetítésnek nincs hangja.",
+    "source": "15e8f181ac19"
+  },
+  "common.the-browsers-print-window": {
+    "text": "A böngésző nyomtatási ablaka",
+    "source": "96f4b4fcd4a7"
   },
   "word.list-dialog.the-bullet-character": {
     "text": "A felsorolásjel.",
@@ -31132,6 +31600,10 @@
       "other": "A beszélgetés: {count} üzenet, a legrégebbi elöl."
     },
     "source": "d540b252262c"
+  },
+  "common.the-copy-did-not-work-try": {
+    "text": "A másolás nem sikerült. Próbálja újra.",
+    "source": "c6a72c12f03f"
   },
   "sheets.the-copy-has-the-cells-and": {
     "text": "A másolat a cellákat és formátumukat tartalmazza. A diagramok, képek, táblázatok és kimutatások az első lapon maradnak.",
@@ -31431,6 +31903,10 @@
     "text": "A tárgymutató a Word INDEX mezőjeként íródik; ezen a képernyőn és papíron egy hasábban jelenik meg, a Word pedig a választott hasábokba rendezi.",
     "source": "0982f67c44e0"
   },
+  "studio.live-bar.the-internet-line-is-too-slow": {
+    "text": "Az internet túl lassú ehhez: {names}. A kép egy része kimaradhat.",
+    "source": "c0f7d1de6849"
+  },
   "calendar.words.the-invitation-is-attached-a-calendar": {
     "text": "A meghívó mellékelve: a naptárprogramok Elfogadás, Feltételes és Elutasítás gombbal jelenítik meg.",
     "source": "916e39ce6f00"
@@ -31589,6 +32065,10 @@
   "mail.parts.the-mail-server-would-not-delete-2": {
     "text": "A levelezőkiszolgáló nem törölte a(z) {folder} mappát. A következő letöltéskor visszajön.",
     "source": "0b5a7fc882e4"
+  },
+  "mail.parts.the-mail-server-would-not-delete-3": {
+    "text": "A levelezőkiszolgáló nem törölte a piszkozat titkosítatlan másolatát itt: {folder}. Törölje ott Ön.",
+    "source": "f0f263c94972"
   },
   "mail.parts.the-mail-server-would-not-keep": {
     "text": "A levelezőkiszolgáló nem tárolta az elküldött üzenet másolatát ebben: {folder}. Az itteni másolat megmarad.",
@@ -31934,10 +32414,6 @@
     "text": "A kép, ahogy rögzül",
     "source": "3192185479e5"
   },
-  "studio.live-panel.the-picture-as-it-will-go": {
-    "text": "A kép, ahogy kimegy",
-    "source": "bc06b3ee00fb"
-  },
   "video.inspector.the-picture-comes-up-from-black": {
     "text": "A kép a klip elején feketéből jelenik meg, a végén pedig feketébe halványul.",
     "source": "2181c1078bfc"
@@ -32173,6 +32649,10 @@
     "text": "A(z) {name} biztonsági másolata ekkor készült: {when}. A(z) {n} fájlja zárolatlanul kerül egy új mappába a választott mappán belül. Az ott lévő tartalom nem változik.",
     "source": "a34f0ed2f93a"
   },
+  "common.the-same-as-going-live-with": {
+    "text": "Ugyanaz, mint az élő adás, csak semmi nem megy ki. Senki sem látja.",
+    "source": "d9ad8172c191"
+  },
   "sheets.dialogs.the-same-for-all-of-them": {
     "text": "Mindegyiknek ugyanaz",
     "source": "eef1cb1cfa61"
@@ -32259,6 +32739,10 @@
   "engine.the-server-answered-status-where-a": {
     "text": "A kiszolgáló ezt válaszolta lista helyett: {status}.",
     "source": "5145a8cc61f8"
+  },
+  "common.the-server-closed-this-window-the": {
+    "text": "A kiszolgáló bezárta ezt az ablakot. A módosítások legutóbbi példánya megmaradt.",
+    "source": "f65b45231028"
   },
   "engine.the-server-did-not-accept-the": {
     "text": "A kiszolgáló nem fogadta el a felhasználónevet és a jelszót.",
@@ -32384,6 +32868,14 @@
     "text": "A források csak olvasásra lettek megnyitva; semmi sem változott bennük.",
     "source": "86f0cb858980"
   },
+  "studio.end-card.the-speed-did-not-hold-made": {
+    "text": "A sebesség nem tartott: {made}/{asked} képkocka másodpercenként. Zárja be a többi programot, vagy válasszon kisebb méretet a Beállításokban.",
+    "source": "358da5a6abdb"
+  },
+  "studio.end-card.the-speed-held-made-of-asked": {
+    "text": "A sebesség tartott: {made}/{asked} képkocka másodpercenként, {mbps} Mb/s sebességgel.",
+    "source": "1aaab719ba15"
+  },
   "review.the-spelling-check-could-not-start": {
     "text": "A helyesírás-ellenőrzést nem sikerült elindítani.",
     "source": "5ed0ab131866"
@@ -32507,6 +32999,10 @@
   "video.inspector.the-transition-into-this-clip-is": {
     "text": "Az ebbe a klipbe vezető áttűnés a klip belépése.",
     "source": "580927f3dd13"
+  },
+  "common.the-trash-is-empty": {
+    "text": "A kuka üres.",
+    "source": "e4ceae891bb3"
   },
   "common.the-two-passwords-are-not-the": {
     "text": "A két jelszó nem egyezik.",
@@ -32724,6 +33220,10 @@
     "text": "Ebben a bemutatóban nincs megjegyzés.",
     "source": "8c381d208a0d"
   },
+  "common.there-are-no-folders-here": {
+    "text": "Itt nincsenek mappák.",
+    "source": "745abed4aab4"
+  },
   "shell.there-are-no-other-windows": {
     "text": "Nincsenek más ablakok.",
     "source": "4f4db1f75e78"
@@ -32748,6 +33248,10 @@
     "text": "Ott már van {name} nevű mappa.",
     "source": "a6b783d2a832"
   },
+  "common.there-is-a-later-copy-of": {
+    "text": "A(z) {name} egy későbbi, el nem mentett példánya megvan.",
+    "source": "044cc5ef9815"
+  },
   "image.there-is-a-selection-these-change": {
     "text": "Kijelölés van érvényben: ezek csak a kijelölt részt módosítják, saját rétegen. Az egész kép módosításához szüntesse meg a kijelölést (Ctrl+D).",
     "source": "dddfc8822eae"
@@ -32763,6 +33267,14 @@
   "engine.there-is-already-a-custom-show": {
     "text": "Már van „{name}” nevű egyéni vetítés.",
     "source": "f41bec4b8848"
+  },
+  "common.there-is-already-a-file-called": {
+    "text": "Itt már van {name} nevű fájl.",
+    "source": "35dc6a917cc1"
+  },
+  "common.there-is-already-a-folder-called": {
+    "text": "Itt már van {name} nevű mappa.",
+    "source": "fbbcb10ab7d6"
   },
   "engine.there-is-already-a-worksheet-called": {
     "text": "Már van „{n}” nevű munkalap",
@@ -33254,13 +33766,37 @@
     "text": "Ez a számítógép nem tudja ellenőrizni ezt a tanúsítványt, mert a kamerák gyakran sajátot készítenek. Csak akkor bízzon meg benne, ha az ujjlenyomata megegyezik a kamera saját beállításaiban szereplővel.",
     "source": "605ca796b1c8"
   },
+  "studio.live-bar.this-computer-cannot-go-live-yet": {
+    "text": "Ez a számítógép még nem tud élő adást indítani",
+    "source": "388f3b63dd14"
+  },
+  "studio.live-bar.this-computer-cannot-keep-up-some": {
+    "text": "A számítógép nem győzi. A kép egy része kimarad.",
+    "source": "50c5d35d29c4"
+  },
+  "broadcast.live.this-computer-cannot-make-a-live": {
+    "text": "Ez a számítógép nem tud a választottnak megfelelő méretű és sebességű élő képet készíteni. 1280 × 720-ast tud, másodpercenként 30 képkockával.",
+    "source": "9ed1e6af372c"
+  },
   "broadcast.live.this-computer-cannot-make-the-aac": {
     "text": "Ez a számítógép nem tudja előállítani az élő közvetítéshez szükséges AAC-hangot.",
     "source": "618259296483"
   },
+  "broadcast.live.this-computer-cannot-make-the-aac-2": {
+    "text": "Ez a számítógép nem tudja előállítani az élő adáshoz szükséges AAC hangot. A Windows Gépház Választható szolgáltatások részében adja hozzá a Media Feature Packot, majd indítsa újra a gépet. A felvétel a korábbiak szerint működik.",
+    "source": "be072933931f"
+  },
   "broadcast.live.this-computer-cannot-make-the-h": {
     "text": "Ez a számítógép nem tudja előállítani az élő közvetítéshez szükséges H.264-képet.",
     "source": "a62cd6f5be9a"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-2": {
+    "text": "Ez a számítógép nem tudja előállítani az élő adáshoz szükséges H.264 képet. Frissítse a videokártya illesztőprogramját, majd indítsa újra. A Windows N kiadásán előbb adja hozzá a Media Feature Packot. A felvétel a korábbiak szerint működik.",
+    "source": "f41d3724f320"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-3": {
+    "text": "Ez a számítógép nem tudja előállítani az élő adáshoz szükséges H.264 képet. Frissítse a videokártya illesztőprogramját, majd indítsa újra. A felvétel a korábbiak szerint működik.",
+    "source": "fff401f6a81b"
   },
   "studio.net-camera-words.this-computer-cannot-show-the-cameras": {
     "text": "Ez a számítógép nem tudja megjeleníteni a kamera H.265-képét. A kamera saját beállításaiban állítsa a stream videóját H.264-re.",
@@ -33278,6 +33814,10 @@
     "text": "Ez a számítógép nem jeleníti meg a Rutba Office értesítéseit. A várakozó elemek száma az óra melletti ikonon látszik.",
     "source": "0946a46fa6b1"
   },
+  "broadcast.live.this-computer-has-no-aac-sound": {
+    "text": "Ezen a számítógépen nincs AAC hangkódoló, pedig minden élő adáshoz kell. Közvetítsen másik számítógépről. A felvétel a korábbiak szerint működik.",
+    "source": "2c202c23e7e6"
+  },
   "studio.this-computer-has-no-keystore-to": {
     "text": "Ezen a számítógépen nincs kulcstároló a jelszó biztonságos megőrzéséhez, ezért a kamera jelszó nélkül lesz hozzáadva.",
     "source": "72d201a958d1"
@@ -33293,9 +33833,21 @@
     },
     "source": "c87bafdc6eef"
   },
+  "studio.window.this-computer-is-on-its-battery": {
+    "text": "A számítógép akkumulátorról megy. Ha sokáig tart, csatlakoztassa a töltőt.",
+    "source": "816f4fcbcd2b"
+  },
   "common.this-computer-only": {
     "text": "Csak ez a számítógép",
     "source": "601b7ae9d3a9"
+  },
+  "studio.live-bar.this-computer-stays-awake-until-you": {
+    "text": "A számítógép ébren marad, amíg le nem állítja. A fedél lecsukása vagy a lemerült akkumulátor így is befejezi a közvetítést.",
+    "source": "fd8f4c02d6ad"
+  },
+  "studio.window.this-computer-stays-awake-until-you": {
+    "text": "A számítógép ébren marad, amíg le nem állítja. A fedél lecsukása vagy a lemerült akkumulátor így is befejezi a felvételt.",
+    "source": "0af4adee675c"
   },
   "voices-dialog.this-computer-uses-languages-add-it": {
     "forms": {
@@ -33375,6 +33927,10 @@
   "word.ribbon.this-document-again-in-another-window": {
     "text": "Ez a dokumentum még egyszer, egy másik ablakban",
     "source": "81b40297b357"
+  },
+  "common.this-document-had-to-be-closed": {
+    "text": "A dokumentumot be kellett zárni a kiszolgálón. A módosítások legutóbbi példánya megmaradt.",
+    "source": "add87207ebee"
   },
   "engine.this-document-has-never-been-saved": {
     "text": "Ez a dokumentum még soha nem volt mentve, ezért nevet kell adni neki.",
@@ -33519,6 +34075,10 @@
   "locker.this-folder-is-no-longer-in": {
     "text": "Ez a mappa már nincs a Széfben (Locker), így nincs mivel összevetni a másolatot. A másolatot felülírja és eltávolítja. Ez nem vonható vissza.",
     "source": "016e4d7f2c7a"
+  },
+  "common.this-folder-is-read-only-choose": {
+    "text": "Ez a mappa csak olvasható. Válasszon másikat.",
+    "source": "39ca82441bf4"
   },
   "mail.this-folder-search-only-the-folder": {
     "text": "Ez a mappa: csak a megnyitott mappában keres",
@@ -33979,6 +34539,10 @@
     "text": "Ennek a diának az áttűnése most minden dián érvényes",
     "source": "06a8481a47e7"
   },
+  "broadcast.live-dialog.this-stream-is-part-of-the": {
+    "text": "Ez a stream most a közvetítés része. Az eltávolítás leállítja.",
+    "source": "8fe9b572cc29"
+  },
   "video.export.this-system-cannot-record-video": {
     "text": "Ez a rendszer nem tud videót rögzíteni.",
     "source": "5e1d9b2ef85b"
@@ -34014,6 +34578,10 @@
   "slides.this-video-plays-in-powerpoint-this": {
     "text": "Ez a videó a PowerPointban játszható le; ez az ablak nem tudja megjeleníteni a képét, ezért egyszerű poszterként áll.",
     "source": "d7fae08ff39e"
+  },
+  "read-aloud.bar.this-voice-is-slow-on-this": {
+    "text": "Ez a hang lassú ezen a számítógépen.",
+    "source": "3320630426e9"
   },
   "mail.this-week": {
     "text": "Ez a hét",
@@ -34054,6 +34622,10 @@
   "sheets.design.this-workbook-name": {
     "text": "Ez a munkafüzet: {name}",
     "source": "c3a79b4c98e7"
+  },
+  "common.this-works-in-the-rutba-office": {
+    "text": "Ez a Rutba Office asztali programban működik. Az online változatnak nem része.",
+    "source": "2f3eb5455a03"
   },
   "calendar.room-desk.this-works-only-while-this-copy": {
     "text": "Csak akkor működik, ha az Office ezen példánya nyitva van ezen a számítógépen. Amíg zárva van, a levelek a terem Beérkezett üzenetek mappájában várnak, és az Office következő megnyitásakor kapnak választ.",
@@ -34649,6 +35221,10 @@
     "text": "Rácsozat",
     "source": "ef64848a4dfe"
   },
+  "studio.end-card.trial-ended": {
+    "text": "A próba véget ért",
+    "source": "ca3e2ae82ec1"
+  },
   "common.triangle": {
     "text": "Háromszög",
     "source": "a0252691b5dc"
@@ -34745,6 +35321,10 @@
     "text": "Újrapróbálás",
     "source": "d8b8392e2c54"
   },
+  "common.try-it-first": {
+    "text": "Előbb kipróbálás",
+    "source": "07cff7eceeb9"
+  },
   "template-gallery.try-other-words": {
     "text": "Próbáljon más szavakat.",
     "source": "2a5ed12cfe24"
@@ -34752,6 +35332,10 @@
   "talk.meeting.try-the-microphone-again": {
     "text": "A mikrofon újrapróbálása",
     "source": "a9a9b0e3cf5e"
+  },
+  "studio.trying-nobody-can-see-this": {
+    "text": "Próba: ezt senki sem látja",
+    "source": "aa31cd4427a6"
   },
   "image.insert.tue": {
     "text": "K",
@@ -34817,6 +35401,18 @@
     "text": "Windows Hello kikapcsolása",
     "source": "52ba933205f0"
   },
+  "studio.live-bar.turn-off-the-tall-streams": {
+    "text": "Kikapcsolja az álló streameket?",
+    "source": "98ff52da21bd"
+  },
+  "studio.live-bar.turn-off-the-wide-streams": {
+    "text": "Kikapcsolja a fekvő streameket?",
+    "source": "05704c35f433"
+  },
+  "studio.live-bar.turn-off-name": {
+    "text": "Kikapcsolja: {name}?",
+    "source": "855e3180196a"
+  },
   "locker.turn-on-touch-id": {
     "text": "Touch ID bekapcsolása",
     "source": "0269040c7172"
@@ -34845,6 +35441,14 @@
     "text": "A lap hangjának bekapcsolása",
     "source": "d2af1c3fd2d7"
   },
+  "studio.sources-column.turn-name-off": {
+    "text": "{name} kikapcsolása",
+    "source": "1ad657221f37"
+  },
+  "studio.sources-column.turn-name-on": {
+    "text": "{name} bekapcsolása",
+    "source": "52c1d65f4446"
+  },
   "word.drawings.turn-hold-shift-for-steps-of": {
     "text": "Elforgatás: 15°-os lépésekhez tartsa lenyomva a Shiftet",
     "source": "33a28bd614b9"
@@ -34856,6 +35460,10 @@
   "voices-dialog.turned-off-withdrawn-by-its-makers": {
     "text": "Kikapcsolva: a készítői visszavonták",
     "source": "14e4c1da3583"
+  },
+  "studio.live-bar.turning-it-off-stops-this-stream": {
+    "text": "A kikapcsolás leállítja ezt a streamet. A közvetítés nyitva marad.",
+    "source": "ff02d50542da"
   },
   "colour.names.turquoise": {
     "text": "Türkiz",
@@ -35005,13 +35613,13 @@
     "text": "Írjon be szavakat, hogy bárhol megtalálja őket, a szövegtörzsben is. Bármelyiket hozzáadhatja; kattintson egyre, hogy a kereséshez adja.",
     "source": "e72e37f629a5"
   },
-  "studio.spoken-run.type-words-to-show-read-aloud": {
-    "text": "Gépeljen be szavakat kiíráshoz, felolvasáshoz vagy mindkettőhöz, menet közben",
-    "source": "ab4c38c0c662"
-  },
   "video.type-words-to-show-read-aloud": {
     "text": "Gépeljen be szöveget kiíráshoz, felolvasáshoz vagy mindkettőhöz a lejátszófejnél",
     "source": "af653107afac"
+  },
+  "studio.more-panel.type-words-and-have-them-shown": {
+    "text": "Írjon be szöveget, és jelenítse meg, olvastassa fel, vagy mindkettő",
+    "source": "9e53baf76278"
   },
   "slides.comments.type-your-comment-mentions-someone": {
     "text": "Írja be a megjegyzést… a @ megemlít valakit",
@@ -35089,13 +35697,13 @@
     "text": "Visszavonás / Mégis",
     "source": "49c1588ef595"
   },
-  "studio.keys-list.undo-a-change-made-in-set": {
-    "text": "Módosítás visszavonása a Beállításban",
-    "source": "9136f48bbaa2"
+  "studio.keys-list.undo-a-change-made-in-arrange": {
+    "text": "Elrendezés-módosítás visszavonása",
+    "source": "1a58d737576c"
   },
-  "studio.window.undo-a-change-made-in-set": {
-    "text": "A Beállítás részen tett módosítás visszavonása (Ctrl+Z). A(z) {panel} panelen tett módosítások nem vonódnak vissza.",
-    "source": "4d0e3104348f"
+  "studio.window.undo-a-change-made-in-arrange": {
+    "text": "Elrendezés-módosítás visszavonása (Ctrl+Z). A(z) {panel} panel módosításai nem vonódnak vissza.",
+    "source": "d95487210fc5"
   },
   "mail.undo-window": {
     "text": "Visszavonási idő",
@@ -35540,6 +36148,10 @@
     "text": "Használat",
     "source": "c36d819e7bc6"
   },
+  "studio.live-bar.use-1280-720": {
+    "text": "1280 × 720 használata",
+    "source": "3a522c3938e5"
+  },
   "sheets.queries.use-first-row-as-headers": {
     "text": "Első sor használata fejlécként",
     "source": "c3facef58f6d"
@@ -35639,6 +36251,10 @@
   "studio.record-extras.use-the-screen": {
     "text": "A képernyő használata",
     "source": "d1ee28081f95"
+  },
+  "read-aloud.bar.use-the-system-voice": {
+    "text": "A rendszerhang használata",
+    "source": "53a751acc4cc"
   },
   "mail.use-these-servers": {
     "text": "Kiszolgálók használata",
@@ -35752,13 +36368,25 @@
     "text": "A(z) {version} verzió kész. Indítsa újra a frissítéshez, vagy kilépéskor települ.",
     "source": "597cef31b5bb"
   },
+  "common.version-version-running-in-your-browser": {
+    "text": "{version} verzió, a böngészőben fut.",
+    "source": "f952730af423"
+  },
   "qrcode.version-version-n-by-n-modules": {
     "text": "Verzió: {version}, {n} × {n} modul",
     "source": "062f382fbcf2"
   },
+  "common.versions": {
+    "text": "Verziók",
+    "source": "f89ea27036ac"
+  },
   "locker.versions-kept-of-each-file": {
     "text": "Megőrzött változatok fájlonként",
     "source": "d0dadd49eff8"
+  },
+  "common.versions-of-name": {
+    "text": "{name} verziói",
+    "source": "498bb3f45bb8"
   },
   "common.vertical": {
     "text": "Függőleges",
@@ -36128,6 +36756,10 @@
     "text": "Ami ezen a címen válaszol, az nem kamerastream. Újrapróbálkozás.",
     "source": "87d5fe1b7097"
   },
+  "studio.more-panel.what-each-key-does-here": {
+    "text": "Mit csinál itt az egyes billentyű",
+    "source": "cccf049f8b53"
+  },
   "talk.report.what-happened-if-you-want-to": {
     "text": "Mi történt, ha szeretné elmondani",
     "source": "ad9d5c00cb5e"
@@ -36176,6 +36808,10 @@
     "text": "Mit tesznek a sorok",
     "source": "573064e5a609"
   },
+  "common.what-the-link-lets-somebody-do": {
+    "text": "Mit enged a hivatkozás",
+    "source": "1c063e3ceca5"
+  },
   "word.dialogs.what-the-table-is": {
     "text": "Miről szól a táblázat",
     "source": "453e2e17e07c"
@@ -36216,13 +36852,9 @@
     "text": "Az exportált elemek",
     "source": "30bb99005008"
   },
-  "studio.record-extras.what-will-be-made": {
-    "text": "Mi fog elkészülni",
-    "source": "5ad7fe261b80"
-  },
-  "studio.record-extras.what-will-be-made-and-where": {
-    "text": "Mi fog elkészülni, és hová. A Beállításokban módosítható.",
-    "source": "273f81d58814"
+  "common.what-was-not-saved-in-it": {
+    "text": "Ami nincs benne elmentve, elvész.",
+    "source": "e4f5198ceeda"
   },
   "common.what-you-do-in-a-line": {
     "text": "Mivel foglalkozik, egy sorban",
@@ -36235,6 +36867,10 @@
   "contacts.what-column-holds": {
     "text": "A(z) {column}. oszlop tartalma",
     "source": "a86d67120618"
+  },
+  "common.what-name-may-do": {
+    "text": "Mit tehet {name}",
+    "source": "d83bec152d2d"
   },
   "base.people.what-role-may-do-with-table": {
     "text": "Mit tehet a(z) {role} szerepkör ezzel: {table}",
@@ -36303,6 +36939,10 @@
   "template-gallery.where-a-project-stands-progress-milestones": {
     "text": "Hol tart egy projekt: előrehaladás, mérföldkövek, kockázatok és következő lépések",
     "source": "39077b3adc07"
+  },
+  "broadcast.live-dialog.where-do-you-want-to-go": {
+    "text": "Hol szeretne élő adást indítani?",
+    "source": "285a50bca73f"
   },
   "video.inspector.where-it-colours": {
     "text": "Hol színez",
@@ -36395,6 +37035,10 @@
   "base.who-is-in-the-building-passes": {
     "text": "Ki van az épületben, belépőkártyák, fogadó munkatársak, alvállalkozók oktatása és szállítások.",
     "source": "b2307ab3ac50"
+  },
+  "ai-tools.who-is-told": {
+    "text": "Ki kap értesítést",
+    "source": "f6fa41911eab"
   },
   "talk.server-share.who-may-hold-meetings-on-name": {
     "text": "Ki tarthat értekezletet ezen: {name}",
@@ -36764,6 +37408,10 @@
     "text": "Munka a fenti alkalmazásokban",
     "source": "d04fb4933f0b"
   },
+  "common.work-that-was-not-saved": {
+    "text": "Nem mentett munka",
+    "source": "6e9b9ec6e1df"
+  },
   "common.workbook": {
     "text": "Munkafüzet",
     "source": "26b91175df9d"
@@ -37049,6 +37697,10 @@
     "text": "Egy másik számítógépen csatlakozott ehhez az értekezlethez.",
     "source": "c2cb6546c29d"
   },
+  "common.you-may-no-longer-change-name": {
+    "text": "A(z) {name} fájlt már nem módosíthatja. A Mentés másként paranccsal tartsa meg munkáját új fájlban.",
+    "source": "094bf7eccbc3"
+  },
   "talk.lines.you-named-this-group-title": {
     "text": "Elnevezte a csoportot: {title}",
     "source": "83c1de004ff9"
@@ -37089,6 +37741,10 @@
     "text": "Eltávolították ebből az értekezletből, és nem csatlakozhat újra.",
     "source": "1b337da7a50e"
   },
+  "common.you-will-not-see-it-any": {
+    "text": "Többé nem fogja látni. Az újbóli hozzáféréshez új meghívás kell.",
+    "source": "16a5a7a5a807"
+  },
   "talk-words.you-will-record-this-meeting-on": {
     "text": "Ezt az értekezletet a saját számítógépén rögzíti, és megoszthatja a felvételt.",
     "source": "358da48259cf"
@@ -37128,6 +37784,10 @@
   "talk.your-browser-opens-at-auth-rutba": {
     "text": "A böngészője megnyitja az auth.rutba.io oldalt a bejelentkezéshez, ahogy a Rutba mindenhol.",
     "source": "991246ea37de"
+  },
+  "common.your-browser-stopped-a-new-tab": {
+    "text": "A böngésző megakadályozta egy új lap megnyitását.",
+    "source": "f94c189f5ed7"
   },
   "calendar.invite-card.your-calendar-has-the-new-details": {
     "text": "A naptárában már az új adatok vannak.",
@@ -37876,6 +38536,10 @@
     "text": "képletek, amelyek az eredményükké válnak",
     "source": "87296ee2c4f6"
   },
+  "common.from-the-folder-name": {
+    "text": "a(z) {name} mappából",
+    "source": "43c13c668d72"
+  },
   "common.from-format": {
     "text": "{format} formátumból",
     "source": "f7bacffaa6bc"
@@ -37887,6 +38551,10 @@
   "sheets.frozen-panes": {
     "text": "rögzített ablaktáblák",
     "source": "5b02a5498472"
+  },
+  "ai-tools-dialog.going-live-stays-yours": {
+    "text": "az élő adás indítása az Ön döntése marad",
+    "source": "ad3fb0d4d78f"
   },
   "word.drawings.group": {
     "text": "csoport",
@@ -39679,6 +40347,20 @@
     },
     "source": "225195d4df31"
   },
+  "ai-tools.count-line-there-is-more-than": {
+    "forms": {
+      "one": "{count} sor. Több van annál, ami itt látszik: görgessen a végéig, hogy az egészet elolvassa.",
+      "other": "{count} sor. Több van annál, ami itt látszik: görgessen a végéig, hogy az egészet elolvassa."
+    },
+    "source": "0d64ba83e7f7"
+  },
+  "ai-tools.count-line-you-have-reached-the": {
+    "forms": {
+      "one": "{count} sor. A végére ért.",
+      "other": "{count} sor. A végére ért."
+    },
+    "source": "b929404eedfe"
+  },
   "pdf.redact.count-link": {
     "forms": {
       "one": "{count} hivatkozás",
@@ -40700,6 +41382,10 @@
     "text": "Nem hang- vagy videofájl, ezért nem került a listára: {names}.",
     "source": "47fb534b82d0"
   },
+  "studio.live-bar.names-will-stop-the-broadcast-stays": {
+    "text": "{names} leáll. A közvetítés nyitva marad.",
+    "source": "34919fdb5cb3"
+  },
   "read-aloud.bar.name-added": {
     "text": "{name} (hozzáadva)",
     "source": "5e0a009f158f"
@@ -40903,6 +41589,10 @@
     "text": "{name} már annyi értekezletet tart, amennyire be van állítva.",
     "source": "39d0e214aab5"
   },
+  "common.name-is-in-my-files": {
+    "text": "A(z) {name} a Saját fájlok között van.",
+    "source": "1a8cb8cde6d6"
+  },
   "locker.name-is-in-an-older-format": {
     "text": "{name} régebbi formátumú. Mentéskor {saved} jön létre mellette, ugyanabban a zárolt mappában.",
     "source": "25f899dbe396"
@@ -40975,6 +41665,10 @@
     "text": "{name} a helyén megnyitva, csak olvasható. Indexelés folyik a kereséshez.",
     "source": "749ec97c4e3a"
   },
+  "studio.more-panel.name-is-open-open-another-or": {
+    "text": "Megnyitva: {name}. Nyisson meg másikat, vagy módosítsa ezt.",
+    "source": "db011425b857"
+  },
   "talk.meet-lines.name-is-outside-the-hours-it": {
     "text": "{name} most kívül esik az értekezletekre beállított időszakon.",
     "source": "0fd5a4d65419"
@@ -40994,6 +41688,10 @@
   "pdf.name-is-protected-and-its-pages": {
     "text": "{name} védett, és az oldalai még nem szúrhatók be.",
     "source": "021690ba29f1"
+  },
+  "common.name-is-read-only-give-another": {
+    "text": "A(z) {name} csak olvasható. Adjon más nevet.",
+    "source": "8121b7db3058"
   },
   "locker.name-is-ready-to-send": {
     "text": "{name} küldésre kész",
@@ -41037,6 +41735,10 @@
   "talk.meet-lines.name-lets-people-in-you-can": {
     "text": "{name} engedi be a résztvevőket: akkor léphet be, amikor ő már az értekezleten van.",
     "source": "a94d45e86dc5"
+  },
+  "common.name-may-now-be-open-for": {
+    "text": "A(z) {name} most máshol szerkesztésre nyitva lehet. A Mentés másként paranccsal tartsa meg módosításait új fájlban.",
+    "source": "9e1d48e3b82d"
   },
   "talk.meet-lines.name-must-be-updated-before-it": {
     "text": "{name} frissítést igényel, mielőtt értekezletet tarthatna.",
@@ -41566,6 +42268,18 @@
     "text": "{sender} hozzáadva a Biztonságos feladókhoz",
     "source": "ba44aad0cc85"
   },
+  "mail.sender-is-a-safe-sender-but": {
+    "text": "{sender} biztonságos feladó, de a levelezőkiszolgáló nem rögzített ellenőrzést arról, hogy az üzenet tőle jött, ezért a Védelem bekapcsolva marad.",
+    "source": "7152d3b63e81"
+  },
+  "mail.sender-is-a-safe-sender-but-2": {
+    "text": "{sender} biztonságos feladó, de a levelezőkiszolgáló ellenőrzései másik címre sikerültek, nem az övére, ezért a Védelem bekapcsolva marad.",
+    "source": "b2d28b0e5dc2"
+  },
+  "mail.sender-is-a-safe-sender-but-3": {
+    "text": "{sender} biztonságos feladó, de ez az üzenet nem ment át a levelezőkiszolgáló feladóellenőrzésein, ezért a Védelem bekapcsolva marad.",
+    "source": "727f5102e117"
+  },
   "sheets.sheet-is-protected-locked-cells-take": {
     "text": "{sheet} védett: a zárolt cellák nem szerkeszthetők.",
     "source": "594b0cdf2a12"
@@ -41661,6 +42375,14 @@
     "text": "{type} (lejátszva így: {fallback})",
     "source": "991e681df1b4"
   },
+  "common.used-of-total-used": {
+    "text": "{used} / {total} használatban",
+    "source": "86be292e903c"
+  },
+  "common.used-used": {
+    "text": "{used} használatban",
+    "source": "ba2df5e9f5c2"
+  },
   "base.user-at-host-database-database": {
     "text": "{user} (kiszolgáló: {host}), adatbázis: {database}.",
     "source": "264f174b9c34"
@@ -41688,6 +42410,14 @@
   "talk.lines.who-cannot-be-put-in-any": {
     "text": "{who} nem vehető fel több csoportba.",
     "source": "0f22eeabe17d"
+  },
+  "common.who-invites-you-to-edit-name": {
+    "text": "{who} meghívja szerkesztésre: {name}",
+    "source": "2cb41b1f6c00"
+  },
+  "common.who-invites-you-to-view-name": {
+    "text": "{who} meghívja megtekintésre: {name}",
+    "source": "20e72ba79254"
   },
   "talk.lines.who-left-this-group": {
     "text": "{who} kilépett ebből a csoportból",

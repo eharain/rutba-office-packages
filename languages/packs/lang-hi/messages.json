@@ -766,6 +766,14 @@
     "text": "इस पते के लिए एक अलग प्रमाणपत्र आया है। इसे तभी इस्तेमाल करें जब उन्होंने बताया हो कि यह बदला है। जारीकर्ता {issuer}, थंबप्रिंट {thumbprint}।",
     "source": "03ccc7299849"
   },
+  "talk.a-draft-from-an-ai-app": {
+    "text": "एक AI ऐप का मसौदा प्रतीक्षा में है। आपने जो लिखा है वह सुरक्षित रखा है।",
+    "source": "9d3ffb4148a0"
+  },
+  "talk.a-draft-from-an-ai-app-2": {
+    "text": "AI ऐप का मसौदा। भेजा नहीं गया: भेजने से पहले पढ़ें।",
+    "source": "d082631f3aa3"
+  },
   "engine.a-drawing-in-line-with-the": {
     "text": "टेक्स्ट के साथ पंक्ति में रखी ड्रॉइंग को समूहित नहीं किया जा सकता। पहले प्रत्येक के लिए रैपिंग चुनें (लेआउट → टेक्स्ट रैप करें)।",
     "source": "8743a830e6cf"
@@ -1440,6 +1448,10 @@
     "text": "स्थिर चित्र की अवधि",
     "source": "5072abcdd14f"
   },
+  "studio.more-panel.a-still-of-the-picture-kept": {
+    "text": "चित्र का एक स्थिर फ़्रेम, आपकी रिकॉर्डिंग के साथ रखा जाता है",
+    "source": "688a602cf940"
+  },
   "engine.a-style-can-be-linked-to": {
     "text": "एक शैली केवल एक स्तर से लिंक की जा सकती है।",
     "source": "520ee2613122"
@@ -1626,6 +1638,14 @@
   "base.ai-tools.ai-tools-for-name": {
     "text": "{name} के लिए AI टूल",
     "source": "ace76f3fb0ec"
+  },
+  "ai-tools.ai-tools-may-also-ask-to": {
+    "text": "AI टूल संदेश भेजने या बैठक का लिंक बनाने के लिए भी पूछ सकते हैं। हर अनुरोध पहले आपको दिखाया जाता है।",
+    "source": "0bf8cc4fbff2"
+  },
+  "ai-tools.ai-tools-may-also-put-words": {
+    "text": "AI टूल संदेश बॉक्स में मसौदे के रूप में शब्द भी रख सकते हैं, जिन्हें आप पढ़कर भेजें।",
+    "source": "b6397d8c1cd1"
   },
   "ai-tools.ai-tools-on-for-this-session": {
     "text": "AI टूल इस सत्र के लिए चालू हैं; कोई AI ऐप जुड़ा नहीं है। बदलने के लिए क्लिक करें।",
@@ -2215,6 +2235,14 @@
     "text": "फ़ाइल से जोड़ें…",
     "source": "ca82b661b3c0"
   },
+  "common.add-from-this-computer": {
+    "text": "इस कंप्यूटर से जोड़ें",
+    "source": "d5c477d26df4"
+  },
+  "talk.add-it-below": {
+    "text": "इसे नीचे जोड़ें",
+    "source": "446bd0920e1f"
+  },
   "packs-dialog.add-it-with-add-or-remove": {
     "text": "इसे \"ऐप जोड़ें या हटाएँ\" से जोड़ें, और अगली बार आरंभ होने से यह अपनी फ़ाइलें खोलेगा।",
     "source": "c20c225b6f73"
@@ -2551,9 +2579,9 @@
     "text": "पते, अल्पविराम से अलग किए हुए। सूची में लोग होने पर सहेजते समय आमंत्रण संलग्न करके एक संदेश भेजने का विकल्प मिलता है।",
     "source": "a3a16a162304"
   },
-  "broadcast.live-dialog.adds-two-streams-the-wide-one": {
-    "text": "दो स्ट्रीम जोड़ता है: चौड़ी स्ट्रीम इस कुंजी के साथ, और एक लंबी स्ट्रीम। प्लेटफ़ॉर्म हर एक को अपनी कुंजी देता है: लंबी स्ट्रीम की कुंजी \"मेरी स्ट्रीम\" से जोड़ें।",
-    "source": "789084b8b111"
+  "broadcast.live-dialog.adds-two-streams-one-wide-and": {
+    "text": "दो स्ट्रीम जोड़ता है, एक चौड़ी और एक लंबी। {platform} हर एक को उसकी अपनी कुंजी देता है।",
+    "source": "fffd0f4a0965"
   },
   "sheets.dialogs.add": {
     "text": "जोड़ें…",
@@ -2646,6 +2674,10 @@
   "slides.ribbon.after": {
     "text": "इसके बाद:",
     "source": "13f844407f91"
+  },
+  "studio.end-card.again": {
+    "text": "दोबारा",
+    "source": "f72894d8fbb3"
   },
   "calendar.agenda": {
     "text": "एजेंडा",
@@ -3010,6 +3042,10 @@
     "text": "साथ ही",
     "source": "3edc274f12ee"
   },
+  "ai-tools.also-in-the-file": {
+    "text": "फ़ाइल में भी",
+    "source": "83fbc9bc6125"
+  },
   "studio.settings-dialog.also-keep-the-screen-camera-and": {
     "text": "स्क्रीन, कैमरा और आवाज़ अलग भी रखें, ताकि वीडियो (Video) में परतों की तरह संपादित हो सकें",
     "source": "fe0ea013eeab"
@@ -3098,6 +3134,10 @@
     "text": "एक AI ऐप यह करना चाहता है",
     "source": "eb649e8df174"
   },
+  "ai-tools.an-ai-app-wants-to-make": {
+    "text": "एक AI ऐप बैठक का लिंक बनाना चाहता है",
+    "source": "c9f814edc7be"
+  },
   "ai-tools.an-ai-app-wants-to-send": {
     "text": "एक AI ऐप यह निमंत्रण भेजना चाहता है",
     "source": "f323fbcb05db"
@@ -3105,6 +3145,10 @@
   "ai-tools.an-ai-app-wants-to-send-2": {
     "text": "एक AI ऐप यह संदेश भेजना चाहता है",
     "source": "5f36247bfc81"
+  },
+  "ai-tools.an-ai-app-wants-to-send-3": {
+    "text": "एक AI ऐप Talk में यह संदेश भेजना चाहता है",
+    "source": "a97181b1c425"
   },
   "ai-tools.an-ai-app-wants-to-write": {
     "text": "एक AI ऐप इसे डेटाबेस इंजन में लिखना चाहता है",
@@ -4145,6 +4189,14 @@
     "text": "वापस 100% पर",
     "source": "89fc360f012e"
   },
+  "studio.window.back-to-live": {
+    "text": "लाइव पर वापस",
+    "source": "5ae1fe13bb65"
+  },
+  "studio.window.back-to-record": {
+    "text": "रिकॉर्ड पर वापस",
+    "source": "b0a0b890653f"
+  },
   "base.people.back-to-my-own-view": {
     "text": "अपने दृश्य पर वापस",
     "source": "3927a537e49f"
@@ -4156,6 +4208,10 @@
   "pictures.back-to-the-folder-esc": {
     "text": "फ़ोल्डर पर वापस जाएँ (Esc)",
     "source": "aa23bc700af4"
+  },
+  "studio.end-card.back-to-the-picture-ready-for": {
+    "text": "चित्र पर वापस, एक और बार के लिए तैयार",
+    "source": "1a1a8a62ac22"
   },
   "contacts.back-to-your-contacts": {
     "text": "अपने संपर्कों पर वापस जाएँ",
@@ -4733,6 +4789,10 @@
     "text": "टेक्स्ट के सामने लाएँ",
     "source": "b01fa4d5591c"
   },
+  "studio.more-panel.bring-people-in-from-a-talk": {
+    "text": "Talk कॉल से लोगों को शामिल करें",
+    "source": "835df721e808"
+  },
   "common.bring-to-front": {
     "text": "सबसे आगे लाएँ",
     "source": "ce67c6954ace"
@@ -4740,6 +4800,10 @@
   "slides.bring-to-front": {
     "text": "सबसे आगे लाएँ",
     "source": "520cdb7e4609"
+  },
+  "studio.end-card.broadcast-ended": {
+    "text": "प्रसारण समाप्त",
+    "source": "f3ac3dc5ab4f"
   },
   "object-insert.browse": {
     "text": "ब्राउज़ करें",
@@ -5078,6 +5142,14 @@
   "voices-dialog.can-be-added-when-this-computer": {
     "text": "यह कंप्यूटर ऑनलाइन होने पर जोड़ा जा सकता है",
     "source": "030abf4e9f18"
+  },
+  "common.can-edit": {
+    "text": "संपादन कर सकता है",
+    "source": "5abe9e1fbc5b"
+  },
+  "common.can-view": {
+    "text": "देख सकता है",
+    "source": "151dc282a69e"
   },
   "common.can-down": {
     "text": "कैन: नीचे",
@@ -5700,6 +5772,10 @@
     "text": "चीनी (सरलीकृत)",
     "source": "237635fca547"
   },
+  "studio.bottom-bar.choose": {
+    "text": "चुनें",
+    "source": "c7f937836f5d"
+  },
   "pdf.fields.choose-another": {
     "text": "कोई और चुनें…",
     "source": "3963347885c9"
@@ -5711,6 +5787,10 @@
   "pdf.choose-pdfs": {
     "text": "PDF चुनें",
     "source": "92b741211dd2"
+  },
+  "common.choose-save-as-pdf-in-the": {
+    "text": "पूरा करने के लिए ब्राउज़र की प्रिंट विंडो में \"PDF के रूप में सहेजें\" चुनें।",
+    "source": "cec5b7986430"
   },
   "pdf.fields.choose-a-picture": {
     "text": "चित्र चुनें…",
@@ -5859,6 +5939,10 @@
   "video.ribbon.choose-one": {
     "text": "एक चुनें",
     "source": "0b24aed53ab6"
+  },
+  "broadcast.live-dialog.choose-one-and-paste-its-stream": {
+    "text": "एक चुनें और उसकी स्ट्रीम कुंजी चिपकाएँ। कभी भी और जोड़ी जा सकती हैं, और सब साथ-साथ प्रसारित होती हैं।",
+    "source": "e39b9a43acff"
   },
   "apps-choice.choose-one-app-at-least": {
     "text": "कम से कम एक ऐप चुनें।",
@@ -7086,6 +7170,10 @@
     "text": "यहाँ के स्वरूपण की प्रतिलिपि बनाकर अगले चयन पर लागू करें",
     "source": "385e4d1fba79"
   },
+  "common.copy-the-link": {
+    "text": "लिंक कॉपी करें",
+    "source": "53132f004487"
+  },
   "studio.guests.copy-the-meeting-link": {
     "text": "मीटिंग लिंक की प्रतिलिपि बनाएँ",
     "source": "dcf78a0af22e"
@@ -8141,6 +8229,10 @@
     "text": "फ़ोल्डर हटाएँ…",
     "source": "1058d3b9f3b8"
   },
+  "common.delete-for-good": {
+    "text": "स्थायी रूप से हटाएँ",
+    "source": "1c92e637ec2b"
+  },
   "image.delete-inside-the-selection": {
     "text": "चयन के भीतर हटाएँ",
     "source": "753c8d4eb9ee"
@@ -8304,6 +8396,10 @@
   "sheets.delete-name": {
     "text": "{name} हटाएँ",
     "source": "3cf8146e529f"
+  },
+  "common.delete-name-for-good": {
+    "text": "{name} को स्थायी रूप से हटाएँ?",
+    "source": "47b5dc4781a8"
   },
   "studio.delete-name": {
     "text": "{name} हटाएँ?",
@@ -8512,6 +8608,10 @@
     "text": "डेवलपर टूल",
     "source": "85c1562cd9ce"
   },
+  "common.development-server-no-sign-in-this": {
+    "text": "डेवलपमेंट सर्वर: साइन इन नहीं, सिर्फ़ यह कंप्यूटर।",
+    "source": "8e164d41cb7d"
+  },
   "common.diagonal-brick": {
     "text": "विकर्ण ईंट",
     "source": "4f20dca8df66"
@@ -8576,13 +8676,33 @@
     "text": "त्यागें",
     "source": "eb1a70e39274"
   },
+  "common.discard-it": {
+    "text": "इसे त्यागें",
+    "source": "b5d2509bcc41"
+  },
+  "talk.discard-the-draft": {
+    "text": "मसौदा त्यागें",
+    "source": "9ae7e2edc7f4"
+  },
   "image.discard-the-mark": {
     "text": "चिह्न त्यागें",
     "source": "d9da8058ca46"
   },
+  "common.discard-this-copy": {
+    "text": "यह प्रति त्यागें?",
+    "source": "69ef8f12d822"
+  },
   "image.discard-the-mark-being-drawn-esc": {
     "text": "त्यागें: वह चिह्न जो बन रहा है (Esc)",
     "source": "b470c559e7d0"
+  },
+  "ai-tools-dialog.disconnect": {
+    "text": "डिस्कनेक्ट करें",
+    "source": "acfc5be785a9"
+  },
+  "ai-tools-dialog.disconnect-every-app-listed-they-may": {
+    "text": "सूची में दिए हर ऐप को डिस्कनेक्ट करें। टूल चालू रहने तक वे फिर जुड़ सकते हैं।",
+    "source": "3a03e54bba46"
   },
   "common.dismiss": {
     "text": "ख़ारिज करें",
@@ -9739,6 +9859,10 @@
     "text": "सभी के लिए मीटिंग समाप्त करें?",
     "source": "da7516896163"
   },
+  "ai-tools-dialog.end-this-connection-the-app-may": {
+    "text": "यह कनेक्शन समाप्त करें। टूल चालू रहने तक ऐप फिर जुड़ सकता है।",
+    "source": "c77ddb9acf7f"
+  },
   "calendar.end-time": {
     "text": "समाप्ति समय",
     "source": "2e46006a5eeb"
@@ -10184,6 +10308,10 @@
   "video.inspector.everything-under-it": {
     "text": "इसके नीचे सब कुछ",
     "source": "fab977609714"
+  },
+  "studio.properties.exact-place": {
+    "text": "सटीक स्थान",
+    "source": "b6a552c99414"
   },
   "word.references.example": {
     "text": "उदाहरण:",
@@ -10644,6 +10772,10 @@
   "image.file-size": {
     "text": "फ़ाइल का आकार",
     "source": "ff0442941bd8"
+  },
+  "common.file-type": {
+    "text": "फ़ाइल प्रकार",
+    "source": "ea1df05210c2"
   },
   "locker.file-types": {
     "text": "फ़ाइल के प्रकार",
@@ -11328,13 +11460,13 @@
     "text": "बोलने वाले को दिखाएँ",
     "source": "4cfa66ea8839"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-microphone": {
-    "text": "\"बोलने वाले को दिखाएँ\" के लिए हर व्यक्ति का एक माइक्रोफ़ोन चाहिए। पहले सेट अप में माइक्रोफ़ोन जोड़ें।",
-    "source": "0ed3568284a6"
+  "studio.follow-pair.follow-the-speaker-needs-a-microphone-2": {
+    "text": "\"बोलने वाले को दिखाएँ\" के लिए हर व्यक्ति का एक माइक्रोफ़ोन चाहिए। पहले \"व्यवस्थित करें\" में माइक्रोफ़ोन जोड़ें।",
+    "source": "e606360ec378"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-shot": {
-    "text": "\"बोलने वाले को दिखाएँ\" के लिए हर व्यक्ति का एक शॉट चाहिए। पहले सेट अप में एक शॉट बनाएँ।",
-    "source": "07fc69f3ea52"
+  "studio.follow-pair.follow-the-speaker-needs-a-shot-2": {
+    "text": "\"बोलने वाले को दिखाएँ\" के लिए हर व्यक्ति का एक शॉट चाहिए। पहले \"व्यवस्थित करें\" में एक शॉट बनाएँ।",
+    "source": "d7f25b62a353"
   },
   "studio.tall-frame.follow-the-wide-again": {
     "text": "फिर से चौड़े का अनुसरण करें",
@@ -11900,6 +12032,10 @@
     "text": "स्रोत से",
     "source": "81519979cbb6"
   },
+  "common.from-this-computer": {
+    "text": "इस कंप्यूटर से",
+    "source": "33bfa89d0595"
+  },
   "calendar.from-address": {
     "text": "{address} से",
     "source": "6d066bb09cc4"
@@ -12040,6 +12176,14 @@
     "text": "GitHub ने अभी जाँच अस्वीकार कर दी। एक घंटे बाद फिर प्रयास करें।",
     "source": "607e298f1b12"
   },
+  "common.give-it-a-name-first": {
+    "text": "पहले इसे नाम दें।",
+    "source": "22e2137ff72d"
+  },
+  "common.give-the-file-a-name": {
+    "text": "फ़ाइल को नाम दें।",
+    "source": "3febfed6fc17"
+  },
   "talk-words.give-the-meeting-a-name": {
     "text": "मीटिंग को नाम दें।",
     "source": "ca0cc479b89e"
@@ -12111,6 +12255,10 @@
   "common.go-live": {
     "text": "लाइव जाएँ",
     "source": "a9f690169703"
+  },
+  "broadcast.live-dialog.go-live-on-platform": {
+    "text": "{platform} पर लाइव जाएँ",
+    "source": "7d2c21203b97"
   },
   "home.go-live-to-the-places-you": {
     "text": "लाइव जाएँ: Live Broadcast से उन जगहों पर जहाँ आप प्रसारण करते हैं",
@@ -12195,6 +12343,22 @@
   "sheets.ribbon.good": {
     "text": "अच्छा",
     "source": "c939327ca16d"
+  },
+  "common.good-for-30-days": {
+    "text": "30 दिन के लिए मान्य",
+    "source": "5c26e1e635ba"
+  },
+  "common.good-for-a-day": {
+    "text": "एक दिन के लिए मान्य",
+    "source": "f06aacca48fe"
+  },
+  "common.good-for-a-week": {
+    "text": "एक सप्ताह के लिए मान्य",
+    "source": "dbb17bb41a52"
+  },
+  "common.good-until-date": {
+    "text": "{date} तक मान्य",
+    "source": "69c386cc4562"
   },
   "template-gallery.grade-book": {
     "text": "ग्रेड बुक",
@@ -13071,6 +13235,10 @@
     "text": "प्रत्येक चित्र कितनी देर दिखाया जाता है",
     "source": "9d8167990ee9"
   },
+  "common.how-long-the-link-is-good": {
+    "text": "लिंक कितने समय तक मान्य रहे",
+    "source": "5e0a4a22de32"
+  },
   "slides.presenter.how-long-you-have-been-talking": {
     "text": "आप कितनी देर से बोल रहे हैं",
     "source": "8fbaa3a70084"
@@ -13246,6 +13414,14 @@
   "word.mailings.if-items-in-your-address-block": {
     "text": "यदि आपके पता ब्लॉक में आइटम गायब हैं या क्रम से बाहर हैं, तो अपनी सूची से सही स्तंभों की पहचान करने के लिए \"फ़ील्ड मिलाएँ\" का उपयोग करें।",
     "source": "02a498c83ad3"
+  },
+  "common.if-you-accept-who-sees-your": {
+    "text": "अगर आप स्वीकार करते हैं, तो {who} को आपका नाम दिखेगा।",
+    "source": "c38fc61616ad"
+  },
+  "common.if-you-dont-save-your-changes": {
+    "text": "यदि आप नहीं सहेजते हैं, तो आपके परिवर्तन खो जाएँगे।",
+    "source": "e8df46decb7d"
   },
   "shell.main.if-you-dont-save-your-changes": {
     "text": "यदि आप नहीं सहेजते हैं, तो आपके परिवर्तन खो जाएँगे।",
@@ -13551,10 +13727,6 @@
   "sheets.dialogs.in-range-a-row-that-repeats": {
     "text": "{range} में, जो पंक्ति हर चिह्नित स्तंभ में किसी पिछली पंक्ति को दोहराती है, उसे निकाल दिया जाता है। हर एक की पहली पंक्ति बनी रहती है।",
     "source": "ac1519f6f42d"
-  },
-  "studio.shared.in-seconds-s": {
-    "text": "{seconds} सेकंड में",
-    "source": "409d14fcc4e2"
   },
   "mail.inbox": {
     "text": "इनबॉक्स",
@@ -14456,6 +14628,10 @@
     "text": "यह उसी जगह सामान्य फ़ाइल बन जाएगी और लॉकर (Locker) के रखे पुराने संस्करण हटा दिए जाएँगे। इसे जब चाहें फिर से लॉक किया जा सकता है।",
     "source": "edc5654cc244"
   },
+  "common.it-cannot-be-brought-back": {
+    "text": "इसे वापस नहीं लाया जा सकता।",
+    "source": "00c921389cb6"
+  },
   "locker.it-cannot-be-checked-or-restored": {
     "text": "इसे न जाँचा जा सकता है, न वापस लाया जा सकता है। इसे हटाएँ?",
     "source": "e9d50f1e317d"
@@ -14898,6 +15074,10 @@
     "text": "इन सेटिंग्स को कार्यपुस्तिका में रखें",
     "source": "105699cc6ad7"
   },
+  "studio.more-panel.keep-this-arrangement-under-a-name": {
+    "text": "इस व्यवस्था को किसी नाम से रखें, या रखी हुई व्यवस्था खोलें",
+    "source": "03b9b7c2c113"
+  },
   "word.dialogs.keep-this-row-on-one-page": {
     "text": "इस पंक्ति को एक ही पृष्ठ पर रखें: इसे पृष्ठों के बीच टूटने न दें",
     "source": "770551342505"
@@ -15274,6 +15454,10 @@
     "text": "शो में बाद में",
     "source": "b84ce13bd310"
   },
+  "mail.later-messages-from-entry-open-with": {
+    "text": "जब तक {entry} आपके सुरक्षित प्रेषकों में है, उसके बाद के संदेश सुरक्षा बंद रहते खुलेंगे।",
+    "source": "33a507d7f15e"
+  },
   "mail.compose.later-today-9pm": {
     "text": "आज बाद में, रात 9 बजे",
     "source": "1c66a953a2b9"
@@ -15441,9 +15625,17 @@
     "text": "यह समूह छोड़ें?",
     "source": "4ed01b5a99b2"
   },
+  "common.leave-name": {
+    "text": "{name} छोड़ें?",
+    "source": "0dc8972f0d9a"
+  },
   "talk.meeting.leave-or-end-the-meeting-for": {
     "text": "मीटिंग छोड़ें, या सभी के लिए समाप्त करें?",
     "source": "f2d3c9b9f154"
+  },
+  "common.leave": {
+    "text": "छोड़ें...",
+    "source": "77c42545a08f"
   },
   "common.left": {
     "text": "बाएँ",
@@ -15900,6 +16092,14 @@
     "text": "किसी फ़ाइल या वेब पते से जोड़ें",
     "source": "648fd24647a0"
   },
+  "common.link-to-edit": {
+    "text": "संपादन का लिंक",
+    "source": "40c1b1651930"
+  },
+  "common.link-to-view": {
+    "text": "देखने का लिंक",
+    "source": "535e2cea9b0f"
+  },
   "slides.ribbon.link-a-web-address-on-the": {
     "text": "लिंक: चयनित आकृति के शब्दों पर एक वेब पता (Ctrl+K); Ctrl+क्लिक करने पर वह खुलता है",
     "source": "da8709d67bb4"
@@ -16040,6 +16240,10 @@
     "text": "चयन वापस लाएँ: वह चयन जिससे यह परत बनी थी, ताकि समायोजन और फ़िल्टर टैब इसे फिर से बदल सकें",
     "source": "7c9f71bf7487"
   },
+  "common.load-again": {
+    "text": "फिर से लोड करें",
+    "source": "d62bc4a3f39c"
+  },
   "mail.accounts-bulk.load-from-a-file": {
     "text": "फ़ाइल से लोड करें…",
     "source": "1e922b491a34"
@@ -16147,6 +16351,10 @@
   "locker.locked-folders": {
     "text": "लॉक फ़ोल्डर",
     "source": "12c075e146b9"
+  },
+  "studio.window.locked-while-you-try-it": {
+    "text": "आज़माने के दौरान लॉक",
+    "source": "dc2c2b2127a0"
   },
   "locker.locked-in-n-pieces": {
     "text": "लॉक, {n} टुकड़ों में",
@@ -16544,6 +16752,14 @@
     "text": "मेरा Locker फ़ोल्डर बनाएँ",
     "source": "25171aa5fd09"
   },
+  "common.make-the-folder": {
+    "text": "फ़ोल्डर बनाएँ",
+    "source": "596068fa57c3"
+  },
+  "ai-tools.make-the-link": {
+    "text": "लिंक बनाएँ",
+    "source": "7fc4275c264a"
+  },
   "locker.make-the-locker": {
     "text": "लॉकर बनाएँ",
     "source": "74f0ca821f4e"
@@ -16555,6 +16771,10 @@
   "word.ribbon.make-this-paragraph-a-heading-so": {
     "text": "इस अनुच्छेद को शीर्षक बनाएँ, ताकि यह विषय-सूची में दिखाई दे",
     "source": "014f8a415de8"
+  },
+  "common.make-this-the-newest": {
+    "text": "इसे सबसे नया बनाएँ",
+    "source": "8778ac4b134c"
   },
   "locker.make-your-locker": {
     "text": "अपना लॉकर बनाएँ",
@@ -17447,6 +17667,10 @@
     "text": "अधिक सुधार वाला कोड तब भी स्कैन हो जाता है जब उसका कुछ भाग ढका या घिसा हो, पर कोड अधिक घना बनता है।",
     "source": "584df988caa7"
   },
+  "common.more-files": {
+    "text": "और फ़ाइलें",
+    "source": "59413092d39d"
+  },
   "broadcast.live-dialog.more-for-name": {
     "text": "{name} के लिए और",
     "source": "f608d3348f5f"
@@ -17591,6 +17815,10 @@
     "text": "नीचे खिसकाएँ (थोड़ा-सा)",
     "source": "7be06cbf597a"
   },
+  "common.move-here": {
+    "text": "यहाँ ले जाएँ",
+    "source": "56f124777749"
+  },
   "mail.move-it-to-drafts": {
     "text": "इसे ड्राफ़्ट में ले जाएँ",
     "source": "067dc5ab9955"
@@ -17678,6 +17906,14 @@
     },
     "source": "ac8833104934"
   },
+  "common.move-name": {
+    "text": "{name} को ले जाएँ",
+    "source": "1b03e9d88da7"
+  },
+  "studio.window.move-size-and-add-what-is": {
+    "text": "चित्र की चीज़ें हिलाएँ, आकार बदलें और नई जोड़ें (Ctrl+1)",
+    "source": "462c3aa674b3"
+  },
   "base.forms.move-size-take-off-and-put": {
     "text": "फ़ील्ड को ले जाएँ, उनका आकार बदलें, निकालें और वापस रखें, और उनके लेबल के नाम बदलें",
     "source": "0dfa7a469a22"
@@ -17709,6 +17945,10 @@
   "video.inspector.movement-point-n-of-count": {
     "text": "गति बिंदु {count} में से {n}",
     "source": "6c8a82fa5a25"
+  },
+  "common.move-2": {
+    "text": "ले जाएँ…",
+    "source": "cd799da3521d"
   },
   "video.export.moving-the-film-into-place": {
     "text": "फ़िल्म अपनी जगह पर रखी जा रही है…",
@@ -17796,6 +18036,10 @@
   "talk.invite.my-email-app": {
     "text": "मेरा ईमेल ऐप",
     "source": "c7aaaf0507c4"
+  },
+  "common.my-files": {
+    "text": "मेरी फ़ाइलें",
+    "source": "985698b7b5c4"
   },
   "studio.window.my-live-setup": {
     "text": "मेरा लाइव सेटअप",
@@ -18459,6 +18703,10 @@
     "text": "अगला पृष्ठ (Page Down)",
     "source": "b4b926fb53d0"
   },
+  "studio.flip-strip.next-picture": {
+    "text": "अगला चित्र",
+    "source": "f63910e23254"
+  },
   "common.next-record": {
     "text": "अगला रिकॉर्ड",
     "source": "72366533fb26"
@@ -18490,6 +18738,10 @@
   "slides.ribbon.next-there-are-no-comments-in": {
     "text": "अगला: इस प्रस्तुति में कोई टिप्पणी नहीं है",
     "source": "c7107bc05455"
+  },
+  "studio.more-panel.next-take-cut-or-fade-and": {
+    "text": "अगला, भेजें, काटें या फ़ेड, और स्वचालित: दृश्य के प्रसारण पर जाने से पहले उसे देखें",
+    "source": "3e303ef79617"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "अगला: {clicks} में से क्लिक {step}",
@@ -18679,6 +18931,10 @@
     "text": "किसी कक्ष पर नज़र नहीं रखी जा रही",
     "source": "345e7ac37028"
   },
+  "mail.no-certificate-for-this-address-on": {
+    "text": "इस कंप्यूटर पर इस पते का कोई प्रमाणपत्र नहीं है। उसे आयात करें, या भेजने के लिए \"हस्ताक्षर\" और \"एन्क्रिप्ट करें\" बंद करें।",
+    "source": "a2557a848979"
+  },
   "word.restrict.no-changes-read-only": {
     "text": "कोई परिवर्तन नहीं (केवल पढ़ने के लिए)",
     "source": "839285d44f0f"
@@ -18735,6 +18991,10 @@
     "text": "अभी तक कोई टिप्पणी नहीं है। “नई टिप्पणी” सक्रिय कक्ष पर एक टिप्पणी शुरू करता है।",
     "source": "bd616c574584"
   },
+  "common.no-connection-to-the-server-your": {
+    "text": "सर्वर से कनेक्शन नहीं है। कनेक्शन लौटने पर आपके परिवर्तन भेज दिए जाएँगे।",
+    "source": "0fffe4f9639c"
+  },
   "contacts.no-contacts-yet": {
     "text": "अभी तक कोई संपर्क नहीं",
     "source": "20e708a4bf22"
@@ -18750,6 +19010,10 @@
   "studio.guests.no-copy-is-kept-while-this": {
     "text": "जब तक यह मीटिंग यहाँ है, कोई प्रति नहीं रखी जाती। इसके लोगों को बताया गया था कि यह लाइव स्ट्रीम होगी, रिकॉर्ड नहीं।",
     "source": "40fd5ed74db7"
+  },
+  "studio.end-card.no-copy-was-kept-on-this": {
+    "text": "इस कंप्यूटर पर कोई प्रति नहीं रखी गई।",
+    "source": "362cdae6177a"
   },
   "slides.custom-shows.no-custom-shows-yet-new-makes": {
     "text": "अभी तक कोई कस्टम शो नहीं है। “नया” से एक बनाएँ।",
@@ -18811,9 +19075,21 @@
     "text": "नाम बदलने के लिए कोई फ़ाइल नहीं दी गई।",
     "source": "e3913be888bb"
   },
+  "common.no-files-here": {
+    "text": "यहाँ कोई फ़ाइल नहीं है।",
+    "source": "6a8040c4737e"
+  },
   "locker.no-files-match-that-search": {
     "text": "इस खोज से कोई फ़ाइल नहीं मिली",
     "source": "65e370db68e3"
+  },
+  "common.no-files-match": {
+    "text": "कोई फ़ाइल नहीं मिली।",
+    "source": "2ccf94bf0ca2"
+  },
+  "common.no-files-yet-start-a-new": {
+    "text": "अभी कोई फ़ाइल नहीं। नई शुरू करें, या इस कंप्यूटर से जोड़ें।",
+    "source": "0782d22c8014"
   },
   "common.no-fill-2": {
     "text": "कोई भरण नहीं",
@@ -18870,6 +19146,10 @@
   "inspect.no-items-were-found": {
     "text": "कोई आइटम नहीं मिला।",
     "source": "8731ac39925e"
+  },
+  "studio.live-bar.no-key-yet": {
+    "text": "अभी कोई कुंजी नहीं",
+    "source": "395c854050cd"
   },
   "ui.proofing.no-language-matches": {
     "text": "कोई भाषा मेल नहीं खाती।",
@@ -19007,6 +19287,10 @@
     "text": "कोई चित्र खुला नहीं है",
     "source": "a8f0d10fd41e"
   },
+  "studio.flip-strip.no-pictures": {
+    "text": "कोई चित्र नहीं",
+    "source": "f1ceafd07826"
+  },
   "slides.album.no-pictures-yet-file-disk-adds": {
     "text": "अभी तक कोई चित्र नहीं है। “फ़ाइल/डिस्क…” उन्हें जोड़ता है।",
     "source": "0d22e5d1bafa"
@@ -19131,6 +19415,10 @@
     "text": "कोई ध्वनि नहीं",
     "source": "0c08def0624f"
   },
+  "studio.end-card.no-sound-was-sent": {
+    "text": "कोई ध्वनि नहीं भेजी गई।",
+    "source": "265c621eadde"
+  },
   "word.references.no-sources-in-this-document-yet": {
     "text": "इस दस्तावेज़ में अभी तक कोई स्रोत नहीं है। किसी स्रोत की प्रतिलिपि यहाँ लाएँ, या नया स्रोत बनाएँ।",
     "source": "f69b533ab84a"
@@ -19251,6 +19539,10 @@
     "text": "इस पर कोई और मीटिंग आयोजित नहीं कर सकता।",
     "source": "2e4dc764891f"
   },
+  "common.nobody-else-has-this": {
+    "text": "यह किसी और के पास नहीं है।",
+    "source": "dd148b138112"
+  },
   "studio.guests.nobody-here-yet": {
     "text": "अभी तक यहाँ कोई नहीं",
     "source": "a142ffa894ef"
@@ -19282,6 +19574,10 @@
   "mail.dialogs.nobody-yet": {
     "text": "अभी तक कोई नहीं",
     "source": "aca294641f54"
+  },
+  "ai-tools.nobody-the-link-is-given-to": {
+    "text": "कोई नहीं। लिंक उसी AI ऐप को दिया जाता है जिसने माँगा था।",
+    "source": "b7aade908afb"
   },
   "image.words.noir": {
     "text": "नुआर",
@@ -19394,6 +19690,10 @@
   "studio.not-available": {
     "text": "उपलब्ध नहीं",
     "source": "67a926f7008e"
+  },
+  "common.not-available-to-you": {
+    "text": "आपके लिए उपलब्ध नहीं है।",
+    "source": "c17a2536fdf2"
   },
   "pictures.batch.not-converted": {
     "text": "नहीं बदला गया",
@@ -19666,6 +19966,10 @@
     "text": "कुछ नहीं बदला। जारी रखने पर बाकी हर फ़ाइल अनलॉक होगी, ये लॉक रहेंगी, और की फ़ाइल फ़ोल्डर में रहेगी ताकि ये बाद में खुल सकें।",
     "source": "5a7ad732e9c1"
   },
+  "studio.live-bar.nothing-has-been-heard-in-the": {
+    "text": "कुछ देर से प्रसारण में कुछ सुनाई नहीं दिया है।",
+    "source": "312ef399627e"
+  },
   "word.dialogs.nothing-has-been-marked-up-in": {
     "text": "इस दस्तावेज़ में कोई मार्कअप नहीं किया गया है।",
     "source": "6be05f270659"
@@ -19730,6 +20034,10 @@
     "text": "इस माह कैलेंडर में कुछ नहीं है।",
     "source": "ad79258a7f33"
   },
+  "studio.live-bar.nothing-is-reaching-names-the-internet": {
+    "text": "{names} तक कुछ नहीं पहुँच रहा। इंटरनेट लाइन रुक गई है, और अपने-आप फिर कोशिश हो रही है।",
+    "source": "b18ab40c3d6c"
+  },
   "voices-dialog.nothing-is-removed-each-comes-back": {
     "text": "कुछ नहीं हटाया जाता। जैसे ही {version} के लिए हर एक का संस्करण तैयार होगा, वह अपने आप वापस आ जाएगा।",
     "source": "48739878031b"
@@ -19749,6 +20057,10 @@
   "mail.nothing-is-waiting": {
     "text": "कुछ भी प्रतीक्षा में नहीं है।",
     "source": "ca4fb9abe74f"
+  },
+  "studio.end-card.nothing-left-this-computer-so-your": {
+    "text": "इस कंप्यूटर से कुछ बाहर नहीं गया, इसलिए आपकी इंटरनेट लाइन नहीं परखी गई।",
+    "source": "6a84e37c97ac"
   },
   "sheets.find-names.nothing-left-to-replace": {
     "text": "बदलने के लिए कुछ नहीं बचा।",
@@ -19861,6 +20173,10 @@
   "notify-dialog.notifications-from-rutba-office-are-turned": {
     "text": "Windows में रुतबा ऑफ़िस (Rutba Office) की सूचनाएँ बंद हैं। उन्हें Windows की सेटिंग्स में, सिस्टम, सूचनाएँ, Rutba Office के अंतर्गत चालू करें।",
     "source": "e19167006214"
+  },
+  "common.now": {
+    "text": "मौजूदा",
+    "source": "fe18013d93d2"
   },
   "slides.slide-size.now-width-by-height-cm-everything": {
     "text": "अभी {width} x {height} cm। स्लाइडों पर सब कुछ नए आकार के अनुसार घटाया-बढ़ाया और बीच में किया जाता है।",
@@ -20385,6 +20701,18 @@
     "text": "सिर्फ़ ये प्रकार",
     "source": "ba90201d2626"
   },
+  "mail.only-this-message-is-marked-safe": {
+    "text": "सिर्फ़ इस संदेश को सुरक्षित चिह्नित किया गया है। यह मेल सर्वर की प्रेषक जाँच में सफल नहीं हुआ, इसलिए {sender} को सुरक्षित प्रेषकों में नहीं जोड़ा गया।",
+    "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-2": {
+    "text": "सिर्फ़ इस संदेश को सुरक्षित चिह्नित किया गया है। मेल सर्वर ने ऐसी कोई जाँच दर्ज नहीं की कि यह {sender} से ही आया, इसलिए प्रेषक को सुरक्षित प्रेषकों में नहीं जोड़ा गया।",
+    "source": "58e01eff6153"
+  },
+  "mail.only-this-message-is-marked-safe-3": {
+    "text": "सिर्फ़ इस संदेश को सुरक्षित चिह्नित किया गया है। मेल सर्वर की जाँच किसी दूसरे पते के लिए सफल हुई, इसलिए {sender} को सुरक्षित प्रेषकों में नहीं जोड़ा गया।",
+    "source": "78e249b21af6"
+  },
   "calendar.only-this-occurrence": {
     "text": "केवल यह ईवेंट",
     "source": "faa9c9e3db57"
@@ -20437,6 +20765,10 @@
     "text": ".eml फ़ाइलें खोलें…",
     "source": "5028f6c630ea"
   },
+  "studio.keys-list.open-arrange": {
+    "text": "\"व्यवस्थित करें\" खोलें",
+    "source": "4e836aa54178"
+  },
   "broadcast.live-dialog.open-facebook-live": {
     "text": "Facebook Live खोलें",
     "source": "63e169918a9f"
@@ -20456,10 +20788,6 @@
   "shell.open-recent": {
     "text": "हाल की फ़ाइल खोलें",
     "source": "d2b9f8f8baec"
-  },
-  "studio.keys-list.open-set-up": {
-    "text": "सेट अप खोलें",
-    "source": "349b8c01374e"
   },
   "common.open-talk": {
     "text": "Talk खोलें",
@@ -20636,6 +20964,10 @@
   "talk.open-the-browser-again": {
     "text": "ब्राउज़र फिर से खोलें",
     "source": "96e91bde168e"
+  },
+  "common.open-the-copy": {
+    "text": "प्रति खोलें",
+    "source": "36db599e161e"
   },
   "locker.open-the-locked-folder-name": {
     "text": "लॉक फ़ोल्डर {name} खोलें",
@@ -20832,6 +21164,10 @@
   "base.orders-with-card-messages-deliveries-weddings": {
     "text": "कार्ड संदेश वाले ऑर्डर, डिलीवरी, शादियाँ और अंतिम संस्कार, फूल और बर्बादी।",
     "source": "5de962e24fe3"
+  },
+  "ai-tools.organisation": {
+    "text": "संगठन",
+    "source": "350be3643ce7"
   },
   "pdf.organise": {
     "text": "व्यवस्थित करें",
@@ -21377,6 +21713,10 @@
     "text": "विशेष चिपकाएँ…",
     "source": "4dc68adb9dcc"
   },
+  "word.paste-text-only": {
+    "text": "सिर्फ़ पाठ चिपकाएँ",
+    "source": "d9f6aabc459d"
+  },
   "studio.live-bar.paste-a-new-key": {
     "text": "नई कुंजी चिपकाएँ",
     "source": "73e7440f7d75"
@@ -21536,6 +21876,10 @@
   "calendar.people-from-contacts-and-talk": {
     "text": "संपर्क और Talk से लोग",
     "source": "5a0150461e0e"
+  },
+  "ai-tools.people-invited": {
+    "text": "आमंत्रित लोग",
+    "source": "87bdfa6b945e"
   },
   "talk.invite-email.people-to-invite": {
     "text": "आमंत्रित किए जाने वाले लोग",
@@ -21773,6 +22117,10 @@
     "text": "चित्र {n}",
     "source": "6410a33bb7d1"
   },
+  "studio.flip-strip.picture-n-of-count": {
+    "text": "चित्र {n} / {count}",
+    "source": "47c5bc0c2d2f"
+  },
   "image.insert.picture-another-picture-on-a-layer": {
     "text": "चित्र: एक और चित्र, अपनी अलग परत पर",
     "source": "f219ed4464d1"
@@ -21788,6 +22136,10 @@
   "studio.setups-menu.pictures-and-music": {
     "text": "चित्र और संगीत",
     "source": "8fa4a98749d6"
+  },
+  "studio.end-card.pictures-dropped-n": {
+    "text": "छूटे चित्र: {n}",
+    "source": "b5fdab0a32a8"
   },
   "mail.print.pictures-from-the-web-are-not": {
     "text": "वेब से आने वाले चित्र प्रिंट नहीं किए जाते, क्योंकि संदेश उन्हें नहीं दिखाता।",
@@ -22403,6 +22755,10 @@
   "pictures.pages.previous-page-page-up": {
     "text": "पिछला पृष्ठ (Page Up)",
     "source": "46cf81b2cef0"
+  },
+  "studio.flip-strip.previous-picture": {
+    "text": "पिछला चित्र",
+    "source": "e97fa98b4bcc"
   },
   "common.previous-record": {
     "text": "पिछला रिकॉर्ड",
@@ -23204,6 +23560,10 @@
     "text": "पढ़ना, तैयार करना और करना",
     "source": "92e4df343a43"
   },
+  "common.read-only-2": {
+    "text": "केवल पढ़ना",
+    "source": "72bb90897ab1"
+  },
   "common.readable": {
     "text": "पठनीय",
     "source": "bf56ee2fe334"
@@ -23706,13 +24066,13 @@
     "text": "फिर से करें (Ctrl+Y)",
     "source": "3231090430a1"
   },
-  "studio.keys-list.redo-a-change-made-in-set": {
-    "text": "सेट अप में किया परिवर्तन फिर से करें",
-    "source": "1ac397a95f35"
+  "studio.keys-list.redo-a-change-made-in-arrange": {
+    "text": "\"व्यवस्थित करें\" का परिवर्तन फिर से करें",
+    "source": "d4d2b094d22b"
   },
-  "studio.window.redo-a-change-made-in-set": {
-    "text": "सेट अप में किया गया परिवर्तन फिर से करें (Ctrl+Y)।",
-    "source": "1725364a13d4"
+  "studio.window.redo-a-change-made-in-arrange": {
+    "text": "\"व्यवस्थित करें\" का परिवर्तन फिर से करें (Ctrl+Y)।",
+    "source": "9a21a88f05f0"
   },
   "pdf.reduce-file-size": {
     "text": "फ़ाइल का आकार घटाएँ",
@@ -24388,6 +24748,10 @@
     "text": "पंक्ति 1 से शुरू करके चयनित पंक्तियाँ दोहराएँ",
     "source": "df6e3c77f4b4"
   },
+  "ai-tools.repeats": {
+    "text": "दोहराव",
+    "source": "92ee0233f013"
+  },
   "common.replace": {
     "text": "बदलें",
     "source": "95e154398a4b"
@@ -24862,6 +25226,10 @@
   "common.riblet": {
     "text": "रिबलेट",
     "source": "202d7eebbc7e"
+  },
+  "registry.rich-text-rtf": {
+    "text": "रिच टेक्स्ट (.rtf)",
+    "source": "f8d5a0c5883a"
   },
   "word.forms.rich-text-content-control": {
     "text": "रिच टेक्स्ट सामग्री नियंत्रण",
@@ -25423,6 +25791,10 @@
     "text": "रुतबा ऑफ़िस (Rutba Office) केवल चालू रहते हुए ही निगरानी करता है। \"बाहर निकलें\" से बंद करने पर, यह फिर से खुलने तक आपको कुछ नहीं बताता।",
     "source": "647452751dca"
   },
+  "common.rutba-office-version": {
+    "text": "Rutba Office {version}",
+    "source": "d324647b9921"
+  },
   "voices-dialog.rutba-office-version-does-not-have": {
     "text": "Rutba Office {version} में {name} अंतर्निहित नहीं है: जब तक इसका भाषा पैक तैयार नहीं हो जाता, विंडो अंग्रेज़ी में रहेंगी।",
     "source": "c954897db32a"
@@ -25531,6 +25903,10 @@
     "text": "SHA-256 हैश",
     "source": "bbd07c4fc02c"
   },
+  "studio.scene-strip.showing": {
+    "text": "दिख रहा है",
+    "source": "a7492af560f1"
+  },
   "base.sql": {
     "text": "SQL",
     "source": "a7056a455639"
@@ -25567,9 +25943,9 @@
     "text": "सुरक्षा प्रति",
     "source": "966a48379b73"
   },
-  "mail.safety.safety-is-off-for-this-message": {
-    "text": "इस संदेश के लिए सुरक्षा बंद है: लिंक और चित्र कॉपी और अनुलग्नक सहेजे जा सकते हैं। अगला संदेश सुरक्षा चालू के साथ खुलेगा।",
-    "source": "dfcd4fed5228"
+  "mail.safety.safety-is-off-for-this-message-2": {
+    "text": "इस संदेश के लिए सुरक्षा बंद है: लिंक और चित्र कॉपी और अनुलग्नक सहेजे जा सकते हैं। आपके दोबारा चालू करने तक बंद रहेगी।",
+    "source": "e269d55bef02"
   },
   "mail.safety-is-on-for-this-message": {
     "text": "इस संदेश के लिए सुरक्षा चालू है: कॉपी या सहेजने के लिए संदेश के ऊपर इसे बंद करें।",
@@ -25903,6 +26279,10 @@
     "text": "फ़ाइल में सहेजें…",
     "source": "c19d051709e9"
   },
+  "studio.more-panel.save-what-goes-out-as-a": {
+    "text": "जो बाहर जा रहा है उसे इस कंप्यूटर पर रिकॉर्डिंग के रूप में सहेजें",
+    "source": "7c078df09381"
+  },
   "studio.scene-strip.save-what-the-frame-shows-as": {
     "text": "फ़्रेम में दिख रहे को नए दृश्य के रूप में सहेजें",
     "source": "04d539ee1ba5"
@@ -25959,9 +26339,17 @@
     "text": "सहेजे गए पासवर्ड फिर से लिखने होंगे",
     "source": "ddf7e13701d4"
   },
+  "studio.more-panel.saved-setups": {
+    "text": "सहेजे हुए सेटअप",
+    "source": "e56037f234d1"
+  },
   "mail.saved-to-drafts": {
     "text": "ड्राफ़्ट में सहेजा गया",
     "source": "4329a83a3992"
+  },
+  "mail.saved-to-drafts-on-this-computer": {
+    "text": "सिर्फ़ इसी कंप्यूटर के मसौदों में सहेजा गया, क्योंकि यह एन्क्रिप्ट किया हुआ है।",
+    "source": "bceed7ea3aae"
   },
   "mail.saved-count-file": {
     "forms": {
@@ -26001,10 +26389,6 @@
   "studio.window.saved-n-files-could-not-be": {
     "text": "सहेजा गया। {n} फ़ाइलें शामिल नहीं हो सकीं।",
     "source": "23a919b2efc6"
-  },
-  "studio.window.saves-to-place": {
-    "text": "{place} में सहेजेगा",
-    "source": "15d31f5f586a"
   },
   "sheets.saving-as-format-leaves-out": {
     "text": "{format} के रूप में सहेजने पर ये छूट जाएँगे:",
@@ -26257,6 +26641,10 @@
   "mail.search-in": {
     "text": "यहाँ खोजें",
     "source": "fa792556a141"
+  },
+  "common.search-my-files": {
+    "text": "मेरी फ़ाइलें खोजें",
+    "source": "248d4f082b11"
   },
   "mail.dialogs.search-people": {
     "text": "लोग खोजें",
@@ -26825,6 +27213,10 @@
     "text": "लिंक ऐसे संपर्क को भेजें जो रुतबा ऑफ़िस (Rutba Office) का उपयोग करता हो। वे टॉक (Talk) में शामिल होते हैं।",
     "source": "ec69e7a826e5"
   },
+  "common.send-the-link-to-one-person": {
+    "text": "लिंक एक व्यक्ति को भेजें। यह एक बार काम करता है, और इस्तेमाल के लिए साइन इन करना होता है।",
+    "source": "b999fced9191"
+  },
   "common.send-to-back": {
     "text": "सबसे पीछे भेजें",
     "source": "33e1c6b9be0f"
@@ -27114,10 +27506,6 @@
     "text": "सभी को सेट करें",
     "source": "fc18be9e0e9f"
   },
-  "studio.window.set-up": {
-    "text": "सेट अप",
-    "source": "4da10f1fbb17"
-  },
   "studio.scene-strip.set-up-back-soon": {
     "text": "\"जल्द लौटते हैं\" सेट अप करें",
     "source": "2027a7a53a6d"
@@ -27141,6 +27529,10 @@
   "broadcast.live-dialog.set-up-once-here-the-icons": {
     "text": "यहाँ एक बार सेट अप करें। लाइव पैनल के आइकन चुनते हैं कि कौन सी स्ट्रीम जाएगी।",
     "source": "e83639fc6275"
+  },
+  "broadcast.live-dialog.set-up-the-picture-first": {
+    "text": "पहले चित्र सेट करें",
+    "source": "a12eaa043966"
   },
   "mail.dialogs.set-up-this-account-here-protocol": {
     "text": "यह खाता यहाँ सेट करें: {protocol} {host}",
@@ -27170,17 +27562,9 @@
     "text": "सेटिंग्स…",
     "source": "7a04083baf8d"
   },
-  "studio.setups-menu.setup": {
-    "text": "सेटअप:",
-    "source": "e21aff14fa33"
-  },
   "studio.setups-menu.setups": {
     "text": "सेटअप",
     "source": "51fcfca5fa0f"
-  },
-  "studio.setups-menu.setups-can-be-changed-when-not": {
-    "text": "सेटअप तभी बदले जा सकते हैं जब रिकॉर्डिंग या लाइव न हो",
-    "source": "9d54f35c1de8"
   },
   "common.seventh-edition": {
     "text": "सातवाँ संस्करण",
@@ -27337,6 +27721,22 @@
   "talk.share-screen": {
     "text": "स्क्रीन साझा करें",
     "source": "5a271ba7ed24"
+  },
+  "common.share-name": {
+    "text": "{name} साझा करें",
+    "source": "2d3c925f1e0c"
+  },
+  "common.share-2": {
+    "text": "साझा करें...",
+    "source": "99487a1c927e"
+  },
+  "common.shared": {
+    "text": "साझा",
+    "source": "e3c4b39d6d50"
+  },
+  "common.shared-with-me": {
+    "text": "मेरे साथ साझा",
+    "source": "0fd8abc26061"
   },
   "talk.meet-lines.sharing": {
     "text": "स्क्रीन साझा हो रही है",
@@ -27549,9 +27949,13 @@
     "text": "दिखाएँ और ज़ोर से पढ़ें",
     "source": "cad1b91fa8e8"
   },
-  "home.show-announcements-from-office-rutba-io": {
-    "text": "office.rutba.io से घोषणाएँ दिखाएँ, दिन में अधिकतम एक बार। यह संस्करण और ऑपरेटिंग सिस्टम भेजता है, और किसी भी प्रकार का कोई पहचानकर्ता नहीं, इसलिए दूसरी ओर जो गिना जाता है वह \"कहीं खोली गई एक प्रति\" होती है, आप कभी नहीं। हमें यह पता चलने का भी यही एकमात्र तरीका है कि सुइट का उपयोग हो भी रहा है।",
-    "source": "c22ab06b6afe"
+  "home.show-announcements-from-office-rutba-io-2": {
+    "text": "office.rutba.io से घोषणाएँ दिखाएँ, दिन में लगभग एक बार। यह संस्करण और ऑपरेटिंग सिस्टम भेजता है, और किसी भी प्रकार का कोई पहचानकर्ता नहीं, इसलिए दूसरी ओर जो गिना जाता है वह \"कहीं खोली गई एक प्रति\" होती है, आप कभी नहीं। हमें यह पता चलने का भी यही एकमात्र तरीका है कि सुइट का उपयोग हो भी रहा है।",
+    "source": "b73b9c3abba1"
+  },
+  "studio.more-panel.show-control": {
+    "text": "शो नियंत्रण",
+    "source": "2d90f07f7f32"
   },
   "sheets.ribbon.show-every-formula-instead-of-its": {
     "text": "हर सूत्र को उसके परिणाम के बजाय दिखाएँ (Ctrl+`)",
@@ -27725,9 +28129,17 @@
     "text": "दिखाएँ: कार्यपुस्तिका वैसी, जैसी चुने गए दृश्य ने उसे सहेजा था",
     "source": "218714768526"
   },
+  "studio.showing": {
+    "text": "दिख रहा है",
+    "source": "d604310a789a"
+  },
   "talk.meet-lines.showing-their-screen": {
     "text": "स्क्रीन दिखाई जा रही है",
     "source": "1c428d39d527"
+  },
+  "studio.window.showing-name": {
+    "text": "दिख रहा है: {name}",
+    "source": "d7f4ff2d6517"
   },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "केवल दिखाए जाने पर, शब्द मानक गति से टाइप होते हैं।",
@@ -28084,6 +28496,10 @@
   "video.export.size-in-mb": {
     "text": "आकार MB में",
     "source": "1ec351446cd3"
+  },
+  "studio.more-panel.size-quality-folder-and-countdown": {
+    "text": "आकार, गुणवत्ता, फ़ोल्डर और उलटी गिनती",
+    "source": "1ef626dc6e82"
   },
   "mail.size-larger-or-smaller-than": {
     "text": "आकार: इससे बड़ा या छोटा",
@@ -28497,6 +28913,10 @@
     "text": "हटाई गई कुछ सामग्री पूर्ववत से वापस नहीं लाई जा सकती। यदि फिर ज़रूरत हो सकती है तो पहले एक प्रति सहेज लें।",
     "source": "a0c21edec972"
   },
+  "common.somebody": {
+    "text": "कोई व्यक्ति",
+    "source": "9a220ba2513a"
+  },
   "talk.meet-lines.somebody-in-the-meeting-cannot-be": {
     "text": "मीटिंग में किसी व्यक्ति को यहाँ सुना या देखा नहीं जा सकता: उनकी टॉक (Talk) की प्रति में दूसरी कुंजी है। उन्हें मीटिंग छोड़कर फिर से शामिल होना होगा।",
     "source": "0e0076b93070"
@@ -28689,6 +29109,14 @@
     "text": "केवल आवाज़",
     "source": "cabb0be037cd"
   },
+  "studio.end-card.sound-was-heard": {
+    "text": "ध्वनि सुनाई दी।",
+    "source": "214e8c504162"
+  },
+  "studio.end-card.sound-was-sent-but-nothing-was": {
+    "text": "ध्वनि भेजी गई, पर उसमें कुछ सुनाई नहीं दिया। अपना माइक्रोफ़ोन जाँचें।",
+    "source": "e93785bd865b"
+  },
   "slides.ribbon.sound-what-plays-as-this-slide": {
     "text": "ध्वनि: यह स्लाइड आने पर क्या बजे (सुइट की कोई ध्वनि, आपकी अपनी WAV फ़ाइल, या ऐसी ध्वनि जो पिछली ध्वनि को रोक दे)",
     "source": "24c8333f6a54"
@@ -28712,6 +29140,10 @@
   "home.source-code": {
     "text": "स्रोत कोड",
     "source": "bf046c7395cb"
+  },
+  "common.source-code-and-licence": {
+    "text": "स्रोत कोड और लाइसेंस",
+    "source": "5d8ad4f08dcf"
   },
   "engine.source-references-overlap-destination-area": {
     "text": "स्रोत संदर्भ गंतव्य क्षेत्र से ओवरलैप करते हैं।",
@@ -29124,9 +29556,9 @@
     "text": "कुछ नया शुरू करें",
     "source": "0c4b50ca224b"
   },
-  "studio.sources-column.start-the-picture-coming-in": {
-    "text": "चित्र आना शुरू करें।",
-    "source": "56869f2e5166"
+  "studio.sources-column.start-the-picture": {
+    "text": "चित्र शुरू करें",
+    "source": "980dfcc7c6e4"
   },
   "slides.ribbon.start-the-show-at-the-first": {
     "text": "शो को पहली स्लाइड से प्रारंभ करें (F5)",
@@ -29348,9 +29780,9 @@
     "text": "साझा करना बंद करें",
     "source": "b2c78147ed57"
   },
-  "studio.sources-column.stop-the-picture-coming-in": {
-    "text": "चित्र आना रोकें।",
-    "source": "ca43a20e3d0b"
+  "studio.sources-column.stop-the-picture": {
+    "text": "चित्र रोकें",
+    "source": "257b1e3885ee"
   },
   "studio.keys-list.stop-the-recording": {
     "text": "रिकॉर्डिंग बंद करें",
@@ -29363,6 +29795,18 @@
   "talk.stop-the-ring-the-call-still": {
     "text": "घंटी रोकें। कॉल अब भी उत्तर की प्रतीक्षा करती है।",
     "source": "5e8197b527a9"
+  },
+  "mail.stop-trusting": {
+    "text": "भरोसा हटाएँ",
+    "source": "acbfaacb08d5"
+  },
+  "mail.stop-trusting-entry": {
+    "text": "{entry} पर भरोसा हटाएँ?",
+    "source": "873172aa568f"
+  },
+  "studio.live-bar.stop-trying": {
+    "text": "कोशिश बंद करें",
+    "source": "859edf64ff53"
   },
   "sheets.dialogs.stop-value": {
     "text": "अंतिम मान",
@@ -29427,6 +29871,14 @@
   "broadcast.live-dialog.stream-key": {
     "text": "स्ट्रीम कुंजी",
     "source": "d69b9cdd3dc4"
+  },
+  "broadcast.live-dialog.stream-key-for-the-tall-one": {
+    "text": "लंबी वाली की स्ट्रीम कुंजी",
+    "source": "a41fcbd2d5e3"
+  },
+  "broadcast.live-dialog.stream-key-for-the-wide-one": {
+    "text": "चौड़ी वाली की स्ट्रीम कुंजी",
+    "source": "d0f8436505e1"
   },
   "contacts.street": {
     "text": "सड़क",
@@ -29903,10 +30355,6 @@
     "text": "निकालें",
     "source": "2f9fb8131060"
   },
-  "studio.shared.take-picture": {
-    "text": "चित्र लें",
-    "source": "52104e8428b2"
-  },
   "studio.settings-dialog.take-picture-of": {
     "text": "किसका चित्र लें",
     "source": "f693d3770b0f"
@@ -30146,6 +30594,10 @@
   "common.tall": {
     "text": "लंबा",
     "source": "0eeb7800d4d0"
+  },
+  "broadcast.live-dialog.tall-needs-a-key-of-its": {
+    "text": "लंबी वाली को अपनी अलग कुंजी चाहिए। अभी न हो तो बाद में \"मेरी स्ट्रीम\" से जोड़ें: चौड़ी वाली अकेली भी चलती है।",
+    "source": "b44a52317f7a"
   },
   "studio.live-bar.tall-streams": {
     "text": "लंबी स्ट्रीम",
@@ -30779,6 +31231,10 @@
     "text": "उस समय का उपयोग मीटिंग के लिए नहीं किया जा सकता।",
     "source": "82359a1b0796"
   },
+  "studio.end-card.that-was-too-short-to-say": {
+    "text": "यह इतना छोटा था कि अंदाज़ा नहीं लग सकता। कुछ सेकंड और आज़माएँ।",
+    "source": "ab5238760d1d"
+  },
   "engine.that-window-has-closed-since-the": {
     "text": "सूची बनने के बाद से वह विंडो बंद हो चुकी है।",
     "source": "c7352c412f96"
@@ -30810,6 +31266,10 @@
   "ai-tools.the-ai-tools-may-also-ask": {
     "text": "AI टूल भेजने, या सर्वर पर लिखने का अनुरोध भी कर सकते हैं। हर एक पहले आपको रुतबा ऑफ़िस (Rutba Office) में दिखाया जाता है और तभी किया जाता है जब आप उसका बटन दबाएँ।",
     "source": "1cc5468a2cc5"
+  },
+  "ai-tools.the-ai-tools-may-also-set": {
+    "text": "प्रसारण बंद रहते AI टूल इसे सेट भी कर सकते हैं: दृश्य, स्रोत और कौन-सी स्ट्रीम चुनी हैं। लाइव जाना और प्रसारण समाप्त करना आपके ही पास रहता है।",
+    "source": "98986f056491"
   },
   "ai-tools.the-ai-tools-may-read-it": {
     "text": "AI टूल इसे पढ़ सकते हैं और इस कंप्यूटर पर रखी जाने वाली नई चीज़ें तैयार कर सकते हैं: ड्राफ़्ट, इवेंट, संपर्क, फ़ाइलें और रिकॉर्ड। कुछ नहीं भेजा जाता।",
@@ -30938,6 +31398,14 @@
   "video.inspector.the-brand-kit-logo": {
     "text": "ब्रांड किट का लोगो",
     "source": "cee5b3c1d63e"
+  },
+  "studio.live-bar.the-broadcast-has-no-sound": {
+    "text": "प्रसारण में ध्वनि नहीं है।",
+    "source": "15e8f181ac19"
+  },
+  "common.the-browsers-print-window": {
+    "text": "ब्राउज़र की प्रिंट विंडो",
+    "source": "96f4b4fcd4a7"
   },
   "word.list-dialog.the-bullet-character": {
     "text": "बुलेट वर्ण।",
@@ -31132,6 +31600,10 @@
       "other": "बातचीत: {count} संदेश, सबसे पुराना पहले।"
     },
     "source": "d540b252262c"
+  },
+  "common.the-copy-did-not-work-try": {
+    "text": "कॉपी नहीं हो सकी। फिर से कोशिश करें।",
+    "source": "c6a72c12f03f"
   },
   "sheets.the-copy-has-the-cells-and": {
     "text": "प्रतिलिपि में कक्ष और उनके स्वरूप हैं। चार्ट, चित्र, तालिकाएँ और PivotTable पहली शीट पर ही रहते हैं।",
@@ -31431,6 +31903,10 @@
     "text": "अनुक्रमणिका Word के INDEX फ़ील्ड के रूप में लिखी जाती है; इस स्क्रीन पर और कागज़ पर यह एक स्तंभ में रखी जाती है, और Word इसे चुने गए स्तंभों में रखता है।",
     "source": "0982f67c44e0"
   },
+  "studio.live-bar.the-internet-line-is-too-slow": {
+    "text": "इंटरनेट लाइन {names} के लिए बहुत धीमी है। चित्र का कुछ हिस्सा छूट सकता है।",
+    "source": "c0f7d1de6849"
+  },
   "calendar.words.the-invitation-is-attached-a-calendar": {
     "text": "आमंत्रण संलग्न है: कैलेंडर प्रोग्राम इसे स्वीकार करें, अस्थायी और अस्वीकार करें के साथ दिखाता है।",
     "source": "916e39ce6f00"
@@ -31589,6 +32065,10 @@
   "mail.parts.the-mail-server-would-not-delete-2": {
     "text": "मेल सर्वर ने फ़ोल्डर {folder} नहीं हटाया। यह अगली बार मेल प्राप्त करने पर वापस आ जाएगा।",
     "source": "0b5a7fc882e4"
+  },
+  "mail.parts.the-mail-server-would-not-delete-3": {
+    "text": "मेल सर्वर ने {folder} में इस मसौदे की बिना एन्क्रिप्ट की प्रति हटाने से मना कर दिया। उसे वहाँ खुद हटाएँ।",
+    "source": "f0f263c94972"
   },
   "mail.parts.the-mail-server-would-not-keep": {
     "text": "मेल सर्वर ने आपके भेजे गए संदेश की कॉपी {folder} में नहीं रखी। यहाँ की कॉपी रखी गई है।",
@@ -31934,10 +32414,6 @@
     "text": "चित्र जैसा रिकॉर्ड होगा",
     "source": "3192185479e5"
   },
-  "studio.live-panel.the-picture-as-it-will-go": {
-    "text": "चित्र जैसा प्रसारित होगा",
-    "source": "bc06b3ee00fb"
-  },
   "video.inspector.the-picture-comes-up-from-black": {
     "text": "इस क्लिप के आरंभ में चित्र काले से उभरता है और जहाँ यह समाप्त होती है, वहाँ काले में ढल जाता है।",
     "source": "2181c1078bfc"
@@ -32173,6 +32649,10 @@
     "text": "{name} की सुरक्षा प्रति {when} बनी थी। उसकी {n} फ़ाइलें अनलॉक रूप में, आपके चुने फ़ोल्डर के अंदर एक नए फ़ोल्डर में लिखी जाती हैं। वहाँ पहले से मौजूद कुछ नहीं बदलता।",
     "source": "a34f0ed2f93a"
   },
+  "common.the-same-as-going-live-with": {
+    "text": "लाइव जाने जैसा ही, पर बाहर कुछ नहीं भेजा जाता। इसे कोई नहीं देख सकता।",
+    "source": "d9ad8172c191"
+  },
   "sheets.dialogs.the-same-for-all-of-them": {
     "text": "सभी के लिए एक जैसा",
     "source": "eef1cb1cfa61"
@@ -32259,6 +32739,10 @@
   "engine.the-server-answered-status-where-a": {
     "text": "सूची माँगी गई थी, पर सर्वर ने {status} उत्तर दिया।",
     "source": "5145a8cc61f8"
+  },
+  "common.the-server-closed-this-window-the": {
+    "text": "सर्वर ने यह विंडो बंद कर दी। आपके परिवर्तनों की सबसे नई प्रति रख ली गई है।",
+    "source": "f65b45231028"
   },
   "engine.the-server-did-not-accept-the": {
     "text": "सर्वर ने उपयोगकर्ता नाम और पासवर्ड स्वीकार नहीं किया।",
@@ -32384,6 +32868,14 @@
     "text": "स्रोत केवल पढ़ने के लिए खोले गए; उनमें कुछ नहीं बदला गया।",
     "source": "86f0cb858980"
   },
+  "studio.end-card.the-speed-did-not-hold-made": {
+    "text": "गति नहीं टिकी: {asked} में से {made} चित्र प्रति सेकंड। दूसरे प्रोग्राम बंद करें, या सेटिंग्स में छोटा आकार चुनें।",
+    "source": "358da5a6abdb"
+  },
+  "studio.end-card.the-speed-held-made-of-asked": {
+    "text": "गति टिकी रही: {asked} में से {made} चित्र प्रति सेकंड, {mbps} Mb/s पर।",
+    "source": "1aaab719ba15"
+  },
   "review.the-spelling-check-could-not-start": {
     "text": "वर्तनी जाँच शुरू नहीं हो सकी।",
     "source": "5ed0ab131866"
@@ -32507,6 +32999,10 @@
   "video.inspector.the-transition-into-this-clip-is": {
     "text": "इस क्लिप में आने वाला संक्रमण इसका प्रवेश है।",
     "source": "580927f3dd13"
+  },
+  "common.the-trash-is-empty": {
+    "text": "रद्दी खाली है।",
+    "source": "e4ceae891bb3"
   },
   "common.the-two-passwords-are-not-the": {
     "text": "दोनों पासवर्ड एक जैसे नहीं हैं।",
@@ -32724,6 +33220,10 @@
     "text": "इस प्रस्तुति में कोई टिप्पणी नहीं है।",
     "source": "8c381d208a0d"
   },
+  "common.there-are-no-folders-here": {
+    "text": "यहाँ कोई फ़ोल्डर नहीं है।",
+    "source": "745abed4aab4"
+  },
   "shell.there-are-no-other-windows": {
     "text": "कोई अन्य विंडो नहीं है।",
     "source": "4f4db1f75e78"
@@ -32748,6 +33248,10 @@
     "text": "वहाँ {name} नाम का फ़ोल्डर पहले से है।",
     "source": "a6b783d2a832"
   },
+  "common.there-is-a-later-copy-of": {
+    "text": "{name} की एक बाद की प्रति है जो सहेजी नहीं गई थी।",
+    "source": "044cc5ef9815"
+  },
   "image.there-is-a-selection-these-change": {
     "text": "एक चयन है: ये केवल चुने हुए हिस्से को बदलते हैं, अपनी अलग परत पर। पूरे चित्र को बदलने के लिए चयन हटाएँ (Ctrl+D)।",
     "source": "dddfc8822eae"
@@ -32763,6 +33267,14 @@
   "engine.there-is-already-a-custom-show": {
     "text": "“{name}” नाम का कस्टम शो पहले से मौजूद है।",
     "source": "f41bec4b8848"
+  },
+  "common.there-is-already-a-file-called": {
+    "text": "यहाँ {name} नाम की फ़ाइल पहले से है।",
+    "source": "35dc6a917cc1"
+  },
+  "common.there-is-already-a-folder-called": {
+    "text": "यहाँ {name} नाम का फ़ोल्डर पहले से है।",
+    "source": "fbbcb10ab7d6"
   },
   "engine.there-is-already-a-worksheet-called": {
     "text": "“{n}” नाम का कार्यपत्रक पहले से मौजूद है",
@@ -33254,13 +33766,37 @@
     "text": "यह कंप्यूटर इस प्रमाणपत्र की जाँच नहीं कर सकता, क्योंकि कैमरे अक्सर अपना प्रमाणपत्र स्वयं बनाते हैं। इस पर तभी भरोसा करें जब फ़िंगरप्रिंट वही हो जो कैमरे की अपनी सेटिंग्स में है।",
     "source": "605ca796b1c8"
   },
+  "studio.live-bar.this-computer-cannot-go-live-yet": {
+    "text": "यह कंप्यूटर अभी लाइव नहीं जा सकता",
+    "source": "388f3b63dd14"
+  },
+  "studio.live-bar.this-computer-cannot-keep-up-some": {
+    "text": "यह कंप्यूटर साथ नहीं दे पा रहा। चित्र का कुछ हिस्सा छूट रहा है।",
+    "source": "50c5d35d29c4"
+  },
+  "broadcast.live.this-computer-cannot-make-a-live": {
+    "text": "यह कंप्यूटर चुने गए आकार और गति का लाइव चित्र नहीं बना सकता। यह 30 फ़्रेम प्रति सेकंड पर 1280 × 720 का चित्र बना सकता है।",
+    "source": "9ed1e6af372c"
+  },
   "broadcast.live.this-computer-cannot-make-the-aac": {
     "text": "यह कंप्यूटर वह AAC ध्वनि नहीं बना सकता जो लाइव स्ट्रीम को चाहिए।",
     "source": "618259296483"
   },
+  "broadcast.live.this-computer-cannot-make-the-aac-2": {
+    "text": "यह कंप्यूटर लाइव प्रसारण के लिए ज़रूरी AAC ध्वनि नहीं बना सकता। Windows की सेटिंग्स में वैकल्पिक सुविधाएँ खोलकर Media Feature Pack जोड़ें और कंप्यूटर फिर से चालू करें। रिकॉर्डिंग पहले जैसी चलती है।",
+    "source": "be072933931f"
+  },
   "broadcast.live.this-computer-cannot-make-the-h": {
     "text": "यह कंप्यूटर वह H.264 चित्र नहीं बना सकता जो लाइव स्ट्रीम को चाहिए।",
     "source": "a62cd6f5be9a"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-2": {
+    "text": "यह कंप्यूटर लाइव प्रसारण के लिए ज़रूरी H.264 चित्र नहीं बना सकता। ग्राफ़िक्स कार्ड का ड्राइवर अपडेट करके फिर से चालू करें। Windows के N संस्करण पर पहले Media Feature Pack जोड़ें। रिकॉर्डिंग पहले जैसी चलती है।",
+    "source": "f41d3724f320"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-3": {
+    "text": "यह कंप्यूटर लाइव प्रसारण के लिए ज़रूरी H.264 चित्र नहीं बना सकता। ग्राफ़िक्स कार्ड का ड्राइवर अपडेट करके फिर से चालू करें। रिकॉर्डिंग पहले जैसी चलती है।",
+    "source": "fff401f6a81b"
   },
   "studio.net-camera-words.this-computer-cannot-show-the-cameras": {
     "text": "यह कंप्यूटर कैमरे का H.265 चित्र नहीं दिखा सकता। कैमरे की अपनी सेटिंग्स में इस स्ट्रीम का वीडियो H.264 पर सेट करें।",
@@ -33278,6 +33814,10 @@
     "text": "यह कंप्यूटर रुतबा ऑफ़िस (Rutba Office) की सूचनाएँ नहीं दिखाता। जो प्रतीक्षा में है, उसकी गिनती घड़ी के पास इसके आइकन पर होती रहती है।",
     "source": "0946a46fa6b1"
   },
+  "broadcast.live.this-computer-has-no-aac-sound": {
+    "text": "इस कंप्यूटर में AAC ध्वनि एन्कोडर नहीं है, जो हर लाइव प्रसारण को चाहिए। किसी दूसरे कंप्यूटर से स्ट्रीम करें। रिकॉर्डिंग पहले जैसी चलती है।",
+    "source": "2c202c23e7e6"
+  },
   "studio.this-computer-has-no-keystore-to": {
     "text": "इस कंप्यूटर में पासवर्ड सुरक्षित रखने के लिए कोई कुंजी भंडार नहीं है, इसलिए कैमरा पासवर्ड के साथ नहीं जोड़ा जाता।",
     "source": "72d201a958d1"
@@ -33293,9 +33833,21 @@
     },
     "source": "c87bafdc6eef"
   },
+  "studio.window.this-computer-is-on-its-battery": {
+    "text": "यह कंप्यूटर बैटरी पर है। अगर देर लगेगी तो इसे बिजली से जोड़ लें।",
+    "source": "816f4fcbcd2b"
+  },
   "common.this-computer-only": {
     "text": "केवल यह कंप्यूटर",
     "source": "601b7ae9d3a9"
+  },
+  "studio.live-bar.this-computer-stays-awake-until-you": {
+    "text": "जब तक आप न रोकें, यह कंप्यूटर जागा रहता है। ढक्कन बंद करने या बैटरी खत्म होने से प्रसारण फिर भी समाप्त हो जाएगा।",
+    "source": "fd8f4c02d6ad"
+  },
+  "studio.window.this-computer-stays-awake-until-you": {
+    "text": "जब तक आप न रोकें, यह कंप्यूटर जागा रहता है। ढक्कन बंद करने या बैटरी खत्म होने से रिकॉर्डिंग फिर भी समाप्त हो जाएगी।",
+    "source": "0af4adee675c"
   },
   "voices-dialog.this-computer-uses-languages-add-it": {
     "forms": {
@@ -33375,6 +33927,10 @@
   "word.ribbon.this-document-again-in-another-window": {
     "text": "यही दस्तावेज़ फिर से, दूसरी विंडो में",
     "source": "81b40297b357"
+  },
+  "common.this-document-had-to-be-closed": {
+    "text": "इस दस्तावेज़ को सर्वर पर बंद करना पड़ा। आपके परिवर्तनों की सबसे नई प्रति रख ली गई है।",
+    "source": "add87207ebee"
   },
   "engine.this-document-has-never-been-saved": {
     "text": "यह दस्तावेज़ कभी सहेजा नहीं गया है, इसलिए इसे एक नाम चाहिए।",
@@ -33519,6 +34075,10 @@
   "locker.this-folder-is-no-longer-in": {
     "text": "यह फ़ोल्डर अब लॉकर में नहीं है, इसलिए प्रति को जाँचने के लिए कुछ नहीं है। इस पर लिखकर इसे हटा दिया जाएगा। इसे वापस नहीं किया जा सकता।",
     "source": "016e4d7f2c7a"
+  },
+  "common.this-folder-is-read-only-choose": {
+    "text": "यह फ़ोल्डर केवल पढ़ने के लिए है। कोई और चुनें।",
+    "source": "39ca82441bf4"
   },
   "mail.this-folder-search-only-the-folder": {
     "text": "यह फ़ोल्डर: केवल खुले फ़ोल्डर में खोजें",
@@ -33979,6 +34539,10 @@
     "text": "इस स्लाइड का संक्रमण अब हर स्लाइड पर है",
     "source": "06a8481a47e7"
   },
+  "broadcast.live-dialog.this-stream-is-part-of-the": {
+    "text": "यह स्ट्रीम अब प्रसारण का हिस्सा है। इसे हटाने से यह रुक जाएगी।",
+    "source": "8fe9b572cc29"
+  },
   "video.export.this-system-cannot-record-video": {
     "text": "यह सिस्टम वीडियो रिकॉर्ड नहीं कर सकता।",
     "source": "5e1d9b2ef85b"
@@ -34014,6 +34578,10 @@
   "slides.this-video-plays-in-powerpoint-this": {
     "text": "यह वीडियो PowerPoint में चलता है; यह विंडो इसका चित्र नहीं दिखा सकती, इसलिए यह एक साधारण पोस्टर के रूप में दिखता है।",
     "source": "d7fae08ff39e"
+  },
+  "read-aloud.bar.this-voice-is-slow-on-this": {
+    "text": "यह आवाज़ इस कंप्यूटर पर धीमी है।",
+    "source": "3320630426e9"
   },
   "mail.this-week": {
     "text": "इस सप्ताह",
@@ -34054,6 +34622,10 @@
   "sheets.design.this-workbook-name": {
     "text": "यह कार्यपुस्तिका: {name}",
     "source": "c3a79b4c98e7"
+  },
+  "common.this-works-in-the-rutba-office": {
+    "text": "यह Rutba Office डेस्कटॉप प्रोग्राम में काम करता है। यह ऑनलाइन संस्करण का हिस्सा नहीं है।",
+    "source": "2f3eb5455a03"
   },
   "calendar.room-desk.this-works-only-while-this-copy": {
     "text": "यह तभी काम करता है जब Office की यह प्रति इस कंप्यूटर पर खुली हो। बंद रहने पर मेल कमरे के इनबॉक्स में रुकी रहती है और Office अगली बार खुलने पर उसका उत्तर दिया जाता है।",
@@ -34649,6 +35221,10 @@
     "text": "जाली",
     "source": "ef64848a4dfe"
   },
+  "studio.end-card.trial-ended": {
+    "text": "आज़माइश समाप्त",
+    "source": "ca3e2ae82ec1"
+  },
   "common.triangle": {
     "text": "त्रिभुज",
     "source": "a0252691b5dc"
@@ -34745,6 +35321,10 @@
     "text": "फिर से प्रयास करें",
     "source": "d8b8392e2c54"
   },
+  "common.try-it-first": {
+    "text": "पहले आज़माएँ",
+    "source": "07cff7eceeb9"
+  },
   "template-gallery.try-other-words": {
     "text": "दूसरे शब्द आज़माएँ।",
     "source": "2a5ed12cfe24"
@@ -34752,6 +35332,10 @@
   "talk.meeting.try-the-microphone-again": {
     "text": "माइक्रोफ़ोन फिर से आज़माएँ",
     "source": "a9a9b0e3cf5e"
+  },
+  "studio.trying-nobody-can-see-this": {
+    "text": "आज़माइश: इसे कोई नहीं देख सकता",
+    "source": "aa31cd4427a6"
   },
   "image.insert.tue": {
     "text": "मंगल",
@@ -34817,6 +35401,18 @@
     "text": "Windows Hello बंद करें",
     "source": "52ba933205f0"
   },
+  "studio.live-bar.turn-off-the-tall-streams": {
+    "text": "लंबी स्ट्रीम बंद करें?",
+    "source": "98ff52da21bd"
+  },
+  "studio.live-bar.turn-off-the-wide-streams": {
+    "text": "चौड़ी स्ट्रीम बंद करें?",
+    "source": "05704c35f433"
+  },
+  "studio.live-bar.turn-off-name": {
+    "text": "{name} बंद करें?",
+    "source": "855e3180196a"
+  },
   "locker.turn-on-touch-id": {
     "text": "Touch ID चालू करें",
     "source": "0269040c7172"
@@ -34845,6 +35441,14 @@
     "text": "पेज की आवाज़ चालू करें",
     "source": "d2af1c3fd2d7"
   },
+  "studio.sources-column.turn-name-off": {
+    "text": "{name} बंद करें",
+    "source": "1ad657221f37"
+  },
+  "studio.sources-column.turn-name-on": {
+    "text": "{name} चालू करें",
+    "source": "52c1d65f4446"
+  },
   "word.drawings.turn-hold-shift-for-steps-of": {
     "text": "घुमाएँ: 15° के चरणों में घुमाने के लिए Shift दबाए रखें",
     "source": "33a28bd614b9"
@@ -34856,6 +35460,10 @@
   "voices-dialog.turned-off-withdrawn-by-its-makers": {
     "text": "बंद: इसके निर्माताओं ने वापस ले लिया",
     "source": "14e4c1da3583"
+  },
+  "studio.live-bar.turning-it-off-stops-this-stream": {
+    "text": "इसे बंद करने से यह स्ट्रीम रुक जाती है। प्रसारण खुला रहता है।",
+    "source": "ff02d50542da"
   },
   "colour.names.turquoise": {
     "text": "फ़िरोज़ी",
@@ -35005,13 +35613,13 @@
     "text": "शब्द लिखें तो वे कहीं भी मिल जाएँगे, मुख्य पाठ सहित। इनमें से कोई भी जोड़ें; खोज में जोड़ने के लिए किसी पर क्लिक करें।",
     "source": "e72e37f629a5"
   },
-  "studio.spoken-run.type-words-to-show-read-aloud": {
-    "text": "साथ-साथ शब्द लिखें: दिखाने, ज़ोर से पढ़ने या दोनों के लिए",
-    "source": "ab4c38c0c662"
-  },
   "video.type-words-to-show-read-aloud": {
     "text": "प्लेहेड पर शब्द लिखें: दिखाने, ज़ोर से पढ़ने या दोनों के लिए",
     "source": "af653107afac"
+  },
+  "studio.more-panel.type-words-and-have-them-shown": {
+    "text": "शब्द लिखें, और उन्हें दिखाएँ, ज़ोर से पढ़वाएँ, या दोनों",
+    "source": "9e53baf76278"
   },
   "slides.comments.type-your-comment-mentions-someone": {
     "text": "अपनी टिप्पणी लिखें… @ से किसी का उल्लेख होता है",
@@ -35089,13 +35697,13 @@
     "text": "पूर्ववत करें / फिर से करें",
     "source": "49c1588ef595"
   },
-  "studio.keys-list.undo-a-change-made-in-set": {
-    "text": "सेट अप में किया परिवर्तन पूर्ववत करें",
-    "source": "9136f48bbaa2"
+  "studio.keys-list.undo-a-change-made-in-arrange": {
+    "text": "\"व्यवस्थित करें\" का परिवर्तन पूर्ववत करें",
+    "source": "1a58d737576c"
   },
-  "studio.window.undo-a-change-made-in-set": {
-    "text": "सेट अप में किया गया परिवर्तन पूर्ववत करें (Ctrl+Z)। {panel} फलक पर किए गए परिवर्तन पूर्ववत नहीं होते।",
-    "source": "4d0e3104348f"
+  "studio.window.undo-a-change-made-in-arrange": {
+    "text": "\"व्यवस्थित करें\" का परिवर्तन पूर्ववत करें (Ctrl+Z)। {panel} फलक के परिवर्तन पूर्ववत नहीं होते।",
+    "source": "d95487210fc5"
   },
   "mail.undo-window": {
     "text": "पूर्ववत करने की अवधि",
@@ -35540,6 +36148,10 @@
     "text": "उपयोग करें",
     "source": "c36d819e7bc6"
   },
+  "studio.live-bar.use-1280-720": {
+    "text": "1280 × 720 इस्तेमाल करें",
+    "source": "3a522c3938e5"
+  },
   "sheets.queries.use-first-row-as-headers": {
     "text": "पहली पंक्ति को शीर्षलेख के रूप में उपयोग करें",
     "source": "c3facef58f6d"
@@ -35639,6 +36251,10 @@
   "studio.record-extras.use-the-screen": {
     "text": "स्क्रीन का उपयोग करें",
     "source": "d1ee28081f95"
+  },
+  "read-aloud.bar.use-the-system-voice": {
+    "text": "सिस्टम की आवाज़ इस्तेमाल करें",
+    "source": "53a751acc4cc"
   },
   "mail.use-these-servers": {
     "text": "ये सर्वर इस्तेमाल करें",
@@ -35752,13 +36368,25 @@
     "text": "संस्करण {version} तैयार है। अद्यतन करने के लिए पुनः प्रारंभ करें, या आपके बाहर निकलने पर यह इंस्टॉल हो जाएगा।",
     "source": "597cef31b5bb"
   },
+  "common.version-version-running-in-your-browser": {
+    "text": "संस्करण {version}, आपके ब्राउज़र में चल रहा है।",
+    "source": "f952730af423"
+  },
   "qrcode.version-version-n-by-n-modules": {
     "text": "संस्करण {version}, {n} गुणा {n} मॉड्यूल",
     "source": "062f382fbcf2"
   },
+  "common.versions": {
+    "text": "संस्करण",
+    "source": "f89ea27036ac"
+  },
   "locker.versions-kept-of-each-file": {
     "text": "हर फ़ाइल के रखे गए संस्करण",
     "source": "d0dadd49eff8"
+  },
+  "common.versions-of-name": {
+    "text": "{name} के संस्करण",
+    "source": "498bb3f45bb8"
   },
   "common.vertical": {
     "text": "लंबवत",
@@ -36128,6 +36756,10 @@
     "text": "इस पते पर जो उत्तर देता है, वह कैमरा स्ट्रीम नहीं है। फिर से प्रयास किया जा रहा है।",
     "source": "87d5fe1b7097"
   },
+  "studio.more-panel.what-each-key-does-here": {
+    "text": "यहाँ हर कुंजी क्या करती है",
+    "source": "cccf049f8b53"
+  },
   "talk.report.what-happened-if-you-want-to": {
     "text": "क्या हुआ, यदि आप बताना चाहें",
     "source": "ad9d5c00cb5e"
@@ -36176,6 +36808,10 @@
     "text": "पंक्तियों का काम",
     "source": "573064e5a609"
   },
+  "common.what-the-link-lets-somebody-do": {
+    "text": "लिंक क्या करने देता है",
+    "source": "1c063e3ceca5"
+  },
   "word.dialogs.what-the-table-is": {
     "text": "यह तालिका किस बारे में है",
     "source": "453e2e17e07c"
@@ -36216,13 +36852,9 @@
     "text": "क्या निर्यात किया गया",
     "source": "30bb99005008"
   },
-  "studio.record-extras.what-will-be-made": {
-    "text": "क्या बनाया जाएगा",
-    "source": "5ad7fe261b80"
-  },
-  "studio.record-extras.what-will-be-made-and-where": {
-    "text": "क्या बनाया जाएगा, और कहाँ। इसे सेटिंग्स में बदलें।",
-    "source": "273f81d58814"
+  "common.what-was-not-saved-in-it": {
+    "text": "इसमें जो सहेजा नहीं गया वह खो जाएगा।",
+    "source": "e4f5198ceeda"
   },
   "common.what-you-do-in-a-line": {
     "text": "आप क्या करते हैं, एक पंक्ति में",
@@ -36235,6 +36867,10 @@
   "contacts.what-column-holds": {
     "text": "{column} में क्या है",
     "source": "a86d67120618"
+  },
+  "common.what-name-may-do": {
+    "text": "{name} क्या कर सकता है",
+    "source": "d83bec152d2d"
   },
   "base.people.what-role-may-do-with-table": {
     "text": "{role} {table} के साथ क्या कर सकती है",
@@ -36303,6 +36939,10 @@
   "template-gallery.where-a-project-stands-progress-milestones": {
     "text": "परियोजना कहाँ है: प्रगति, पड़ाव, जोखिम और अगले क़दम",
     "source": "39077b3adc07"
+  },
+  "broadcast.live-dialog.where-do-you-want-to-go": {
+    "text": "आप कहाँ लाइव जाना चाहते हैं?",
+    "source": "285a50bca73f"
   },
   "video.inspector.where-it-colours": {
     "text": "कहाँ रंगता है",
@@ -36395,6 +37035,10 @@
   "base.who-is-in-the-building-passes": {
     "text": "इमारत में कौन है, पास, मेज़बान, ठेकेदारों का परिचय-प्रशिक्षण और डिलीवरी।",
     "source": "b2307ab3ac50"
+  },
+  "ai-tools.who-is-told": {
+    "text": "किसे बताया जाता है",
+    "source": "f6fa41911eab"
   },
   "talk.server-share.who-may-hold-meetings-on-name": {
     "text": "{name}: कौन मीटिंग आयोजित कर सकता है",
@@ -36764,6 +37408,10 @@
     "text": "ऊपर के ऐप के भीतर काम करते हैं",
     "source": "d04fb4933f0b"
   },
+  "common.work-that-was-not-saved": {
+    "text": "बिना सहेजा काम",
+    "source": "6e9b9ec6e1df"
+  },
   "common.workbook": {
     "text": "कार्यपुस्तिका",
     "source": "26b91175df9d"
@@ -37049,6 +37697,10 @@
     "text": "आप किसी दूसरे कंप्यूटर पर इस मीटिंग में शामिल हुए हैं।",
     "source": "c2cb6546c29d"
   },
+  "common.you-may-no-longer-change-name": {
+    "text": "आप अब {name} को नहीं बदल सकते। अपना काम नई फ़ाइल में रखने के लिए \"इस रूप में सहेजें\" इस्तेमाल करें।",
+    "source": "094bf7eccbc3"
+  },
   "talk.lines.you-named-this-group-title": {
     "text": "आपने इस समूह का नाम {title} रखा",
     "source": "83c1de004ff9"
@@ -37089,6 +37741,10 @@
     "text": "आपको इस मीटिंग से बाहर कर दिया गया है और आप इसमें दोबारा शामिल नहीं हो सकते।",
     "source": "1b337da7a50e"
   },
+  "common.you-will-not-see-it-any": {
+    "text": "यह आपको फिर नहीं दिखेगा। इसे दोबारा पाने के लिए नया निमंत्रण चाहिए होगा।",
+    "source": "16a5a7a5a807"
+  },
   "talk-words.you-will-record-this-meeting-on": {
     "text": "आप यह मीटिंग अपने कंप्यूटर पर रिकॉर्ड करेंगे और रिकॉर्डिंग साझा कर सकते हैं।",
     "source": "358da48259cf"
@@ -37128,6 +37784,10 @@
   "talk.your-browser-opens-at-auth-rutba": {
     "text": "साइन इन के लिए आपका ब्राउज़र auth.rutba.io पर खुलता है, जैसे रुतबा (Rutba) पर हर जगह।",
     "source": "991246ea37de"
+  },
+  "common.your-browser-stopped-a-new-tab": {
+    "text": "आपके ब्राउज़र ने नया टैब खुलने से रोक दिया।",
+    "source": "f94c189f5ed7"
   },
   "calendar.invite-card.your-calendar-has-the-new-details": {
     "text": "आपके कैलेंडर में नया विवरण है।",
@@ -37876,6 +38536,10 @@
     "text": "सूत्र, जिनकी जगह उनके परिणाम आ जाएँगे",
     "source": "87296ee2c4f6"
   },
+  "common.from-the-folder-name": {
+    "text": "फ़ोल्डर {name} से",
+    "source": "43c13c668d72"
+  },
   "common.from-format": {
     "text": "{format} से",
     "source": "f7bacffaa6bc"
@@ -37887,6 +38551,10 @@
   "sheets.frozen-panes": {
     "text": "फ़्रीज़ किए गए फलक",
     "source": "5b02a5498472"
+  },
+  "ai-tools-dialog.going-live-stays-yours": {
+    "text": "लाइव जाना आपके ही हाथ में रहता है",
+    "source": "ad3fb0d4d78f"
   },
   "word.drawings.group": {
     "text": "समूह",
@@ -39679,6 +40347,20 @@
     },
     "source": "225195d4df31"
   },
+  "ai-tools.count-line-there-is-more-than": {
+    "forms": {
+      "one": "{count} पंक्ति। यहाँ जितना दिख रहा है उससे अधिक है: पूरा पढ़ने के लिए अंत तक स्क्रॉल करें।",
+      "other": "{count} पंक्तियाँ। यहाँ जितना दिख रहा है उससे अधिक है: पूरा पढ़ने के लिए अंत तक स्क्रॉल करें।"
+    },
+    "source": "0d64ba83e7f7"
+  },
+  "ai-tools.count-line-you-have-reached-the": {
+    "forms": {
+      "one": "{count} पंक्ति। आप अंत तक पहुँच गए हैं।",
+      "other": "{count} पंक्तियाँ। आप अंत तक पहुँच गए हैं।"
+    },
+    "source": "b929404eedfe"
+  },
   "pdf.redact.count-link": {
     "forms": {
       "one": "{count} लिंक",
@@ -40700,6 +41382,10 @@
     "text": "{names} ध्वनि या वीडियो फ़ाइल नहीं है, इसलिए इसे सूची में नहीं जोड़ा गया।",
     "source": "47fb534b82d0"
   },
+  "studio.live-bar.names-will-stop-the-broadcast-stays": {
+    "text": "{names} रुक जाएगा। प्रसारण खुला रहेगा।",
+    "source": "34919fdb5cb3"
+  },
   "read-aloud.bar.name-added": {
     "text": "{name} (जोड़ा गया)",
     "source": "5e0a009f158f"
@@ -40903,6 +41589,10 @@
     "text": "{name} उतनी मीटिंग आयोजित कर रहा है जितनी के लिए वह सेट है।",
     "source": "39d0e214aab5"
   },
+  "common.name-is-in-my-files": {
+    "text": "{name} \"मेरी फ़ाइलें\" में है।",
+    "source": "1a8cb8cde6d6"
+  },
   "locker.name-is-in-an-older-format": {
     "text": "{name} एक पुराने फ़ॉर्मैट में है। इसे सहेजने पर उसी लॉक फ़ोल्डर में इसके साथ {saved} बनती है।",
     "source": "25f899dbe396"
@@ -40975,6 +41665,10 @@
     "text": "{name} अपनी जगह पर खुला है, केवल पढ़ने के लिए। खोज के लिए इसकी अनुक्रमणिका बन रही है।",
     "source": "749ec97c4e3a"
   },
+  "studio.more-panel.name-is-open-open-another-or": {
+    "text": "{name} खुला है। दूसरा खोलें, या इसे बदलें।",
+    "source": "db011425b857"
+  },
   "talk.meet-lines.name-is-outside-the-hours-it": {
     "text": "{name} उन घंटों से बाहर है जिनमें यह मीटिंग आयोजित करने के लिए सेट है।",
     "source": "0fd5a4d65419"
@@ -40994,6 +41688,10 @@
   "pdf.name-is-protected-and-its-pages": {
     "text": "{name} सुरक्षित है, और इसके पृष्ठ अभी सम्मिलित नहीं किए जा सकते।",
     "source": "021690ba29f1"
+  },
+  "common.name-is-read-only-give-another": {
+    "text": "{name} केवल पढ़ने के लिए है। कोई और नाम दें।",
+    "source": "8121b7db3058"
   },
   "locker.name-is-ready-to-send": {
     "text": "{name} भेजने के लिए तैयार है",
@@ -41037,6 +41735,10 @@
   "talk.meet-lines.name-lets-people-in-you-can": {
     "text": "{name} लोगों को अंदर आने देते हैं: उनके मीटिंग में आने के बाद आप आ सकते हैं।",
     "source": "a94d45e86dc5"
+  },
+  "common.name-may-now-be-open-for": {
+    "text": "हो सकता है {name} अब कहीं और संपादन के लिए खुला हो। अपने परिवर्तन नई फ़ाइल में रखने के लिए \"इस रूप में सहेजें\" इस्तेमाल करें।",
+    "source": "9e1d48e3b82d"
   },
   "talk.meet-lines.name-must-be-updated-before-it": {
     "text": "मीटिंग आयोजित करने से पहले {name} को अद्यतन करना होगा।",
@@ -41566,6 +42268,18 @@
     "text": "{sender} को सुरक्षित प्रेषकों में जोड़ा गया",
     "source": "ba44aad0cc85"
   },
+  "mail.sender-is-a-safe-sender-but": {
+    "text": "{sender} सुरक्षित प्रेषक है, पर मेल सर्वर ने ऐसी कोई जाँच दर्ज नहीं की कि यह संदेश उसी से आया, इसलिए सुरक्षा चालू रहती है।",
+    "source": "7152d3b63e81"
+  },
+  "mail.sender-is-a-safe-sender-but-2": {
+    "text": "{sender} सुरक्षित प्रेषक है, पर मेल सर्वर की जाँच उसके बजाय किसी दूसरे पते के लिए सफल हुई, इसलिए सुरक्षा चालू रहती है।",
+    "source": "b2d28b0e5dc2"
+  },
+  "mail.sender-is-a-safe-sender-but-3": {
+    "text": "{sender} सुरक्षित प्रेषक है, पर यह संदेश मेल सर्वर की प्रेषक जाँच में सफल नहीं हुआ, इसलिए सुरक्षा चालू रहती है।",
+    "source": "727f5102e117"
+  },
   "sheets.sheet-is-protected-locked-cells-take": {
     "text": "{sheet} सुरक्षित है: लॉक किए गए कक्षों को संपादित नहीं किया जा सकता।",
     "source": "594b0cdf2a12"
@@ -41661,6 +42375,14 @@
     "text": "{type} ({fallback} के रूप में चलता है)",
     "source": "991e681df1b4"
   },
+  "common.used-of-total-used": {
+    "text": "{total} में से {used} इस्तेमाल",
+    "source": "86be292e903c"
+  },
+  "common.used-used": {
+    "text": "{used} इस्तेमाल",
+    "source": "ba2df5e9f5c2"
+  },
   "base.user-at-host-database-database": {
     "text": "{host} पर {user}, डेटाबेस {database}।",
     "source": "264f174b9c34"
@@ -41688,6 +42410,14 @@
   "talk.lines.who-cannot-be-put-in-any": {
     "text": "{who} को अब किसी और समूह में नहीं रखा जा सकता।",
     "source": "0f22eeabe17d"
+  },
+  "common.who-invites-you-to-edit-name": {
+    "text": "{who} आपको {name} के संपादन के लिए आमंत्रित करता है",
+    "source": "2cb41b1f6c00"
+  },
+  "common.who-invites-you-to-view-name": {
+    "text": "{who} आपको {name} देखने के लिए आमंत्रित करता है",
+    "source": "20e72ba79254"
   },
   "talk.lines.who-left-this-group": {
     "text": "{who} ने यह समूह छोड़ दिया",

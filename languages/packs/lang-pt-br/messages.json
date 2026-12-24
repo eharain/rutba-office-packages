@@ -767,6 +767,14 @@
     "text": "Chegou um certificado diferente para este endereço. Use-o somente se a pessoa avisou que ele mudou. Emitido por {issuer}, impressão digital {thumbprint}.",
     "source": "03ccc7299849"
   },
+  "talk.a-draft-from-an-ai-app": {
+    "text": "Há um rascunho de um aplicativo de IA esperando. O que você digitou é mantido.",
+    "source": "9d3ffb4148a0"
+  },
+  "talk.a-draft-from-an-ai-app-2": {
+    "text": "Rascunho de um aplicativo de IA. Não enviado: leia antes de enviar.",
+    "source": "d082631f3aa3"
+  },
   "engine.a-drawing-in-line-with-the": {
     "text": "Um desenho alinhado com o texto não pode ser agrupado. Primeiro, defina uma quebra automática para cada um (Layout → Quebra de Texto Automática).",
     "source": "8743a830e6cf"
@@ -1443,6 +1451,10 @@
     "text": "Uma imagem estática dura",
     "source": "5072abcdd14f"
   },
+  "studio.more-panel.a-still-of-the-picture-kept": {
+    "text": "Uma foto da imagem, guardada com suas gravações",
+    "source": "688a602cf940"
+  },
   "engine.a-style-can-be-linked-to": {
     "text": "Um estilo pode ser vinculado a um único nível.",
     "source": "520ee2613122"
@@ -1630,6 +1642,14 @@
   "base.ai-tools.ai-tools-for-name": {
     "text": "Ferramentas de IA para {name}",
     "source": "ace76f3fb0ec"
+  },
+  "ai-tools.ai-tools-may-also-ask-to": {
+    "text": "As Ferramentas de IA também podem pedir para enviar uma mensagem ou criar um link de reunião. Cada pedido é mostrado antes a você.",
+    "source": "0bf8cc4fbff2"
+  },
+  "ai-tools.ai-tools-may-also-put-words": {
+    "text": "As Ferramentas de IA também podem colocar texto numa caixa de mensagem como rascunho, para você ler e enviar.",
+    "source": "b6397d8c1cd1"
   },
   "ai-tools.ai-tools-on-for-this-session": {
     "text": "Ferramentas de IA ativadas nesta sessão; nenhum aplicativo de IA conectado. Clique para alterar.",
@@ -2219,6 +2239,14 @@
     "text": "Adicionar de um arquivo…",
     "source": "ca82b661b3c0"
   },
+  "common.add-from-this-computer": {
+    "text": "Adicionar deste computador",
+    "source": "d5c477d26df4"
+  },
+  "talk.add-it-below": {
+    "text": "Adicionar abaixo",
+    "source": "446bd0920e1f"
+  },
   "packs-dialog.add-it-with-add-or-remove": {
     "text": "Adicione-o em Adicionar ou remover aplicativos, e ele abrirá o que abre a partir da próxima inicialização.",
     "source": "c20c225b6f73"
@@ -2559,9 +2587,9 @@
     "text": "Endereços, separados por vírgulas. Ao salvar com pessoas na lista, você poderá enviar uma mensagem com o convite anexado.",
     "source": "a3a16a162304"
   },
-  "broadcast.live-dialog.adds-two-streams-the-wide-one": {
-    "text": "Adiciona duas transmissões: a horizontal com esta chave e uma vertical. A plataforma dá a cada uma a sua própria chave: adicione a chave da vertical em Minhas transmissões.",
-    "source": "789084b8b111"
+  "broadcast.live-dialog.adds-two-streams-one-wide-and": {
+    "text": "Adiciona duas transmissões, uma horizontal e uma vertical. {platform} dá a cada uma sua própria chave.",
+    "source": "fffd0f4a0965"
   },
   "sheets.dialogs.add": {
     "text": "Adicionar…",
@@ -2654,6 +2682,10 @@
   "slides.ribbon.after": {
     "text": "Após:",
     "source": "13f844407f91"
+  },
+  "studio.end-card.again": {
+    "text": "De novo",
+    "source": "f72894d8fbb3"
   },
   "calendar.agenda": {
     "text": "Agenda",
@@ -3019,6 +3051,10 @@
     "text": "Também",
     "source": "3edc274f12ee"
   },
+  "ai-tools.also-in-the-file": {
+    "text": "Também no arquivo",
+    "source": "83fbc9bc6125"
+  },
   "studio.settings-dialog.also-keep-the-screen-camera-and": {
     "text": "Manter também a tela, a câmera e o som separados, para editar como camadas no Vídeo",
     "source": "fe0ea013eeab"
@@ -3107,6 +3143,10 @@
     "text": "Um aplicativo de IA quer fazer isto",
     "source": "eb649e8df174"
   },
+  "ai-tools.an-ai-app-wants-to-make": {
+    "text": "Um aplicativo de IA quer criar um link de reunião",
+    "source": "c9f814edc7be"
+  },
   "ai-tools.an-ai-app-wants-to-send": {
     "text": "Um aplicativo de IA quer enviar este convite",
     "source": "f323fbcb05db"
@@ -3114,6 +3154,10 @@
   "ai-tools.an-ai-app-wants-to-send-2": {
     "text": "Um aplicativo de IA quer enviar esta mensagem",
     "source": "5f36247bfc81"
+  },
+  "ai-tools.an-ai-app-wants-to-send-3": {
+    "text": "Um aplicativo de IA quer enviar esta mensagem no Talk",
+    "source": "a97181b1c425"
   },
   "ai-tools.an-ai-app-wants-to-write": {
     "text": "Um aplicativo de IA quer gravar isto em um mecanismo de banco de dados",
@@ -4155,6 +4199,14 @@
     "text": "Voltar para 100%",
     "source": "89fc360f012e"
   },
+  "studio.window.back-to-live": {
+    "text": "Voltar a Ao vivo",
+    "source": "5ae1fe13bb65"
+  },
+  "studio.window.back-to-record": {
+    "text": "Voltar a Gravar",
+    "source": "b0a0b890653f"
+  },
   "base.people.back-to-my-own-view": {
     "text": "Voltar ao meu próprio modo de exibição",
     "source": "3927a537e49f"
@@ -4166,6 +4218,10 @@
   "pictures.back-to-the-folder-esc": {
     "text": "Voltar para a pasta (Esc)",
     "source": "aa23bc700af4"
+  },
+  "studio.end-card.back-to-the-picture-ready-for": {
+    "text": "Voltar à imagem, pronto para outra",
+    "source": "1a1a8a62ac22"
   },
   "contacts.back-to-your-contacts": {
     "text": "Voltar aos seus contatos",
@@ -4743,6 +4799,10 @@
     "text": "Trazer para a Frente do Texto",
     "source": "b01fa4d5591c"
   },
+  "studio.more-panel.bring-people-in-from-a-talk": {
+    "text": "Trazer pessoas de uma chamada do Talk",
+    "source": "835df721e808"
+  },
   "common.bring-to-front": {
     "text": "Trazer para a Frente",
     "source": "ce67c6954ace"
@@ -4750,6 +4810,10 @@
   "slides.bring-to-front": {
     "text": "Trazer para a frente",
     "source": "520cdb7e4609"
+  },
+  "studio.end-card.broadcast-ended": {
+    "text": "Transmissão encerrada",
+    "source": "f3ac3dc5ab4f"
   },
   "object-insert.browse": {
     "text": "Procurar",
@@ -5090,6 +5154,14 @@
   "voices-dialog.can-be-added-when-this-computer": {
     "text": "Pode ser adicionado quando este computador estiver online",
     "source": "030abf4e9f18"
+  },
+  "common.can-edit": {
+    "text": "Pode editar",
+    "source": "5abe9e1fbc5b"
+  },
+  "common.can-view": {
+    "text": "Pode ver",
+    "source": "151dc282a69e"
   },
   "common.can-down": {
     "text": "Lata: Para Baixo",
@@ -5715,6 +5787,10 @@
     "text": "Chinês (Simplificado)",
     "source": "237635fca547"
   },
+  "studio.bottom-bar.choose": {
+    "text": "Escolher",
+    "source": "c7f937836f5d"
+  },
   "pdf.fields.choose-another": {
     "text": "Escolher Outra…",
     "source": "3963347885c9"
@@ -5726,6 +5802,10 @@
   "pdf.choose-pdfs": {
     "text": "Escolher PDFs",
     "source": "92b741211dd2"
+  },
+  "common.choose-save-as-pdf-in-the": {
+    "text": "Escolha Salvar como PDF na janela de impressão do navegador para concluir.",
+    "source": "cec5b7986430"
   },
   "pdf.fields.choose-a-picture": {
     "text": "Escolher uma Imagem…",
@@ -5874,6 +5954,10 @@
   "video.ribbon.choose-one": {
     "text": "Escolher uma",
     "source": "0b24aed53ab6"
+  },
+  "broadcast.live-dialog.choose-one-and-paste-its-stream": {
+    "text": "Escolha uma e cole a chave de transmissão. É possível adicionar mais a qualquer momento, e todas saem juntas.",
+    "source": "e39b9a43acff"
   },
   "apps-choice.choose-one-app-at-least": {
     "text": "Escolha pelo menos um aplicativo.",
@@ -7103,6 +7187,10 @@
     "text": "Copiar a formatação daqui para a próxima seleção",
     "source": "385e4d1fba79"
   },
+  "common.copy-the-link": {
+    "text": "Copiar o link",
+    "source": "53132f004487"
+  },
   "studio.guests.copy-the-meeting-link": {
     "text": "Copiar o link da reunião",
     "source": "dcf78a0af22e"
@@ -8159,6 +8247,10 @@
     "text": "Excluir pasta…",
     "source": "1058d3b9f3b8"
   },
+  "common.delete-for-good": {
+    "text": "Excluir de vez",
+    "source": "1c92e637ec2b"
+  },
   "image.delete-inside-the-selection": {
     "text": "Excluir dentro da seleção",
     "source": "753c8d4eb9ee"
@@ -8322,6 +8414,10 @@
   "sheets.delete-name": {
     "text": "Excluir {name}",
     "source": "3cf8146e529f"
+  },
+  "common.delete-name-for-good": {
+    "text": "Excluir {name} de vez?",
+    "source": "47b5dc4781a8"
   },
   "studio.delete-name": {
     "text": "Excluir {name}?",
@@ -8531,6 +8627,10 @@
     "text": "Ferramentas de Desenvolvedor",
     "source": "85c1562cd9ce"
   },
+  "common.development-server-no-sign-in-this": {
+    "text": "Servidor de desenvolvimento: sem login, somente este computador.",
+    "source": "8e164d41cb7d"
+  },
   "common.diagonal-brick": {
     "text": "Tijolo diagonal",
     "source": "4f20dca8df66"
@@ -8595,13 +8695,33 @@
     "text": "Descartar",
     "source": "eb1a70e39274"
   },
+  "common.discard-it": {
+    "text": "Descartar",
+    "source": "b5d2509bcc41"
+  },
+  "talk.discard-the-draft": {
+    "text": "Descartar o rascunho",
+    "source": "9ae7e2edc7f4"
+  },
   "image.discard-the-mark": {
     "text": "Descartar a marca",
     "source": "d9da8058ca46"
   },
+  "common.discard-this-copy": {
+    "text": "Descartar esta cópia?",
+    "source": "69ef8f12d822"
+  },
   "image.discard-the-mark-being-drawn-esc": {
     "text": "Descartar: a marca sendo desenhada (Esc)",
     "source": "b470c559e7d0"
+  },
+  "ai-tools-dialog.disconnect": {
+    "text": "Desconectar",
+    "source": "acfc5be785a9"
+  },
+  "ai-tools-dialog.disconnect-every-app-listed-they-may": {
+    "text": "Desconectar todos os aplicativos listados. Eles podem se conectar de novo enquanto as ferramentas estiverem ativadas.",
+    "source": "3a03e54bba46"
   },
   "common.dismiss": {
     "text": "Dispensar",
@@ -9759,6 +9879,10 @@
     "text": "Encerrar a reunião para todos?",
     "source": "da7516896163"
   },
+  "ai-tools-dialog.end-this-connection-the-app-may": {
+    "text": "Encerrar esta conexão. O aplicativo pode se conectar de novo enquanto as ferramentas estiverem ativadas.",
+    "source": "c77ddb9acf7f"
+  },
   "calendar.end-time": {
     "text": "Hora de término",
     "source": "2e46006a5eeb"
@@ -10206,6 +10330,10 @@
   "video.inspector.everything-under-it": {
     "text": "Tudo abaixo dela",
     "source": "fab977609714"
+  },
+  "studio.properties.exact-place": {
+    "text": "Posição exata",
+    "source": "b6a552c99414"
   },
   "word.references.example": {
     "text": "Exemplo:",
@@ -10670,6 +10798,10 @@
   "image.file-size": {
     "text": "Tamanho do arquivo",
     "source": "ff0442941bd8"
+  },
+  "common.file-type": {
+    "text": "Tipo de arquivo",
+    "source": "ea1df05210c2"
   },
   "locker.file-types": {
     "text": "Tipos de arquivo",
@@ -11355,13 +11487,13 @@
     "text": "Acompanhar quem fala",
     "source": "4cfa66ea8839"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-microphone": {
-    "text": "Acompanhar quem fala precisa de um microfone para cada pessoa. Adicione os microfones em Configurar primeiro.",
-    "source": "0ed3568284a6"
+  "studio.follow-pair.follow-the-speaker-needs-a-microphone-2": {
+    "text": "Acompanhar quem fala precisa de um microfone para cada pessoa. Adicione os microfones em Organizar primeiro.",
+    "source": "e606360ec378"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-shot": {
-    "text": "Acompanhar quem fala precisa de um plano de cada pessoa. Crie um em Configurar primeiro.",
-    "source": "07fc69f3ea52"
+  "studio.follow-pair.follow-the-speaker-needs-a-shot-2": {
+    "text": "Acompanhar quem fala precisa de um plano de cada pessoa. Crie um em Organizar primeiro.",
+    "source": "d7f25b62a353"
   },
   "studio.tall-frame.follow-the-wide-again": {
     "text": "Acompanhar a horizontal de novo",
@@ -11927,6 +12059,10 @@
     "text": "Da origem",
     "source": "81519979cbb6"
   },
+  "common.from-this-computer": {
+    "text": "Deste computador",
+    "source": "33bfa89d0595"
+  },
   "calendar.from-address": {
     "text": "De {address}",
     "source": "6d066bb09cc4"
@@ -12067,6 +12203,14 @@
     "text": "O GitHub recusou a verificação por enquanto. Tente novamente em uma hora.",
     "source": "607e298f1b12"
   },
+  "common.give-it-a-name-first": {
+    "text": "Dê um nome antes.",
+    "source": "22e2137ff72d"
+  },
+  "common.give-the-file-a-name": {
+    "text": "Dê um nome ao arquivo.",
+    "source": "3febfed6fc17"
+  },
   "talk-words.give-the-meeting-a-name": {
     "text": "Dê um nome à reunião.",
     "source": "ca0cc479b89e"
@@ -12138,6 +12282,10 @@
   "common.go-live": {
     "text": "Entrar ao vivo",
     "source": "a9f690169703"
+  },
+  "broadcast.live-dialog.go-live-on-platform": {
+    "text": "Entrar ao vivo no {platform}",
+    "source": "7d2c21203b97"
   },
   "home.go-live-to-the-places-you": {
     "text": "Entrar ao vivo: nos lugares para onde você transmite, a partir da Transmissão (Live Broadcast)",
@@ -12222,6 +12370,22 @@
   "sheets.ribbon.good": {
     "text": "Bom",
     "source": "c939327ca16d"
+  },
+  "common.good-for-30-days": {
+    "text": "Válido por 30 dias",
+    "source": "5c26e1e635ba"
+  },
+  "common.good-for-a-day": {
+    "text": "Válido por um dia",
+    "source": "f06aacca48fe"
+  },
+  "common.good-for-a-week": {
+    "text": "Válido por uma semana",
+    "source": "dbb17bb41a52"
+  },
+  "common.good-until-date": {
+    "text": "Válido até {date}",
+    "source": "69c386cc4562"
   },
   "template-gallery.grade-book": {
     "text": "Diário de notas",
@@ -13099,6 +13263,10 @@
     "text": "Quanto tempo cada imagem é mostrada",
     "source": "9d8167990ee9"
   },
+  "common.how-long-the-link-is-good": {
+    "text": "Por quanto tempo o link vale",
+    "source": "5e0a4a22de32"
+  },
   "slides.presenter.how-long-you-have-been-talking": {
     "text": "Há quanto tempo você está falando",
     "source": "8fbaa3a70084"
@@ -13274,6 +13442,14 @@
   "word.mailings.if-items-in-your-address-block": {
     "text": "Se itens do bloco de endereço estiverem faltando ou fora de ordem, use Coincidir Campos para identificar as colunas corretas da sua lista.",
     "source": "02a498c83ad3"
+  },
+  "common.if-you-accept-who-sees-your": {
+    "text": "Se você aceitar, {who} verá seu nome.",
+    "source": "c38fc61616ad"
+  },
+  "common.if-you-dont-save-your-changes": {
+    "text": "Se você não salvar, suas alterações serão perdidas.",
+    "source": "e8df46decb7d"
   },
   "shell.main.if-you-dont-save-your-changes": {
     "text": "Se você não salvar, suas alterações serão perdidas.",
@@ -13582,10 +13758,6 @@
   "sheets.dialogs.in-range-a-row-that-repeats": {
     "text": "Em {range}, uma linha que repete uma linha anterior em todas as colunas marcadas é removida. A primeira ocorrência permanece.",
     "source": "ac1519f6f42d"
-  },
-  "studio.shared.in-seconds-s": {
-    "text": "Em {seconds} s",
-    "source": "409d14fcc4e2"
   },
   "mail.inbox": {
     "text": "Caixa de Entrada",
@@ -14491,6 +14663,10 @@
     "text": "Ele se torna um arquivo comum no mesmo lugar, e as versões anteriores que o Cofre (Locker) guardou dele são removidas. Você pode bloqueá-lo de novo quando quiser.",
     "source": "edc5654cc244"
   },
+  "common.it-cannot-be-brought-back": {
+    "text": "Não é possível recuperá-la.",
+    "source": "00c921389cb6"
+  },
   "locker.it-cannot-be-checked-or-restored": {
     "text": "Não é possível verificá-la nem restaurá-la. Removê-la?",
     "source": "e9d50f1e317d"
@@ -14935,6 +15111,10 @@
     "text": "Guardar estas configurações na pasta de trabalho",
     "source": "105699cc6ad7"
   },
+  "studio.more-panel.keep-this-arrangement-under-a-name": {
+    "text": "Guardar esta organização com um nome, ou abrir uma guardada",
+    "source": "03b9b7c2c113"
+  },
   "word.dialogs.keep-this-row-on-one-page": {
     "text": "Manter esta linha em uma página (não permitir que ela seja dividida entre páginas)",
     "source": "770551342505"
@@ -15311,6 +15491,10 @@
     "text": "Depois na apresentação",
     "source": "b84ce13bd310"
   },
+  "mail.later-messages-from-entry-open-with": {
+    "text": "As próximas mensagens de {entry} serão abertas com a Proteção desativada enquanto estiver na sua lista de Remetentes Confiáveis.",
+    "source": "33a507d7f15e"
+  },
   "mail.compose.later-today-9pm": {
     "text": "Hoje mais tarde, 21h",
     "source": "1c66a953a2b9"
@@ -15479,9 +15663,17 @@
     "text": "Sair deste grupo?",
     "source": "4ed01b5a99b2"
   },
+  "common.leave-name": {
+    "text": "Sair de {name}?",
+    "source": "0dc8972f0d9a"
+  },
   "talk.meeting.leave-or-end-the-meeting-for": {
     "text": "Sair ou encerrar a reunião para todos?",
     "source": "f2d3c9b9f154"
+  },
+  "common.leave": {
+    "text": "Sair...",
+    "source": "77c42545a08f"
   },
   "common.left": {
     "text": "Esquerda",
@@ -15939,6 +16131,14 @@
     "text": "Vincular a um arquivo ou endereço da Web",
     "source": "648fd24647a0"
   },
+  "common.link-to-edit": {
+    "text": "Link para editar",
+    "source": "40c1b1651930"
+  },
+  "common.link-to-view": {
+    "text": "Link para ver",
+    "source": "535e2cea9b0f"
+  },
   "slides.ribbon.link-a-web-address-on-the": {
     "text": "Link: um endereço da Web nas palavras da forma selecionada (Ctrl+K); Ctrl+clique para segui-lo",
     "source": "da8709d67bb4"
@@ -16079,6 +16279,10 @@
     "text": "Carregar Seleção: a seleção a partir da qual esta camada foi criada, para que as guias Ajustar e Filtros a alterem novamente",
     "source": "7c9f71bf7487"
   },
+  "common.load-again": {
+    "text": "Carregar de novo",
+    "source": "d62bc4a3f39c"
+  },
   "mail.accounts-bulk.load-from-a-file": {
     "text": "Carregar de um arquivo…",
     "source": "1e922b491a34"
@@ -16186,6 +16390,10 @@
   "locker.locked-folders": {
     "text": "Pastas bloqueadas",
     "source": "12c075e146b9"
+  },
+  "studio.window.locked-while-you-try-it": {
+    "text": "Bloqueado durante o teste",
+    "source": "dc2c2b2127a0"
   },
   "locker.locked-in-n-pieces": {
     "text": "Bloqueado, em {n} partes",
@@ -16583,6 +16791,14 @@
     "text": "Criar minha pasta do Locker",
     "source": "25171aa5fd09"
   },
+  "common.make-the-folder": {
+    "text": "Criar a pasta",
+    "source": "596068fa57c3"
+  },
+  "ai-tools.make-the-link": {
+    "text": "Criar o link",
+    "source": "7fc4275c264a"
+  },
   "locker.make-the-locker": {
     "text": "Criar o Locker",
     "source": "74f0ca821f4e"
@@ -16594,6 +16810,10 @@
   "word.ribbon.make-this-paragraph-a-heading-so": {
     "text": "Transformar este parágrafo em título, para que ele apareça no sumário",
     "source": "014f8a415de8"
+  },
+  "common.make-this-the-newest": {
+    "text": "Tornar esta a mais recente",
+    "source": "8778ac4b134c"
   },
   "locker.make-your-locker": {
     "text": "Criar seu Locker",
@@ -17487,6 +17707,10 @@
     "text": "Mais correção continua lendo quando parte do código está coberta ou desgastada, à custa de um código mais denso.",
     "source": "584df988caa7"
   },
+  "common.more-files": {
+    "text": "Mais arquivos",
+    "source": "59413092d39d"
+  },
   "broadcast.live-dialog.more-for-name": {
     "text": "Mais opções de {name}",
     "source": "f608d3348f5f"
@@ -17631,6 +17855,10 @@
     "text": "Mover para baixo (ajuste fino)",
     "source": "7be06cbf597a"
   },
+  "common.move-here": {
+    "text": "Mover para cá",
+    "source": "56f124777749"
+  },
   "mail.move-it-to-drafts": {
     "text": "Mover para Rascunhos",
     "source": "067dc5ab9955"
@@ -17719,6 +17947,14 @@
     },
     "source": "ac8833104934"
   },
+  "common.move-name": {
+    "text": "Mover {name}",
+    "source": "1b03e9d88da7"
+  },
+  "studio.window.move-size-and-add-what-is": {
+    "text": "Mover, redimensionar e adicionar o que está na imagem (Ctrl+1)",
+    "source": "462c3aa674b3"
+  },
   "base.forms.move-size-take-off-and-put": {
     "text": "Mover, redimensionar, remover e recolocar os campos e renomear os rótulos deles",
     "source": "0dfa7a469a22"
@@ -17750,6 +17986,10 @@
   "video.inspector.movement-point-n-of-count": {
     "text": "Ponto de movimento {n} de {count}",
     "source": "6c8a82fa5a25"
+  },
+  "common.move-2": {
+    "text": "Mover…",
+    "source": "cd799da3521d"
   },
   "video.export.moving-the-film-into-place": {
     "text": "Movendo o filme para o lugar…",
@@ -17838,6 +18078,10 @@
   "talk.invite.my-email-app": {
     "text": "Meu aplicativo de email",
     "source": "c7aaaf0507c4"
+  },
+  "common.my-files": {
+    "text": "Meus arquivos",
+    "source": "985698b7b5c4"
   },
   "studio.window.my-live-setup": {
     "text": "Minha configuração ao vivo",
@@ -18503,6 +18747,10 @@
     "text": "Próxima página (Page Down)",
     "source": "b4b926fb53d0"
   },
+  "studio.flip-strip.next-picture": {
+    "text": "Próxima imagem",
+    "source": "f63910e23254"
+  },
   "common.next-record": {
     "text": "Próximo registro",
     "source": "72366533fb26"
@@ -18534,6 +18782,10 @@
   "slides.ribbon.next-there-are-no-comments-in": {
     "text": "Próximo: não há comentários nesta apresentação",
     "source": "c7107bc05455"
+  },
+  "studio.more-panel.next-take-cut-or-fade-and": {
+    "text": "Próximo, Levar ao ar, Recortar ou Esmaecer e Automático: veja uma cena antes de ela ir ao ar",
+    "source": "3e303ef79617"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "Próximo: clique {step} de {clicks}",
@@ -18723,6 +18975,10 @@
     "text": "Nenhuma célula inspecionada",
     "source": "345e7ac37028"
   },
+  "mail.no-certificate-for-this-address-on": {
+    "text": "Não há certificado para este endereço neste computador. Importe-o ou desative Assinar e Criptografar para enviar.",
+    "source": "a2557a848979"
+  },
   "word.restrict.no-changes-read-only": {
     "text": "Sem alterações (Somente leitura)",
     "source": "839285d44f0f"
@@ -18779,6 +19035,10 @@
     "text": "Nenhum comentário ainda. Novo Comentário inicia um na célula ativa.",
     "source": "bd616c574584"
   },
+  "common.no-connection-to-the-server-your": {
+    "text": "Sem conexão com o servidor. Suas alterações serão enviadas quando ela voltar.",
+    "source": "0fffe4f9639c"
+  },
   "contacts.no-contacts-yet": {
     "text": "Nenhum contato ainda",
     "source": "20e708a4bf22"
@@ -18794,6 +19054,10 @@
   "studio.guests.no-copy-is-kept-while-this": {
     "text": "Nenhuma cópia é mantida enquanto esta reunião estiver aqui. Os participantes foram avisados de que ela é transmitida ao vivo, não de que é gravada.",
     "source": "40fd5ed74db7"
+  },
+  "studio.end-card.no-copy-was-kept-on-this": {
+    "text": "Nenhuma cópia foi mantida neste PC.",
+    "source": "362cdae6177a"
   },
   "slides.custom-shows.no-custom-shows-yet-new-makes": {
     "text": "Nenhuma apresentação personalizada ainda. Nova cria uma.",
@@ -18855,9 +19119,21 @@
     "text": "Nenhum arquivo foi informado para renomear.",
     "source": "e3913be888bb"
   },
+  "common.no-files-here": {
+    "text": "Nenhum arquivo aqui.",
+    "source": "6a8040c4737e"
+  },
   "locker.no-files-match-that-search": {
     "text": "Nenhum arquivo corresponde a essa pesquisa",
     "source": "65e370db68e3"
+  },
+  "common.no-files-match": {
+    "text": "Nenhum arquivo corresponde.",
+    "source": "2ccf94bf0ca2"
+  },
+  "common.no-files-yet-start-a-new": {
+    "text": "Ainda não há arquivos. Comece um novo ou adicione um deste computador.",
+    "source": "0782d22c8014"
   },
   "common.no-fill-2": {
     "text": "Sem preenchimento",
@@ -18914,6 +19190,10 @@
   "inspect.no-items-were-found": {
     "text": "Nenhum item foi encontrado.",
     "source": "8731ac39925e"
+  },
+  "studio.live-bar.no-key-yet": {
+    "text": "Sem chave ainda",
+    "source": "395c854050cd"
   },
   "ui.proofing.no-language-matches": {
     "text": "Nenhum idioma corresponde.",
@@ -19051,6 +19331,10 @@
     "text": "Nenhuma imagem aberta",
     "source": "a8f0d10fd41e"
   },
+  "studio.flip-strip.no-pictures": {
+    "text": "Sem imagens",
+    "source": "f1ceafd07826"
+  },
   "slides.album.no-pictures-yet-file-disk-adds": {
     "text": "Nenhuma imagem ainda. Arquivo/Disco… as adiciona.",
     "source": "0d22e5d1bafa"
@@ -19175,6 +19459,10 @@
     "text": "Sem som",
     "source": "0c08def0624f"
   },
+  "studio.end-card.no-sound-was-sent": {
+    "text": "Nenhum som foi enviado.",
+    "source": "265c621eadde"
+  },
   "word.references.no-sources-in-this-document-yet": {
     "text": "Ainda não há fontes bibliográficas neste documento. Copie uma da outra lista ou crie uma nova.",
     "source": "f69b533ab84a"
@@ -19295,6 +19583,10 @@
     "text": "Ninguém mais pode realizar uma reunião nele.",
     "source": "2e4dc764891f"
   },
+  "common.nobody-else-has-this": {
+    "text": "Ninguém mais tem isto.",
+    "source": "dd148b138112"
+  },
   "studio.guests.nobody-here-yet": {
     "text": "Ninguém aqui ainda",
     "source": "a142ffa894ef"
@@ -19326,6 +19618,10 @@
   "mail.dialogs.nobody-yet": {
     "text": "Ninguém ainda",
     "source": "aca294641f54"
+  },
+  "ai-tools.nobody-the-link-is-given-to": {
+    "text": "Ninguém. O link é entregue ao aplicativo de IA que o pediu.",
+    "source": "b7aade908afb"
   },
   "image.words.noir": {
     "text": "Noir",
@@ -19438,6 +19734,10 @@
   "studio.not-available": {
     "text": "Não disponível",
     "source": "67a926f7008e"
+  },
+  "common.not-available-to-you": {
+    "text": "Não disponível para você.",
+    "source": "c17a2536fdf2"
   },
   "pictures.batch.not-converted": {
     "text": "Não convertida",
@@ -19711,6 +20011,10 @@
     "text": "Nada foi alterado. Se você continuar, todos os outros arquivos serão desbloqueados, estes continuarão bloqueados e o arquivo de chave ficará na pasta para que eles ainda possam ser abertos depois.",
     "source": "5a7ad732e9c1"
   },
+  "studio.live-bar.nothing-has-been-heard-in-the": {
+    "text": "Faz algum tempo que não se ouve nada na transmissão.",
+    "source": "312ef399627e"
+  },
   "word.dialogs.nothing-has-been-marked-up-in": {
     "text": "Nada foi marcado neste documento.",
     "source": "6be05f270659"
@@ -19775,6 +20079,10 @@
     "text": "Não há nada no calendário este mês.",
     "source": "ad79258a7f33"
   },
+  "studio.live-bar.nothing-is-reaching-names-the-internet": {
+    "text": "Nada está chegando a {names}. A conexão com a internet caiu, e uma nova tentativa é feita automaticamente.",
+    "source": "b18ab40c3d6c"
+  },
   "voices-dialog.nothing-is-removed-each-comes-back": {
     "text": "Nada é removido. Cada item volta sozinho quando a versão dele para {version} estiver pronta.",
     "source": "48739878031b"
@@ -19794,6 +20102,10 @@
   "mail.nothing-is-waiting": {
     "text": "Nada está aguardando.",
     "source": "ca4fb9abe74f"
+  },
+  "studio.end-card.nothing-left-this-computer-so-your": {
+    "text": "Nada saiu deste computador, então sua conexão com a internet não foi testada.",
+    "source": "6a84e37c97ac"
   },
   "sheets.find-names.nothing-left-to-replace": {
     "text": "Não há mais nada para substituir.",
@@ -19906,6 +20218,10 @@
   "notify-dialog.notifications-from-rutba-office-are-turned": {
     "text": "As notificações do Rutba Office estão desativadas no Windows. Ative-as nas Configurações do Windows, em Sistema, Notificações, Rutba Office.",
     "source": "e19167006214"
+  },
+  "common.now": {
+    "text": "Atual",
+    "source": "fe18013d93d2"
   },
   "slides.slide-size.now-width-by-height-cm-everything": {
     "text": "Agora {width} por {height} cm. Tudo nos slides foi redimensionado e centralizado para o novo tamanho.",
@@ -20431,6 +20747,18 @@
     "text": "Somente estes tipos",
     "source": "ba90201d2626"
   },
+  "mail.only-this-message-is-marked-safe": {
+    "text": "Somente esta mensagem é marcada como confiável. Ela não passou nas verificações de remetente do servidor de e-mail, então {sender} não é adicionado aos Remetentes Confiáveis.",
+    "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-2": {
+    "text": "Somente esta mensagem é marcada como confiável. O servidor de e-mail não registrou nenhuma verificação de que ela veio de {sender}, então o remetente não é adicionado aos Remetentes Confiáveis.",
+    "source": "58e01eff6153"
+  },
+  "mail.only-this-message-is-marked-safe-3": {
+    "text": "Somente esta mensagem é marcada como confiável. As verificações do servidor de e-mail passaram para outro endereço, então {sender} não é adicionado aos Remetentes Confiáveis.",
+    "source": "78e249b21af6"
+  },
   "calendar.only-this-occurrence": {
     "text": "Somente esta ocorrência",
     "source": "faa9c9e3db57"
@@ -20483,6 +20811,10 @@
     "text": "Abrir arquivos .eml…",
     "source": "5028f6c630ea"
   },
+  "studio.keys-list.open-arrange": {
+    "text": "Abrir Organizar",
+    "source": "4e836aa54178"
+  },
   "broadcast.live-dialog.open-facebook-live": {
     "text": "Abrir o Facebook Live",
     "source": "63e169918a9f"
@@ -20502,10 +20834,6 @@
   "shell.open-recent": {
     "text": "Abrir Recente",
     "source": "d2b9f8f8baec"
-  },
-  "studio.keys-list.open-set-up": {
-    "text": "Abrir Configurar",
-    "source": "349b8c01374e"
   },
   "common.open-talk": {
     "text": "Abrir o Talk",
@@ -20682,6 +21010,10 @@
   "talk.open-the-browser-again": {
     "text": "Abrir o navegador novamente",
     "source": "96e91bde168e"
+  },
+  "common.open-the-copy": {
+    "text": "Abrir a cópia",
+    "source": "36db599e161e"
   },
   "locker.open-the-locked-folder-name": {
     "text": "Abrir a pasta bloqueada {name}",
@@ -20878,6 +21210,10 @@
   "base.orders-with-card-messages-deliveries-weddings": {
     "text": "Pedidos com mensagens de cartão, entregas, casamentos e funerais, talos e desperdício.",
     "source": "5de962e24fe3"
+  },
+  "ai-tools.organisation": {
+    "text": "Organização",
+    "source": "350be3643ce7"
   },
   "pdf.organise": {
     "text": "Organizar",
@@ -21423,6 +21759,10 @@
     "text": "Colar Especial…",
     "source": "4dc68adb9dcc"
   },
+  "word.paste-text-only": {
+    "text": "Colar somente texto",
+    "source": "d9f6aabc459d"
+  },
   "studio.live-bar.paste-a-new-key": {
     "text": "Colar uma nova chave",
     "source": "73e7440f7d75"
@@ -21582,6 +21922,10 @@
   "calendar.people-from-contacts-and-talk": {
     "text": "Pessoas dos Contatos e do Talk",
     "source": "5a0150461e0e"
+  },
+  "ai-tools.people-invited": {
+    "text": "Pessoas convidadas",
+    "source": "87bdfa6b945e"
   },
   "talk.invite-email.people-to-invite": {
     "text": "Pessoas para convidar",
@@ -21819,6 +22163,10 @@
     "text": "Imagem {n}",
     "source": "6410a33bb7d1"
   },
+  "studio.flip-strip.picture-n-of-count": {
+    "text": "Imagem {n} de {count}",
+    "source": "47c5bc0c2d2f"
+  },
   "image.insert.picture-another-picture-on-a-layer": {
     "text": "Imagem: outra imagem, em uma camada própria",
     "source": "f219ed4464d1"
@@ -21834,6 +22182,10 @@
   "studio.setups-menu.pictures-and-music": {
     "text": "Imagens e músicas",
     "source": "8fa4a98749d6"
+  },
+  "studio.end-card.pictures-dropped-n": {
+    "text": "Quadros perdidos: {n}",
+    "source": "b5fdab0a32a8"
   },
   "mail.print.pictures-from-the-web-are-not": {
     "text": "As imagens da Web não são impressas, pois a mensagem não as mostra.",
@@ -22450,6 +22802,10 @@
   "pictures.pages.previous-page-page-up": {
     "text": "Página anterior (Page Up)",
     "source": "46cf81b2cef0"
+  },
+  "studio.flip-strip.previous-picture": {
+    "text": "Imagem anterior",
+    "source": "e97fa98b4bcc"
   },
   "common.previous-record": {
     "text": "Registro anterior",
@@ -23251,6 +23607,10 @@
     "text": "Ler, preparar e agir",
     "source": "92e4df343a43"
   },
+  "common.read-only-2": {
+    "text": "Somente leitura",
+    "source": "72bb90897ab1"
+  },
   "common.readable": {
     "text": "Legível",
     "source": "bf56ee2fe334"
@@ -23755,13 +24115,13 @@
     "text": "Refazer (Ctrl+Y)",
     "source": "3231090430a1"
   },
-  "studio.keys-list.redo-a-change-made-in-set": {
-    "text": "Refazer uma alteração feita em Configurar",
-    "source": "1ac397a95f35"
+  "studio.keys-list.redo-a-change-made-in-arrange": {
+    "text": "Refazer uma alteração feita em Organizar",
+    "source": "d4d2b094d22b"
   },
-  "studio.window.redo-a-change-made-in-set": {
-    "text": "Refazer uma alteração feita em Configurar (Ctrl+Y).",
-    "source": "1725364a13d4"
+  "studio.window.redo-a-change-made-in-arrange": {
+    "text": "Refazer uma alteração feita em Organizar (Ctrl+Y).",
+    "source": "9a21a88f05f0"
   },
   "pdf.reduce-file-size": {
     "text": "Reduzir Tamanho do Arquivo",
@@ -24439,6 +24799,10 @@
     "text": "Repetir as linhas selecionadas, a partir da linha 1",
     "source": "df6e3c77f4b4"
   },
+  "ai-tools.repeats": {
+    "text": "Repetição",
+    "source": "92ee0233f013"
+  },
   "common.replace": {
     "text": "Substituir",
     "source": "95e154398a4b"
@@ -24914,6 +25278,10 @@
   "common.riblet": {
     "text": "Nervura",
     "source": "202d7eebbc7e"
+  },
+  "registry.rich-text-rtf": {
+    "text": "Rich Text (.rtf)",
+    "source": "f8d5a0c5883a"
   },
   "word.forms.rich-text-content-control": {
     "text": "Controle de Conteúdo de Rich Text",
@@ -25475,6 +25843,10 @@
     "text": "O Rutba Office só monitora enquanto está em execução. Se for fechado com Sair, não avisará de nada até ser aberto de novo.",
     "source": "647452751dca"
   },
+  "common.rutba-office-version": {
+    "text": "Rutba Office {version}",
+    "source": "d324647b9921"
+  },
   "voices-dialog.rutba-office-version-does-not-have": {
     "text": "O Rutba Office {version} não inclui {name}: as janelas ficarão em inglês até que o pacote de idioma esteja pronto.",
     "source": "c954897db32a"
@@ -25583,6 +25955,10 @@
     "text": "SHA-256",
     "source": "bbd07c4fc02c"
   },
+  "studio.scene-strip.showing": {
+    "text": "MOSTRANDO",
+    "source": "a7492af560f1"
+  },
   "base.sql": {
     "text": "SQL",
     "source": "a7056a455639"
@@ -25619,9 +25995,9 @@
     "text": "Cópia de segurança",
     "source": "966a48379b73"
   },
-  "mail.safety.safety-is-off-for-this-message": {
-    "text": "A Proteção está desativada para esta mensagem: links e imagens podem ser copiados e anexos podem ser salvos. A próxima mensagem abre com ela ativada.",
-    "source": "dfcd4fed5228"
+  "mail.safety.safety-is-off-for-this-message-2": {
+    "text": "A Proteção está desativada para esta mensagem: links e imagens podem ser copiados e anexos podem ser salvos. Ela continua desativada até você ativar a Proteção de novo.",
+    "source": "e269d55bef02"
   },
   "mail.safety-is-on-for-this-message": {
     "text": "A Proteção está ativada para esta mensagem: desative-a no alto da mensagem para copiar ou salvar.",
@@ -25955,6 +26331,10 @@
     "text": "Salvar em um arquivo…",
     "source": "c19d051709e9"
   },
+  "studio.more-panel.save-what-goes-out-as-a": {
+    "text": "Salvar o que sai como uma gravação neste computador",
+    "source": "7c078df09381"
+  },
   "studio.scene-strip.save-what-the-frame-shows-as": {
     "text": "Salvar o que o quadro mostra como uma nova cena",
     "source": "04d539ee1ba5"
@@ -26011,9 +26391,17 @@
     "text": "As senhas salvas precisam ser digitadas de novo",
     "source": "ddf7e13701d4"
   },
+  "studio.more-panel.saved-setups": {
+    "text": "Configurações salvas",
+    "source": "e56037f234d1"
+  },
   "mail.saved-to-drafts": {
     "text": "Salvo em Rascunhos",
     "source": "4329a83a3992"
+  },
+  "mail.saved-to-drafts-on-this-computer": {
+    "text": "Salvo em Rascunhos somente neste computador, porque está criptografado.",
+    "source": "bceed7ea3aae"
   },
   "mail.saved-count-file": {
     "forms": {
@@ -26054,10 +26442,6 @@
   "studio.window.saved-n-files-could-not-be": {
     "text": "Salvo. Não foi possível incluir {n} arquivos.",
     "source": "23a919b2efc6"
-  },
-  "studio.window.saves-to-place": {
-    "text": "Salva em {place}",
-    "source": "15d31f5f586a"
   },
   "sheets.saving-as-format-leaves-out": {
     "text": "Salvar como {format} deixa de fora:",
@@ -26310,6 +26694,10 @@
   "mail.search-in": {
     "text": "Pesquisar em",
     "source": "fa792556a141"
+  },
+  "common.search-my-files": {
+    "text": "Pesquisar meus arquivos",
+    "source": "248d4f082b11"
   },
   "mail.dialogs.search-people": {
     "text": "Pesquisar pessoas",
@@ -26879,6 +27267,10 @@
     "text": "Envie o link para um contato que usa o Rutba Office. A pessoa entra pelo Talk.",
     "source": "ec69e7a826e5"
   },
+  "common.send-the-link-to-one-person": {
+    "text": "Envie o link a uma pessoa. Ele funciona uma vez, e é preciso entrar na conta para usá-lo.",
+    "source": "b999fced9191"
+  },
   "common.send-to-back": {
     "text": "Enviar para Trás",
     "source": "33e1c6b9be0f"
@@ -27171,10 +27563,6 @@
     "text": "Definir todos",
     "source": "fc18be9e0e9f"
   },
-  "studio.window.set-up": {
-    "text": "Configurar",
-    "source": "4da10f1fbb17"
-  },
   "studio.scene-strip.set-up-back-soon": {
     "text": "Preparar Volto logo",
     "source": "2027a7a53a6d"
@@ -27198,6 +27586,10 @@
   "broadcast.live-dialog.set-up-once-here-the-icons": {
     "text": "Configure aqui uma vez. Os ícones do painel Ao Vivo escolhem quais transmissões saem.",
     "source": "e83639fc6275"
+  },
+  "broadcast.live-dialog.set-up-the-picture-first": {
+    "text": "Preparar a imagem antes",
+    "source": "a12eaa043966"
   },
   "mail.dialogs.set-up-this-account-here-protocol": {
     "text": "Configurar esta conta aqui: {protocol} {host}",
@@ -27227,17 +27619,9 @@
     "text": "Configurações…",
     "source": "7a04083baf8d"
   },
-  "studio.setups-menu.setup": {
-    "text": "Configuração:",
-    "source": "e21aff14fa33"
-  },
   "studio.setups-menu.setups": {
     "text": "Configurações",
     "source": "51fcfca5fa0f"
-  },
-  "studio.setups-menu.setups-can-be-changed-when-not": {
-    "text": "As configurações podem ser alteradas quando não houver gravação nem transmissão ao vivo",
-    "source": "9d54f35c1de8"
   },
   "common.seventh-edition": {
     "text": "Sétima Edição",
@@ -27394,6 +27778,22 @@
   "talk.share-screen": {
     "text": "Compartilhar tela",
     "source": "5a271ba7ed24"
+  },
+  "common.share-name": {
+    "text": "Compartilhar {name}",
+    "source": "2d3c925f1e0c"
+  },
+  "common.share-2": {
+    "text": "Compartilhar...",
+    "source": "99487a1c927e"
+  },
+  "common.shared": {
+    "text": "Compartilhado",
+    "source": "e3c4b39d6d50"
+  },
+  "common.shared-with-me": {
+    "text": "Compartilhados comigo",
+    "source": "0fd8abc26061"
   },
   "talk.meet-lines.sharing": {
     "text": "Compartilhando",
@@ -27607,9 +28007,13 @@
     "text": "Mostrar e ler em voz alta",
     "source": "cad1b91fa8e8"
   },
-  "home.show-announcements-from-office-rutba-io": {
-    "text": "Mostrar avisos de office.rutba.io, no máximo uma vez por dia. Isso envia a versão e o sistema operacional, e nenhum identificador de qualquer tipo, então o que é contado do outro lado é “uma cópia aberta em algum lugar”, nunca você. É também a única forma que temos de saber que o pacote está sendo usado.",
-    "source": "c22ab06b6afe"
+  "home.show-announcements-from-office-rutba-io-2": {
+    "text": "Mostrar avisos de office.rutba.io, mais ou menos uma vez por dia. Isso envia a versão e o sistema operacional, e nenhum identificador de qualquer tipo, então o que é contado do outro lado é “uma cópia aberta em algum lugar”, nunca você. É também a única forma que temos de saber que o pacote está sendo usado.",
+    "source": "b73b9c3abba1"
+  },
+  "studio.more-panel.show-control": {
+    "text": "Controle do show",
+    "source": "2d90f07f7f32"
   },
   "sheets.ribbon.show-every-formula-instead-of-its": {
     "text": "Mostrar todas as fórmulas em vez dos resultados (Ctrl+`)",
@@ -27783,9 +28187,17 @@
     "text": "Mostrar: a pasta de trabalho como o modo de exibição escolhido a guardou",
     "source": "218714768526"
   },
+  "studio.showing": {
+    "text": "Mostrando",
+    "source": "d604310a789a"
+  },
   "talk.meet-lines.showing-their-screen": {
     "text": "Compartilhando a tela",
     "source": "1c428d39d527"
+  },
+  "studio.window.showing-name": {
+    "text": "Mostrando: {name}",
+    "source": "d7f4ff2d6517"
   },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "Somente mostrar: digitação na velocidade padrão.",
@@ -28142,6 +28554,10 @@
   "video.export.size-in-mb": {
     "text": "Tamanho em MB",
     "source": "1ec351446cd3"
+  },
+  "studio.more-panel.size-quality-folder-and-countdown": {
+    "text": "Tamanho, qualidade, pasta e contagem regressiva",
+    "source": "1ef626dc6e82"
   },
   "mail.size-larger-or-smaller-than": {
     "text": "Tamanho: maior ou menor que",
@@ -28555,6 +28971,10 @@
     "text": "Parte do conteúdo removido não pode ser recuperada com Desfazer. Salve uma cópia antes se puder precisar dele de novo.",
     "source": "a0c21edec972"
   },
+  "common.somebody": {
+    "text": "Alguém",
+    "source": "9a220ba2513a"
+  },
   "talk.meet-lines.somebody-in-the-meeting-cannot-be": {
     "text": "Alguém na reunião não pode ser ouvido nem visto aqui: a cópia do Talk dessa pessoa tem outra chave. Ela precisa sair e entrar novamente.",
     "source": "0e0076b93070"
@@ -28747,6 +29167,14 @@
     "text": "Somente som",
     "source": "cabb0be037cd"
   },
+  "studio.end-card.sound-was-heard": {
+    "text": "O som foi ouvido.",
+    "source": "214e8c504162"
+  },
+  "studio.end-card.sound-was-sent-but-nothing-was": {
+    "text": "O som foi enviado, mas não se ouviu nada nele. Verifique o microfone.",
+    "source": "e93785bd865b"
+  },
   "slides.ribbon.sound-what-plays-as-this-slide": {
     "text": "Som: o que toca quando este slide entra (um dos sons do pacote, um WAV seu ou um que interrompe o anterior)",
     "source": "24c8333f6a54"
@@ -28770,6 +29198,10 @@
   "home.source-code": {
     "text": "Código-fonte",
     "source": "bf046c7395cb"
+  },
+  "common.source-code-and-licence": {
+    "text": "Código-fonte e licença",
+    "source": "5d8ad4f08dcf"
   },
   "engine.source-references-overlap-destination-area": {
     "text": "As referências de origem se sobrepõem à área de destino.",
@@ -29183,9 +29615,9 @@
     "text": "Comece algo",
     "source": "0c4b50ca224b"
   },
-  "studio.sources-column.start-the-picture-coming-in": {
-    "text": "Iniciar a entrada da imagem.",
-    "source": "56869f2e5166"
+  "studio.sources-column.start-the-picture": {
+    "text": "Iniciar a imagem",
+    "source": "980dfcc7c6e4"
   },
   "slides.ribbon.start-the-show-at-the-first": {
     "text": "Iniciar a apresentação no primeiro slide (F5)",
@@ -29407,9 +29839,9 @@
     "text": "Parar de compartilhar",
     "source": "b2c78147ed57"
   },
-  "studio.sources-column.stop-the-picture-coming-in": {
-    "text": "Parar a entrada da imagem.",
-    "source": "ca43a20e3d0b"
+  "studio.sources-column.stop-the-picture": {
+    "text": "Parar a imagem",
+    "source": "257b1e3885ee"
   },
   "studio.keys-list.stop-the-recording": {
     "text": "Parar a gravação",
@@ -29422,6 +29854,18 @@
   "talk.stop-the-ring-the-call-still": {
     "text": "Parar o toque. A chamada continua esperando ser atendida.",
     "source": "5e8197b527a9"
+  },
+  "mail.stop-trusting": {
+    "text": "Deixar de confiar",
+    "source": "acbfaacb08d5"
+  },
+  "mail.stop-trusting-entry": {
+    "text": "Deixar de confiar em {entry}?",
+    "source": "873172aa568f"
+  },
+  "studio.live-bar.stop-trying": {
+    "text": "Parar de tentar",
+    "source": "859edf64ff53"
   },
   "sheets.dialogs.stop-value": {
     "text": "Limite",
@@ -29486,6 +29930,14 @@
   "broadcast.live-dialog.stream-key": {
     "text": "Chave de transmissão",
     "source": "d69b9cdd3dc4"
+  },
+  "broadcast.live-dialog.stream-key-for-the-tall-one": {
+    "text": "Chave de transmissão da vertical",
+    "source": "a41fcbd2d5e3"
+  },
+  "broadcast.live-dialog.stream-key-for-the-wide-one": {
+    "text": "Chave de transmissão da horizontal",
+    "source": "d0f8436505e1"
   },
   "contacts.street": {
     "text": "Rua",
@@ -29963,10 +30415,6 @@
     "text": "Remover",
     "source": "2f9fb8131060"
   },
-  "studio.shared.take-picture": {
-    "text": "Capturar Imagem",
-    "source": "52104e8428b2"
-  },
   "studio.settings-dialog.take-picture-of": {
     "text": "Capturar Imagem de",
     "source": "f693d3770b0f"
@@ -30206,6 +30654,10 @@
   "common.tall": {
     "text": "Alto",
     "source": "0eeb7800d4d0"
+  },
+  "broadcast.live-dialog.tall-needs-a-key-of-its": {
+    "text": "A vertical precisa de uma chave própria. Sem ela agora, adicione depois em Minhas transmissões: a horizontal funciona sozinha.",
+    "source": "b44a52317f7a"
   },
   "studio.live-bar.tall-streams": {
     "text": "Transmissões verticais",
@@ -30843,6 +31295,10 @@
     "text": "Esse horário não pode ser usado para uma reunião.",
     "source": "82359a1b0796"
   },
+  "studio.end-card.that-was-too-short-to-say": {
+    "text": "Foi curto demais para saber como está. Experimente por mais alguns segundos.",
+    "source": "ab5238760d1d"
+  },
   "engine.that-window-has-closed-since-the": {
     "text": "Essa janela foi fechada depois que a lista foi criada.",
     "source": "c7352c412f96"
@@ -30874,6 +31330,10 @@
   "ai-tools.the-ai-tools-may-also-ask": {
     "text": "As ferramentas de IA também podem pedir para enviar ou para gravar em um servidor. Cada pedido é mostrado a você primeiro no Rutba Office e só é feito quando você pressiona o botão correspondente.",
     "source": "1cc5468a2cc5"
+  },
+  "ai-tools.the-ai-tools-may-also-set": {
+    "text": "As Ferramentas de IA também podem preparar a transmissão enquanto ela não está no ar: cenas, fontes e quais transmissões estão marcadas. Entrar ao vivo e encerrar uma transmissão continuam com você.",
+    "source": "98986f056491"
   },
   "ai-tools.the-ai-tools-may-read-it": {
     "text": "As ferramentas de IA podem ler e preparar coisas novas mantidas neste computador: rascunhos, eventos, contatos, arquivos e registros. Nada é enviado.",
@@ -31002,6 +31462,14 @@
   "video.inspector.the-brand-kit-logo": {
     "text": "Logotipo do kit da marca",
     "source": "cee5b3c1d63e"
+  },
+  "studio.live-bar.the-broadcast-has-no-sound": {
+    "text": "A transmissão está sem som.",
+    "source": "15e8f181ac19"
+  },
+  "common.the-browsers-print-window": {
+    "text": "A janela de impressão do navegador",
+    "source": "96f4b4fcd4a7"
   },
   "word.list-dialog.the-bullet-character": {
     "text": "O caractere de marcador.",
@@ -31198,6 +31666,10 @@
       "other": "A conversa: {count} mensagens, da mais antiga para a mais recente."
     },
     "source": "d540b252262c"
+  },
+  "common.the-copy-did-not-work-try": {
+    "text": "A cópia não funcionou. Tente de novo.",
+    "source": "c6a72c12f03f"
   },
   "sheets.the-copy-has-the-cells-and": {
     "text": "A cópia tem as células e os formatos. Gráficos, imagens, tabelas e Tabelas Dinâmicas ficam na original.",
@@ -31499,6 +31971,10 @@
     "text": "O índice é gravado como o campo INDEX do Word; nesta tela e no papel, ele é disposto em uma coluna, e o Word o dispõe nas colunas escolhidas.",
     "source": "0982f67c44e0"
   },
+  "studio.live-bar.the-internet-line-is-too-slow": {
+    "text": "A conexão com a internet é lenta demais para {names}. Parte da imagem pode ficar de fora.",
+    "source": "c0f7d1de6849"
+  },
   "calendar.words.the-invitation-is-attached-a-calendar": {
     "text": "O convite está anexado: um programa de calendário o mostra com Aceitar, Provisório e Recusar.",
     "source": "916e39ce6f00"
@@ -31658,6 +32134,10 @@
   "mail.parts.the-mail-server-would-not-delete-2": {
     "text": "O servidor de email não excluiu a pasta {folder}. Ela volta no próximo recebimento.",
     "source": "0b5a7fc882e4"
+  },
+  "mail.parts.the-mail-server-would-not-delete-3": {
+    "text": "O servidor de e-mail se recusou a excluir a cópia não criptografada deste rascunho em {folder}. Exclua-a você mesmo lá.",
+    "source": "f0f263c94972"
   },
   "mail.parts.the-mail-server-would-not-keep": {
     "text": "O servidor de email não guardou uma cópia da sua mensagem enviada em {folder}. A cópia daqui foi mantida.",
@@ -32003,10 +32483,6 @@
     "text": "A imagem como será gravada",
     "source": "3192185479e5"
   },
-  "studio.live-panel.the-picture-as-it-will-go": {
-    "text": "A imagem como será transmitida",
-    "source": "bc06b3ee00fb"
-  },
   "video.inspector.the-picture-comes-up-from-black": {
     "text": "A imagem surge do preto onde este clipe começa e volta ao preto onde termina.",
     "source": "2181c1078bfc"
@@ -32243,6 +32719,10 @@
     "text": "A cópia de segurança de {name} foi feita {when}. Os {n} arquivos dela são gravados, desbloqueados, em uma nova pasta dentro da que você escolher. Nada do que já está lá é alterado.",
     "source": "a34f0ed2f93a"
   },
+  "common.the-same-as-going-live-with": {
+    "text": "O mesmo que entrar ao vivo, sem enviar nada para fora. Ninguém pode ver.",
+    "source": "d9ad8172c191"
+  },
   "sheets.dialogs.the-same-for-all-of-them": {
     "text": "Igual para todos",
     "source": "eef1cb1cfa61"
@@ -32330,6 +32810,10 @@
   "engine.the-server-answered-status-where-a": {
     "text": "O servidor respondeu {status} quando uma lista foi solicitada.",
     "source": "5145a8cc61f8"
+  },
+  "common.the-server-closed-this-window-the": {
+    "text": "O servidor fechou esta janela. A cópia mais recente das suas alterações foi guardada.",
+    "source": "f65b45231028"
   },
   "engine.the-server-did-not-accept-the": {
     "text": "O servidor não aceitou o nome de usuário e a senha.",
@@ -32455,6 +32939,14 @@
     "text": "As origens foram abertas somente para leitura; nada nelas foi alterado.",
     "source": "86f0cb858980"
   },
+  "studio.end-card.the-speed-did-not-hold-made": {
+    "text": "A velocidade não se manteve: {made} de {asked} quadros por segundo. Feche outros programas ou escolha um tamanho menor em Configurações.",
+    "source": "358da5a6abdb"
+  },
+  "studio.end-card.the-speed-held-made-of-asked": {
+    "text": "A velocidade se manteve: {made} de {asked} quadros por segundo, a {mbps} Mb/s.",
+    "source": "1aaab719ba15"
+  },
   "review.the-spelling-check-could-not-start": {
     "text": "Não foi possível iniciar a verificação ortográfica.",
     "source": "5ed0ab131866"
@@ -32578,6 +33070,10 @@
   "video.inspector.the-transition-into-this-clip-is": {
     "text": "A transição para este clipe é a entrada dele.",
     "source": "580927f3dd13"
+  },
+  "common.the-trash-is-empty": {
+    "text": "A lixeira está vazia.",
+    "source": "e4ceae891bb3"
   },
   "common.the-two-passwords-are-not-the": {
     "text": "As duas senhas não são iguais.",
@@ -32799,6 +33295,10 @@
     "text": "Não há comentários nesta apresentação.",
     "source": "8c381d208a0d"
   },
+  "common.there-are-no-folders-here": {
+    "text": "Não há pastas aqui.",
+    "source": "745abed4aab4"
+  },
   "shell.there-are-no-other-windows": {
     "text": "Não há outras janelas.",
     "source": "4f4db1f75e78"
@@ -32823,6 +33323,10 @@
     "text": "Já existe uma pasta chamada {name} nesse local.",
     "source": "a6b783d2a832"
   },
+  "common.there-is-a-later-copy-of": {
+    "text": "Há uma cópia posterior de {name} que não foi salva.",
+    "source": "044cc5ef9815"
+  },
   "image.there-is-a-selection-these-change": {
     "text": "Há uma seleção: estes controles alteram somente o que está selecionado, em uma camada própria. Desmarque (Ctrl+D) para alterar a imagem inteira.",
     "source": "dddfc8822eae"
@@ -32838,6 +33342,14 @@
   "engine.there-is-already-a-custom-show": {
     "text": "Já existe uma apresentação personalizada chamada “{name}”.",
     "source": "f41bec4b8848"
+  },
+  "common.there-is-already-a-file-called": {
+    "text": "Já existe um arquivo chamado {name} aqui.",
+    "source": "35dc6a917cc1"
+  },
+  "common.there-is-already-a-folder-called": {
+    "text": "Já existe uma pasta chamada {name} aqui.",
+    "source": "fbbcb10ab7d6"
   },
   "engine.there-is-already-a-worksheet-called": {
     "text": "Já existe uma planilha chamada “{n}”",
@@ -33331,13 +33843,37 @@
     "text": "Este computador não consegue verificar este certificado, pois as câmeras costumam criar os próprios. Confie nele somente se a impressão digital for a que aparece nas configurações da própria câmera.",
     "source": "605ca796b1c8"
   },
+  "studio.live-bar.this-computer-cannot-go-live-yet": {
+    "text": "Este computador ainda não pode entrar ao vivo",
+    "source": "388f3b63dd14"
+  },
+  "studio.live-bar.this-computer-cannot-keep-up-some": {
+    "text": "Este computador não está dando conta. Parte da imagem fica de fora.",
+    "source": "50c5d35d29c4"
+  },
+  "broadcast.live.this-computer-cannot-make-a-live": {
+    "text": "Este computador não consegue fazer uma imagem ao vivo tão grande e tão rápida quanto a escolhida. Consegue fazer uma de 1280 × 720 a 30 quadros por segundo.",
+    "source": "9ed1e6af372c"
+  },
   "broadcast.live.this-computer-cannot-make-the-aac": {
     "text": "Este computador não consegue gerar o som AAC que uma transmissão ao vivo exige.",
     "source": "618259296483"
   },
+  "broadcast.live.this-computer-cannot-make-the-aac-2": {
+    "text": "Este computador não consegue gerar o som AAC que uma transmissão ao vivo exige. Nas Configurações do Windows, abra Recursos opcionais, adicione o Media Feature Pack e reinicie o computador. A gravação funciona como antes.",
+    "source": "be072933931f"
+  },
   "broadcast.live.this-computer-cannot-make-the-h": {
     "text": "Este computador não consegue gerar a imagem H.264 que uma transmissão ao vivo exige.",
     "source": "a62cd6f5be9a"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-2": {
+    "text": "Este computador não consegue gerar a imagem H.264 que uma transmissão ao vivo exige. Atualize o driver da placa gráfica e reinicie o computador. Numa edição N do Windows, adicione antes o Media Feature Pack em Recursos opcionais. A gravação funciona como antes.",
+    "source": "f41d3724f320"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-3": {
+    "text": "Este computador não consegue gerar a imagem H.264 que uma transmissão ao vivo exige. Atualize o driver da placa gráfica e reinicie o computador. A gravação funciona como antes.",
+    "source": "fff401f6a81b"
   },
   "studio.net-camera-words.this-computer-cannot-show-the-cameras": {
     "text": "Este computador não consegue mostrar a imagem H.265 da câmera. Nas configurações da própria câmera, defina o vídeo desta transmissão como H.264.",
@@ -33355,6 +33891,10 @@
     "text": "Este computador não mostra notificações do Rutba Office. O que aguarda ainda é contado no ícone junto ao relógio.",
     "source": "0946a46fa6b1"
   },
+  "broadcast.live.this-computer-has-no-aac-sound": {
+    "text": "Este computador não tem um codificador de som AAC, que toda transmissão ao vivo exige. Transmita de outro computador. A gravação funciona como antes.",
+    "source": "2c202c23e7e6"
+  },
   "studio.this-computer-has-no-keystore-to": {
     "text": "Este computador não tem repositório de chaves para guardar uma senha com segurança, então a câmera é adicionada sem senha.",
     "source": "72d201a958d1"
@@ -33371,9 +33911,21 @@
     },
     "source": "c87bafdc6eef"
   },
+  "studio.window.this-computer-is-on-its-battery": {
+    "text": "Este computador está na bateria. Ligue-o na tomada se for demorar.",
+    "source": "816f4fcbcd2b"
+  },
   "common.this-computer-only": {
     "text": "Somente este computador",
     "source": "601b7ae9d3a9"
+  },
+  "studio.live-bar.this-computer-stays-awake-until-you": {
+    "text": "Este computador fica acordado até você parar. Fechar a tampa ou ficar sem bateria ainda encerra a transmissão.",
+    "source": "fd8f4c02d6ad"
+  },
+  "studio.window.this-computer-stays-awake-until-you": {
+    "text": "Este computador fica acordado até você parar. Fechar a tampa ou ficar sem bateria ainda encerra a gravação.",
+    "source": "0af4adee675c"
   },
   "voices-dialog.this-computer-uses-languages-add-it": {
     "forms": {
@@ -33454,6 +34006,10 @@
   "word.ribbon.this-document-again-in-another-window": {
     "text": "Este documento de novo, em outra janela",
     "source": "81b40297b357"
+  },
+  "common.this-document-had-to-be-closed": {
+    "text": "Este documento teve de ser fechado no servidor. A cópia mais recente das suas alterações foi guardada.",
+    "source": "add87207ebee"
   },
   "engine.this-document-has-never-been-saved": {
     "text": "Este documento nunca foi salvo, então precisa de um nome.",
@@ -33598,6 +34154,10 @@
   "locker.this-folder-is-no-longer-in": {
     "text": "Esta pasta não está mais no Cofre (Locker), então não há com o que comparar a cópia. Ela será sobrescrita e removida. Isso não pode ser desfeito.",
     "source": "016e4d7f2c7a"
+  },
+  "common.this-folder-is-read-only-choose": {
+    "text": "Esta pasta é somente leitura. Escolha outra.",
+    "source": "39ca82441bf4"
   },
   "mail.this-folder-search-only-the-folder": {
     "text": "Esta pasta: pesquisar somente na pasta aberta",
@@ -34059,6 +34619,10 @@
     "text": "A transição deste slide agora está em todos os slides",
     "source": "06a8481a47e7"
   },
+  "broadcast.live-dialog.this-stream-is-part-of-the": {
+    "text": "Esta transmissão agora faz parte da saída ao vivo. Removê-la a interrompe.",
+    "source": "8fe9b572cc29"
+  },
   "video.export.this-system-cannot-record-video": {
     "text": "Este sistema não consegue gravar vídeo.",
     "source": "5e1d9b2ef85b"
@@ -34094,6 +34658,10 @@
   "slides.this-video-plays-in-powerpoint-this": {
     "text": "Este vídeo é reproduzido no PowerPoint; esta janela não consegue mostrar a imagem dele, então ele aparece como um quadro estático.",
     "source": "d7fae08ff39e"
+  },
+  "read-aloud.bar.this-voice-is-slow-on-this": {
+    "text": "Esta voz é lenta neste computador.",
+    "source": "3320630426e9"
   },
   "mail.this-week": {
     "text": "Esta semana",
@@ -34134,6 +34702,10 @@
   "sheets.design.this-workbook-name": {
     "text": "Esta pasta de trabalho: {name}",
     "source": "c3a79b4c98e7"
+  },
+  "common.this-works-in-the-rutba-office": {
+    "text": "Isto funciona no programa de computador Rutba Office. Não faz parte da versão online.",
+    "source": "2f3eb5455a03"
   },
   "calendar.room-desk.this-works-only-while-this-copy": {
     "text": "Isso só funciona enquanto esta cópia do Office estiver aberta neste computador. Enquanto ela estiver fechada, os emails aguardam na Caixa de Entrada da sala e são respondidos quando o Office for aberto novamente.",
@@ -34731,6 +35303,10 @@
     "text": "Treliça",
     "source": "ef64848a4dfe"
   },
+  "studio.end-card.trial-ended": {
+    "text": "Teste encerrado",
+    "source": "ca3e2ae82ec1"
+  },
   "common.triangle": {
     "text": "Triângulo",
     "source": "a0252691b5dc"
@@ -34827,6 +35403,10 @@
     "text": "Tentar novamente",
     "source": "d8b8392e2c54"
   },
+  "common.try-it-first": {
+    "text": "Testar antes",
+    "source": "07cff7eceeb9"
+  },
   "template-gallery.try-other-words": {
     "text": "Tente outras palavras.",
     "source": "2a5ed12cfe24"
@@ -34834,6 +35414,10 @@
   "talk.meeting.try-the-microphone-again": {
     "text": "Tentar usar o microfone novamente",
     "source": "a9a9b0e3cf5e"
+  },
+  "studio.trying-nobody-can-see-this": {
+    "text": "Teste: ninguém vê isto",
+    "source": "aa31cd4427a6"
   },
   "image.insert.tue": {
     "text": "Ter",
@@ -34899,6 +35483,18 @@
     "text": "Desativar o Windows Hello",
     "source": "52ba933205f0"
   },
+  "studio.live-bar.turn-off-the-tall-streams": {
+    "text": "Desligar as transmissões verticais?",
+    "source": "98ff52da21bd"
+  },
+  "studio.live-bar.turn-off-the-wide-streams": {
+    "text": "Desligar as transmissões horizontais?",
+    "source": "05704c35f433"
+  },
+  "studio.live-bar.turn-off-name": {
+    "text": "Desligar {name}?",
+    "source": "855e3180196a"
+  },
   "locker.turn-on-touch-id": {
     "text": "Ativar Touch ID",
     "source": "0269040c7172"
@@ -34927,6 +35523,14 @@
     "text": "Ligar o som da página",
     "source": "d2af1c3fd2d7"
   },
+  "studio.sources-column.turn-name-off": {
+    "text": "Desligar {name}",
+    "source": "1ad657221f37"
+  },
+  "studio.sources-column.turn-name-on": {
+    "text": "Ligar {name}",
+    "source": "52c1d65f4446"
+  },
   "word.drawings.turn-hold-shift-for-steps-of": {
     "text": "Girar: mantenha Shift pressionado para passos de 15°",
     "source": "33a28bd614b9"
@@ -34938,6 +35542,10 @@
   "voices-dialog.turned-off-withdrawn-by-its-makers": {
     "text": "Desativado: retirado pelos criadores",
     "source": "14e4c1da3583"
+  },
+  "studio.live-bar.turning-it-off-stops-this-stream": {
+    "text": "Desligar interrompe esta transmissão. A transmissão geral continua aberta.",
+    "source": "ff02d50542da"
   },
   "colour.names.turquoise": {
     "text": "Turquesa",
@@ -35087,13 +35695,13 @@
     "text": "Digite palavras para encontrá-las em qualquer lugar, inclusive no corpo. Adicione qualquer um destes; clique em um para adicioná-lo à pesquisa.",
     "source": "e72e37f629a5"
   },
-  "studio.spoken-run.type-words-to-show-read-aloud": {
-    "text": "Digite palavras à medida que avança, para mostrar, ler em voz alta ou ambos",
-    "source": "ab4c38c0c662"
-  },
   "video.type-words-to-show-read-aloud": {
     "text": "Digite palavras para mostrar, ler em voz alta ou ambos, no indicador de reprodução",
     "source": "af653107afac"
+  },
+  "studio.more-panel.type-words-and-have-them-shown": {
+    "text": "Digite palavras para mostrá-las, lê-las em voz alta ou ambos",
+    "source": "9e53baf76278"
   },
   "slides.comments.type-your-comment-mentions-someone": {
     "text": "Digite seu comentário… @ menciona alguém",
@@ -35171,13 +35779,13 @@
     "text": "Desfazer / Refazer",
     "source": "49c1588ef595"
   },
-  "studio.keys-list.undo-a-change-made-in-set": {
-    "text": "Desfazer uma alteração feita em Configurar",
-    "source": "9136f48bbaa2"
+  "studio.keys-list.undo-a-change-made-in-arrange": {
+    "text": "Desfazer uma alteração feita em Organizar",
+    "source": "1a58d737576c"
   },
-  "studio.window.undo-a-change-made-in-set": {
-    "text": "Desfazer uma alteração feita em Configurar (Ctrl+Z). As alterações feitas no painel {panel} não são desfeitas.",
-    "source": "4d0e3104348f"
+  "studio.window.undo-a-change-made-in-arrange": {
+    "text": "Desfazer uma alteração feita em Organizar (Ctrl+Z). As alterações feitas no painel {panel} não são desfeitas.",
+    "source": "d95487210fc5"
   },
   "mail.undo-window": {
     "text": "Janela para desfazer",
@@ -35623,6 +36231,10 @@
     "text": "Usar",
     "source": "c36d819e7bc6"
   },
+  "studio.live-bar.use-1280-720": {
+    "text": "Usar 1280 × 720",
+    "source": "3a522c3938e5"
+  },
   "sheets.queries.use-first-row-as-headers": {
     "text": "Usar Primeira Linha como Cabeçalho",
     "source": "c3facef58f6d"
@@ -35722,6 +36334,10 @@
   "studio.record-extras.use-the-screen": {
     "text": "Usar a tela",
     "source": "d1ee28081f95"
+  },
+  "read-aloud.bar.use-the-system-voice": {
+    "text": "Usar a voz do sistema",
+    "source": "53a751acc4cc"
   },
   "mail.use-these-servers": {
     "text": "Usar estes servidores",
@@ -35835,13 +36451,25 @@
     "text": "A versão {version} está pronta. Reinicie para atualizar, ou ela será instalada quando você sair.",
     "source": "597cef31b5bb"
   },
+  "common.version-version-running-in-your-browser": {
+    "text": "Versão {version}, em execução no seu navegador.",
+    "source": "f952730af423"
+  },
   "qrcode.version-version-n-by-n-modules": {
     "text": "Versão {version}, {n} por {n} módulos",
     "source": "062f382fbcf2"
   },
+  "common.versions": {
+    "text": "Versões",
+    "source": "f89ea27036ac"
+  },
   "locker.versions-kept-of-each-file": {
     "text": "Versões mantidas de cada arquivo",
     "source": "d0dadd49eff8"
+  },
+  "common.versions-of-name": {
+    "text": "Versões de {name}",
+    "source": "498bb3f45bb8"
   },
   "common.vertical": {
     "text": "Vertical",
@@ -36211,6 +36839,10 @@
     "text": "O que responde neste endereço não é um fluxo de câmera. Tentando novamente.",
     "source": "87d5fe1b7097"
   },
+  "studio.more-panel.what-each-key-does-here": {
+    "text": "O que cada tecla faz aqui",
+    "source": "cccf049f8b53"
+  },
   "talk.report.what-happened-if-you-want-to": {
     "text": "O que aconteceu, se quiser contar",
     "source": "ad9d5c00cb5e"
@@ -36259,6 +36891,10 @@
     "text": "O que as linhas fazem",
     "source": "573064e5a609"
   },
+  "common.what-the-link-lets-somebody-do": {
+    "text": "O que o link permite fazer",
+    "source": "1c063e3ceca5"
+  },
   "word.dialogs.what-the-table-is": {
     "text": "O que a tabela representa",
     "source": "453e2e17e07c"
@@ -36299,13 +36935,9 @@
     "text": "O que foi exportado",
     "source": "30bb99005008"
   },
-  "studio.record-extras.what-will-be-made": {
-    "text": "O que será criado",
-    "source": "5ad7fe261b80"
-  },
-  "studio.record-extras.what-will-be-made-and-where": {
-    "text": "O que será criado e onde. Altere em Configurações.",
-    "source": "273f81d58814"
+  "common.what-was-not-saved-in-it": {
+    "text": "O que não foi salvo nele será perdido.",
+    "source": "e4f5198ceeda"
   },
   "common.what-you-do-in-a-line": {
     "text": "O que você faz, em uma linha",
@@ -36318,6 +36950,10 @@
   "contacts.what-column-holds": {
     "text": "O que {column} contém",
     "source": "a86d67120618"
+  },
+  "common.what-name-may-do": {
+    "text": "O que {name} pode fazer",
+    "source": "d83bec152d2d"
   },
   "base.people.what-role-may-do-with-table": {
     "text": "O que {role} pode fazer com {table}",
@@ -36386,6 +37022,10 @@
   "template-gallery.where-a-project-stands-progress-milestones": {
     "text": "Em que pé está um projeto: andamento, marcos, riscos e próximos passos",
     "source": "39077b3adc07"
+  },
+  "broadcast.live-dialog.where-do-you-want-to-go": {
+    "text": "Onde você quer entrar ao vivo?",
+    "source": "285a50bca73f"
   },
   "video.inspector.where-it-colours": {
     "text": "Onde colore",
@@ -36478,6 +37118,10 @@
   "base.who-is-in-the-building-passes": {
     "text": "Quem está no prédio, crachás, anfitriões, integração de prestadores de serviço e entregas.",
     "source": "b2307ab3ac50"
+  },
+  "ai-tools.who-is-told": {
+    "text": "Quem é avisado",
+    "source": "f6fa41911eab"
   },
   "talk.server-share.who-may-hold-meetings-on-name": {
     "text": "Quem pode realizar reuniões em {name}",
@@ -36847,6 +37491,10 @@
     "text": "Trabalhar dentro dos aplicativos acima",
     "source": "d04fb4933f0b"
   },
+  "common.work-that-was-not-saved": {
+    "text": "Trabalho que não foi salvo",
+    "source": "6e9b9ec6e1df"
+  },
   "common.workbook": {
     "text": "Pasta de trabalho",
     "source": "26b91175df9d"
@@ -37135,6 +37783,10 @@
     "text": "Você entrou nesta reunião em outro computador.",
     "source": "c2cb6546c29d"
   },
+  "common.you-may-no-longer-change-name": {
+    "text": "Você não pode mais alterar {name}. Use Salvar como para guardar seu trabalho num arquivo novo.",
+    "source": "094bf7eccbc3"
+  },
   "talk.lines.you-named-this-group-title": {
     "text": "Você deu a este grupo o nome {title}",
     "source": "83c1de004ff9"
@@ -37175,6 +37827,10 @@
     "text": "Removeram você desta reunião e você não pode entrar nela de novo.",
     "source": "1b337da7a50e"
   },
+  "common.you-will-not-see-it-any": {
+    "text": "Você deixará de ver isto. Para ter acesso de novo, precisará de um novo convite.",
+    "source": "16a5a7a5a807"
+  },
   "talk-words.you-will-record-this-meeting-on": {
     "text": "Você vai gravar esta reunião no seu computador e pode compartilhar a gravação.",
     "source": "358da48259cf"
@@ -37214,6 +37870,10 @@
   "talk.your-browser-opens-at-auth-rutba": {
     "text": "Seu navegador abre em auth.rutba.io para você entrar, como em todo o Rutba.",
     "source": "991246ea37de"
+  },
+  "common.your-browser-stopped-a-new-tab": {
+    "text": "Seu navegador impediu a abertura de uma nova guia.",
+    "source": "f94c189f5ed7"
   },
   "calendar.invite-card.your-calendar-has-the-new-details": {
     "text": "Seu calendário tem os novos detalhes.",
@@ -37967,6 +38627,10 @@
     "text": "fórmulas, que viram os resultados delas",
     "source": "87296ee2c4f6"
   },
+  "common.from-the-folder-name": {
+    "text": "da pasta {name}",
+    "source": "43c13c668d72"
+  },
   "common.from-format": {
     "text": "de {format}",
     "source": "f7bacffaa6bc"
@@ -37978,6 +38642,10 @@
   "sheets.frozen-panes": {
     "text": "painéis congelados",
     "source": "5b02a5498472"
+  },
+  "ai-tools-dialog.going-live-stays-yours": {
+    "text": "entrar ao vivo continua com você",
+    "source": "ad3fb0d4d78f"
   },
   "word.drawings.group": {
     "text": "grupo",
@@ -39851,6 +40519,22 @@
     },
     "source": "225195d4df31"
   },
+  "ai-tools.count-line-there-is-more-than": {
+    "forms": {
+      "many": "{count} linhas. Há mais do que aparece aqui: role até o fim para ler tudo.",
+      "one": "{count} linha. Há mais do que aparece aqui: role até o fim para ler tudo.",
+      "other": "{count} linhas. Há mais do que aparece aqui: role até o fim para ler tudo."
+    },
+    "source": "0d64ba83e7f7"
+  },
+  "ai-tools.count-line-you-have-reached-the": {
+    "forms": {
+      "many": "{count} linhas. Você chegou ao fim.",
+      "one": "{count} linha. Você chegou ao fim.",
+      "other": "{count} linhas. Você chegou ao fim."
+    },
+    "source": "b929404eedfe"
+  },
   "pdf.redact.count-link": {
     "forms": {
       "many": "{count} de links",
@@ -40979,6 +41663,10 @@
     "text": "{names} não é um arquivo de som ou vídeo, por isso não entrou na lista.",
     "source": "47fb534b82d0"
   },
+  "studio.live-bar.names-will-stop-the-broadcast-stays": {
+    "text": "{names} vai parar. A transmissão continua aberta.",
+    "source": "34919fdb5cb3"
+  },
   "read-aloud.bar.name-added": {
     "text": "{name} (adicionada)",
     "source": "5e0a009f158f"
@@ -41183,6 +41871,10 @@
     "text": "{name} já está realizando o número máximo de reuniões configurado.",
     "source": "39d0e214aab5"
   },
+  "common.name-is-in-my-files": {
+    "text": "{name} está em Meus arquivos.",
+    "source": "1a8cb8cde6d6"
+  },
   "locker.name-is-in-an-older-format": {
     "text": "O arquivo {name} está em um formato antigo. Salvá-lo cria {saved} ao lado dele, na mesma pasta bloqueada.",
     "source": "25f899dbe396"
@@ -41255,6 +41947,10 @@
     "text": "Aberto onde está, somente leitura: {name}. Está sendo indexado para pesquisa.",
     "source": "749ec97c4e3a"
   },
+  "studio.more-panel.name-is-open-open-another-or": {
+    "text": "{name} está aberta. Abra outra ou altere esta.",
+    "source": "db011425b857"
+  },
   "talk.meet-lines.name-is-outside-the-hours-it": {
     "text": "{name} está fora do horário configurado para realizar reuniões.",
     "source": "0fd5a4d65419"
@@ -41274,6 +41970,10 @@
   "pdf.name-is-protected-and-its-pages": {
     "text": "O arquivo {name} está protegido, e as páginas dele ainda não podem ser inseridas.",
     "source": "021690ba29f1"
+  },
+  "common.name-is-read-only-give-another": {
+    "text": "{name} é somente leitura. Dê outro nome.",
+    "source": "8121b7db3058"
   },
   "locker.name-is-ready-to-send": {
     "text": "Pronto para enviar: {name}",
@@ -41318,6 +42018,10 @@
   "talk.meet-lines.name-lets-people-in-you-can": {
     "text": "{name} libera a entrada das pessoas: você poderá entrar assim que essa pessoa estiver na reunião.",
     "source": "a94d45e86dc5"
+  },
+  "common.name-may-now-be-open-for": {
+    "text": "{name} pode estar aberto para edição em outro lugar agora. Use Salvar como para manter suas alterações num arquivo novo.",
+    "source": "9e1d48e3b82d"
   },
   "talk.meet-lines.name-must-be-updated-before-it": {
     "text": "{name} precisa de uma atualização antes de realizar reuniões.",
@@ -41851,6 +42555,18 @@
     "text": "{sender} adicionado a Remetentes Confiáveis",
     "source": "ba44aad0cc85"
   },
+  "mail.sender-is-a-safe-sender-but": {
+    "text": "{sender} é um remetente confiável, mas o servidor de e-mail não registrou nenhuma verificação de que esta mensagem veio dele, então a Proteção continua ativada.",
+    "source": "7152d3b63e81"
+  },
+  "mail.sender-is-a-safe-sender-but-2": {
+    "text": "{sender} é um remetente confiável, mas as verificações do servidor de e-mail passaram para outro endereço, não para o deste remetente, então a Proteção continua ativada.",
+    "source": "b2d28b0e5dc2"
+  },
+  "mail.sender-is-a-safe-sender-but-3": {
+    "text": "{sender} é um remetente confiável, mas esta mensagem não passou nas verificações de remetente do servidor de e-mail, então a Proteção continua ativada.",
+    "source": "727f5102e117"
+  },
   "sheets.sheet-is-protected-locked-cells-take": {
     "text": "A planilha {sheet} está protegida: as células bloqueadas não aceitam edições.",
     "source": "594b0cdf2a12"
@@ -41947,6 +42663,14 @@
     "text": "{type} (reproduzido como {fallback})",
     "source": "991e681df1b4"
   },
+  "common.used-of-total-used": {
+    "text": "{used} de {total} usados",
+    "source": "86be292e903c"
+  },
+  "common.used-used": {
+    "text": "{used} usados",
+    "source": "ba2df5e9f5c2"
+  },
   "base.user-at-host-database-database": {
     "text": "{user} em {host}, banco de dados {database}.",
     "source": "264f174b9c34"
@@ -41974,6 +42698,14 @@
   "talk.lines.who-cannot-be-put-in-any": {
     "text": "Não é possível colocar {who} em mais grupos.",
     "source": "0f22eeabe17d"
+  },
+  "common.who-invites-you-to-edit-name": {
+    "text": "{who} convida você a editar {name}",
+    "source": "2cb41b1f6c00"
+  },
+  "common.who-invites-you-to-view-name": {
+    "text": "{who} convida você a ver {name}",
+    "source": "20e72ba79254"
   },
   "talk.lines.who-left-this-group": {
     "text": "{who} saiu deste grupo",

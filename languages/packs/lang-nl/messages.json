@@ -766,6 +766,14 @@
     "text": "Nieuw certificaat voor dit adres. Gebruik het alleen als het gewijzigd is gemeld. Uitgegeven door {issuer}, vingerafdruk {thumbprint}.",
     "source": "03ccc7299849"
   },
+  "talk.a-draft-from-an-ai-app": {
+    "text": "Er wacht een concept van een AI-app. Wat je hebt getypt blijft staan.",
+    "source": "9d3ffb4148a0"
+  },
+  "talk.a-draft-from-an-ai-app-2": {
+    "text": "Een concept van een AI-app. Niet verzonden: lees het voor je het verzendt.",
+    "source": "d082631f3aa3"
+  },
   "engine.a-drawing-in-line-with-the": {
     "text": "Een tekening in de tekstregel kan niet worden gegroepeerd. Geef elke tekening eerst een terugloop (Indeling → Tekstterugloop).",
     "source": "8743a830e6cf"
@@ -1440,6 +1448,10 @@
     "text": "Duur stilstaand beeld",
     "source": "5072abcdd14f"
   },
+  "studio.more-panel.a-still-of-the-picture-kept": {
+    "text": "Een stilstaand beeld, bewaard bij je opnamen",
+    "source": "688a602cf940"
+  },
   "engine.a-style-can-be-linked-to": {
     "text": "Een stijl kan maar aan één niveau worden gekoppeld.",
     "source": "520ee2613122"
@@ -1626,6 +1638,14 @@
   "base.ai-tools.ai-tools-for-name": {
     "text": "AI-tools voor {name}",
     "source": "ace76f3fb0ec"
+  },
+  "ai-tools.ai-tools-may-also-ask-to": {
+    "text": "AI-tools mogen ook vragen om een bericht te verzenden of een vergaderkoppeling te maken. Je ziet elk verzoek eerst.",
+    "source": "0bf8cc4fbff2"
+  },
+  "ai-tools.ai-tools-may-also-put-words": {
+    "text": "AI-tools mogen ook tekst als concept in een berichtvak zetten, die jij leest en verzendt.",
+    "source": "b6397d8c1cd1"
   },
   "ai-tools.ai-tools-on-for-this-session": {
     "text": "AI-tools aan voor deze sessie; geen AI-app verbonden. Klik om te wijzigen.",
@@ -2215,6 +2235,14 @@
     "text": "Toevoegen uit bestand…",
     "source": "ca82b661b3c0"
   },
+  "common.add-from-this-computer": {
+    "text": "Toevoegen van deze computer",
+    "source": "d5c477d26df4"
+  },
+  "talk.add-it-below": {
+    "text": "Eronder toevoegen",
+    "source": "446bd0920e1f"
+  },
   "packs-dialog.add-it-with-add-or-remove": {
     "text": "Voeg het toe via Apps toevoegen of verwijderen; actief na de volgende start.",
     "source": "c20c225b6f73"
@@ -2551,9 +2579,9 @@
     "text": "Adressen, gescheiden door komma's. Bij opslaan met mensen op de lijst krijg je een bericht met de uitnodiging als bijlage.",
     "source": "a3a16a162304"
   },
-  "broadcast.live-dialog.adds-two-streams-the-wide-one": {
-    "text": "Voegt twee streams toe: de brede met deze sleutel en een staande. Het platform geeft elk een eigen sleutel: voeg de sleutel voor de staande toe via Mijn streams.",
-    "source": "789084b8b111"
+  "broadcast.live-dialog.adds-two-streams-one-wide-and": {
+    "text": "Voegt twee streams toe, een liggende en een staande. {platform} geeft elk een eigen sleutel.",
+    "source": "fffd0f4a0965"
   },
   "sheets.dialogs.add": {
     "text": "Toevoegen…",
@@ -2646,6 +2674,10 @@
   "slides.ribbon.after": {
     "text": "Na:",
     "source": "13f844407f91"
+  },
+  "studio.end-card.again": {
+    "text": "Opnieuw",
+    "source": "f72894d8fbb3"
   },
   "calendar.agenda": {
     "text": "Agenda",
@@ -3010,6 +3042,10 @@
     "text": "Ook",
     "source": "3edc274f12ee"
   },
+  "ai-tools.also-in-the-file": {
+    "text": "Ook in het bestand",
+    "source": "83fbc9bc6125"
+  },
   "studio.settings-dialog.also-keep-the-screen-camera-and": {
     "text": "Ook scherm, camera en geluid apart houden, als lagen in Video",
     "source": "fe0ea013eeab"
@@ -3098,6 +3134,10 @@
     "text": "Een AI-app wil dit doen",
     "source": "eb649e8df174"
   },
+  "ai-tools.an-ai-app-wants-to-make": {
+    "text": "Een AI-app wil een vergaderkoppeling maken",
+    "source": "c9f814edc7be"
+  },
   "ai-tools.an-ai-app-wants-to-send": {
     "text": "Een AI-app wil deze uitnodiging verzenden",
     "source": "f323fbcb05db"
@@ -3105,6 +3145,10 @@
   "ai-tools.an-ai-app-wants-to-send-2": {
     "text": "Een AI-app wil dit bericht verzenden",
     "source": "5f36247bfc81"
+  },
+  "ai-tools.an-ai-app-wants-to-send-3": {
+    "text": "Een AI-app wil dit bericht in Talk verzenden",
+    "source": "a97181b1c425"
   },
   "ai-tools.an-ai-app-wants-to-write": {
     "text": "Een AI-app wil dit naar een database-engine schrijven",
@@ -4145,6 +4189,14 @@
     "text": "Naar 100%",
     "source": "89fc360f012e"
   },
+  "studio.window.back-to-live": {
+    "text": "Terug naar Live",
+    "source": "5ae1fe13bb65"
+  },
+  "studio.window.back-to-record": {
+    "text": "Terug naar Opnemen",
+    "source": "b0a0b890653f"
+  },
   "base.people.back-to-my-own-view": {
     "text": "Terug naar mijn weergave",
     "source": "3927a537e49f"
@@ -4156,6 +4208,10 @@
   "pictures.back-to-the-folder-esc": {
     "text": "Terug naar de map (Esc)",
     "source": "aa23bc700af4"
+  },
+  "studio.end-card.back-to-the-picture-ready-for": {
+    "text": "Terug naar het beeld, klaar voor nog een",
+    "source": "1a1a8a62ac22"
   },
   "contacts.back-to-your-contacts": {
     "text": "Terug naar je contactpersonen",
@@ -4733,6 +4789,10 @@
     "text": "Voor tekst plaatsen",
     "source": "b01fa4d5591c"
   },
+  "studio.more-panel.bring-people-in-from-a-talk": {
+    "text": "Mensen uit een Talk-gesprek erbij halen",
+    "source": "835df721e808"
+  },
   "common.bring-to-front": {
     "text": "Naar voorgrond",
     "source": "ce67c6954ace"
@@ -4740,6 +4800,10 @@
   "slides.bring-to-front": {
     "text": "Naar voorgrond",
     "source": "520cdb7e4609"
+  },
+  "studio.end-card.broadcast-ended": {
+    "text": "Uitzending beëindigd",
+    "source": "f3ac3dc5ab4f"
   },
   "object-insert.browse": {
     "text": "Bladeren",
@@ -5078,6 +5142,14 @@
   "voices-dialog.can-be-added-when-this-computer": {
     "text": "Kan worden toegevoegd als deze computer online is",
     "source": "030abf4e9f18"
+  },
+  "common.can-edit": {
+    "text": "Kan bewerken",
+    "source": "5abe9e1fbc5b"
+  },
+  "common.can-view": {
+    "text": "Kan bekijken",
+    "source": "151dc282a69e"
   },
   "common.can-down": {
     "text": "Blik: omlaag",
@@ -5700,6 +5772,10 @@
     "text": "Chinees (vereenvoudigd)",
     "source": "237635fca547"
   },
+  "studio.bottom-bar.choose": {
+    "text": "Kiezen",
+    "source": "c7f937836f5d"
+  },
   "pdf.fields.choose-another": {
     "text": "Een andere kiezen…",
     "source": "3963347885c9"
@@ -5711,6 +5787,10 @@
   "pdf.choose-pdfs": {
     "text": "PDF's kiezen",
     "source": "92b741211dd2"
+  },
+  "common.choose-save-as-pdf-in-the": {
+    "text": "Kies tot slot Opslaan als pdf in het afdrukvenster van de browser.",
+    "source": "cec5b7986430"
   },
   "pdf.fields.choose-a-picture": {
     "text": "Afbeelding kiezen…",
@@ -5859,6 +5939,10 @@
   "video.ribbon.choose-one": {
     "text": "Kies er een",
     "source": "0b24aed53ab6"
+  },
+  "broadcast.live-dialog.choose-one-and-paste-its-stream": {
+    "text": "Kies er een en plak de streamsleutel. Er kunnen altijd meer bij, en ze gaan allemaal tegelijk de lucht in.",
+    "source": "e39b9a43acff"
   },
   "apps-choice.choose-one-app-at-least": {
     "text": "Kies minstens één app.",
@@ -7086,6 +7170,10 @@
     "text": "De opmaak hier kopiëren naar de volgende selectie",
     "source": "385e4d1fba79"
   },
+  "common.copy-the-link": {
+    "text": "Koppeling kopiëren",
+    "source": "53132f004487"
+  },
   "studio.guests.copy-the-meeting-link": {
     "text": "Koppeling kopiëren",
     "source": "dcf78a0af22e"
@@ -8141,6 +8229,10 @@
     "text": "Map verwijderen…",
     "source": "1058d3b9f3b8"
   },
+  "common.delete-for-good": {
+    "text": "Definitief verwijderen",
+    "source": "1c92e637ec2b"
+  },
   "image.delete-inside-the-selection": {
     "text": "Binnen de selectie verwijderen",
     "source": "753c8d4eb9ee"
@@ -8304,6 +8396,10 @@
   "sheets.delete-name": {
     "text": "{name} verwijderen",
     "source": "3cf8146e529f"
+  },
+  "common.delete-name-for-good": {
+    "text": "{name} definitief verwijderen?",
+    "source": "47b5dc4781a8"
   },
   "studio.delete-name": {
     "text": "{name} verwijderen?",
@@ -8512,6 +8608,10 @@
     "text": "Hulpprogramma's voor ontwikkelaars",
     "source": "85c1562cd9ce"
   },
+  "common.development-server-no-sign-in-this": {
+    "text": "Ontwikkelserver: geen aanmelding, alleen deze computer.",
+    "source": "8e164d41cb7d"
+  },
   "common.diagonal-brick": {
     "text": "Diagonale bakstenen",
     "source": "4f20dca8df66"
@@ -8576,13 +8676,33 @@
     "text": "Verwerpen",
     "source": "eb1a70e39274"
   },
+  "common.discard-it": {
+    "text": "Verwerpen",
+    "source": "b5d2509bcc41"
+  },
+  "talk.discard-the-draft": {
+    "text": "Concept verwerpen",
+    "source": "9ae7e2edc7f4"
+  },
   "image.discard-the-mark": {
     "text": "Markering verwerpen",
     "source": "d9da8058ca46"
   },
+  "common.discard-this-copy": {
+    "text": "Deze kopie verwerpen?",
+    "source": "69ef8f12d822"
+  },
   "image.discard-the-mark-being-drawn-esc": {
     "text": "Verwerpen: de markering die wordt getekend (Esc)",
     "source": "b470c559e7d0"
+  },
+  "ai-tools-dialog.disconnect": {
+    "text": "Verbinding verbreken",
+    "source": "acfc5be785a9"
+  },
+  "ai-tools-dialog.disconnect-every-app-listed-they-may": {
+    "text": "De verbinding met alle vermelde apps verbreken. Ze kunnen opnieuw verbinden zolang de hulpmiddelen aan staan.",
+    "source": "3a03e54bba46"
   },
   "common.dismiss": {
     "text": "Negeren",
@@ -9739,6 +9859,10 @@
     "text": "Vergadering voor iedereen beëindigen?",
     "source": "da7516896163"
   },
+  "ai-tools-dialog.end-this-connection-the-app-may": {
+    "text": "Deze verbinding beëindigen. De app kan opnieuw verbinden zolang de hulpmiddelen aan staan.",
+    "source": "c77ddb9acf7f"
+  },
   "calendar.end-time": {
     "text": "Eindtijd",
     "source": "2e46006a5eeb"
@@ -10184,6 +10308,10 @@
   "video.inspector.everything-under-it": {
     "text": "Alles eronder",
     "source": "fab977609714"
+  },
+  "studio.properties.exact-place": {
+    "text": "Exacte plaats",
+    "source": "b6a552c99414"
   },
   "word.references.example": {
     "text": "Voorbeeld:",
@@ -10644,6 +10772,10 @@
   "image.file-size": {
     "text": "Bestandsgrootte",
     "source": "ff0442941bd8"
+  },
+  "common.file-type": {
+    "text": "Bestandstype",
+    "source": "ea1df05210c2"
   },
   "locker.file-types": {
     "text": "Bestandstypen",
@@ -11328,13 +11460,13 @@
     "text": "Spreker volgen",
     "source": "4cfa66ea8839"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-microphone": {
-    "text": "Spreker volgen heeft voor elke persoon een microfoon nodig. Voeg eerst de microfoons toe in Instellen.",
-    "source": "0ed3568284a6"
+  "studio.follow-pair.follow-the-speaker-needs-a-microphone-2": {
+    "text": "Spreker volgen heeft voor elke persoon een microfoon nodig. Voeg eerst de microfoons toe in Schikken.",
+    "source": "e606360ec378"
   },
-  "studio.follow-pair.follow-the-speaker-needs-a-shot": {
-    "text": "Spreker volgen heeft een beeld van elke persoon nodig. Maak er eerst een in Instellen.",
-    "source": "07fc69f3ea52"
+  "studio.follow-pair.follow-the-speaker-needs-a-shot-2": {
+    "text": "Spreker volgen heeft een beeld van elke persoon nodig. Maak er eerst een in Schikken.",
+    "source": "d7f25b62a353"
   },
   "studio.tall-frame.follow-the-wide-again": {
     "text": "Weer het brede beeld volgen",
@@ -11900,6 +12032,10 @@
     "text": "Uit de bron",
     "source": "81519979cbb6"
   },
+  "common.from-this-computer": {
+    "text": "Van deze computer",
+    "source": "33bfa89d0595"
+  },
   "calendar.from-address": {
     "text": "Van {address}",
     "source": "6d066bb09cc4"
@@ -12040,6 +12176,14 @@
     "text": "GitHub heeft de controle voorlopig geweigerd. Probeer het over een uur opnieuw.",
     "source": "607e298f1b12"
   },
+  "common.give-it-a-name-first": {
+    "text": "Geef eerst een naam.",
+    "source": "22e2137ff72d"
+  },
+  "common.give-the-file-a-name": {
+    "text": "Geef het bestand een naam.",
+    "source": "3febfed6fc17"
+  },
   "talk-words.give-the-meeting-a-name": {
     "text": "Geef de vergadering een naam.",
     "source": "ca0cc479b89e"
@@ -12111,6 +12255,10 @@
   "common.go-live": {
     "text": "Live gaan",
     "source": "a9f690169703"
+  },
+  "broadcast.live-dialog.go-live-on-platform": {
+    "text": "Live gaan op {platform}",
+    "source": "7d2c21203b97"
   },
   "home.go-live-to-the-places-you": {
     "text": "Live gaan: naar de plekken waar je naartoe streamt, vanuit Live-uitzending (Live Broadcast)",
@@ -12195,6 +12343,22 @@
   "sheets.ribbon.good": {
     "text": "Goed",
     "source": "c939327ca16d"
+  },
+  "common.good-for-30-days": {
+    "text": "30 dagen geldig",
+    "source": "5c26e1e635ba"
+  },
+  "common.good-for-a-day": {
+    "text": "Een dag geldig",
+    "source": "f06aacca48fe"
+  },
+  "common.good-for-a-week": {
+    "text": "Een week geldig",
+    "source": "dbb17bb41a52"
+  },
+  "common.good-until-date": {
+    "text": "Geldig tot {date}",
+    "source": "69c386cc4562"
   },
   "template-gallery.grade-book": {
     "text": "Cijferlijst",
@@ -13071,6 +13235,10 @@
     "text": "Hoe lang elke afbeelding wordt getoond",
     "source": "9d8167990ee9"
   },
+  "common.how-long-the-link-is-good": {
+    "text": "Hoelang de koppeling geldig is",
+    "source": "5e0a4a22de32"
+  },
   "slides.presenter.how-long-you-have-been-talking": {
     "text": "Hoe lang je al aan het woord bent",
     "source": "8fbaa3a70084"
@@ -13246,6 +13414,14 @@
   "word.mailings.if-items-in-your-address-block": {
     "text": "Als items in je adresblok ontbreken of in de verkeerde volgorde staan, gebruik je Velden koppelen om de juiste kolommen uit je lijst aan te wijzen.",
     "source": "02a498c83ad3"
+  },
+  "common.if-you-accept-who-sees-your": {
+    "text": "Als je accepteert, ziet {who} je naam.",
+    "source": "c38fc61616ad"
+  },
+  "common.if-you-dont-save-your-changes": {
+    "text": "Als je niet opslaat, gaan je wijzigingen verloren.",
+    "source": "e8df46decb7d"
   },
   "shell.main.if-you-dont-save-your-changes": {
     "text": "Als je niet opslaat, gaan je wijzigingen verloren.",
@@ -13551,10 +13727,6 @@
   "sheets.dialogs.in-range-a-row-that-repeats": {
     "text": "In {range} wordt een rij verwijderd die in elke aangevinkte kolom gelijk is aan een eerdere rij. De eerste van elk blijft staan.",
     "source": "ac1519f6f42d"
-  },
-  "studio.shared.in-seconds-s": {
-    "text": "Over {seconds} s",
-    "source": "409d14fcc4e2"
   },
   "mail.inbox": {
     "text": "Postvak IN",
@@ -14456,6 +14628,10 @@
     "text": "Het wordt een gewoon bestand op dezelfde plek, en de eerdere versies die de Kluis (Locker) ervan bewaarde, worden verwijderd. Je kunt het weer vergrendelen wanneer je maar wilt.",
     "source": "edc5654cc244"
   },
+  "common.it-cannot-be-brought-back": {
+    "text": "Terughalen kan niet.",
+    "source": "00c921389cb6"
+  },
   "locker.it-cannot-be-checked-or-restored": {
     "text": "Het kan niet worden gecontroleerd of hersteld. Verwijderen?",
     "source": "e9d50f1e317d"
@@ -14898,6 +15074,10 @@
     "text": "Deze instellingen bewaren in de werkmap",
     "source": "105699cc6ad7"
   },
+  "studio.more-panel.keep-this-arrangement-under-a-name": {
+    "text": "Deze opstelling onder een naam bewaren, of een bewaarde openen",
+    "source": "03b9b7c2c113"
+  },
   "word.dialogs.keep-this-row-on-one-page": {
     "text": "Deze rij op één pagina houden: niet over pagina's afbreken",
     "source": "770551342505"
@@ -15274,6 +15454,10 @@
     "text": "Later in de voorstelling",
     "source": "b84ce13bd310"
   },
+  "mail.later-messages-from-entry-open-with": {
+    "text": "Latere berichten van {entry} openen met Beveiliging uit zolang dit in je lijst met veilige afzenders staat.",
+    "source": "33a507d7f15e"
+  },
   "mail.compose.later-today-9pm": {
     "text": "Later vandaag, 21:00",
     "source": "1c66a953a2b9"
@@ -15441,9 +15625,17 @@
     "text": "Deze groep verlaten?",
     "source": "4ed01b5a99b2"
   },
+  "common.leave-name": {
+    "text": "{name} verlaten?",
+    "source": "0dc8972f0d9a"
+  },
   "talk.meeting.leave-or-end-the-meeting-for": {
     "text": "Verlaten, of de vergadering voor iedereen beëindigen?",
     "source": "f2d3c9b9f154"
+  },
+  "common.leave": {
+    "text": "Verlaten...",
+    "source": "77c42545a08f"
   },
   "common.left": {
     "text": "Links",
@@ -15900,6 +16092,14 @@
     "text": "Koppelen aan een bestand of webadres",
     "source": "648fd24647a0"
   },
+  "common.link-to-edit": {
+    "text": "Koppeling om te bewerken",
+    "source": "40c1b1651930"
+  },
+  "common.link-to-view": {
+    "text": "Koppeling om te bekijken",
+    "source": "535e2cea9b0f"
+  },
   "slides.ribbon.link-a-web-address-on-the": {
     "text": "Koppeling: een webadres op de tekst van de vorm (Ctrl+K); Ctrl+klik volgt hem",
     "source": "da8709d67bb4"
@@ -16040,6 +16240,10 @@
     "text": "Selectie laden: de selectie waaruit deze laag is gemaakt, zodat de tabbladen Aanpassen en Filters hem opnieuw wijzigen",
     "source": "7c9f71bf7487"
   },
+  "common.load-again": {
+    "text": "Opnieuw laden",
+    "source": "d62bc4a3f39c"
+  },
   "mail.accounts-bulk.load-from-a-file": {
     "text": "Uit een bestand laden…",
     "source": "1e922b491a34"
@@ -16147,6 +16351,10 @@
   "locker.locked-folders": {
     "text": "Vergrendelde mappen",
     "source": "12c075e146b9"
+  },
+  "studio.window.locked-while-you-try-it": {
+    "text": "Vergrendeld tijdens de test",
+    "source": "dc2c2b2127a0"
   },
   "locker.locked-in-n-pieces": {
     "text": "Vergrendeld, in {n} delen",
@@ -16544,6 +16752,14 @@
     "text": "Mijn Locker-map maken",
     "source": "25171aa5fd09"
   },
+  "common.make-the-folder": {
+    "text": "Map maken",
+    "source": "596068fa57c3"
+  },
+  "ai-tools.make-the-link": {
+    "text": "Koppeling maken",
+    "source": "7fc4275c264a"
+  },
   "locker.make-the-locker": {
     "text": "De locker maken",
     "source": "74f0ca821f4e"
@@ -16555,6 +16771,10 @@
   "word.ribbon.make-this-paragraph-a-heading-so": {
     "text": "Maak van deze alinea een kop, zodat hij in de inhoudsopgave verschijnt",
     "source": "014f8a415de8"
+  },
+  "common.make-this-the-newest": {
+    "text": "Tot nieuwste maken",
+    "source": "8778ac4b134c"
   },
   "locker.make-your-locker": {
     "text": "Je locker maken",
@@ -17447,6 +17667,10 @@
     "text": "Met meer correctie scant de code nog als een deel bedekt of versleten is, maar de code wordt wel dichter.",
     "source": "584df988caa7"
   },
+  "common.more-files": {
+    "text": "Meer bestanden",
+    "source": "59413092d39d"
+  },
   "broadcast.live-dialog.more-for-name": {
     "text": "Meer voor {name}",
     "source": "f608d3348f5f"
@@ -17591,6 +17815,10 @@
     "text": "Iets omlaag duwen",
     "source": "7be06cbf597a"
   },
+  "common.move-here": {
+    "text": "Hierheen verplaatsen",
+    "source": "56f124777749"
+  },
   "mail.move-it-to-drafts": {
     "text": "Verplaatsen naar Concepten",
     "source": "067dc5ab9955"
@@ -17678,6 +17906,14 @@
     },
     "source": "ac8833104934"
   },
+  "common.move-name": {
+    "text": "{name} verplaatsen",
+    "source": "1b03e9d88da7"
+  },
+  "studio.window.move-size-and-add-what-is": {
+    "text": "Verplaats, schaal en voeg toe wat in het beeld staat (Ctrl+1)",
+    "source": "462c3aa674b3"
+  },
   "base.forms.move-size-take-off-and-put": {
     "text": "De velden verplaatsen, van grootte veranderen, weghalen en terugzetten, en hun labels een andere naam geven",
     "source": "0dfa7a469a22"
@@ -17709,6 +17945,10 @@
   "video.inspector.movement-point-n-of-count": {
     "text": "Bewegingspunt {n} van {count}",
     "source": "6c8a82fa5a25"
+  },
+  "common.move-2": {
+    "text": "Verplaatsen…",
+    "source": "cd799da3521d"
   },
   "video.export.moving-the-film-into-place": {
     "text": "Film op zijn plaats zetten…",
@@ -17796,6 +18036,10 @@
   "talk.invite.my-email-app": {
     "text": "Mijn e-mailapp",
     "source": "c7aaaf0507c4"
+  },
+  "common.my-files": {
+    "text": "Mijn bestanden",
+    "source": "985698b7b5c4"
   },
   "studio.window.my-live-setup": {
     "text": "Mijn live-opstelling",
@@ -18459,6 +18703,10 @@
     "text": "Volgende pagina (Page Down)",
     "source": "b4b926fb53d0"
   },
+  "studio.flip-strip.next-picture": {
+    "text": "Volgende afbeelding",
+    "source": "f63910e23254"
+  },
   "common.next-record": {
     "text": "Volgend record",
     "source": "72366533fb26"
@@ -18490,6 +18738,10 @@
   "slides.ribbon.next-there-are-no-comments-in": {
     "text": "Volgende: geen opmerkingen in deze presentatie",
     "source": "c7107bc05455"
+  },
+  "studio.more-panel.next-take-cut-or-fade-and": {
+    "text": "Volgende, Take, Knippen of Vervagen en Auto: een scène zien voor die live gaat",
+    "source": "3e303ef79617"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "Volgende: klik {step} van {clicks}",
@@ -18679,6 +18931,10 @@
     "text": "Geen bewaakte cellen",
     "source": "345e7ac37028"
   },
+  "mail.no-certificate-for-this-address-on": {
+    "text": "Geen certificaat voor dit adres op deze computer. Importeer het, of zet Ondertekenen en Versleutelen uit om te verzenden.",
+    "source": "a2557a848979"
+  },
   "word.restrict.no-changes-read-only": {
     "text": "Geen wijzigingen (alleen-lezen)",
     "source": "839285d44f0f"
@@ -18735,6 +18991,10 @@
     "text": "Nog geen opmerkingen. Nieuwe opmerking start er een op de actieve cel.",
     "source": "bd616c574584"
   },
+  "common.no-connection-to-the-server-your": {
+    "text": "Geen verbinding met de server. Je wijzigingen worden verzonden als die terug is.",
+    "source": "0fffe4f9639c"
+  },
   "contacts.no-contacts-yet": {
     "text": "Nog geen contactpersonen",
     "source": "20e708a4bf22"
@@ -18750,6 +19010,10 @@
   "studio.guests.no-copy-is-kept-while-this": {
     "text": "Er wordt geen kopie bewaard zolang deze vergadering hier is. De deelnemers weten dat ze live wordt gestreamd, niet dat ze wordt opgenomen.",
     "source": "40fd5ed74db7"
+  },
+  "studio.end-card.no-copy-was-kept-on-this": {
+    "text": "Geen kopie op deze pc bewaard.",
+    "source": "362cdae6177a"
   },
   "slides.custom-shows.no-custom-shows-yet-new-makes": {
     "text": "Nog geen aangepaste voorstellingen. Nieuw maakt er een.",
@@ -18811,9 +19075,21 @@
     "text": "Er is geen bestand opgegeven om te hernoemen.",
     "source": "e3913be888bb"
   },
+  "common.no-files-here": {
+    "text": "Hier zijn geen bestanden.",
+    "source": "6a8040c4737e"
+  },
   "locker.no-files-match-that-search": {
     "text": "Geen bestanden voldoen aan die zoekopdracht",
     "source": "65e370db68e3"
+  },
+  "common.no-files-match": {
+    "text": "Geen bestanden gevonden.",
+    "source": "2ccf94bf0ca2"
+  },
+  "common.no-files-yet-start-a-new": {
+    "text": "Nog geen bestanden. Begin een nieuw of voeg er een van deze computer toe.",
+    "source": "0782d22c8014"
   },
   "common.no-fill-2": {
     "text": "Geen opvulling",
@@ -18870,6 +19146,10 @@
   "inspect.no-items-were-found": {
     "text": "Er zijn geen items gevonden.",
     "source": "8731ac39925e"
+  },
+  "studio.live-bar.no-key-yet": {
+    "text": "Nog geen sleutel",
+    "source": "395c854050cd"
   },
   "ui.proofing.no-language-matches": {
     "text": "Geen taal gevonden.",
@@ -19007,6 +19287,10 @@
     "text": "Geen afbeelding geopend",
     "source": "a8f0d10fd41e"
   },
+  "studio.flip-strip.no-pictures": {
+    "text": "Geen afbeeldingen",
+    "source": "f1ceafd07826"
+  },
   "slides.album.no-pictures-yet-file-disk-adds": {
     "text": "Nog geen afbeeldingen. Bestand/schijf… voegt ze toe.",
     "source": "0d22e5d1bafa"
@@ -19131,6 +19415,10 @@
     "text": "Geen geluid",
     "source": "0c08def0624f"
   },
+  "studio.end-card.no-sound-was-sent": {
+    "text": "Geen geluid verzonden.",
+    "source": "265c621eadde"
+  },
   "word.references.no-sources-in-this-document-yet": {
     "text": "Nog geen bronnen in dit document. Kopieer er een of maak een nieuwe.",
     "source": "f69b533ab84a"
@@ -19251,6 +19539,10 @@
     "text": "Verder kan niemand er een vergadering op houden.",
     "source": "2e4dc764891f"
   },
+  "common.nobody-else-has-this": {
+    "text": "Niemand anders heeft dit.",
+    "source": "dd148b138112"
+  },
   "studio.guests.nobody-here-yet": {
     "text": "Nog niemand hier",
     "source": "a142ffa894ef"
@@ -19282,6 +19574,10 @@
   "mail.dialogs.nobody-yet": {
     "text": "Nog niemand",
     "source": "aca294641f54"
+  },
+  "ai-tools.nobody-the-link-is-given-to": {
+    "text": "Niemand. De koppeling gaat naar de AI-app die erom vroeg.",
+    "source": "b7aade908afb"
   },
   "image.words.noir": {
     "text": "Noir",
@@ -19394,6 +19690,10 @@
   "studio.not-available": {
     "text": "Niet beschikbaar",
     "source": "67a926f7008e"
+  },
+  "common.not-available-to-you": {
+    "text": "Niet beschikbaar voor jou.",
+    "source": "c17a2536fdf2"
   },
   "pictures.batch.not-converted": {
     "text": "Niet omgezet",
@@ -19666,6 +19966,10 @@
     "text": "Er is niets gewijzigd. Als je doorgaat, wordt elk ander bestand ontgrendeld, blijven deze vergrendeld en blijft het sleutelbestand in de map, zodat ze later nog kunnen worden geopend.",
     "source": "5a7ad732e9c1"
   },
+  "studio.live-bar.nothing-has-been-heard-in-the": {
+    "text": "Al een tijdje is er in de uitzending niets te horen.",
+    "source": "312ef399627e"
+  },
   "word.dialogs.nothing-has-been-marked-up-in": {
     "text": "In dit document is niets gemarkeerd.",
     "source": "6be05f270659"
@@ -19730,6 +20034,10 @@
     "text": "Er staat deze maand niets in de agenda.",
     "source": "ad79258a7f33"
   },
+  "studio.live-bar.nothing-is-reaching-names-the-internet": {
+    "text": "Er komt niets aan bij {names}. De internetverbinding is weg; er wordt vanzelf opnieuw geprobeerd.",
+    "source": "b18ab40c3d6c"
+  },
   "voices-dialog.nothing-is-removed-each-comes-back": {
     "text": "Er wordt niets verwijderd. Elk onderdeel komt vanzelf terug zodra de versie ervan voor {version} klaar is.",
     "source": "48739878031b"
@@ -19749,6 +20057,10 @@
   "mail.nothing-is-waiting": {
     "text": "Er wacht niets.",
     "source": "ca4fb9abe74f"
+  },
+  "studio.end-card.nothing-left-this-computer-so-your": {
+    "text": "Er heeft niets deze computer verlaten, dus je internetlijn is niet getest.",
+    "source": "6a84e37c97ac"
   },
   "sheets.find-names.nothing-left-to-replace": {
     "text": "Niets meer te vervangen.",
@@ -19861,6 +20173,10 @@
   "notify-dialog.notifications-from-rutba-office-are-turned": {
     "text": "Meldingen van Rutba Office zijn uitgeschakeld in Windows. Zet ze aan in Windows-instellingen, onder Systeem, Meldingen, Rutba Office.",
     "source": "e19167006214"
+  },
+  "common.now": {
+    "text": "Huidige",
+    "source": "fe18013d93d2"
   },
   "slides.slide-size.now-width-by-height-cm-everything": {
     "text": "Nu {width} bij {height} cm. Alles op de dia's is geschaald en gecentreerd voor het nieuwe formaat.",
@@ -20385,6 +20701,18 @@
     "text": "Alleen deze typen",
     "source": "ba90201d2626"
   },
+  "mail.only-this-message-is-marked-safe": {
+    "text": "Alleen dit bericht is als veilig gemarkeerd. Het doorstond de afzendercontroles van de mailserver niet, dus {sender} wordt niet aan Veilige afzenders toegevoegd.",
+    "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-2": {
+    "text": "Alleen dit bericht is als veilig gemarkeerd. De mailserver heeft geen controle vastgelegd dat het van {sender} komt, dus de afzender wordt niet aan Veilige afzenders toegevoegd.",
+    "source": "58e01eff6153"
+  },
+  "mail.only-this-message-is-marked-safe-3": {
+    "text": "Alleen dit bericht is als veilig gemarkeerd. De controles van de mailserver slaagden voor een ander adres, dus {sender} wordt niet aan Veilige afzenders toegevoegd.",
+    "source": "78e249b21af6"
+  },
   "calendar.only-this-occurrence": {
     "text": "Alleen dit exemplaar",
     "source": "faa9c9e3db57"
@@ -20437,6 +20765,10 @@
     "text": ".eml-bestanden openen…",
     "source": "5028f6c630ea"
   },
+  "studio.keys-list.open-arrange": {
+    "text": "Schikken openen",
+    "source": "4e836aa54178"
+  },
   "broadcast.live-dialog.open-facebook-live": {
     "text": "Facebook Live openen",
     "source": "63e169918a9f"
@@ -20456,10 +20788,6 @@
   "shell.open-recent": {
     "text": "Recent geopend",
     "source": "d2b9f8f8baec"
-  },
-  "studio.keys-list.open-set-up": {
-    "text": "Instellen openen",
-    "source": "349b8c01374e"
   },
   "common.open-talk": {
     "text": "Talk openen",
@@ -20636,6 +20964,10 @@
   "talk.open-the-browser-again": {
     "text": "Browser opnieuw openen",
     "source": "96e91bde168e"
+  },
+  "common.open-the-copy": {
+    "text": "Kopie openen",
+    "source": "36db599e161e"
   },
   "locker.open-the-locked-folder-name": {
     "text": "Vergrendelde map {name} openen",
@@ -20832,6 +21164,10 @@
   "base.orders-with-card-messages-deliveries-weddings": {
     "text": "Bestellingen met kaartteksten, bezorging, bruiloften en uitvaarten, stelen en afval.",
     "source": "5de962e24fe3"
+  },
+  "ai-tools.organisation": {
+    "text": "Organisatie",
+    "source": "350be3643ce7"
   },
   "pdf.organise": {
     "text": "Ordenen",
@@ -21377,6 +21713,10 @@
     "text": "Plakken speciaal…",
     "source": "4dc68adb9dcc"
   },
+  "word.paste-text-only": {
+    "text": "Alleen tekst plakken",
+    "source": "d9f6aabc459d"
+  },
   "studio.live-bar.paste-a-new-key": {
     "text": "Nieuwe sleutel plakken",
     "source": "73e7440f7d75"
@@ -21536,6 +21876,10 @@
   "calendar.people-from-contacts-and-talk": {
     "text": "Mensen uit Contactpersonen en Talk",
     "source": "5a0150461e0e"
+  },
+  "ai-tools.people-invited": {
+    "text": "Genodigden",
+    "source": "87bdfa6b945e"
   },
   "talk.invite-email.people-to-invite": {
     "text": "Mensen om uit te nodigen",
@@ -21773,6 +22117,10 @@
     "text": "Afbeelding {n}",
     "source": "6410a33bb7d1"
   },
+  "studio.flip-strip.picture-n-of-count": {
+    "text": "Afbeelding {n} van {count}",
+    "source": "47c5bc0c2d2f"
+  },
   "image.insert.picture-another-picture-on-a-layer": {
     "text": "Afbeelding: nog een afbeelding, op een eigen laag",
     "source": "f219ed4464d1"
@@ -21788,6 +22136,10 @@
   "studio.setups-menu.pictures-and-music": {
     "text": "Afbeeldingen en muziek",
     "source": "8fa4a98749d6"
+  },
+  "studio.end-card.pictures-dropped-n": {
+    "text": "Gemiste beelden: {n}",
+    "source": "b5fdab0a32a8"
   },
   "mail.print.pictures-from-the-web-are-not": {
     "text": "Afbeeldingen van het web worden niet afgedrukt, omdat het bericht ze niet weergeeft.",
@@ -22403,6 +22755,10 @@
   "pictures.pages.previous-page-page-up": {
     "text": "Vorige pagina (Page Up)",
     "source": "46cf81b2cef0"
+  },
+  "studio.flip-strip.previous-picture": {
+    "text": "Vorige afbeelding",
+    "source": "e97fa98b4bcc"
   },
   "common.previous-record": {
     "text": "Vorige record",
@@ -23204,6 +23560,10 @@
     "text": "Lezen, voorbereiden en uitvoeren",
     "source": "92e4df343a43"
   },
+  "common.read-only-2": {
+    "text": "Alleen-lezen",
+    "source": "72bb90897ab1"
+  },
   "common.readable": {
     "text": "Leesbaar",
     "source": "bf56ee2fe334"
@@ -23706,13 +24066,13 @@
     "text": "Opnieuw (Ctrl+Y)",
     "source": "3231090430a1"
   },
-  "studio.keys-list.redo-a-change-made-in-set": {
-    "text": "Een wijziging in Instellen opnieuw doen",
-    "source": "1ac397a95f35"
+  "studio.keys-list.redo-a-change-made-in-arrange": {
+    "text": "Wijziging in Schikken opnieuw doen",
+    "source": "d4d2b094d22b"
   },
-  "studio.window.redo-a-change-made-in-set": {
-    "text": "Een wijziging in Instellen opnieuw doen (Ctrl+Y).",
-    "source": "1725364a13d4"
+  "studio.window.redo-a-change-made-in-arrange": {
+    "text": "Een wijziging in Schikken opnieuw doen (Ctrl+Y).",
+    "source": "9a21a88f05f0"
   },
   "pdf.reduce-file-size": {
     "text": "Bestandsgrootte verkleinen",
@@ -24388,6 +24748,10 @@
     "text": "De geselecteerde rijen herhalen, vanaf rij 1",
     "source": "df6e3c77f4b4"
   },
+  "ai-tools.repeats": {
+    "text": "Herhaling",
+    "source": "92ee0233f013"
+  },
   "common.replace": {
     "text": "Vervangen",
     "source": "95e154398a4b"
@@ -24862,6 +25226,10 @@
   "common.riblet": {
     "text": "Ribbel",
     "source": "202d7eebbc7e"
+  },
+  "registry.rich-text-rtf": {
+    "text": "Opgemaakte tekst (.rtf)",
+    "source": "f8d5a0c5883a"
   },
   "word.forms.rich-text-content-control": {
     "text": "Besturingselement tekst met opmaak",
@@ -25423,6 +25791,10 @@
     "text": "Rutba Office let alleen op zolang het actief is. Na Afsluiten meldt het niets meer tot het weer wordt geopend.",
     "source": "647452751dca"
   },
+  "common.rutba-office-version": {
+    "text": "Rutba Office {version}",
+    "source": "d324647b9921"
+  },
   "voices-dialog.rutba-office-version-does-not-have": {
     "text": "Rutba Office {version} heeft {name} niet ingebouwd: de vensters blijven in het Engels tot het taalpakket klaar is.",
     "source": "c954897db32a"
@@ -25531,6 +25903,10 @@
     "text": "SHA-256",
     "source": "bbd07c4fc02c"
   },
+  "studio.scene-strip.showing": {
+    "text": "IN BEELD",
+    "source": "a7492af560f1"
+  },
   "base.sql": {
     "text": "SQL",
     "source": "a7056a455639"
@@ -25567,9 +25943,9 @@
     "text": "Veiligheidskopie",
     "source": "966a48379b73"
   },
-  "mail.safety.safety-is-off-for-this-message": {
-    "text": "Beveiliging staat uit voor dit bericht: koppelingen en afbeeldingen kunnen worden gekopieerd en bijlagen opgeslagen. Een volgend bericht opent beveiligd.",
-    "source": "dfcd4fed5228"
+  "mail.safety.safety-is-off-for-this-message-2": {
+    "text": "Beveiliging is uit voor dit bericht: koppelingen en afbeeldingen kunnen worden gekopieerd en bijlagen opgeslagen. Dat blijft zo tot je haar weer aanzet.",
+    "source": "e269d55bef02"
   },
   "mail.safety-is-on-for-this-message": {
     "text": "Beveiliging aan voor dit bericht: zet het bovenaan uit om te kopiëren of op te slaan.",
@@ -25903,6 +26279,10 @@
     "text": "In een bestand opslaan…",
     "source": "c19d051709e9"
   },
+  "studio.more-panel.save-what-goes-out-as-a": {
+    "text": "Wat uitgaat als opname op deze computer opslaan",
+    "source": "7c078df09381"
+  },
   "studio.scene-strip.save-what-the-frame-shows-as": {
     "text": "Opslaan wat het beeld toont als nieuwe scène",
     "source": "04d539ee1ba5"
@@ -25959,9 +26339,17 @@
     "text": "Opgeslagen wachtwoorden opnieuw typen",
     "source": "ddf7e13701d4"
   },
+  "studio.more-panel.saved-setups": {
+    "text": "Bewaarde opstellingen",
+    "source": "e56037f234d1"
+  },
   "mail.saved-to-drafts": {
     "text": "Opgeslagen in Concepten",
     "source": "4329a83a3992"
+  },
+  "mail.saved-to-drafts-on-this-computer": {
+    "text": "Alleen op deze computer in Concepten opgeslagen, omdat het versleuteld is.",
+    "source": "bceed7ea3aae"
   },
   "mail.saved-count-file": {
     "forms": {
@@ -26001,10 +26389,6 @@
   "studio.window.saved-n-files-could-not-be": {
     "text": "Opgeslagen. {n} bestanden konden niet worden meegenomen.",
     "source": "23a919b2efc6"
-  },
-  "studio.window.saves-to-place": {
-    "text": "Slaat op in {place}",
-    "source": "15d31f5f586a"
   },
   "sheets.saving-as-format-leaves-out": {
     "text": "Opslaan als {format} laat weg:",
@@ -26257,6 +26641,10 @@
   "mail.search-in": {
     "text": "Zoeken in",
     "source": "fa792556a141"
+  },
+  "common.search-my-files": {
+    "text": "In mijn bestanden zoeken",
+    "source": "248d4f082b11"
   },
   "mail.dialogs.search-people": {
     "text": "Mensen zoeken",
@@ -26825,6 +27213,10 @@
     "text": "Stuur de koppeling naar een contactpersoon die Rutba Office gebruikt. Die neemt deel in Talk.",
     "source": "ec69e7a826e5"
   },
+  "common.send-the-link-to-one-person": {
+    "text": "Stuur de koppeling naar één persoon. Hij werkt één keer, en om hem te gebruiken moet je je aanmelden.",
+    "source": "b999fced9191"
+  },
   "common.send-to-back": {
     "text": "Naar achtergrond",
     "source": "33e1c6b9be0f"
@@ -27114,10 +27506,6 @@
     "text": "Alle instellen",
     "source": "fc18be9e0e9f"
   },
-  "studio.window.set-up": {
-    "text": "Instellen",
-    "source": "4da10f1fbb17"
-  },
   "studio.scene-strip.set-up-back-soon": {
     "text": "Binnenkort terug instellen",
     "source": "2027a7a53a6d"
@@ -27141,6 +27529,10 @@
   "broadcast.live-dialog.set-up-once-here-the-icons": {
     "text": "Stel ze hier eenmaal in. De pictogrammen in deelvenster Live kiezen welke live gaan.",
     "source": "e83639fc6275"
+  },
+  "broadcast.live-dialog.set-up-the-picture-first": {
+    "text": "Eerst het beeld instellen",
+    "source": "a12eaa043966"
   },
   "mail.dialogs.set-up-this-account-here-protocol": {
     "text": "Dit account hier instellen: {protocol} {host}",
@@ -27170,17 +27562,9 @@
     "text": "Instellingen…",
     "source": "7a04083baf8d"
   },
-  "studio.setups-menu.setup": {
-    "text": "Opstelling:",
-    "source": "e21aff14fa33"
-  },
   "studio.setups-menu.setups": {
     "text": "Opstellingen",
     "source": "51fcfca5fa0f"
-  },
-  "studio.setups-menu.setups-can-be-changed-when-not": {
-    "text": "Opstellingen kun je wijzigen als je niet opneemt of live bent",
-    "source": "9d54f35c1de8"
   },
   "common.seventh-edition": {
     "text": "Zevende editie",
@@ -27337,6 +27721,22 @@
   "talk.share-screen": {
     "text": "Scherm delen",
     "source": "5a271ba7ed24"
+  },
+  "common.share-name": {
+    "text": "{name} delen",
+    "source": "2d3c925f1e0c"
+  },
+  "common.share-2": {
+    "text": "Delen...",
+    "source": "99487a1c927e"
+  },
+  "common.shared": {
+    "text": "Gedeeld",
+    "source": "e3c4b39d6d50"
+  },
+  "common.shared-with-me": {
+    "text": "Met mij gedeeld",
+    "source": "0fd8abc26061"
   },
   "talk.meet-lines.sharing": {
     "text": "Deelt",
@@ -27549,9 +27949,13 @@
     "text": "Weergeven en voorlezen",
     "source": "cad1b91fa8e8"
   },
-  "home.show-announcements-from-office-rutba-io": {
-    "text": "Aankondigingen van office.rutba.io weergeven, hooguit één keer per dag. Alleen de versie en het besturingssysteem gaan mee, zonder enige identificatie: geteld wordt “ergens een geopende kopie”, nooit jij. Het is ook onze enige manier om te weten of de suite wordt gebruikt.",
-    "source": "c22ab06b6afe"
+  "home.show-announcements-from-office-rutba-io-2": {
+    "text": "Aankondigingen van office.rutba.io weergeven, ongeveer één keer per dag. Alleen de versie en het besturingssysteem gaan mee, zonder enige identificatie: geteld wordt “ergens een geopende kopie”, nooit jij. Het is ook onze enige manier om te weten of de suite wordt gebruikt.",
+    "source": "b73b9c3abba1"
+  },
+  "studio.more-panel.show-control": {
+    "text": "Regie",
+    "source": "2d90f07f7f32"
   },
   "sheets.ribbon.show-every-formula-instead-of-its": {
     "text": "Elke formule weergeven in plaats van het resultaat (Ctrl+`)",
@@ -27725,9 +28129,17 @@
     "text": "Weergeven: de werkmap zoals de gekozen weergave hem bewaarde",
     "source": "218714768526"
   },
+  "studio.showing": {
+    "text": "In beeld",
+    "source": "d604310a789a"
+  },
   "talk.meet-lines.showing-their-screen": {
     "text": "Deelt het eigen scherm",
     "source": "1c428d39d527"
+  },
+  "studio.window.showing-name": {
+    "text": "In beeld: {name}",
+    "source": "d7f4ff2d6517"
   },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "Alleen weergegeven: typen op standaardsnelheid.",
@@ -28084,6 +28496,10 @@
   "video.export.size-in-mb": {
     "text": "Grootte in MB",
     "source": "1ec351446cd3"
+  },
+  "studio.more-panel.size-quality-folder-and-countdown": {
+    "text": "Formaat, kwaliteit, map en aftellen",
+    "source": "1ef626dc6e82"
   },
   "mail.size-larger-or-smaller-than": {
     "text": "Grootte: groter of kleiner dan",
@@ -28497,6 +28913,10 @@
     "text": "Niet alle verwijderde inhoud komt terug met Ongedaan maken. Bewaar zo nodig eerst een kopie.",
     "source": "a0c21edec972"
   },
+  "common.somebody": {
+    "text": "Iemand",
+    "source": "9a220ba2513a"
+  },
   "talk.meet-lines.somebody-in-the-meeting-cannot-be": {
     "text": "Iemand in de vergadering is hier niet te horen of te zien: diens Talk heeft een andere sleutel. Die persoon moet de vergadering verlaten en opnieuw deelnemen.",
     "source": "0e0076b93070"
@@ -28689,6 +29109,14 @@
     "text": "Alleen geluid",
     "source": "cabb0be037cd"
   },
+  "studio.end-card.sound-was-heard": {
+    "text": "Er was geluid te horen.",
+    "source": "214e8c504162"
+  },
+  "studio.end-card.sound-was-sent-but-nothing-was": {
+    "text": "Er is geluid verzonden, maar er was niets in te horen. Controleer je microfoon.",
+    "source": "e93785bd865b"
+  },
   "slides.ribbon.sound-what-plays-as-this-slide": {
     "text": "Geluid: wat er speelt als deze dia binnenkomt (een geluid van het pakket, een eigen WAV of een geluid dat het vorige stopt)",
     "source": "24c8333f6a54"
@@ -28712,6 +29140,10 @@
   "home.source-code": {
     "text": "Broncode",
     "source": "bf046c7395cb"
+  },
+  "common.source-code-and-licence": {
+    "text": "Broncode en licentie",
+    "source": "5d8ad4f08dcf"
   },
   "engine.source-references-overlap-destination-area": {
     "text": "Bronverwijzingen overlappen het doelgebied.",
@@ -29124,9 +29556,9 @@
     "text": "Iets beginnen",
     "source": "0c4b50ca224b"
   },
-  "studio.sources-column.start-the-picture-coming-in": {
-    "text": "Het binnenkomende beeld starten.",
-    "source": "56869f2e5166"
+  "studio.sources-column.start-the-picture": {
+    "text": "Beeld starten",
+    "source": "980dfcc7c6e4"
   },
   "slides.ribbon.start-the-show-at-the-first": {
     "text": "De voorstelling starten bij de eerste dia (F5)",
@@ -29348,9 +29780,9 @@
     "text": "Delen stoppen",
     "source": "b2c78147ed57"
   },
-  "studio.sources-column.stop-the-picture-coming-in": {
-    "text": "Het binnenkomende beeld stoppen.",
-    "source": "ca43a20e3d0b"
+  "studio.sources-column.stop-the-picture": {
+    "text": "Beeld stoppen",
+    "source": "257b1e3885ee"
   },
   "studio.keys-list.stop-the-recording": {
     "text": "Opname stoppen",
@@ -29363,6 +29795,18 @@
   "talk.stop-the-ring-the-call-still": {
     "text": "De beltoon stoppen. Het gesprek wacht nog op beantwoording.",
     "source": "5e8197b527a9"
+  },
+  "mail.stop-trusting": {
+    "text": "Niet meer vertrouwen",
+    "source": "acbfaacb08d5"
+  },
+  "mail.stop-trusting-entry": {
+    "text": "{entry} niet meer vertrouwen?",
+    "source": "873172aa568f"
+  },
+  "studio.live-bar.stop-trying": {
+    "text": "Niet meer proberen",
+    "source": "859edf64ff53"
   },
   "sheets.dialogs.stop-value": {
     "text": "Eindwaarde",
@@ -29427,6 +29871,14 @@
   "broadcast.live-dialog.stream-key": {
     "text": "Streamsleutel",
     "source": "d69b9cdd3dc4"
+  },
+  "broadcast.live-dialog.stream-key-for-the-tall-one": {
+    "text": "Streamsleutel voor de staande",
+    "source": "a41fcbd2d5e3"
+  },
+  "broadcast.live-dialog.stream-key-for-the-wide-one": {
+    "text": "Streamsleutel voor de liggende",
+    "source": "d0f8436505e1"
   },
   "contacts.street": {
     "text": "Straat",
@@ -29903,10 +30355,6 @@
     "text": "Weghalen",
     "source": "2f9fb8131060"
   },
-  "studio.shared.take-picture": {
-    "text": "Foto maken",
-    "source": "52104e8428b2"
-  },
   "studio.settings-dialog.take-picture-of": {
     "text": "Foto maken van",
     "source": "f693d3770b0f"
@@ -30146,6 +30594,10 @@
   "common.tall": {
     "text": "Hoog",
     "source": "0eeb7800d4d0"
+  },
+  "broadcast.live-dialog.tall-needs-a-key-of-its": {
+    "text": "De staande stream heeft een eigen sleutel nodig. Nu zonder? Voeg die later toe via Mijn streams: de liggende werkt op zichzelf.",
+    "source": "b44a52317f7a"
   },
   "studio.live-bar.tall-streams": {
     "text": "Staande streams",
@@ -30779,6 +31231,10 @@
     "text": "Die tijd kan niet voor een vergadering worden gebruikt.",
     "source": "82359a1b0796"
   },
+  "studio.end-card.that-was-too-short-to-say": {
+    "text": "Dat was te kort om iets te zeggen. Probeer het een paar seconden langer.",
+    "source": "ab5238760d1d"
+  },
   "engine.that-window-has-closed-since-the": {
     "text": "Dat venster is gesloten sinds de lijst is gemaakt.",
     "source": "c7352c412f96"
@@ -30810,6 +31266,10 @@
   "ai-tools.the-ai-tools-may-also-ask": {
     "text": "De AI-tools kunnen ook vragen om te verzenden of naar een server te schrijven. Elk verzoek zie je eerst in Rutba Office, en het gebeurt pas als je op de knop ervan drukt.",
     "source": "1cc5468a2cc5"
+  },
+  "ai-tools.the-ai-tools-may-also-set": {
+    "text": "De AI-tools mogen de uitzending ook klaarzetten zolang die niet live is: scènes, bronnen en welke streams zijn aangevinkt. Live gaan en een uitzending beëindigen blijven aan jou.",
+    "source": "98986f056491"
   },
   "ai-tools.the-ai-tools-may-read-it": {
     "text": "AI-tools mogen het lezen en nieuwe dingen voorbereiden die op deze computer blijven: concepten, gebeurtenissen, contacten, bestanden en records. Niets wordt verzonden.",
@@ -30938,6 +31398,14 @@
   "video.inspector.the-brand-kit-logo": {
     "text": "Het logo uit de merkkit",
     "source": "cee5b3c1d63e"
+  },
+  "studio.live-bar.the-broadcast-has-no-sound": {
+    "text": "De uitzending heeft geen geluid.",
+    "source": "15e8f181ac19"
+  },
+  "common.the-browsers-print-window": {
+    "text": "Het afdrukvenster van de browser",
+    "source": "96f4b4fcd4a7"
   },
   "word.list-dialog.the-bullet-character": {
     "text": "Het opsommingsteken.",
@@ -31132,6 +31600,10 @@
       "other": "Het gesprek: {count} berichten, oudste eerst."
     },
     "source": "d540b252262c"
+  },
+  "common.the-copy-did-not-work-try": {
+    "text": "Kopiëren is mislukt. Probeer het opnieuw.",
+    "source": "c6a72c12f03f"
   },
   "sheets.the-copy-has-the-cells-and": {
     "text": "Cellen en opmaak zijn gekopieerd. Grafieken, afbeeldingen, tabellen en draaitabellen blijven achter.",
@@ -31431,6 +31903,10 @@
     "text": "De index wordt als INDEX-veld van Word geschreven; op dit scherm en op papier staat hij in één kolom, en Word zet hem in de gekozen kolommen.",
     "source": "0982f67c44e0"
   },
+  "studio.live-bar.the-internet-line-is-too-slow": {
+    "text": "De internetverbinding is te traag voor {names}. Een deel van het beeld kan wegvallen.",
+    "source": "c0f7d1de6849"
+  },
   "calendar.words.the-invitation-is-attached-a-calendar": {
     "text": "De uitnodiging is bijgevoegd: een agendaprogramma toont die met Accepteren, Voorlopig en Weigeren.",
     "source": "916e39ce6f00"
@@ -31589,6 +32065,10 @@
   "mail.parts.the-mail-server-would-not-delete-2": {
     "text": "De mailserver wilde de map {folder} niet verwijderen. Hij komt terug bij het volgende ophalen.",
     "source": "0b5a7fc882e4"
+  },
+  "mail.parts.the-mail-server-would-not-delete-3": {
+    "text": "De mailserver wilde de onversleutelde kopie van dit concept in {folder} niet verwijderen. Verwijder die daar zelf.",
+    "source": "f0f263c94972"
   },
   "mail.parts.the-mail-server-would-not-keep": {
     "text": "De mailserver wilde geen kopie van je verzonden bericht bewaren in {folder}. De kopie hier blijft bewaard.",
@@ -31934,10 +32414,6 @@
     "text": "Het beeld zoals het wordt opgenomen",
     "source": "3192185479e5"
   },
-  "studio.live-panel.the-picture-as-it-will-go": {
-    "text": "Het beeld zoals het uitgezonden wordt",
-    "source": "bc06b3ee00fb"
-  },
   "video.inspector.the-picture-comes-up-from-black": {
     "text": "Het beeld komt op uit zwart waar deze clip begint en gaat naar zwart waar hij eindigt.",
     "source": "2181c1078bfc"
@@ -32173,6 +32649,10 @@
     "text": "De veiligheidskopie van {name} is {when} gemaakt. De {n} bestanden ervan worden onvergrendeld weggeschreven in een nieuwe map binnen de map die je kiest. Wat er al staat, blijft ongewijzigd.",
     "source": "a34f0ed2f93a"
   },
+  "common.the-same-as-going-live-with": {
+    "text": "Hetzelfde als live gaan, maar er wordt niets verstuurd. Niemand kan het zien.",
+    "source": "d9ad8172c191"
+  },
   "sheets.dialogs.the-same-for-all-of-them": {
     "text": "Hetzelfde voor alle sparklines",
     "source": "eef1cb1cfa61"
@@ -32259,6 +32739,10 @@
   "engine.the-server-answered-status-where-a": {
     "text": "De server antwoordde {status} toen om een lijst werd gevraagd.",
     "source": "5145a8cc61f8"
+  },
+  "common.the-server-closed-this-window-the": {
+    "text": "De server heeft dit venster gesloten. De laatste kopie van je wijzigingen is bewaard.",
+    "source": "f65b45231028"
   },
   "engine.the-server-did-not-accept-the": {
     "text": "De server heeft de gebruikersnaam en het wachtwoord niet geaccepteerd.",
@@ -32384,6 +32868,14 @@
     "text": "De bronnen zijn alleen geopend om te lezen; er is niets in gewijzigd.",
     "source": "86f0cb858980"
   },
+  "studio.end-card.the-speed-did-not-hold-made": {
+    "text": "Het tempo hield niet: {made} van {asked} beelden per seconde. Sluit andere programma's of kies een kleiner formaat in Instellingen.",
+    "source": "358da5a6abdb"
+  },
+  "studio.end-card.the-speed-held-made-of-asked": {
+    "text": "Het tempo hield: {made} van {asked} beelden per seconde, met {mbps} Mb/s.",
+    "source": "1aaab719ba15"
+  },
   "review.the-spelling-check-could-not-start": {
     "text": "De spellingcontrole kon niet starten.",
     "source": "5ed0ab131866"
@@ -32507,6 +32999,10 @@
   "video.inspector.the-transition-into-this-clip-is": {
     "text": "De overgang naar deze clip is de manier waarop hij begint.",
     "source": "580927f3dd13"
+  },
+  "common.the-trash-is-empty": {
+    "text": "De prullenbak is leeg.",
+    "source": "e4ceae891bb3"
   },
   "common.the-two-passwords-are-not-the": {
     "text": "De twee wachtwoorden zijn niet hetzelfde.",
@@ -32724,6 +33220,10 @@
     "text": "Er zijn geen opmerkingen in deze presentatie.",
     "source": "8c381d208a0d"
   },
+  "common.there-are-no-folders-here": {
+    "text": "Hier zijn geen mappen.",
+    "source": "745abed4aab4"
+  },
   "shell.there-are-no-other-windows": {
     "text": "Er zijn geen andere vensters.",
     "source": "4f4db1f75e78"
@@ -32748,6 +33248,10 @@
     "text": "Er staat hier al een map met de naam {name}.",
     "source": "a6b783d2a832"
   },
+  "common.there-is-a-later-copy-of": {
+    "text": "Er is een latere kopie van {name} die niet is opgeslagen.",
+    "source": "044cc5ef9815"
+  },
   "image.there-is-a-selection-these-change": {
     "text": "Er is een selectie: deze wijzigen alleen wat is geselecteerd, op een eigen laag. Deselecteer (Ctrl+D) om de hele afbeelding te wijzigen.",
     "source": "dddfc8822eae"
@@ -32763,6 +33267,14 @@
   "engine.there-is-already-a-custom-show": {
     "text": "Er is al een aangepaste voorstelling met de naam “{name}”.",
     "source": "f41bec4b8848"
+  },
+  "common.there-is-already-a-file-called": {
+    "text": "Hier staat al een bestand met de naam {name}.",
+    "source": "35dc6a917cc1"
+  },
+  "common.there-is-already-a-folder-called": {
+    "text": "Hier staat al een map met de naam {name}.",
+    "source": "fbbcb10ab7d6"
   },
   "engine.there-is-already-a-worksheet-called": {
     "text": "Er is al een werkblad met de naam “{n}”",
@@ -33254,13 +33766,37 @@
     "text": "Deze computer kan dit certificaat niet controleren, omdat camera's vaak hun eigen certificaat maken. Vertrouw het alleen als de vingerafdruk overeenkomt met die in de instellingen van de camera.",
     "source": "605ca796b1c8"
   },
+  "studio.live-bar.this-computer-cannot-go-live-yet": {
+    "text": "Deze computer kan nog niet live gaan",
+    "source": "388f3b63dd14"
+  },
+  "studio.live-bar.this-computer-cannot-keep-up-some": {
+    "text": "Deze computer kan het niet bijhouden. Een deel van het beeld wordt weggelaten.",
+    "source": "50c5d35d29c4"
+  },
+  "broadcast.live.this-computer-cannot-make-a-live": {
+    "text": "Deze computer kan geen livebeeld maken dat zo groot en zo snel is als gekozen. Wel een van 1280 × 720 met 30 beelden per seconde.",
+    "source": "9ed1e6af372c"
+  },
   "broadcast.live.this-computer-cannot-make-the-aac": {
     "text": "Deze computer kan niet het AAC-geluid maken dat een livestream nodig heeft.",
     "source": "618259296483"
   },
+  "broadcast.live.this-computer-cannot-make-the-aac-2": {
+    "text": "Deze computer kan het AAC-geluid niet maken dat een livestream nodig heeft. Open in Windows-instellingen Optionele onderdelen, voeg het Media Feature Pack toe en start de computer opnieuw op. Opnemen werkt zoals voorheen.",
+    "source": "be072933931f"
+  },
   "broadcast.live.this-computer-cannot-make-the-h": {
     "text": "Deze computer kan niet het H.264-beeld maken dat een livestream nodig heeft.",
     "source": "a62cd6f5be9a"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-2": {
+    "text": "Deze computer kan het H.264-beeld niet maken dat een livestream nodig heeft. Werk het stuurprogramma van de grafische kaart bij en start de computer opnieuw op. Voeg bij een N-editie van Windows eerst het Media Feature Pack toe onder Optionele onderdelen. Opnemen werkt zoals voorheen.",
+    "source": "f41d3724f320"
+  },
+  "broadcast.live.this-computer-cannot-make-the-h-3": {
+    "text": "Deze computer kan het H.264-beeld niet maken dat een livestream nodig heeft. Werk het stuurprogramma van de grafische kaart bij en start de computer opnieuw op. Opnemen werkt zoals voorheen.",
+    "source": "fff401f6a81b"
   },
   "studio.net-camera-words.this-computer-cannot-show-the-cameras": {
     "text": "Deze computer kan het H.265-beeld van de camera niet weergeven. Zet in de instellingen van de camera de video van deze stream op H.264.",
@@ -33278,6 +33814,10 @@
     "text": "Deze computer toont geen meldingen van Rutba Office. Wat wacht, wordt nog geteld op het pictogram bij de klok.",
     "source": "0946a46fa6b1"
   },
+  "broadcast.live.this-computer-has-no-aac-sound": {
+    "text": "Deze computer heeft geen AAC-geluidsencoder, die elke livestream nodig heeft. Stream vanaf een andere computer. Opnemen werkt zoals voorheen.",
+    "source": "2c202c23e7e6"
+  },
   "studio.this-computer-has-no-keystore-to": {
     "text": "Deze computer heeft geen beveiligde opslag om een wachtwoord veilig te bewaren, dus de camera wordt niet met een wachtwoord toegevoegd.",
     "source": "72d201a958d1"
@@ -33293,9 +33833,21 @@
     },
     "source": "c87bafdc6eef"
   },
+  "studio.window.this-computer-is-on-its-battery": {
+    "text": "Deze computer werkt op de accu. Sluit hem aan als dit lang gaat duren.",
+    "source": "816f4fcbcd2b"
+  },
   "common.this-computer-only": {
     "text": "Alleen deze computer",
     "source": "601b7ae9d3a9"
+  },
+  "studio.live-bar.this-computer-stays-awake-until-you": {
+    "text": "Deze computer blijft wakker tot je stopt. Dichtklappen of een lege accu beëindigt de uitzending toch.",
+    "source": "fd8f4c02d6ad"
+  },
+  "studio.window.this-computer-stays-awake-until-you": {
+    "text": "Deze computer blijft wakker tot je stopt. Dichtklappen of een lege accu beëindigt de opname toch.",
+    "source": "0af4adee675c"
   },
   "voices-dialog.this-computer-uses-languages-add-it": {
     "forms": {
@@ -33375,6 +33927,10 @@
   "word.ribbon.this-document-again-in-another-window": {
     "text": "Dit document nog eens, in een ander venster",
     "source": "81b40297b357"
+  },
+  "common.this-document-had-to-be-closed": {
+    "text": "Dit document moest op de server worden gesloten. De laatste kopie van je wijzigingen is bewaard.",
+    "source": "add87207ebee"
   },
   "engine.this-document-has-never-been-saved": {
     "text": "Dit document is nog nooit opgeslagen en heeft dus een naam nodig.",
@@ -33519,6 +34075,10 @@
   "locker.this-folder-is-no-longer-in": {
     "text": "Deze map staat niet meer in de Kluis (Locker), dus er is niets om de kopie mee te vergelijken. De kopie wordt overschreven en verwijderd. Dit kan niet ongedaan worden gemaakt.",
     "source": "016e4d7f2c7a"
+  },
+  "common.this-folder-is-read-only-choose": {
+    "text": "Deze map is alleen-lezen. Kies een andere.",
+    "source": "39ca82441bf4"
   },
   "mail.this-folder-search-only-the-folder": {
     "text": "Deze map: alleen de geopende map doorzoeken",
@@ -33979,6 +34539,10 @@
     "text": "De overgang van deze dia staat nu op elke dia",
     "source": "06a8481a47e7"
   },
+  "broadcast.live-dialog.this-stream-is-part-of-the": {
+    "text": "Deze stream hoort nu bij de uitzending. Verwijderen stopt hem.",
+    "source": "8fe9b572cc29"
+  },
   "video.export.this-system-cannot-record-video": {
     "text": "Dit systeem kan geen video opnemen.",
     "source": "5e1d9b2ef85b"
@@ -34014,6 +34578,10 @@
   "slides.this-video-plays-in-powerpoint-this": {
     "text": "Deze video speelt in PowerPoint; dit venster kan het beeld niet tonen, dus hij staat als poster.",
     "source": "d7fae08ff39e"
+  },
+  "read-aloud.bar.this-voice-is-slow-on-this": {
+    "text": "Deze stem is traag op deze computer.",
+    "source": "3320630426e9"
   },
   "mail.this-week": {
     "text": "Deze week",
@@ -34054,6 +34622,10 @@
   "sheets.design.this-workbook-name": {
     "text": "Deze werkmap: {name}",
     "source": "c3a79b4c98e7"
+  },
+  "common.this-works-in-the-rutba-office": {
+    "text": "Dit werkt in het bureaubladprogramma Rutba Office. Het zit niet in de onlineversie.",
+    "source": "2f3eb5455a03"
   },
   "calendar.room-desk.this-works-only-while-this-copy": {
     "text": "Dit werkt alleen zolang dit exemplaar van Office op deze computer open is. Zolang het gesloten is, wacht de e-mail in het Postvak IN van de ruimte en wordt die beantwoord zodra Office weer opent.",
@@ -34649,6 +35221,10 @@
     "text": "Latwerk",
     "source": "ef64848a4dfe"
   },
+  "studio.end-card.trial-ended": {
+    "text": "Test beëindigd",
+    "source": "ca3e2ae82ec1"
+  },
   "common.triangle": {
     "text": "Driehoek",
     "source": "a0252691b5dc"
@@ -34745,6 +35321,10 @@
     "text": "Opnieuw proberen",
     "source": "d8b8392e2c54"
   },
+  "common.try-it-first": {
+    "text": "Eerst proberen",
+    "source": "07cff7eceeb9"
+  },
   "template-gallery.try-other-words": {
     "text": "Probeer andere woorden.",
     "source": "2a5ed12cfe24"
@@ -34752,6 +35332,10 @@
   "talk.meeting.try-the-microphone-again": {
     "text": "Microfoon opnieuw proberen",
     "source": "a9a9b0e3cf5e"
+  },
+  "studio.trying-nobody-can-see-this": {
+    "text": "Test: niemand ziet dit",
+    "source": "aa31cd4427a6"
   },
   "image.insert.tue": {
     "text": "Di",
@@ -34817,6 +35401,18 @@
     "text": "Windows Hello uitzetten",
     "source": "52ba933205f0"
   },
+  "studio.live-bar.turn-off-the-tall-streams": {
+    "text": "De staande streams uitzetten?",
+    "source": "98ff52da21bd"
+  },
+  "studio.live-bar.turn-off-the-wide-streams": {
+    "text": "De liggende streams uitzetten?",
+    "source": "05704c35f433"
+  },
+  "studio.live-bar.turn-off-name": {
+    "text": "{name} uitzetten?",
+    "source": "855e3180196a"
+  },
   "locker.turn-on-touch-id": {
     "text": "Touch ID inschakelen",
     "source": "0269040c7172"
@@ -34845,6 +35441,14 @@
     "text": "Paginageluid aanzetten",
     "source": "d2af1c3fd2d7"
   },
+  "studio.sources-column.turn-name-off": {
+    "text": "{name} uitzetten",
+    "source": "1ad657221f37"
+  },
+  "studio.sources-column.turn-name-on": {
+    "text": "{name} aanzetten",
+    "source": "52c1d65f4446"
+  },
   "word.drawings.turn-hold-shift-for-steps-of": {
     "text": "Draaien: houd Shift ingedrukt voor stappen van 15°",
     "source": "33a28bd614b9"
@@ -34856,6 +35460,10 @@
   "voices-dialog.turned-off-withdrawn-by-its-makers": {
     "text": "Uitgeschakeld: ingetrokken door de makers",
     "source": "14e4c1da3583"
+  },
+  "studio.live-bar.turning-it-off-stops-this-stream": {
+    "text": "Uitzetten stopt deze stream. De uitzending blijft open.",
+    "source": "ff02d50542da"
   },
   "colour.names.turquoise": {
     "text": "Turkoois",
@@ -35005,13 +35613,13 @@
     "text": "Typ woorden om ze overal te vinden, ook in de berichttekst. Voeg een van deze toe; klik erop om hem aan de zoekopdracht toe te voegen.",
     "source": "e72e37f629a5"
   },
-  "studio.spoken-run.type-words-to-show-read-aloud": {
-    "text": "Typ gaandeweg woorden om weer te geven, voor te lezen of allebei",
-    "source": "ab4c38c0c662"
-  },
   "video.type-words-to-show-read-aloud": {
     "text": "Typ woorden om weer te geven, voor te lezen of allebei, bij de afspeelkop",
     "source": "af653107afac"
+  },
+  "studio.more-panel.type-words-and-have-them-shown": {
+    "text": "Typ woorden en laat ze tonen, voorlezen of beide",
+    "source": "9e53baf76278"
   },
   "slides.comments.type-your-comment-mentions-someone": {
     "text": "Typ je opmerking… @ vermeldt iemand",
@@ -35089,13 +35697,13 @@
     "text": "Terugdraaien / Opnieuw",
     "source": "49c1588ef595"
   },
-  "studio.keys-list.undo-a-change-made-in-set": {
-    "text": "Een wijziging in Instellen ongedaan maken",
-    "source": "9136f48bbaa2"
+  "studio.keys-list.undo-a-change-made-in-arrange": {
+    "text": "Wijziging in Schikken ongedaan maken",
+    "source": "1a58d737576c"
   },
-  "studio.window.undo-a-change-made-in-set": {
-    "text": "Een wijziging in Instellen ongedaan maken (Ctrl+Z). Wijzigingen in het paneel {panel} worden niet ongedaan gemaakt.",
-    "source": "4d0e3104348f"
+  "studio.window.undo-a-change-made-in-arrange": {
+    "text": "Een wijziging in Schikken ongedaan maken (Ctrl+Z). Wijzigingen in het paneel {panel} worden niet ongedaan gemaakt.",
+    "source": "d95487210fc5"
   },
   "mail.undo-window": {
     "text": "Bedenktijd",
@@ -35540,6 +36148,10 @@
     "text": "Gebruiken",
     "source": "c36d819e7bc6"
   },
+  "studio.live-bar.use-1280-720": {
+    "text": "1280 × 720 gebruiken",
+    "source": "3a522c3938e5"
+  },
   "sheets.queries.use-first-row-as-headers": {
     "text": "Eerste rij als koppen gebruiken",
     "source": "c3facef58f6d"
@@ -35639,6 +36251,10 @@
   "studio.record-extras.use-the-screen": {
     "text": "Scherm gebruiken",
     "source": "d1ee28081f95"
+  },
+  "read-aloud.bar.use-the-system-voice": {
+    "text": "Systeemstem gebruiken",
+    "source": "53a751acc4cc"
   },
   "mail.use-these-servers": {
     "text": "Deze servers gebruiken",
@@ -35752,13 +36368,25 @@
     "text": "Versie {version} is klaar. Herstart om bij te werken, of hij wordt geïnstalleerd als je afsluit.",
     "source": "597cef31b5bb"
   },
+  "common.version-version-running-in-your-browser": {
+    "text": "Versie {version}, in je browser.",
+    "source": "f952730af423"
+  },
   "qrcode.version-version-n-by-n-modules": {
     "text": "Versie {version}, {n} bij {n} modules",
     "source": "062f382fbcf2"
   },
+  "common.versions": {
+    "text": "Versies",
+    "source": "f89ea27036ac"
+  },
   "locker.versions-kept-of-each-file": {
     "text": "Bewaarde versies van elk bestand",
     "source": "d0dadd49eff8"
+  },
+  "common.versions-of-name": {
+    "text": "Versies van {name}",
+    "source": "498bb3f45bb8"
   },
   "common.vertical": {
     "text": "Verticaal",
@@ -36128,6 +36756,10 @@
     "text": "Wat op dit adres antwoordt, is geen camerastream. Er wordt opnieuw geprobeerd.",
     "source": "87d5fe1b7097"
   },
+  "studio.more-panel.what-each-key-does-here": {
+    "text": "Wat elke toets hier doet",
+    "source": "cccf049f8b53"
+  },
   "talk.report.what-happened-if-you-want-to": {
     "text": "Wat er is gebeurd, als je dat wilt vertellen",
     "source": "ad9d5c00cb5e"
@@ -36176,6 +36808,10 @@
     "text": "Wat de regels doen",
     "source": "573064e5a609"
   },
+  "common.what-the-link-lets-somebody-do": {
+    "text": "Wat iemand met de koppeling mag",
+    "source": "1c063e3ceca5"
+  },
   "word.dialogs.what-the-table-is": {
     "text": "Waar de tabel over gaat",
     "source": "453e2e17e07c"
@@ -36216,13 +36852,9 @@
     "text": "Wat is geëxporteerd",
     "source": "30bb99005008"
   },
-  "studio.record-extras.what-will-be-made": {
-    "text": "Wat er wordt gemaakt",
-    "source": "5ad7fe261b80"
-  },
-  "studio.record-extras.what-will-be-made-and-where": {
-    "text": "Wat er wordt gemaakt, en waar. Wijzig het in Instellingen.",
-    "source": "273f81d58814"
+  "common.what-was-not-saved-in-it": {
+    "text": "Wat niet is opgeslagen, gaat verloren.",
+    "source": "e4f5198ceeda"
   },
   "common.what-you-do-in-a-line": {
     "text": "Wat je doet, in één regel",
@@ -36235,6 +36867,10 @@
   "contacts.what-column-holds": {
     "text": "Wat {column} bevat",
     "source": "a86d67120618"
+  },
+  "common.what-name-may-do": {
+    "text": "Wat {name} mag",
+    "source": "d83bec152d2d"
   },
   "base.people.what-role-may-do-with-table": {
     "text": "Wat {role} mag doen met {table}",
@@ -36303,6 +36939,10 @@
   "template-gallery.where-a-project-stands-progress-milestones": {
     "text": "Waar een project staat: voortgang, mijlpalen, risico's en volgende stappen",
     "source": "39077b3adc07"
+  },
+  "broadcast.live-dialog.where-do-you-want-to-go": {
+    "text": "Waar wil je live gaan?",
+    "source": "285a50bca73f"
   },
   "video.inspector.where-it-colours": {
     "text": "Waar de kleurlook kleurt",
@@ -36395,6 +37035,10 @@
   "base.who-is-in-the-building-passes": {
     "text": "Wie er in het gebouw is, passen, gastheren, instructies voor aannemers en leveringen.",
     "source": "b2307ab3ac50"
+  },
+  "ai-tools.who-is-told": {
+    "text": "Wie bericht krijgt",
+    "source": "f6fa41911eab"
   },
   "talk.server-share.who-may-hold-meetings-on-name": {
     "text": "Wie vergaderingen op {name} mag houden",
@@ -36764,6 +37408,10 @@
     "text": "Werken in de apps hierboven",
     "source": "d04fb4933f0b"
   },
+  "common.work-that-was-not-saved": {
+    "text": "Niet-opgeslagen werk",
+    "source": "6e9b9ec6e1df"
+  },
   "common.workbook": {
     "text": "Werkmap",
     "source": "26b91175df9d"
@@ -37049,6 +37697,10 @@
     "text": "Je neemt op een andere computer aan deze vergadering deel.",
     "source": "c2cb6546c29d"
   },
+  "common.you-may-no-longer-change-name": {
+    "text": "Je mag {name} niet meer wijzigen. Gebruik Opslaan als om je werk in een nieuw bestand te bewaren.",
+    "source": "094bf7eccbc3"
+  },
   "talk.lines.you-named-this-group-title": {
     "text": "Je hebt deze groep {title} genoemd",
     "source": "83c1de004ff9"
@@ -37089,6 +37741,10 @@
     "text": "Je bent uit deze vergadering gehaald en kunt niet opnieuw deelnemen.",
     "source": "1b337da7a50e"
   },
+  "common.you-will-not-see-it-any": {
+    "text": "Je ziet het dan niet meer. Om het terug te krijgen heb je een nieuwe uitnodiging nodig.",
+    "source": "16a5a7a5a807"
+  },
   "talk-words.you-will-record-this-meeting-on": {
     "text": "Je neemt deze vergadering op je computer op en kunt de opname delen.",
     "source": "358da48259cf"
@@ -37128,6 +37784,10 @@
   "talk.your-browser-opens-at-auth-rutba": {
     "text": "Je browser opent op auth.rutba.io om je aan te melden, zoals overal bij Rutba.",
     "source": "991246ea37de"
+  },
+  "common.your-browser-stopped-a-new-tab": {
+    "text": "Je browser hield een nieuw tabblad tegen.",
+    "source": "f94c189f5ed7"
   },
   "calendar.invite-card.your-calendar-has-the-new-details": {
     "text": "Je agenda heeft de nieuwe gegevens.",
@@ -37876,6 +38536,10 @@
     "text": "formules, die hun resultaat worden",
     "source": "87296ee2c4f6"
   },
+  "common.from-the-folder-name": {
+    "text": "uit de map {name}",
+    "source": "43c13c668d72"
+  },
   "common.from-format": {
     "text": "uit {format}",
     "source": "f7bacffaa6bc"
@@ -37887,6 +38551,10 @@
   "sheets.frozen-panes": {
     "text": "geblokkeerde titels",
     "source": "5b02a5498472"
+  },
+  "ai-tools-dialog.going-live-stays-yours": {
+    "text": "live gaan blijft aan jou",
+    "source": "ad3fb0d4d78f"
   },
   "word.drawings.group": {
     "text": "groep",
@@ -39679,6 +40347,20 @@
     },
     "source": "225195d4df31"
   },
+  "ai-tools.count-line-there-is-more-than": {
+    "forms": {
+      "one": "{count} regel. Hier staat niet alles: schuif tot het eind om alles te lezen.",
+      "other": "{count} regels. Hier staat niet alles: schuif tot het eind om alles te lezen."
+    },
+    "source": "0d64ba83e7f7"
+  },
+  "ai-tools.count-line-you-have-reached-the": {
+    "forms": {
+      "one": "{count} regel. Je bent bij het eind.",
+      "other": "{count} regels. Je bent bij het eind."
+    },
+    "source": "b929404eedfe"
+  },
   "pdf.redact.count-link": {
     "forms": {
       "one": "{count} koppeling",
@@ -40700,6 +41382,10 @@
     "text": "{names} is geen geluids- of videobestand en is dus niet aan de lijst toegevoegd.",
     "source": "47fb534b82d0"
   },
+  "studio.live-bar.names-will-stop-the-broadcast-stays": {
+    "text": "{names} stopt. De uitzending blijft open.",
+    "source": "34919fdb5cb3"
+  },
   "read-aloud.bar.name-added": {
     "text": "{name} (toegevoegd)",
     "source": "5e0a009f158f"
@@ -40903,6 +41589,10 @@
     "text": "{name} houdt al zoveel vergaderingen als is ingesteld.",
     "source": "39d0e214aab5"
   },
+  "common.name-is-in-my-files": {
+    "text": "{name} staat in Mijn bestanden.",
+    "source": "1a8cb8cde6d6"
+  },
   "locker.name-is-in-an-older-format": {
     "text": "{name} heeft een oudere bestandsindeling. Bij opslaan wordt {saved} ernaast gemaakt, in dezelfde vergrendelde map.",
     "source": "25f899dbe396"
@@ -40975,6 +41665,10 @@
     "text": "{name} is geopend waar het staat, alleen-lezen. Indexeren voor zoeken loopt.",
     "source": "749ec97c4e3a"
   },
+  "studio.more-panel.name-is-open-open-another-or": {
+    "text": "{name} is open. Open een andere of wijzig deze.",
+    "source": "db011425b857"
+  },
   "talk.meet-lines.name-is-outside-the-hours-it": {
     "text": "{name} is buiten de ingestelde uren voor vergaderingen.",
     "source": "0fd5a4d65419"
@@ -40994,6 +41688,10 @@
   "pdf.name-is-protected-and-its-pages": {
     "text": "{name} is beveiligd, en de pagina's kunnen nog niet worden ingevoegd.",
     "source": "021690ba29f1"
+  },
+  "common.name-is-read-only-give-another": {
+    "text": "{name} is alleen-lezen. Geef een andere naam.",
+    "source": "8121b7db3058"
   },
   "locker.name-is-ready-to-send": {
     "text": "{name} is klaar om te verzenden",
@@ -41037,6 +41735,10 @@
   "talk.meet-lines.name-lets-people-in-you-can": {
     "text": "{name} laat mensen toe: je kunt deelnemen zodra die zelf in de vergadering is.",
     "source": "a94d45e86dc5"
+  },
+  "common.name-may-now-be-open-for": {
+    "text": "{name} is nu misschien ergens anders geopend om te bewerken. Gebruik Opslaan als om je wijzigingen in een nieuw bestand te bewaren.",
+    "source": "9e1d48e3b82d"
   },
   "talk.meet-lines.name-must-be-updated-before-it": {
     "text": "{name} moet worden bijgewerkt voordat deze vergaderingen kan houden.",
@@ -41566,6 +42268,18 @@
     "text": "{sender} toegevoegd aan Veilige afzenders",
     "source": "ba44aad0cc85"
   },
+  "mail.sender-is-a-safe-sender-but": {
+    "text": "{sender} is een veilige afzender, maar de mailserver heeft geen controle vastgelegd dat dit bericht daarvandaan komt, dus Beveiliging blijft aan.",
+    "source": "7152d3b63e81"
+  },
+  "mail.sender-is-a-safe-sender-but-2": {
+    "text": "{sender} is een veilige afzender, maar de controles van de mailserver slaagden voor een ander adres, niet dat van deze afzender, dus Beveiliging blijft aan.",
+    "source": "b2d28b0e5dc2"
+  },
+  "mail.sender-is-a-safe-sender-but-3": {
+    "text": "{sender} is een veilige afzender, maar dit bericht doorstond de afzendercontroles van de mailserver niet, dus Beveiliging blijft aan.",
+    "source": "727f5102e117"
+  },
   "sheets.sheet-is-protected-locked-cells-take": {
     "text": "{sheet} is beveiligd: vergrendelde cellen zijn niet te bewerken.",
     "source": "594b0cdf2a12"
@@ -41661,6 +42375,14 @@
     "text": "{type} (afgespeeld als {fallback})",
     "source": "991e681df1b4"
   },
+  "common.used-of-total-used": {
+    "text": "{used} van {total} gebruikt",
+    "source": "86be292e903c"
+  },
+  "common.used-used": {
+    "text": "{used} gebruikt",
+    "source": "ba2df5e9f5c2"
+  },
   "base.user-at-host-database-database": {
     "text": "{user} op {host}, database {database}.",
     "source": "264f174b9c34"
@@ -41688,6 +42410,14 @@
   "talk.lines.who-cannot-be-put-in-any": {
     "text": "{who} kan niet aan meer groepen worden toegevoegd.",
     "source": "0f22eeabe17d"
+  },
+  "common.who-invites-you-to-edit-name": {
+    "text": "{who} nodigt je uit om {name} te bewerken",
+    "source": "2cb41b1f6c00"
+  },
+  "common.who-invites-you-to-view-name": {
+    "text": "{who} nodigt je uit om {name} te bekijken",
+    "source": "20e72ba79254"
   },
   "talk.lines.who-left-this-group": {
     "text": "{who} heeft deze groep verlaten",
