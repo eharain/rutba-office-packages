@@ -21,10 +21,10 @@
     "windows (renderer)": {
       "count": 14,
       "examples": [
-        "apps/desktop/renderer/apps/image.js:106  4:3",
-        "apps/desktop/renderer/apps/image.js:107  3:2",
-        "apps/desktop/renderer/apps/image.js:108  16:9",
-        "apps/desktop/renderer/apps/image.js:109  9:16",
+        "apps/desktop/renderer/apps/image.js:111  4:3",
+        "apps/desktop/renderer/apps/image.js:112  3:2",
+        "apps/desktop/renderer/apps/image.js:113  16:9",
+        "apps/desktop/renderer/apps/image.js:114  9:16",
         "apps/desktop/renderer/apps/mail.js:1980  Please remove this address from the list.",
         "apps/desktop/renderer/meeting/door-socket.js:131  A door socket sends text or bytes.",
         "apps/desktop/renderer/print.js:598  1-5, 8",
@@ -55,8 +55,8 @@
   },
   "outside": {
     "release notes (docs/releases, shown in What's new)": {
-      "files": 105,
-      "words": 114074
+      "files": 106,
+      "words": 115789
     },
     "installer": "made from the catalogues by tools/make-installer-words.mjs, so its words are in the registry"
   }

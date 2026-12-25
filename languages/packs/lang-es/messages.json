@@ -6331,6 +6331,10 @@
     "text": "Haz clic para cambiar",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Haz clic para colocar cada esquina. Para terminar: la primera esquina, doble clic o Enter. Backspace quita una, Shift mantiene ángulos de 45° y Esc cancela.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Haz clic para seleccionar (Shift o Ctrl agrega uno); doble clic para cambiar el nombre",
     "source": "8681e032fd21"
@@ -7278,6 +7282,10 @@
   "video.inspector.corner": {
     "text": "Esquina",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Esquina {n} de {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Esquinas",
@@ -9059,6 +9067,10 @@
     "text": "Borradores",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Arrastra una esquina para moverla o haz clic en un lado para añadir otra. Delete quita la esquina elegida; quedan al menos tres. Esc termina.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Arrastra un campo para moverlo y su esquina para cambiar su tamaño. Las teclas de dirección mueven el campo seleccionado; con Shift cambian su tamaño. Haz clic en una etiqueta para cambiarle el nombre.",
     "source": "791dd70993a9"
@@ -9194,6 +9206,10 @@
   "pdf.fields.drawn": {
     "text": "Dibujada",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Polígono dibujado",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Trazado alrededor",
@@ -9526,6 +9542,10 @@
   "common.edit-comment": {
     "text": "Editar comentario",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Editar esquinas",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Editar nota al final",
@@ -12314,6 +12334,10 @@
   "sheets.ribbon.go-to": {
     "text": "Ir a…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Entran como imagen: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Emitir en directo",
@@ -15155,6 +15179,10 @@
     "text": "Mantener la forma (relación de aspecto)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Conservar las formas en capas editables",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Conservarlas hasta el próximo desbloqueo",
     "source": "cfc356e776e8"
@@ -15786,6 +15814,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Omitidos, ya que ningún campo admite imágenes ni otros valores binarios: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Se omiten, porque no se ve nada de ellas: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Lado izquierdo",
@@ -22631,6 +22663,10 @@
     "text": "Polígono",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Polígono (U): dibuja una forma propia, esquina a esquina",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Conexión mala",
     "source": "60a167f0b0d3"
@@ -26074,6 +26110,10 @@
   "locker.suggested": {
     "text": "RECOMENDADO",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG conserva las formas como formas. Fotos, palabras, sombras y efectos entran como imágenes.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Solo listas seguras",
@@ -29827,6 +29867,10 @@
     "text": "Estatutos",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Siguen siendo formas: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Queda sin protección",
     "source": "62db10cbe126"
@@ -33262,6 +33306,10 @@
       "other": "Toda la conversación, {count} mensajes"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "La imagen completa",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "Todo el proyecto",

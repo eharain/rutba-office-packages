@@ -6346,6 +6346,10 @@
     "text": "Щелкните, чтобы изменить",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Щёлкайте, чтобы ставить углы. Завершить: первый угол, двойной щелчок или Enter. Backspace убирает угол, Shift держит шаг 45°, Esc отменяет рисование.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Щелкните, чтобы выделить (Shift или Ctrl добавляет); дважды щелкните, чтобы переименовать",
     "source": "8681e032fd21"
@@ -7295,6 +7299,10 @@
   "video.inspector.corner": {
     "text": "Угол",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Угол {n} из {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Углы",
@@ -9079,6 +9087,10 @@
     "text": "Черновики",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Перетащите угол, чтобы переместить его, или щёлкните сторону, чтобы добавить новый. Delete убирает выбранный угол; остаётся не меньше трёх. Esc завершает.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Перетащите поле, чтобы переместить его, или его угол, чтобы изменить размер. Стрелки перемещают выбранное поле, а с Shift меняют его размер. Щелкните подпись, чтобы переименовать ее.",
     "source": "791dd70993a9"
@@ -9214,6 +9226,10 @@
   "pdf.fields.drawn": {
     "text": "От руки",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Нарисованный многоугольник",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Обведено вокруг",
@@ -9546,6 +9562,10 @@
   "common.edit-comment": {
     "text": "Изменить комментарий",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Изменить углы",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Изменить концевую сноску",
@@ -12341,6 +12361,10 @@
   "sheets.ribbon.go-to": {
     "text": "Перейти…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Войдут как рисунок: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Начать трансляцию",
@@ -15192,6 +15216,10 @@
     "text": "Сохранять форму (пропорции)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Сохранить фигуры как изменяемые слои",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Хранить их до следующей разблокировки",
     "source": "cfc356e776e8"
@@ -15825,6 +15853,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Пропущено, так как ни одно поле не хранит рисунки или другие двоичные значения: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Пропущено, так как ничего из этого не видно: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Левая сторона",
@@ -22677,6 +22709,10 @@
     "text": "Многоугольник",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Многоугольник (U): нарисуйте свою фигуру, угол за углом",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Плохая связь",
     "source": "60a167f0b0d3"
@@ -26126,6 +26162,10 @@
   "locker.suggested": {
     "text": "РЕКОМЕНДУЕТСЯ",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG сохраняет фигуры фигурами. Фотографии, слова, тени и эффекты входят в него как рисунки.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Только надежные списки",
@@ -29886,6 +29926,10 @@
     "text": "Законы",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Останутся фигурами: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Остается обычным",
     "source": "62db10cbe126"
@@ -33334,6 +33378,10 @@
       "other": "Вся беседа, {count} сообщения"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "Весь рисунок",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "Весь проект",

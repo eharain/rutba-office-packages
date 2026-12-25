@@ -6301,6 +6301,10 @@
     "text": "按一下以變更",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "按一下以放置每個頂點。再按一下第一個頂點、按兩下或按 Enter 完成。Backspace 收回一個頂點，Shift 保持 45° 方向，Esc 放棄繪製。",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "按一下即可選取（Shift 或 Ctrl 可加選）；按兩下即可重新命名",
     "source": "8681e032fd21"
@@ -7244,6 +7248,10 @@
   "video.inspector.corner": {
     "text": "角落",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "第 {n} 個頂點，共 {total} 個",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "圓角",
@@ -9019,6 +9027,10 @@
     "text": "草稿",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "拖曳頂點可移動它，按一下邊可新增頂點。Delete 移除所選頂點，至少保留三個。Esc 完成編輯。",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "拖曳欄位可移動，拖曳其角落可調整大小。方向鍵可移動選取的欄位；搭配 Shift 可調整大小。按一下標籤可重新命名。",
     "source": "791dd70993a9"
@@ -9154,6 +9166,10 @@
   "pdf.fields.drawn": {
     "text": "手繪",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "繪製的多邊形",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "繞圈繪出",
@@ -9486,6 +9502,10 @@
   "common.edit-comment": {
     "text": "編輯註解",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "編輯頂點",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "編輯章節附註",
@@ -12260,6 +12280,10 @@
   "sheets.ribbon.go-to": {
     "text": "移至…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "以圖片形式放入：{names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "開始直播",
@@ -15081,6 +15105,10 @@
     "text": "保持形狀（長寬比）",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "將圖案保留為可編輯的圖層",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "保留到下次解除鎖定",
     "source": "cfc356e776e8"
@@ -15708,6 +15736,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "因沒有欄位可保存圖片或其他二進位值而略過：{fields}。",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "已略去，因為沒有任何可見內容：{names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "左側",
@@ -22539,6 +22571,10 @@
     "text": "多邊形",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "多邊形 (U)：逐個頂點繪製自己的圖案",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "連線不佳",
     "source": "60a167f0b0d3"
@@ -25970,6 +26006,10 @@
   "locker.suggested": {
     "text": "建議",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG 會將圖案保留為圖案。相片、文字、陰影和效果會以圖片形式放入。",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "僅安全清單",
@@ -29709,6 +29749,10 @@
     "text": "法令",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "保留為圖案：{names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "保持未鎖定",
     "source": "62db10cbe126"
@@ -33118,6 +33162,10 @@
       "other": "整個交談，{count} 封郵件"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "整張圖片",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "整個專案",

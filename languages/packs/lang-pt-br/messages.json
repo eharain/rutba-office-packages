@@ -6331,6 +6331,10 @@
     "text": "Clique para alterar",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Clique para colocar cada canto. Para terminar: primeiro canto, clique duplo ou Enter. Backspace retira um canto, Shift mantém ângulos de 45° e Esc desiste.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Clique para selecionar (Shift ou Ctrl adiciona um); clique duas vezes para renomear",
     "source": "8681e032fd21"
@@ -7278,6 +7282,10 @@
   "video.inspector.corner": {
     "text": "Canto",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Canto {n} de {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Cantos",
@@ -9059,6 +9067,10 @@
     "text": "Rascunhos",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Arraste um canto para movê-lo ou clique em um lado para adicionar outro. Delete retira o canto escolhido; ficam pelo menos três. Esc termina.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Arraste um campo para movê-lo e o canto dele para redimensioná-lo. As teclas de seta movem o campo selecionado; com Shift, elas o redimensionam. Clique em um rótulo para renomeá-lo.",
     "source": "791dd70993a9"
@@ -9194,6 +9206,10 @@
   "pdf.fields.drawn": {
     "text": "Desenhada",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Polígono desenhado",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Desenhado em volta",
@@ -9526,6 +9542,10 @@
   "common.edit-comment": {
     "text": "Editar comentário",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Editar cantos",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Editar nota de fim",
@@ -12314,6 +12334,10 @@
   "sheets.ribbon.go-to": {
     "text": "Ir para…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Entram como imagem: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Entrar ao vivo",
@@ -15155,6 +15179,10 @@
     "text": "Manter a forma (proporção)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Manter as formas em camadas editáveis",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Manter até o próximo desbloqueio",
     "source": "cfc356e776e8"
@@ -15786,6 +15814,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Deixados de fora, pois nenhum campo guarda imagens ou outros valores binários: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Deixados de fora, pois nada deles aparece: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Lado esquerdo",
@@ -22631,6 +22663,10 @@
     "text": "Polígono",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Polígono (U): desenhe uma forma sua, canto por canto",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Conexão ruim",
     "source": "60a167f0b0d3"
@@ -26074,6 +26110,10 @@
   "locker.suggested": {
     "text": "RECOMENDADO",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "O SVG mantém as formas como formas. Fotos, palavras, sombras e efeitos entram como imagens.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Somente Listas de Confiáveis",
@@ -29827,6 +29867,10 @@
     "text": "Estatutos",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Continuam como formas: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Continua sem bloqueio",
     "source": "62db10cbe126"
@@ -33262,6 +33306,10 @@
       "other": "A conversa inteira, {count} mensagens"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "A imagem inteira",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "O projeto inteiro",

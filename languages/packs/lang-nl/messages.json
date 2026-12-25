@@ -6316,6 +6316,10 @@
     "text": "Klik om te wijzigen",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Klik voor elke hoek. Afronden: eerste hoek, dubbelklik of Enter. Backspace haalt een hoek weg, Shift houdt hoeken van 45° aan, Esc breekt af.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Klik om te selecteren (Shift of Ctrl voegt er een toe); dubbelklik om de naam te wijzigen",
     "source": "8681e032fd21"
@@ -7261,6 +7265,10 @@
   "video.inspector.corner": {
     "text": "Hoek",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Hoek {n} van {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Hoeken",
@@ -9039,6 +9047,10 @@
     "text": "Concepten",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Sleep een hoek om die te verplaatsen, of klik op een zijde om er een toe te voegen. Delete haalt de gekozen hoek weg; er blijven er minstens drie. Esc rondt af.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Sleep een veld om het te verplaatsen en de hoek voor de grootte. De pijltoetsen verplaatsen het gekozen veld; met Shift wijzigen ze de grootte. Klik een label om te hernoemen.",
     "source": "791dd70993a9"
@@ -9174,6 +9186,10 @@
   "pdf.fields.drawn": {
     "text": "Getekend",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Getekende veelhoek",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Rondgetekend",
@@ -9506,6 +9522,10 @@
   "common.edit-comment": {
     "text": "Opmerking bewerken",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Hoeken bewerken",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Eindnoot bewerken",
@@ -12287,6 +12307,10 @@
   "sheets.ribbon.go-to": {
     "text": "Ga naar…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Gaan erin als afbeelding: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Live gaan",
@@ -15118,6 +15142,10 @@
     "text": "Vorm behouden (verhouding)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Vormen als bewerkbare lagen behouden",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Bewaren tot de volgende ontgrendeling",
     "source": "cfc356e776e8"
@@ -15747,6 +15775,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Weggelaten, want geen veld bevat afbeeldingen of andere binaire waarden: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Weggelaten, omdat er niets van te zien is: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Linkerkant",
@@ -22585,6 +22617,10 @@
     "text": "Veelhoek",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Veelhoek (U): teken een eigen vorm, hoek voor hoek",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Slechte verbinding",
     "source": "60a167f0b0d3"
@@ -26022,6 +26058,10 @@
   "locker.suggested": {
     "text": "AANBEVOLEN",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG bewaart vormen als vormen. Foto's, woorden, schaduwen en effecten gaan erin als afbeeldingen.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Alleen veilige lijsten",
@@ -29768,6 +29808,10 @@
     "text": "Wetten",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Blijven vormen: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Blijft gewoon",
     "source": "62db10cbe126"
@@ -33190,6 +33234,10 @@
       "other": "Het hele gesprek, {count} berichten"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "De hele afbeelding",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "Het hele project",

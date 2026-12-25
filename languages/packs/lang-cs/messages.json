@@ -6346,6 +6346,10 @@
     "text": "Kliknutím změníte",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Kliknutím umístíte roh. Dokončíte kliknutím na první roh, dvojklikem nebo klávesou Enter. Backspace vezme roh zpět, Shift drží úhly po 45°, Esc vše zruší.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Kliknutím vyberete (Shift nebo Ctrl přidá další); poklikáním přejmenujete",
     "source": "8681e032fd21"
@@ -7295,6 +7299,10 @@
   "video.inspector.corner": {
     "text": "Roh",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Roh {n} z {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Rohy",
@@ -9079,6 +9087,10 @@
     "text": "Koncepty",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Přetažením roh přesunete, kliknutím na stranu přidáte nový. Delete odebere vybraný roh; zůstanou alespoň tři. Esc úpravy ukončí.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Pole přesunete tažením, velikost změníte tažením jeho rohu. Šipky přesouvají vybrané pole, se Shiftem mění jeho velikost. Popisek přejmenujete kliknutím.",
     "source": "791dd70993a9"
@@ -9214,6 +9226,10 @@
   "pdf.fields.drawn": {
     "text": "Kreslený",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Nakreslený mnohoúhelník",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Obkreslení",
@@ -9546,6 +9562,10 @@
   "common.edit-comment": {
     "text": "Upravit komentář",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Upravit rohy",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Upravit vysvětlivku",
@@ -12341,6 +12361,10 @@
   "sheets.ribbon.go-to": {
     "text": "Přejít na…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Vloží se jako obrázek: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Spustit živé vysílání",
@@ -15192,6 +15216,10 @@
     "text": "Zachovat tvar (poměr stran)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Zachovat obrazce jako upravitelné vrstvy",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Ponechat je do příštího odemčení",
     "source": "cfc356e776e8"
@@ -15825,6 +15853,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Vynecháno, protože žádné pole neukládá obrázky ani jiné binární hodnoty: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Vynecháno, protože z toho není nic vidět: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Levá strana",
@@ -22677,6 +22709,10 @@
     "text": "Mnohoúhelník",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Mnohoúhelník (U): nakreslete vlastní obrazec, roh po rohu",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Slabé připojení",
     "source": "60a167f0b0d3"
@@ -26126,6 +26162,10 @@
   "locker.suggested": {
     "text": "DOPORUČENO",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG zachová obrazce jako obrazce. Fotografie, slova, stíny a efekty se vloží jako obrázky.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Jen bezpečné seznamy",
@@ -29886,6 +29926,10 @@
     "text": "Zákony",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Zůstanou obrazci: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Zůstává obyčejný",
     "source": "62db10cbe126"
@@ -33334,6 +33378,10 @@
       "other": "Celá konverzace, {count} zpráv"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "Celý obrázek",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "Celý projekt",

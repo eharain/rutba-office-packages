@@ -6331,6 +6331,10 @@
     "text": "Cliquer pour modifier",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Cliquez pour placer chaque coin. Pour finir : premier coin, double-clic ou Enter. Backspace retire un coin, Shift garde des angles de 45°, Esc abandonne.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Cliquez pour sélectionner (Shift ou Ctrl pour en ajouter) ; double-cliquez pour renommer",
     "source": "8681e032fd21"
@@ -7278,6 +7282,10 @@
   "video.inspector.corner": {
     "text": "Coin",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Coin {n} sur {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Coins",
@@ -9059,6 +9067,10 @@
     "text": "Brouillons",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Faites glisser un coin pour le déplacer, ou cliquez sur un côté pour en ajouter un. Delete supprime le coin choisi ; il en reste au moins trois. Esc termine.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Faites glisser un champ pour le déplacer, et son coin pour le redimensionner. Les touches de direction déplacent le champ sélectionné ; avec Shift, elles le redimensionnent. Cliquez sur une étiquette pour la renommer.",
     "source": "791dd70993a9"
@@ -9194,6 +9206,10 @@
   "pdf.fields.drawn": {
     "text": "Dessinée",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Polygone dessiné",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Tracé autour",
@@ -9526,6 +9542,10 @@
   "common.edit-comment": {
     "text": "Modifier le commentaire",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Modifier les coins",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Modifier la note de fin",
@@ -12314,6 +12334,10 @@
   "sheets.ribbon.go-to": {
     "text": "Atteindre…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Entrent sous forme d'image : {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Passer en direct",
@@ -15155,6 +15179,10 @@
     "text": "Conserver les proportions",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Garder les formes en calques modifiables",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Les conserver jusqu'au prochain déverrouillage",
     "source": "cfc356e776e8"
@@ -15786,6 +15814,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Écartés, car aucun champ ne contient d'images ni d'autres valeurs binaires : {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Laissés de côté, car rien n'en est visible : {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Côté gauche",
@@ -22631,6 +22663,10 @@
     "text": "Polygone",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Polygone (U) : dessiner votre propre forme, coin par coin",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Mauvaise connexion",
     "source": "60a167f0b0d3"
@@ -26074,6 +26110,10 @@
   "locker.suggested": {
     "text": "RECOMMANDÉ",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "Le SVG garde les formes telles quelles. Photos, mots, ombres et effets y entrent comme images.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Listes approuvées uniquement",
@@ -29827,6 +29867,10 @@
     "text": "Lois",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Restent des formes : {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Reste en clair",
     "source": "62db10cbe126"
@@ -33262,6 +33306,10 @@
       "other": "Toute la conversation, {count} messages"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "Toute l'image",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "Le projet entier",

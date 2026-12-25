@@ -6316,6 +6316,10 @@
     "text": "Zum Ändern klicken",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Klicke für jede Ecke. Zum Abschließen: erste Ecke, Doppelklick oder Enter. Backspace nimmt eine Ecke zurück, Shift hält 45°-Winkel ein, Esc bricht ab.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Klicken zum Auswählen (Shift oder Ctrl fügt eines hinzu); Doppelklick zum Umbenennen",
     "source": "8681e032fd21"
@@ -7261,6 +7265,10 @@
   "video.inspector.corner": {
     "text": "Ecke",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Ecke {n} von {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Ecken",
@@ -9039,6 +9047,10 @@
     "text": "Entwürfe",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Ziehe eine Ecke, um sie zu verschieben, oder klicke auf eine Seite für eine neue. Delete entfernt die ausgewählte Ecke; mindestens drei bleiben. Esc beendet.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Ziehe ein Feld, um es zu verschieben, und seine Ecke, um seine Größe zu ändern. Die Pfeiltasten verschieben das ausgewählte Feld; mit Shift ändern sie seine Größe. Klicke auf eine Beschriftung, um sie umzubenennen.",
     "source": "791dd70993a9"
@@ -9174,6 +9186,10 @@
   "pdf.fields.drawn": {
     "text": "Gezeichnet",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Gezeichnetes Vieleck",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Umrandend",
@@ -9506,6 +9522,10 @@
   "common.edit-comment": {
     "text": "Kommentar bearbeiten",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Ecken bearbeiten",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Endnote bearbeiten",
@@ -12287,6 +12307,10 @@
   "sheets.ribbon.go-to": {
     "text": "Gehe zu…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Werden als Bild eingefügt: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Live gehen",
@@ -15118,6 +15142,10 @@
     "text": "Form beibehalten (Seitenverhältnis)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Formen als bearbeitbare Ebenen behalten",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Bis zum nächsten Entsperren behalten",
     "source": "cfc356e776e8"
@@ -15747,6 +15775,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Ausgelassen, da kein Feld Bilder oder andere Binärwerte aufnimmt: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Weggelassen, da nichts davon sichtbar ist: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Linke Seite",
@@ -22585,6 +22617,10 @@
     "text": "Vieleck",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Vieleck (U): eine eigene Form zeichnen, Ecke für Ecke",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Schlechte Verbindung",
     "source": "60a167f0b0d3"
@@ -26022,6 +26058,10 @@
   "locker.suggested": {
     "text": "EMPFOHLEN",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG behält Formen als Formen. Fotos, Wörter, Schatten und Effekte werden als Bilder eingefügt.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Nur sichere Listen",
@@ -29768,6 +29808,10 @@
     "text": "Gesetze",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Bleiben Formen: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Bleibt normal",
     "source": "62db10cbe126"
@@ -33190,6 +33234,10 @@
       "other": "Die ganze Unterhaltung, {count} Nachrichten"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "Das ganze Bild",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "Das gesamte Projekt",

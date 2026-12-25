@@ -6331,6 +6331,10 @@
     "text": "Faceți clic pentru modificare",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Clic pentru fiecare colț. Final: primul colț, dublu clic sau Enter. Backspace scoate un colț, Shift păstrează unghiuri de 45°, Esc renunță.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Clic pentru selectare (Shift sau Ctrl adaugă unul); dublu clic pentru redenumire",
     "source": "8681e032fd21"
@@ -7278,6 +7282,10 @@
   "video.inspector.corner": {
     "text": "Colț",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Colțul {n} din {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Colțuri",
@@ -9059,6 +9067,10 @@
     "text": "Ciorne",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Trage un colț pentru a-l muta sau fă clic pe o latură pentru a adăuga unul. Delete scoate colțul ales; rămân cel puțin trei. Esc încheie.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Trageți un câmp pentru a-l muta și colțul lui pentru a-l dimensiona. Tastele săgeți mută câmpul ales; cu Shift îl dimensionează. Faceți clic pe o etichetă pentru a o redenumi.",
     "source": "791dd70993a9"
@@ -9194,6 +9206,10 @@
   "pdf.fields.drawn": {
     "text": "Desenată",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Poligon desenat",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Trasat în jur",
@@ -9526,6 +9542,10 @@
   "common.edit-comment": {
     "text": "Editare comentariu",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Editare colțuri",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Editare notă de final",
@@ -12314,6 +12334,10 @@
   "sheets.ribbon.go-to": {
     "text": "Salt la…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Intră ca imagine: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Transmitere live",
@@ -15155,6 +15179,10 @@
     "text": "Păstrare formă (raport de aspect)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Păstrează formele ca straturi editabile",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Păstrare până la următoarea deblocare",
     "source": "cfc356e776e8"
@@ -15786,6 +15814,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Omise, pentru că niciun câmp nu conține imagini sau alte valori binare: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Omise, pentru că nu se vede nimic din ele: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Partea stângă",
@@ -22631,6 +22663,10 @@
     "text": "Poligon",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Poligon (U): desenează o formă proprie, colț cu colț",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Conexiune slabă",
     "source": "60a167f0b0d3"
@@ -26074,6 +26110,10 @@
   "locker.suggested": {
     "text": "RECOMANDAT",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG păstrează formele ca forme. Fotografiile, cuvintele, umbrele și efectele intră ca imagini.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Doar listele sigure",
@@ -29827,6 +29867,10 @@
     "text": "Statute",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Rămân forme: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Rămâne simplu",
     "source": "62db10cbe126"
@@ -33262,6 +33306,10 @@
       "other": "Toată conversația, {count} de mesaje"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "Imaginea întreagă",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "Tot proiectul",

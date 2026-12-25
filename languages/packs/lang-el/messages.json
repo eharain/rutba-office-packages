@@ -6316,6 +6316,10 @@
     "text": "Κάντε κλικ για αλλαγή",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Κάντε κλικ για κάθε γωνία. Τέλος: πρώτη γωνία, διπλό κλικ ή Enter. Το Backspace αφαιρεί μια γωνία, το Shift κρατά τις 45°, το Esc ακυρώνει.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Κλικ για επιλογή (με Shift ή Ctrl προστίθεται ένα), διπλό κλικ για μετονομασία",
     "source": "8681e032fd21"
@@ -7261,6 +7265,10 @@
   "video.inspector.corner": {
     "text": "Γωνία",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Γωνία {n} από {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Γωνίες",
@@ -9039,6 +9047,10 @@
     "text": "Πρόχειρα",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Σύρετε μια γωνία για μετακίνηση ή κάντε κλικ σε μια πλευρά για προσθήκη. Το Delete αφαιρεί την επιλεγμένη· μένουν τουλάχιστον τρεις. Το Esc ολοκληρώνει.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Σύρετε ένα πεδίο για να το μετακινήσετε και τη γωνία του για να αλλάξετε το μέγεθος. Τα βέλη μετακινούν το επιλεγμένο πεδίο· με Shift αλλάζουν το μέγεθος. Κάντε κλικ σε ετικέτα για μετονομασία.",
     "source": "791dd70993a9"
@@ -9174,6 +9186,10 @@
   "pdf.fields.drawn": {
     "text": "Με το χέρι",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Σχεδιασμένο πολύγωνο",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Περίγραμμα γύρω",
@@ -9506,6 +9522,10 @@
   "common.edit-comment": {
     "text": "Επεξεργασία σχολίου",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Επεξεργασία γωνιών",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Επεξ. σημείωσης τέλους",
@@ -12287,6 +12307,10 @@
   "sheets.ribbon.go-to": {
     "text": "Μετάβαση σε…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Μπαίνουν ως εικόνα: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Ζωντανή μετάδοση",
@@ -15118,6 +15142,10 @@
     "text": "Διατήρηση του σχήματος (αναλογίες)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Σχήματα ως επεξεργάσιμα επίπεδα",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Διατήρηση έως το επόμενο ξεκλείδωμα",
     "source": "cfc356e776e8"
@@ -15747,6 +15775,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Παραλείφθηκαν, αφού κανένα πεδίο δεν κρατά εικόνες ή άλλες δυαδικές τιμές: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Παραλείπονται, επειδή δεν φαίνεται τίποτα από αυτά: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Αριστερή πλευρά",
@@ -22585,6 +22617,10 @@
     "text": "Πολύγωνο",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Πολύγωνο (U): σχεδιάστε ένα δικό σας σχήμα, γωνία προς γωνία",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Κακή σύνδεση",
     "source": "60a167f0b0d3"
@@ -26022,6 +26058,10 @@
   "locker.suggested": {
     "text": "Προτείνεται",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "Το SVG κρατά τα σχήματα ως σχήματα. Οι φωτογραφίες, οι λέξεις, οι σκιές και τα εφέ μπαίνουν ως εικόνες.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Μόνο ασφαλείς λίστες",
@@ -29768,6 +29808,10 @@
     "text": "Νόμοι",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Μένουν σχήματα: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Μένει απλό",
     "source": "62db10cbe126"
@@ -33190,6 +33234,10 @@
       "other": "Ολόκληρη η συζήτηση, {count} μηνύματα"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "Ολόκληρη η εικόνα",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "Ολόκληρο το έργο",

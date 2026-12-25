@@ -6346,6 +6346,10 @@
     "text": "Kliknij, aby zmienić",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Kliknij, aby postawić narożnik. Aby zakończyć: pierwszy narożnik, dwukrotne kliknięcie lub Enter. Backspace cofa, Shift trzyma kąty co 45°, Esc rezygnuje.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Kliknij, aby zaznaczyć (Shift lub Ctrl dodaje kolejny); kliknij dwukrotnie, aby zmienić nazwę",
     "source": "8681e032fd21"
@@ -7295,6 +7299,10 @@
   "video.inspector.corner": {
     "text": "Narożnik",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Narożnik {n} z {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Narożniki",
@@ -9079,6 +9087,10 @@
     "text": "Wersje robocze",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Przeciągnij narożnik, aby go przesunąć, lub kliknij bok, aby dodać nowy. Delete usuwa wybrany narożnik; zostają co najmniej trzy. Esc kończy.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Przeciągnij pole, aby je przenieść, lub jego róg, aby zmienić rozmiar. Klawisze strzałek przesuwają wybrane pole, a z klawiszem Shift zmieniają jego rozmiar. Kliknij etykietę, aby zmienić jej nazwę.",
     "source": "791dd70993a9"
@@ -9214,6 +9226,10 @@
   "pdf.fields.drawn": {
     "text": "Rysowany",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Narysowany wielokąt",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Obrysowanie",
@@ -9546,6 +9562,10 @@
   "common.edit-comment": {
     "text": "Edytuj komentarz",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Edytuj narożniki",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Edytuj przypis końcowy",
@@ -12341,6 +12361,10 @@
   "sheets.ribbon.go-to": {
     "text": "Przejdź do…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Trafiają jako obraz: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Rozpocznij transmisję na żywo",
@@ -15192,6 +15216,10 @@
     "text": "Zachowaj kształt (proporcje)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Kształty jako edytowalne warstwy",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Zachowaj je do następnego odblokowania",
     "source": "cfc356e776e8"
@@ -15825,6 +15853,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Pominięto, ponieważ żadne pole nie przechowuje obrazów ani innych wartości binarnych: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Pominięte, bo nic z nich nie widać: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Lewa strona",
@@ -22677,6 +22709,10 @@
     "text": "Wielokąt",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Wielokąt (U): narysuj własny kształt, narożnik po narożniku",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Słabe połączenie",
     "source": "60a167f0b0d3"
@@ -26126,6 +26162,10 @@
   "locker.suggested": {
     "text": "ZALECANE",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG zachowuje kształty jako kształty. Zdjęcia, słowa, cienie i efekty trafiają do niego jako obrazy.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Tylko listy bezpiecznych",
@@ -29886,6 +29926,10 @@
     "text": "Ustawy",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Pozostają kształtami: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Pozostaje zwykły",
     "source": "62db10cbe126"
@@ -33334,6 +33378,10 @@
       "other": "Cała konwersacja, {count} wiadomości"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "Cały obraz",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "Cały projekt",

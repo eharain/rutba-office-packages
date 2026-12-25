@@ -6376,6 +6376,10 @@
     "text": "انقر للتغيير",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "انقر لوضع كل زاوية. للإنهاء انقر الزاوية الأولى أو انقر نقرًا مزدوجًا أو اضغط Enter. يتراجع Backspace عن زاوية، ويثبّت Shift الاتجاه على 45°، ويلغي Esc الرسم.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "انقر للتحديد (يضيف Shift أو Ctrl عنصراً آخر)؛ انقر نقراً مزدوجاً لإعادة التسمية",
     "source": "8681e032fd21"
@@ -7329,6 +7333,10 @@
   "video.inspector.corner": {
     "text": "الزاوية",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "الزاوية {n} من {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "الزوايا",
@@ -9119,6 +9127,10 @@
     "text": "المسودات",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "اسحب زاوية لنقلها، أو انقر أحد الأضلاع لإضافة زاوية. يزيل Delete الزاوية المختارة، وتبقى ثلاث على الأقل. ينهي Esc التحرير.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "اسحب الحقل لنقله، واسحب زاويته لتغيير حجمه. تنقل مفاتيح الأسهم الحقل المحدد؛ ومع Shift تغيّر حجمه. انقر تسمية لإعادة تسميتها.",
     "source": "791dd70993a9"
@@ -9254,6 +9266,10 @@
   "pdf.fields.drawn": {
     "text": "مرسوم",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "مضلع مرسوم",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "يُرسم حول الجزء",
@@ -9586,6 +9602,10 @@
   "common.edit-comment": {
     "text": "تحرير التعليق",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "تحرير الزوايا",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "تحرير التعليق الختامي",
@@ -12395,6 +12415,10 @@
   "sheets.ribbon.go-to": {
     "text": "انتقال إلى…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "تدخل كصورة: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "بدء البث المباشر",
@@ -15266,6 +15290,10 @@
     "text": "الحفاظ على الشكل (نسبة الأبعاد)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "الاحتفاظ بالأشكال كطبقات يمكنك تحريرها",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "الاحتفاظ بها حتى الفتح التالي",
     "source": "cfc356e776e8"
@@ -15903,6 +15931,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "تُركت، إذ لا يحمل أي حقل صوراً أو قيماً ثنائية أخرى: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "متروكة لأن لا شيء منها ظاهر: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "الجانب الأيسر",
@@ -22769,6 +22801,10 @@
     "text": "مضلع",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "مضلع (U): ارسم شكلاً خاصًا بك، زاوية بعد زاوية",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "اتصال ضعيف",
     "source": "60a167f0b0d3"
@@ -26230,6 +26266,10 @@
   "locker.suggested": {
     "text": "مقترح",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "يحتفظ SVG بالأشكال كأشكال. تدخل الصور الفوتوغرافية والكلمات والظلال والتأثيرات كصور.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "القوائم الآمنة فقط",
@@ -30004,6 +30044,10 @@
     "text": "القوانين",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "تبقى أشكالاً: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "يبقى عاديًا",
     "source": "62db10cbe126"
@@ -33478,6 +33522,10 @@
       "other": "المحادثة كاملة، {count} رسالة"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "الصورة كاملة",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "المشروع بأكمله",

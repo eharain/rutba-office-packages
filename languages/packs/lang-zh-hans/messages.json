@@ -6301,6 +6301,10 @@
     "text": "单击以更改",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "单击以放置每个顶点。再次单击第一个顶点、双击或按 Enter 完成。Backspace 撤回一个顶点，Shift 保持 45° 方向，Esc 放弃绘制。",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "单击可选择（按住 Shift 或 Ctrl 可添加选择）；双击可重命名",
     "source": "8681e032fd21"
@@ -7244,6 +7248,10 @@
   "video.inspector.corner": {
     "text": "角",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "第 {n} 个顶点，共 {total} 个",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "圆角",
@@ -9019,6 +9027,10 @@
     "text": "草稿",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "拖动顶点可移动它，单击边可添加顶点。Delete 删除所选顶点，至少保留三个。Esc 完成编辑。",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "拖动字段可移动它，拖动其角可调整大小。箭头键可移动所选字段；按住 Shift 可调整其大小。单击标签可重命名。",
     "source": "791dd70993a9"
@@ -9154,6 +9166,10 @@
   "pdf.fields.drawn": {
     "text": "手绘",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "绘制的多边形",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "环绕绘出",
@@ -9486,6 +9502,10 @@
   "common.edit-comment": {
     "text": "编辑批注",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "编辑顶点",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "编辑尾注",
@@ -12260,6 +12280,10 @@
   "sheets.ribbon.go-to": {
     "text": "转到…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "以图片形式放入：{names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "开始直播",
@@ -15081,6 +15105,10 @@
     "text": "保持形状（纵横比）",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "将形状保留为可编辑的图层",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "保留到下次解锁",
     "source": "cfc356e776e8"
@@ -15708,6 +15736,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "已略去，因为没有字段保存图片或其他二进制值：{fields}。",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "已略去，因为没有任何可见内容：{names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "左侧",
@@ -22539,6 +22571,10 @@
     "text": "多边形",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "多边形 (U)：逐个顶点绘制自己的形状",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "连接不佳",
     "source": "60a167f0b0d3"
@@ -25970,6 +26006,10 @@
   "locker.suggested": {
     "text": "建议",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG 会将形状保留为形状。照片、文字、阴影和效果会以图片形式放入。",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "仅安全列表",
@@ -29709,6 +29749,10 @@
     "text": "法规",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "保留为形状：{names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "保持普通",
     "source": "62db10cbe126"
@@ -33118,6 +33162,10 @@
       "other": "整个对话，{count} 封邮件"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "整张图片",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "整个项目",

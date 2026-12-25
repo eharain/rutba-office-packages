@@ -6316,6 +6316,10 @@
     "text": "Módosításhoz kattintson",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Kattintson minden sarokhoz. Befejezés: első sarok, dupla kattintás vagy Enter. A Backspace visszavesz egy sarkot, a Shift 45°-os irányt tart, az Esc elveti.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Kattintás: kijelölés (a Shift vagy a Ctrl hozzáad egyet); dupla kattintás: átnevezés",
     "source": "8681e032fd21"
@@ -7261,6 +7265,10 @@
   "video.inspector.corner": {
     "text": "Sarok",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "{n}. sarok, összesen {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Sarkok",
@@ -9039,6 +9047,10 @@
     "text": "Piszkozatok",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Húzza a sarkot az áthelyezéshez, vagy kattintson egy oldalra új sarokhoz. A Delete eltávolítja a kijelölt sarkot; legalább három megmarad. Az Esc befejezi.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Az áthelyezéshez húzza a mezőt, az átméretezéshez a sarkát. A nyílbillentyűk a kijelölt mezőt mozgatják, a Shift billentyűvel átméretezik. Az átnevezéshez kattintson egy címkére.",
     "source": "791dd70993a9"
@@ -9174,6 +9186,10 @@
   "pdf.fields.drawn": {
     "text": "Rajzolt",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Rajzolt sokszög",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Körberajzolt",
@@ -9506,6 +9522,10 @@
   "common.edit-comment": {
     "text": "Megjegyzés szerkesztése",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Sarkok szerkesztése",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Végjegyzet szerkesztése",
@@ -12287,6 +12307,10 @@
   "sheets.ribbon.go-to": {
     "text": "Ugrás…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Képként kerül bele: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Élő adás indítása",
@@ -15118,6 +15142,10 @@
     "text": "Az alak megtartása (méretarány)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Alakzatok szerkeszthető rétegként",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Megtartás a következő feloldásig",
     "source": "cfc356e776e8"
@@ -15747,6 +15775,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Kimaradt, mert egyik mező sem tárol képet vagy más bináris értéket: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Kimarad, mert semmi sem látszik belőle: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Bal oldal",
@@ -22585,6 +22617,10 @@
     "text": "Sokszög",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Sokszög (U): saját alakzat rajzolása, sarokról sarokra",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Gyenge kapcsolat",
     "source": "60a167f0b0d3"
@@ -26022,6 +26058,10 @@
   "locker.suggested": {
     "text": "JAVASOLT",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "Az SVG az alakzatokat megőrzi. A fényképek, szavak, árnyékok és effektusok képként kerülnek bele.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Csak biztonságos listák",
@@ -29768,6 +29808,10 @@
     "text": "Jogszabályok",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Alakzat marad: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Sima marad",
     "source": "62db10cbe126"
@@ -33190,6 +33234,10 @@
       "other": "A teljes beszélgetés, {count} üzenet"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "A teljes kép",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "A teljes projekt",

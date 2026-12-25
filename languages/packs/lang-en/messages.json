@@ -6316,6 +6316,10 @@
     "text": "Click to change",
     "source": "0d0829d72171"
   },
+  "image.tools.click-to-place-each-corner-click": {
+    "text": "Click to place each corner. Click the first corner again, double-click or press Enter to finish. Backspace takes back a corner, Shift keeps to 45°, Esc gives up.",
+    "source": "1d4cb8d37e73"
+  },
   "word.drawings.click-to-select-shift-or-ctrl": {
     "text": "Click to select (Shift or Ctrl adds one); double-click to rename",
     "source": "8681e032fd21"
@@ -7261,6 +7265,10 @@
   "video.inspector.corner": {
     "text": "Corner",
     "source": "adfde70bdb68"
+  },
+  "image.corners.corner-n-of-total": {
+    "text": "Corner {n} of {total}",
+    "source": "6bd4753484e4"
   },
   "image.layers-panel.corners": {
     "text": "Corners",
@@ -9039,6 +9047,10 @@
     "text": "Drafts",
     "source": "f592e6a4db3c"
   },
+  "image.layers-panel.drag-a-corner-to-move-it": {
+    "text": "Drag a corner to move it, or click a side to add one. Delete takes the chosen corner away; at least three stay. Esc finishes.",
+    "source": "954383013ada"
+  },
   "base.form-designer.drag-a-field-to-move-it": {
     "text": "Drag a field to move it and its corner to size it. The arrow keys move the field picked; with Shift they size it. Click a label to rename it.",
     "source": "791dd70993a9"
@@ -9174,6 +9186,10 @@
   "pdf.fields.drawn": {
     "text": "Drawn",
     "source": "4329cb4534f6"
+  },
+  "image.words.drawn-polygon": {
+    "text": "Drawn polygon",
+    "source": "6ffc9235d721"
   },
   "video.layer-names.drawn-round": {
     "text": "Drawn round",
@@ -9506,6 +9522,10 @@
   "common.edit-comment": {
     "text": "Edit comment",
     "source": "4f346f7772f1"
+  },
+  "image.edit-corners": {
+    "text": "Edit corners",
+    "source": "74dc6151e7ba"
   },
   "word.dialogs.edit-endnote": {
     "text": "Edit endnote",
@@ -12287,6 +12307,10 @@
   "sheets.ribbon.go-to": {
     "text": "Go To…",
     "source": "8a07456c6534"
+  },
+  "image.svg-export.go-in-as-a-picture-names": {
+    "text": "Go in as a picture: {names}",
+    "source": "a49c7398c1f7"
   },
   "common.go-live": {
     "text": "Go live",
@@ -15118,6 +15142,10 @@
     "text": "Keep the shape (aspect ratio)",
     "source": "76de1b2eea4d"
   },
+  "image.svg-import.keep-the-shapes-as-layers-you": {
+    "text": "Keep the shapes as layers you can edit",
+    "source": "05167d67b6b1"
+  },
   "locker.keep-them-until-the-next-unlock": {
     "text": "Keep them until the next unlock",
     "source": "cfc356e776e8"
@@ -15747,6 +15775,10 @@
   "base.left-out-as-no-field-holds": {
     "text": "Left out, as no field holds pictures or other binary values: {fields}.",
     "source": "c5560cd30663"
+  },
+  "image.svg-export.left-out-as-nothing-of-them": {
+    "text": "Left out, as nothing of them shows: {names}",
+    "source": "3a31298d3829"
   },
   "studio.properties.left-side": {
     "text": "Left side",
@@ -22585,6 +22617,10 @@
     "text": "Polygon",
     "source": "0ef705dd99da"
   },
+  "image.tools.polygon-u-draw-a-shape-of": {
+    "text": "Polygon (U): draw a shape of your own, corner by corner",
+    "source": "a8844fcdbdf6"
+  },
   "talk.meeting.poor-connection": {
     "text": "Poor connection",
     "source": "60a167f0b0d3"
@@ -26022,6 +26058,10 @@
   "locker.suggested": {
     "text": "SUGGESTED",
     "source": "aa0a0d54d657"
+  },
+  "image.svg-keeps-shapes-as-shapes-photos": {
+    "text": "SVG keeps shapes as shapes. Photos, words, shadows and effects go in as pictures.",
+    "source": "11f0fbbb2920"
   },
   "mail.dialogs.safe-lists-only": {
     "text": "Safe Lists Only",
@@ -29768,6 +29808,10 @@
     "text": "Statutes",
     "source": "4fcfadda7042"
   },
+  "image.svg-export.stay-as-shapes-names": {
+    "text": "Stay as shapes: {names}",
+    "source": "ae47d3c23a96"
+  },
   "locker.stays-plain": {
     "text": "Stays plain",
     "source": "62db10cbe126"
@@ -33190,6 +33234,10 @@
       "other": "The whole conversation, {count} messages"
     },
     "source": "ee4f753cda7d"
+  },
+  "image.svg-export.the-whole-picture": {
+    "text": "The whole picture",
+    "source": "6d2881a27d00"
   },
   "video.export.the-whole-project": {
     "text": "The whole project",
