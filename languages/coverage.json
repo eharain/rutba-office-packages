@@ -1,5 +1,5 @@
 {
-  "office": "work/office-src",
+  "office": "../.cache/office/218afcd36235a80d7e72bc191ecb7e7f289817cb",
   "places": {
     "main process": {
       "count": 587,
@@ -56,7 +56,7 @@
   "outside": {
     "release notes (docs/releases, shown in What's new)": {
       "files": 106,
-      "words": 116075
+      "words": 116499
     },
     "installer": "made from the catalogues by tools/make-installer-words.mjs, so its words are in the registry"
   }
