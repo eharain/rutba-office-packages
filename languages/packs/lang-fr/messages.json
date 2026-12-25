@@ -3915,6 +3915,10 @@
     "text": "À l'heure de l'événement",
     "source": "86bdd006f1e4"
   },
+  "video.export.at-this-quality-my-files-has": {
+    "text": "À cette qualité, Mes fichiers peut recevoir un film d'environ {length}. Un film plus long n'est pas coupé : il est enregistré sur cet ordinateur, avec les téléchargements du navigateur.",
+    "source": "0494758b86a3"
+  },
   "video.export.at-limit-this-would-get-rate": {
     "text": "À {limit}, le débit serait de {rate}, trop faible pour une image nette en {lines}.",
     "source": "5187fb1149f9"
@@ -9034,6 +9038,10 @@
   "common.download": {
     "text": "Télécharger",
     "source": "d6eafe823591"
+  },
+  "common.download-again": {
+    "text": "Télécharger de nouveau",
+    "source": "54dde5eafd65"
   },
   "shell.downloading-rutba-office-version-in-the": {
     "text": "Téléchargement de Rutba Office {version} en arrière-plan",
@@ -15210,6 +15218,10 @@
   "studio.setups-menu.keep-this-session": {
     "text": "Conserver cette session ?",
     "source": "5949e8e6390b"
+  },
+  "video.export.keep-this-tab-in-front-until": {
+    "text": "Gardez cet onglet devant jusqu'à la fin du film. Un navigateur ne donne presque pas de temps à un onglet masqué : l'exportation attend tant que vous êtes dans un autre onglet.",
+    "source": "1a9cd3d37e96"
   },
   "notify-dialog.keeping-watch": {
     "text": "Veille",
@@ -32775,6 +32787,10 @@
     "text": "Impossible d'enregistrer le projet : {reason}",
     "source": "0b0ec9825413"
   },
+  "video.the-project-is-saved-names-too": {
+    "text": "Projet enregistré. {names} : trop volumineux pour Mes fichiers, reste sur cet ordinateur. À choisir de nouveau à la réouverture.",
+    "source": "e172f50f7850"
+  },
   "read-aloud.pronunciation.the-pronunciations-could-not-be-exported": {
     "text": "Impossible d'exporter les prononciations : {reason}",
     "source": "5b3467d69361"
@@ -34818,6 +34834,10 @@
   "video.export.this-system-cannot-record-video": {
     "text": "Ce système ne peut pas enregistrer de vidéo.",
     "source": "5e1d9b2ef85b"
+  },
+  "video.this-tab-was-hidden-for-a": {
+    "text": "Cet onglet a été masqué un moment et l'exportation a attendu. Elle reprend là où elle en était.",
+    "source": "381728db9b17"
   },
   "engine.this-table-has-cells-merged-down": {
     "text": "Ce tableau contient des cellules fusionnées verticalement : fractionnez-les avant de trier ses lignes.",
@@ -36886,6 +36906,10 @@
   "mail.dialogs.waiting-for-provider": {
     "text": "En attente de {provider}…",
     "source": "5d80e1411830"
+  },
+  "video.waiting-because-this-tab-is-not": {
+    "text": "En attente, car cet onglet n'est pas devant. L'exportation reprendra quand vous y reviendrez.",
+    "source": "0783b0ec4f28"
   },
   "talk.lines.waiting-talk-is-not-connected": {
     "text": "En attente : Talk n'est pas connecté",
@@ -39799,6 +39823,10 @@
     "text": "cette diapositive ·",
     "source": "2ff253d36c30"
   },
+  "video.export.this-tab-was-hidden-and-here": {
+    "text": "cet onglet a été masqué, et ici le film ne peut être enregistré que s'il est devant. Rien n'a été sauvegardé et votre projet est inchangé. Exportez-le de nouveau en gardant cet onglet devant.",
+    "source": "2f96aa9a82b2"
+  },
   "slides.setup.to": {
     "text": "à",
     "source": "663ea1bfffe5"
@@ -42230,6 +42258,14 @@
   "locker.name-is-ready-to-send": {
     "text": "{name} est prêt à être envoyé",
     "source": "040cafb3a666"
+  },
+  "common.name-is-saved-to-this-computer": {
+    "text": "{name} est enregistré sur cet ordinateur, avec les téléchargements du navigateur. Il dépasse les {most} Mo acceptés par Mes fichiers.",
+    "source": "ba199b65b770"
+  },
+  "common.name-is-saved-to-this-computer-2": {
+    "text": "{name} est enregistré sur cet ordinateur, avec les téléchargements du navigateur. Mes fichiers ne l'a pas accepté : {why}",
+    "source": "3f8b0a0018f5"
   },
   "talk.meet-lines.name-is-set-to-hold-no": {
     "text": "{name} n'accepte aucune réunion selon ses paramètres.",

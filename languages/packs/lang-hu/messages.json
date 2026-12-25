@@ -3905,6 +3905,10 @@
     "text": "Kezdéskor",
     "source": "86bdd006f1e4"
   },
+  "video.export.at-this-quality-my-files-has": {
+    "text": "Ezzel a minőséggel a Saját fájlok között kb. {length} hosszú film fér el. A hosszabbat nem vágjuk le: erre a számítógépre kerül, a böngésző letöltései közé.",
+    "source": "0494758b86a3"
+  },
   "video.export.at-limit-this-would-get-rate": {
     "text": "{limit} esetén ez csak {rate} lenne, ami túl kevés a tiszta képhez ennél: {lines}.",
     "source": "5187fb1149f9"
@@ -9014,6 +9018,10 @@
   "common.download": {
     "text": "Letöltés",
     "source": "d6eafe823591"
+  },
+  "common.download-again": {
+    "text": "Letöltés újra",
+    "source": "54dde5eafd65"
   },
   "shell.downloading-rutba-office-version-in-the": {
     "text": "Rutba Office {version} letöltése a háttérben",
@@ -15173,6 +15181,10 @@
   "studio.setups-menu.keep-this-session": {
     "text": "Megtartja ezt a munkamenetet?",
     "source": "5949e8e6390b"
+  },
+  "video.export.keep-this-tab-in-front-until": {
+    "text": "Tartsa elöl ezt a lapot, amíg a film elkészül. A böngésző alig ad időt a rejtett lapnak, ezért az exportálás vár, amíg másik lapon van.",
+    "source": "1a9cd3d37e96"
   },
   "notify-dialog.keeping-watch": {
     "text": "Háttérfigyelés",
@@ -32706,6 +32718,10 @@
     "text": "A projektet nem sikerült menteni: {reason}",
     "source": "0b0ec9825413"
   },
+  "video.the-project-is-saved-names-too": {
+    "text": "A projekt mentve. {names}: túl nagy a Saját fájlokhoz, ezen a számítógépen marad. A következő megnyitáskor válassza ki újra.",
+    "source": "e172f50f7850"
+  },
   "read-aloud.pronunciation.the-pronunciations-could-not-be-exported": {
     "text": "A kiejtéseket nem sikerült exportálni: {reason}",
     "source": "5b3467d69361"
@@ -34738,6 +34754,10 @@
   "video.export.this-system-cannot-record-video": {
     "text": "Ez a rendszer nem tud videót rögzíteni.",
     "source": "5e1d9b2ef85b"
+  },
+  "video.this-tab-was-hidden-for-a": {
+    "text": "Ez a lap egy ideig rejtve volt, ezért az exportálás várt. Most onnan folytatódik, ahol tartott.",
+    "source": "381728db9b17"
   },
   "engine.this-table-has-cells-merged-down": {
     "text": "A táblázatban oszlopban lefelé egyesített cellák vannak. A sorok rendezése előtt bontsa fel őket.",
@@ -36803,6 +36823,10 @@
   "mail.dialogs.waiting-for-provider": {
     "text": "Várakozás: {provider}…",
     "source": "5d80e1411830"
+  },
+  "video.waiting-because-this-tab-is-not": {
+    "text": "Várakozás, mert ez a lap nincs elöl. Az exportálás folytatódik, amikor visszatér rá.",
+    "source": "0783b0ec4f28"
   },
   "talk.lines.waiting-talk-is-not-connected": {
     "text": "Várakozás: a Beszélgetés (Talk) nincs csatlakozva",
@@ -39705,6 +39729,10 @@
     "text": "ez a dia ·",
     "source": "2ff253d36c30"
   },
+  "video.export.this-tab-was-hidden-and-here": {
+    "text": "ez a lap rejtve volt, és itt a film csak akkor vehető fel, ha a lap elöl van. Semmi sem lett mentve, a projekt változatlan. Exportálja újra, és tartsa elöl ezt a lapot.",
+    "source": "2f96aa9a82b2"
+  },
   "slides.setup.to": {
     "text": "eddig",
     "source": "663ea1bfffe5"
@@ -41948,6 +41976,14 @@
   "locker.name-is-ready-to-send": {
     "text": "{name} küldésre kész",
     "source": "040cafb3a666"
+  },
+  "common.name-is-saved-to-this-computer": {
+    "text": "A(z) {name} ezen a számítógépen van, a böngésző letöltései között. Nagyobb, mint a Saját fájlok {most} MB-os korlátja.",
+    "source": "ba199b65b770"
+  },
+  "common.name-is-saved-to-this-computer-2": {
+    "text": "A(z) {name} ezen a számítógépen van, a böngésző letöltései között. A Saját fájlok nem fogadta el: {why}",
+    "source": "3f8b0a0018f5"
   },
   "talk.meet-lines.name-is-set-to-hold-no": {
     "text": "{name} úgy van beállítva, hogy ne tartson értekezletet.",

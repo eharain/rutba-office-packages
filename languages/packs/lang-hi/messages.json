@@ -3905,6 +3905,10 @@
     "text": "ईवेंट के समय",
     "source": "86bdd006f1e4"
   },
+  "video.export.at-this-quality-my-files-has": {
+    "text": "इस गुणवत्ता पर \"मेरी फ़ाइलें\" में लगभग {length} की फ़िल्म की जगह है। इससे लंबी फ़िल्म काटी नहीं जाती: वह इस कंप्यूटर पर आपके ब्राउज़र के डाउनलोड में सहेजी जाती है।",
+    "source": "0494758b86a3"
+  },
   "video.export.at-limit-this-would-get-rate": {
     "text": "{limit} पर इसे {rate} मिलेगा, जो {lines} पर साफ़ चित्र के लिए बहुत कम है।",
     "source": "5187fb1149f9"
@@ -9014,6 +9018,10 @@
   "common.download": {
     "text": "डाउनलोड",
     "source": "d6eafe823591"
+  },
+  "common.download-again": {
+    "text": "फिर से डाउनलोड करें",
+    "source": "54dde5eafd65"
   },
   "shell.downloading-rutba-office-version-in-the": {
     "text": "पृष्ठभूमि में रुतबा ऑफ़िस (Rutba Office) {version} डाउनलोड हो रहा है",
@@ -15173,6 +15181,10 @@
   "studio.setups-menu.keep-this-session": {
     "text": "यह सत्र रखें?",
     "source": "5949e8e6390b"
+  },
+  "video.export.keep-this-tab-in-front-until": {
+    "text": "फ़िल्म बनने तक इस टैब को सामने रखें। ब्राउज़र छिपे हुए टैब को लगभग कोई समय नहीं देता, इसलिए जब आप किसी दूसरे टैब में होते हैं तो निर्यात रुका रहता है।",
+    "source": "1a9cd3d37e96"
   },
   "notify-dialog.keeping-watch": {
     "text": "निगरानी रखना",
@@ -32706,6 +32718,10 @@
     "text": "प्रोजेक्ट सहेजा नहीं जा सका: {reason}",
     "source": "0b0ec9825413"
   },
+  "video.the-project-is-saved-names-too": {
+    "text": "प्रोजेक्ट सहेजा गया। {names}: \"मेरी फ़ाइलें\" के लिए बहुत बड़ी, इसलिए इसी कंप्यूटर पर रहेगी। अगली बार खोलने पर इसे फिर से चुनें।",
+    "source": "e172f50f7850"
+  },
   "read-aloud.pronunciation.the-pronunciations-could-not-be-exported": {
     "text": "उच्चारण निर्यात नहीं किए जा सके: {reason}",
     "source": "5b3467d69361"
@@ -34738,6 +34754,10 @@
   "video.export.this-system-cannot-record-video": {
     "text": "यह सिस्टम वीडियो रिकॉर्ड नहीं कर सकता।",
     "source": "5e1d9b2ef85b"
+  },
+  "video.this-tab-was-hidden-for-a": {
+    "text": "यह टैब कुछ देर छिपा था, इसलिए निर्यात रुका रहा। अब यह वहीं से आगे बढ़ रहा है।",
+    "source": "381728db9b17"
   },
   "engine.this-table-has-cells-merged-down": {
     "text": "इस तालिका में किसी स्तंभ में नीचे की ओर मर्ज किए गए कक्ष हैं। इसकी पंक्तियाँ सॉर्ट करने से पहले उन्हें विभाजित करें।",
@@ -36803,6 +36823,10 @@
   "mail.dialogs.waiting-for-provider": {
     "text": "{provider} की प्रतीक्षा की जा रही है…",
     "source": "5d80e1411830"
+  },
+  "video.waiting-because-this-tab-is-not": {
+    "text": "प्रतीक्षा में, क्योंकि यह टैब सामने नहीं है। आपके इस पर लौटने पर निर्यात आगे बढ़ेगा।",
+    "source": "0783b0ec4f28"
   },
   "talk.lines.waiting-talk-is-not-connected": {
     "text": "प्रतीक्षा में: Talk कनेक्ट नहीं है",
@@ -39705,6 +39729,10 @@
     "text": "यह स्लाइड ·",
     "source": "2ff253d36c30"
   },
+  "video.export.this-tab-was-hidden-and-here": {
+    "text": "यह टैब छिप गया था, और यहाँ फ़िल्म तभी रिकॉर्ड हो सकती है जब यह सामने हो। कुछ भी सहेजा नहीं गया, और आपका प्रोजेक्ट पहले जैसा ही है। इसे फिर से निर्यात करें और इस टैब को सामने रखें।",
+    "source": "2f96aa9a82b2"
+  },
   "slides.setup.to": {
     "text": "तक",
     "source": "663ea1bfffe5"
@@ -41948,6 +41976,14 @@
   "locker.name-is-ready-to-send": {
     "text": "{name} भेजने के लिए तैयार है",
     "source": "040cafb3a666"
+  },
+  "common.name-is-saved-to-this-computer": {
+    "text": "{name} इस कंप्यूटर पर आपके ब्राउज़र के डाउनलोड में सहेजी गई है। यह \"मेरी फ़ाइलें\" की {most} MB की सीमा से बड़ी है।",
+    "source": "ba199b65b770"
+  },
+  "common.name-is-saved-to-this-computer-2": {
+    "text": "{name} इस कंप्यूटर पर आपके ब्राउज़र के डाउनलोड में सहेजी गई है। \"मेरी फ़ाइलें\" ने इसे नहीं लिया: {why}",
+    "source": "3f8b0a0018f5"
   },
   "talk.meet-lines.name-is-set-to-hold-no": {
     "text": "{name} कोई मीटिंग आयोजित न करने के लिए सेट है।",

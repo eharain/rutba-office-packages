@@ -3895,6 +3895,10 @@
     "text": "活動開始時",
     "source": "86bdd006f1e4"
   },
+  "video.export.at-this-quality-my-files-has": {
+    "text": "以此品質，「我的檔案」可容納約 {length} 的影片。更長的影片不會被截斷，而是儲存到這部電腦，位於瀏覽器的下載項目中。",
+    "source": "0494758b86a3"
+  },
   "video.export.at-limit-this-would-get-rate": {
     "text": "在 {limit} 時只能得到 {rate}，不足以讓 {lines} 有清晰畫面。",
     "source": "5187fb1149f9"
@@ -8994,6 +8998,10 @@
   "common.download": {
     "text": "下載",
     "source": "d6eafe823591"
+  },
+  "common.download-again": {
+    "text": "重新下載",
+    "source": "54dde5eafd65"
   },
   "shell.downloading-rutba-office-version-in-the": {
     "text": "正在背景下載 Rutba Office {version}",
@@ -15136,6 +15144,10 @@
   "studio.setups-menu.keep-this-session": {
     "text": "要保留此工作階段嗎？",
     "source": "5949e8e6390b"
+  },
+  "video.export.keep-this-tab-in-front-until": {
+    "text": "影片製作完成前，請讓此分頁保持在最前面。瀏覽器幾乎不給隱藏的分頁執行時間，因此當您切換到其他分頁時，匯出會暫停等待。",
+    "source": "1a9cd3d37e96"
   },
   "notify-dialog.keeping-watch": {
     "text": "持續留意",
@@ -32637,6 +32649,10 @@
     "text": "無法儲存專案：{reason}",
     "source": "0b0ec9825413"
   },
+  "video.the-project-is-saved-names-too": {
+    "text": "專案已儲存。{names}：太大，無法放入「我的檔案」，因此留在這部電腦上。下次開啟專案時請重新選擇。",
+    "source": "e172f50f7850"
+  },
   "read-aloud.pronunciation.the-pronunciations-could-not-be-exported": {
     "text": "無法匯出發音：{reason}",
     "source": "5b3467d69361"
@@ -34658,6 +34674,10 @@
   "video.export.this-system-cannot-record-video": {
     "text": "此系統無法錄製影片。",
     "source": "5e1d9b2ef85b"
+  },
+  "video.this-tab-was-hidden-for-a": {
+    "text": "此分頁曾被隱藏一段時間，因此匯出暫停等待。現在正從原處繼續。",
+    "source": "381728db9b17"
   },
   "engine.this-table-has-cells-merged-down": {
     "text": "此表格有在欄中向下合併的儲存格。請先將其分割，再排序其列。",
@@ -36720,6 +36740,10 @@
   "mail.dialogs.waiting-for-provider": {
     "text": "正在等待 {provider}…",
     "source": "5d80e1411830"
+  },
+  "video.waiting-because-this-tab-is-not": {
+    "text": "正在等待，因為此分頁不在最前面。您返回此分頁後，匯出會繼續。",
+    "source": "0783b0ec4f28"
   },
   "talk.lines.waiting-talk-is-not-connected": {
     "text": "等候中：通話 (Talk) 未連線",
@@ -39611,6 +39635,10 @@
     "text": "此投影片 ·",
     "source": "2ff253d36c30"
   },
+  "video.export.this-tab-was-hidden-and-here": {
+    "text": "此分頁曾被隱藏，而在這裡只有分頁位於最前面時才能錄製影片。未儲存任何內容，您的專案保持原樣。請重新匯出，並讓此分頁保持在最前面。",
+    "source": "2f96aa9a82b2"
+  },
   "slides.setup.to": {
     "text": "到",
     "source": "663ea1bfffe5"
@@ -41666,6 +41694,14 @@
   "locker.name-is-ready-to-send": {
     "text": "{name} 已準備好傳送",
     "source": "040cafb3a666"
+  },
+  "common.name-is-saved-to-this-computer": {
+    "text": "{name} 已儲存到這部電腦，位於瀏覽器的下載項目中。它超過「我的檔案」可接收的 {most} MB。",
+    "source": "ba199b65b770"
+  },
+  "common.name-is-saved-to-this-computer-2": {
+    "text": "{name} 已儲存到這部電腦，位於瀏覽器的下載項目中。「我的檔案」未接收它：{why}",
+    "source": "3f8b0a0018f5"
   },
   "talk.meet-lines.name-is-set-to-hold-no": {
     "text": "{name} 已設定為不舉行會議。",

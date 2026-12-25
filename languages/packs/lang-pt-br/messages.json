@@ -3915,6 +3915,10 @@
     "text": "Na hora",
     "source": "86bdd006f1e4"
   },
+  "video.export.at-this-quality-my-files-has": {
+    "text": "Com esta qualidade, cabe em Meus arquivos um filme de cerca de {length}. Um mais longo não é cortado: é salvo neste computador, com os downloads do navegador.",
+    "source": "0494758b86a3"
+  },
   "video.export.at-limit-this-would-get-rate": {
     "text": "Com {limit}, isso ficaria em {rate}, pouco demais para uma imagem nítida em {lines}.",
     "source": "5187fb1149f9"
@@ -9034,6 +9038,10 @@
   "common.download": {
     "text": "Baixar",
     "source": "d6eafe823591"
+  },
+  "common.download-again": {
+    "text": "Baixar de novo",
+    "source": "54dde5eafd65"
   },
   "shell.downloading-rutba-office-version-in-the": {
     "text": "Baixando o Rutba Office {version} em segundo plano",
@@ -15210,6 +15218,10 @@
   "studio.setups-menu.keep-this-session": {
     "text": "Manter esta sessão?",
     "source": "5949e8e6390b"
+  },
+  "video.export.keep-this-tab-in-front-until": {
+    "text": "Mantenha esta guia na frente até o filme ficar pronto. O navegador quase não dá tempo a uma guia oculta, então a exportação espera enquanto você está em outra.",
+    "source": "1a9cd3d37e96"
   },
   "notify-dialog.keeping-watch": {
     "text": "Monitoramento",
@@ -32775,6 +32787,10 @@
     "text": "Não foi possível salvar o projeto: {reason}",
     "source": "0b0ec9825413"
   },
+  "video.the-project-is-saved-names-too": {
+    "text": "Projeto salvo. {names}: grande demais para Meus arquivos, fica neste computador. Escolha de novo quando abrir o projeto outra vez.",
+    "source": "e172f50f7850"
+  },
   "read-aloud.pronunciation.the-pronunciations-could-not-be-exported": {
     "text": "Não foi possível exportar as pronúncias: {reason}",
     "source": "5b3467d69361"
@@ -34818,6 +34834,10 @@
   "video.export.this-system-cannot-record-video": {
     "text": "Este sistema não consegue gravar vídeo.",
     "source": "5e1d9b2ef85b"
+  },
+  "video.this-tab-was-hidden-for-a": {
+    "text": "Esta guia ficou oculta por um tempo, e a exportação esperou. Ela continua de onde estava.",
+    "source": "381728db9b17"
   },
   "engine.this-table-has-cells-merged-down": {
     "text": "Esta tabela tem células mescladas verticalmente em uma coluna. Divida-as antes de classificar as linhas.",
@@ -36886,6 +36906,10 @@
   "mail.dialogs.waiting-for-provider": {
     "text": "Aguardando {provider}…",
     "source": "5d80e1411830"
+  },
+  "video.waiting-because-this-tab-is-not": {
+    "text": "Aguardando, porque esta guia não está na frente. A exportação continua quando você voltar a ela.",
+    "source": "0783b0ec4f28"
   },
   "talk.lines.waiting-talk-is-not-connected": {
     "text": "Aguardando: o Talk não está conectado",
@@ -39799,6 +39823,10 @@
     "text": "este slide ·",
     "source": "2ff253d36c30"
   },
+  "video.export.this-tab-was-hidden-and-here": {
+    "text": "esta guia ficou oculta, e aqui o filme só pode ser gravado com ela na frente. Nada foi salvo, e o projeto está como estava. Exporte de novo e mantenha esta guia na frente.",
+    "source": "2f96aa9a82b2"
+  },
   "slides.setup.to": {
     "text": "até",
     "source": "663ea1bfffe5"
@@ -42230,6 +42258,14 @@
   "locker.name-is-ready-to-send": {
     "text": "Pronto para enviar: {name}",
     "source": "040cafb3a666"
+  },
+  "common.name-is-saved-to-this-computer": {
+    "text": "{name} está salvo neste computador, com os downloads do navegador. Passa dos {most} MB que Meus arquivos aceita.",
+    "source": "ba199b65b770"
+  },
+  "common.name-is-saved-to-this-computer-2": {
+    "text": "{name} está salvo neste computador, com os downloads do navegador. Meus arquivos não o aceitou: {why}",
+    "source": "3f8b0a0018f5"
   },
   "talk.meet-lines.name-is-set-to-hold-no": {
     "text": "{name} tem a configuração de não realizar reuniões.",

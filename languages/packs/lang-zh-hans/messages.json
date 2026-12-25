@@ -3895,6 +3895,10 @@
     "text": "事件发生时",
     "source": "86bdd006f1e4"
   },
+  "video.export.at-this-quality-my-files-has": {
+    "text": "按此质量，“我的文件”可容纳约 {length} 的影片。更长的影片不会被截断，而是保存到这台电脑，位于浏览器的下载内容中。",
+    "source": "0494758b86a3"
+  },
   "video.export.at-limit-this-would-get-rate": {
     "text": "在 {limit} 下码率只有 {rate}，不足以在 {lines} 下获得清晰画面。",
     "source": "5187fb1149f9"
@@ -8994,6 +8998,10 @@
   "common.download": {
     "text": "下载",
     "source": "d6eafe823591"
+  },
+  "common.download-again": {
+    "text": "重新下载",
+    "source": "54dde5eafd65"
   },
   "shell.downloading-rutba-office-version-in-the": {
     "text": "正在后台下载 Rutba Office {version}",
@@ -15136,6 +15144,10 @@
   "studio.setups-menu.keep-this-session": {
     "text": "是否保留此会话？",
     "source": "5949e8e6390b"
+  },
+  "video.export.keep-this-tab-in-front-until": {
+    "text": "影片制作完成前，请让此标签页保持在最前面。浏览器几乎不给隐藏的标签页运行时间，因此当你切换到其他标签页时，导出会暂停等待。",
+    "source": "1a9cd3d37e96"
   },
   "notify-dialog.keeping-watch": {
     "text": "保持运行以接收通知",
@@ -32637,6 +32649,10 @@
     "text": "无法保存项目：{reason}",
     "source": "0b0ec9825413"
   },
+  "video.the-project-is-saved-names-too": {
+    "text": "项目已保存。{names}：太大，无法放入“我的文件”，因此留在这台电脑上。下次打开项目时请重新选择。",
+    "source": "e172f50f7850"
+  },
   "read-aloud.pronunciation.the-pronunciations-could-not-be-exported": {
     "text": "无法导出发音：{reason}",
     "source": "5b3467d69361"
@@ -34658,6 +34674,10 @@
   "video.export.this-system-cannot-record-video": {
     "text": "此系统无法录制视频。",
     "source": "5e1d9b2ef85b"
+  },
+  "video.this-tab-was-hidden-for-a": {
+    "text": "此标签页曾被隐藏一段时间，因此导出暂停等待。现在正从原处继续。",
+    "source": "381728db9b17"
   },
   "engine.this-table-has-cells-merged-down": {
     "text": "此表格中有在列中向下合并的单元格：请先拆分它们，再对其行排序。",
@@ -36720,6 +36740,10 @@
   "mail.dialogs.waiting-for-provider": {
     "text": "正在等待 {provider}…",
     "source": "5d80e1411830"
+  },
+  "video.waiting-because-this-tab-is-not": {
+    "text": "正在等待，因为此标签页不在最前面。你返回此标签页后，导出会继续。",
+    "source": "0783b0ec4f28"
   },
   "talk.lines.waiting-talk-is-not-connected": {
     "text": "等待中：“通话”（Talk）未连接",
@@ -39611,6 +39635,10 @@
     "text": "此幻灯片 ·",
     "source": "2ff253d36c30"
   },
+  "video.export.this-tab-was-hidden-and-here": {
+    "text": "此标签页曾被隐藏，而在这里只有标签页位于最前面时才能录制影片。未保存任何内容，你的项目保持原样。请重新导出，并让此标签页保持在最前面。",
+    "source": "2f96aa9a82b2"
+  },
   "slides.setup.to": {
     "text": "到",
     "source": "663ea1bfffe5"
@@ -41666,6 +41694,14 @@
   "locker.name-is-ready-to-send": {
     "text": "{name} 已准备好发送",
     "source": "040cafb3a666"
+  },
+  "common.name-is-saved-to-this-computer": {
+    "text": "{name} 已保存到这台电脑，位于浏览器的下载内容中。它超过了“我的文件”可接收的 {most} MB。",
+    "source": "ba199b65b770"
+  },
+  "common.name-is-saved-to-this-computer-2": {
+    "text": "{name} 已保存到这台电脑，位于浏览器的下载内容中。“我的文件”未接收它：{why}",
+    "source": "3f8b0a0018f5"
   },
   "talk.meet-lines.name-is-set-to-hold-no": {
     "text": "{name} 已设置为不举行会议。",
