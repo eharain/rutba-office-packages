@@ -1189,10 +1189,6 @@
     "text": "Een foto van {size} cm",
     "source": "20c3407f04b2"
   },
-  "engine.a-picture-cannot-go-inside-a": {
-    "text": "Een afbeelding kan nog niet in een tabelcel staan. Zet de cursor buiten de tabel.",
-    "source": "ad601b2cb4ed"
-  },
   "pdf.redact.a-picture-under-a-mark-that": {
     "text": "Een afbeelding onder een markering die niet weg kan, gaat heel van de pagina:",
     "source": "3787cb4cb2c3"
@@ -2171,6 +2167,10 @@
     "text": "Adres toevoegen",
     "source": "8be5aa33840b"
   },
+  "studio.web-list-props.add-addresses": {
+    "text": "Adressen toevoegen",
+    "source": "b846cd718f50"
+  },
   "video.library.add-after-the-clips-on-the": {
     "text": "Na de clips op het gekozen spoor toevoegen",
     "source": "d05424b541d9"
@@ -2570,6 +2570,10 @@
   "common.address-2": {
     "text": "Adres:",
     "source": "fa0882e21637"
+  },
+  "studio.web-list-props.addresses": {
+    "text": "Adressen",
+    "source": "76179aafc43c"
   },
   "calendar.addresses-separated-by-commas-or-people": {
     "text": "Adressen, gescheiden door komma's, of mensen uit Contactpersonen. Verzenden mailt ieder van hen de uitnodiging vanaf {address}.",
@@ -4356,6 +4360,10 @@
   "mail.before-a-day": {
     "text": "Voor een dag…",
     "source": "7e1b6710aa3c"
+  },
+  "broadcast.live-dialog.before-each-broadcast-open-your-live": {
+    "text": "Open vóór elke uitzending je livepagina op het platform en klik dan hier op Live gaan. Die pagina laat zien wanneer kijkers je kunnen zien.",
+    "source": "5fdb48d013f6"
   },
   "protect.before-sharing-this-file-check-it": {
     "text": "Controleer dit bestand voordat je het deelt op inhoud die anderen misschien niet mogen zien: opmerkingen, wijzigingen, verborgen woorden en persoonlijke gegevens.",
@@ -6727,6 +6735,10 @@
     "text": "Opmerkingen staan op dia's. Sluit eerst de modelweergave.",
     "source": "242d491f2367"
   },
+  "broadcast.comments.comments-from-youtube": {
+    "text": "Opmerkingen van YouTube",
+    "source": "7615ea49ea84"
+  },
   "pdf.comments-the-pane-listing-every-comment": {
     "text": "Opmerkingen: het deelvenster met elke opmerking, om te reageren, op te lossen of te verwijderen",
     "source": "cd8c76f47f63"
@@ -7318,6 +7330,10 @@
     "text": "Aftellen",
     "source": "a9b7f3f14fe3"
   },
+  "studio.read-again.counted-from-the-end-of-the": {
+    "text": "Geteld vanaf het einde van de vorige keer, tot je de uitzending beëindigt. Wacht zolang een andere regel wordt voorgelezen, en de microfoon staat zachter tijdens het voorlezen.",
+    "source": "cb1cc49b0f8a"
+  },
   "base.counter-stock-by-batch-and-expiry": {
     "text": "Balievoorraad per partij en vervaldatum, afhalingen, bezorging aan huisgebonden mensen en de kassa.",
     "source": "a745bac9a858"
@@ -7673,6 +7689,10 @@
   "word.dialogs.cut-copy-paste": {
     "text": "Knippen / Kopiëren / Plakken",
     "source": "73e855a4e7c4"
+  },
+  "video.ribbon.cut-and-trim": {
+    "text": "Knip en kort in",
+    "source": "22a1724bd5b8"
   },
   "engine.cut-cells-are-moved-with-paste": {
     "text": "Geknipte cellen worden verplaatst met Plakken; Plakken speciaal werkt op cellen die zijn gekopieerd",
@@ -9379,6 +9399,10 @@
     "text": "Elk aangevinkt veld krijgt een paneel met knoppen, één per item, dat de tabel filtert.",
     "source": "931c839d6e11"
   },
+  "studio.web-list-props.each-time-it-comes-on-air": {
+    "text": "Elke keer dat de scène live gaat",
+    "source": "4516b0295b94"
+  },
   "base.reports.each-total-is-worked-out-for": {
     "text": "Elk totaal wordt berekend per groep en voor het hele rapport.",
     "source": "07b13fba75e3"
@@ -10261,6 +10285,14 @@
     "text": "Elk jaar",
     "source": "828ca0e45f14"
   },
+  "studio.read-again.every-n-minutes": {
+    "text": "Elke {n} minuten",
+    "source": "ed11518ae8cd"
+  },
+  "studio.web-list-props.every-n-seconds": {
+    "text": "Elke {n} seconden",
+    "source": "eb1e22c3a701"
+  },
   "talk.server-share.everybody-in-my-organisation": {
     "text": "Iedereen in mijn organisatie",
     "source": "0fe9dfd1fb93"
@@ -10612,6 +10644,10 @@
   "video.fade-out": {
     "text": "Uitfaden",
     "source": "7d680202a523"
+  },
+  "common.fade-between": {
+    "text": "Overvloeien",
+    "source": "402f263eb8b0"
   },
   "video.layer-names.fade-in-and-out": {
     "text": "In- en uitfaden",
@@ -12260,6 +12296,14 @@
     "text": "Live gaan op {platform}",
     "source": "7d2c21203b97"
   },
+  "studio.before-live.go-live-with-a-new-session": {
+    "text": "Live gaan met een nieuwe sessie?",
+    "source": "7fc038be85b9"
+  },
+  "studio.before-live.go-live-without-the-camera": {
+    "text": "Live gaan zonder de camera?",
+    "source": "ca0e09b9cf30"
+  },
   "home.go-live-to-the-places-you": {
     "text": "Live gaan: naar de plekken waar je naartoe streamt, vanuit Live-uitzending (Live Broadcast)",
     "source": "77b987635721"
@@ -12295,6 +12339,10 @@
   "slides.revisions.go-to-slide-number": {
     "text": "Ga naar dia {number}",
     "source": "6ab1f4d114b6"
+  },
+  "studio.web-list-props.go-to-the-next-by-itself": {
+    "text": "Vanzelf naar de volgende gaan",
+    "source": "3f7b74d8549c"
   },
   "word.ribbon.go-to-the-next-footnote-reference": {
     "text": "Naar de volgende voetnootverwijzing gaan",
@@ -12359,6 +12407,10 @@
   "common.good-until-date": {
     "text": "Geldig tot {date}",
     "source": "69c386cc4562"
+  },
+  "broadcast.comments.googles-privacy-policy": {
+    "text": "Privacybeleid van Google",
+    "source": "9f02c215bd29"
   },
   "template-gallery.grade-book": {
     "text": "Cijferlijst",
@@ -14858,6 +14910,10 @@
     "text": "Neem deel aan de vergadering in Rutba Office: {link}",
     "source": "c9c01f7d52fd"
   },
+  "talk.meeting.joining-again": {
+    "text": "Opnieuw deelnemen…",
+    "source": "3738db029e95"
+  },
   "calendar.joining-needs-talk-which-is-not": {
     "text": "Deelnemen kan alleen met Talk, dat hier niet is geïnstalleerd.",
     "source": "7870dcf0080c"
@@ -16472,6 +16528,10 @@
     "text": "Zoeken naar e-mail die al op deze computer staat…",
     "source": "3c24e6f72457"
   },
+  "broadcast.comments.looking-for-this-broadcast-in-your": {
+    "text": "Deze uitzending zoeken in je YouTube-account. Dat kan een minuut duren.",
+    "source": "01fe727ed197"
+  },
   "mail.dialogs.looking-up-where-domain-keeps-its": {
     "text": "Opzoeken waar {domain} de mail bewaart…",
     "source": "2da3a9528dfa"
@@ -17227,6 +17287,10 @@
     "text": "Vergaderingen die bijna beginnen",
     "source": "5e5c76090b99"
   },
+  "broadcast.comments.member": {
+    "text": "Lid",
+    "source": "7c968fb71f50"
+  },
   "base.members-and-plans-payments-classes-and": {
     "text": "Leden en abonnementen, betalingen, lessen en boekingen, personal training en bezoeken.",
     "source": "f18bf557e0d7"
@@ -17530,6 +17594,10 @@
   "word.ribbon.moderate": {
     "text": "Gemiddeld",
     "source": "5c42afc7a230"
+  },
+  "broadcast.comments.moderator": {
+    "text": "Moderator",
+    "source": "6748ec8b7668"
   },
   "pictures.modified": {
     "text": "Gewijzigd",
@@ -17909,6 +17977,14 @@
   "common.move-name": {
     "text": "{name} verplaatsen",
     "source": "1b03e9d88da7"
+  },
+  "studio.web-list-props.move-name-down": {
+    "text": "{name} omlaag verplaatsen",
+    "source": "1e94688825c7"
+  },
+  "studio.web-list-props.move-name-up": {
+    "text": "{name} omhoog verplaatsen",
+    "source": "d1332175b89d"
   },
   "studio.window.move-size-and-add-what-is": {
     "text": "Verplaats, schaal en voeg toe wat in het beeld staat (Ctrl+1)",
@@ -18739,9 +18815,9 @@
     "text": "Volgende: geen opmerkingen in deze presentatie",
     "source": "c7107bc05455"
   },
-  "studio.more-panel.next-take-cut-or-fade-and": {
-    "text": "Volgende, Take, Knippen of Vervagen en Auto: een scène zien voor die live gaat",
-    "source": "3e303ef79617"
+  "studio.more-panel.next-take-straight-cut-or-fade": {
+    "text": "Volgende, Take, Harde las of Overvloeien en Auto: een scène zien voor die live gaat",
+    "source": "2a6a270cfe6b"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "Volgende: klik {step} van {clicks}",
@@ -19499,6 +19575,10 @@
     "text": "Geen stem, het overige geluid",
     "source": "fc477103f544"
   },
+  "studio.unset-window.no-window-is-chosen-for-this": {
+    "text": "Er is geen venster gekozen voor deze scène. Kijkers zouden zwart zien.",
+    "source": "50d1c67007bd"
+  },
   "shell.no-window-of-this-app-is": {
     "text": "Er is geen venster van deze app verborgen.",
     "source": "b5a7641a8630"
@@ -19542,6 +19622,10 @@
   "common.nobody-else-has-this": {
     "text": "Niemand anders heeft dit.",
     "source": "dd148b138112"
+  },
+  "broadcast.comments.nobody-has-written-yet": {
+    "text": "Er heeft nog niemand iets geschreven.",
+    "source": "79fb5997d30d"
   },
   "studio.guests.nobody-here-yet": {
     "text": "Nog niemand hier",
@@ -19666,6 +19750,10 @@
   "sheets.ribbon.normal-the-sheet-as-a-grid": {
     "text": "Normaal: het blad als raster",
     "source": "7d6eedd7f7a3"
+  },
+  "studio.web-list-props.not-a-page-that-starts-https": {
+    "text": "Geen pagina die begint met https://: {address}",
+    "source": "37a55c34b849"
   },
   "voices-dialog.not-added": {
     "text": "Niet toegevoegd",
@@ -20334,6 +20422,10 @@
     "text": "Office-documenten",
     "source": "dc7d0a6b33ff"
   },
+  "studio.live-bar.office-is-sending-the-broadcast-the": {
+    "text": "Office verstuurt de uitzending. Het platform bepaalt wanneer kijkers die zien.",
+    "source": "edc9e7903060"
+  },
   "locker.offices-profile-is-on-a-drive": {
     "text": "Het profiel van Office staat op een station met exFAT of FAT, dat geen machtigingen bijhoudt. Een bestand dat vanuit een tijdelijke onvergrendelde kopie opent, wat de Kluis (Locker) dan meldt, heeft die kopie daar staan zolang het open is, en iedereen met dit station kan hem lezen. De vergrendelde bestanden blijven vergrendeld.",
     "source": "7b0eaf19f91c"
@@ -20704,6 +20796,10 @@
   "mail.only-this-message-is-marked-safe": {
     "text": "Alleen dit bericht is als veilig gemarkeerd. Het doorstond de afzendercontroles van de mailserver niet, dus {sender} wordt niet aan Veilige afzenders toegevoegd.",
     "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-4": {
+    "text": "Alleen dit bericht is als veilig gemarkeerd. E-mail leert nog welke controles je mailserver doet, dus {sender} is nog niet aan Veilige afzenders toegevoegd.",
+    "source": "250e9f682370"
   },
   "mail.only-this-message-is-marked-safe-2": {
     "text": "Alleen dit bericht is als veilig gemarkeerd. De mailserver heeft geen controle vastgelegd dat het van {sender} komt, dus de afzender wordt niet aan Veilige afzenders toegevoegd.",
@@ -22189,6 +22285,10 @@
     "text": "Taartpunt",
     "source": "fe7f1d2f7644"
   },
+  "studio.end-card.pieces-of-sound-dropped-n": {
+    "text": "Weggevallen stukken geluid: {n}",
+    "source": "4b993c2bfc3a"
+  },
   "common.pill": {
     "text": "Pil",
     "source": "9945c78b5f89"
@@ -22484,6 +22584,10 @@
   "common.polygon": {
     "text": "Veelhoek",
     "source": "0ef705dd99da"
+  },
+  "talk.meeting.poor-connection": {
+    "text": "Slechte verbinding",
+    "source": "60a167f0b0d3"
   },
   "video.pop": {
     "text": "Plop",
@@ -23431,6 +23535,10 @@
   "base.read-again": {
     "text": "Opnieuw lezen",
     "source": "d8cb92fa7b9e"
+  },
+  "studio.read-again.read-again-while-live": {
+    "text": "Opnieuw voorlezen tijdens de uitzending",
+    "source": "cb6378960805"
   },
   "base.links.read-all-of-it": {
     "text": "Alles lezen",
@@ -27261,6 +27369,10 @@
     "text": "Verzenden",
     "source": "e595f17fac1d"
   },
+  "studio.live-bar.sending-to-names-check-there-that": {
+    "text": "Wordt verstuurd naar {names}. Controleer daar of kijkers het kunnen zien.",
+    "source": "2fa8ce2d8aef"
+  },
   "mail.sending-to-to": {
     "text": "Verzenden naar {to}",
     "source": "2f86b939bc18"
@@ -28141,6 +28253,10 @@
     "text": "In beeld: {name}",
     "source": "d7f4ff2d6517"
   },
+  "studio.web-list-props.shown-one-at-a-time-in": {
+    "text": "Worden na elkaar getoond, in deze volgorde. Een pagina die niet reageert, wordt overgeslagen.",
+    "source": "8dd7fca1ca24"
+  },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "Alleen weergegeven: typen op standaardsnelheid.",
     "source": "25a457d9d675"
@@ -28240,6 +28356,10 @@
   "common.sign-in": {
     "text": "Aanmelden",
     "source": "bfd402b2f6f3"
+  },
+  "broadcast.comments.sign-in-once-and-they-show": {
+    "text": "Meld je één keer aan, dan staan ze hier zodra je live bent. Rutba Office leest ze alleen.",
+    "source": "121988f58ce0"
   },
   "base.links.sign-in-there": {
     "text": "Daar aanmelden…",
@@ -29831,6 +29951,10 @@
   "image.straight-again": {
     "text": "Weer recht",
     "source": "dd4bcc4473a1"
+  },
+  "common.straight-cut": {
+    "text": "Harde las",
+    "source": "0e20bec110d4"
   },
   "image.straight-line": {
     "text": "Rechte lijn",
@@ -31443,6 +31567,10 @@
     "text": "De camera reageert niet. Er wordt opnieuw geprobeerd.",
     "source": "0e5b2592941f"
   },
+  "studio.before-live.the-camera-is-off-so-this": {
+    "text": "De camera staat uit, dus deze scène wordt zonder camera getoond.",
+    "source": "b333fa744cc0"
+  },
   "studio.net-camera-words.the-camera-refused-to-give-this": {
     "text": "De camera weigert deze stream te geven.",
     "source": "58a3f51cddf5"
@@ -31590,9 +31718,17 @@
     "text": "De verbinding is niet versleuteld. Gebruik die op een netwerk dat je vertrouwt, of bereik die via een beveiligde tunnel. Iedereen met de sleutel kan de tools gebruiken zolang ze aan staan.",
     "source": "d47063f9f70e"
   },
+  "talk.the-connection-to-name-is-poor": {
+    "text": "De verbinding met {name} is slecht.",
+    "source": "ffd1d1407e4c"
+  },
   "talk-words.the-connection-was-lost-and-the": {
     "text": "De verbinding is verbroken en opnieuw deelnemen aan de vergadering is niet gelukt.",
     "source": "ecc583f6d5d1"
+  },
+  "talk.the-connection-was-lost-joining-again": {
+    "text": "De verbinding is verbroken. Opnieuw deelnemen…",
+    "source": "9bc5f49af630"
   },
   "mail.print.the-conversation-count-message": {
     "forms": {
@@ -32245,6 +32381,10 @@
   "mail.the-next-message": {
     "text": "Het volgende bericht",
     "source": "698b6714b353"
+  },
+  "studio.web-list-props.the-next-page-or-the-next": {
+    "text": "De volgende pagina, of het volgende item van een pagina met meerdere items, alsof je op Volgende klikte.",
+    "source": "c919e63cee72"
   },
   "sheets.dialogs.the-note-on-cell": {
     "text": "De notitie op {cell}",
@@ -33299,6 +33439,10 @@
   "engine.there-is-no-invitation-to-answer": {
     "text": "Er is geen uitnodiging om te beantwoorden.",
     "source": "b7683ce5d6aa"
+  },
+  "voices-dialog.there-is-no-list-of-voices": {
+    "text": "Er is nog geen lijst met stemmen en talen voor deze versie van Rutba Office. Wat hieronder is toegevoegd, werkt nog steeds.",
+    "source": "ef1131f4affd"
   },
   "engine.there-is-no-mail-account-to": {
     "text": "Er is geen e-mailaccount om vanaf te verzenden. Voeg er een toe in E-mail, Accounts.",
@@ -34897,6 +35041,10 @@
     "text": "Tot record",
     "source": "bf976779613b"
   },
+  "studio.flip-strip.to-show-several-pages-one-at": {
+    "text": "Plak de adressen onder elkaar, één per regel, om meerdere pagina's na elkaar te tonen.",
+    "source": "1315b318dbed"
+  },
   "sheets.dialogs.to-value": {
     "text": "Naar waarde",
     "source": "bfd105814a9c"
@@ -35213,6 +35361,10 @@
     "text": "Prullenbak",
     "source": "c560122ac470"
   },
+  "common.trash-can": {
+    "text": "Prullenbak",
+    "source": "30081d9ac468"
+  },
   "common.treatises": {
     "text": "Verhandelingen",
     "source": "5ece5a8b5620"
@@ -35428,6 +35580,10 @@
   "apps-choice.turn-on-the-apps-and-add": {
     "text": "Schakel de apps en invoegtoepassingen in die je wilt, nu of op elk moment. Een uitgeschakelde app wordt niet getoond en opent zijn soorten bestanden niet; hij blijft geïnstalleerd, zodat je hem hier weer kunt inschakelen.",
     "source": "863ca47e37e4"
+  },
+  "studio.before-live.turn-the-camera-on": {
+    "text": "Camera aanzetten",
+    "source": "248a0abd049d"
   },
   "studio.bottom-bar.turn-the-camera-on-or-off": {
     "text": "Camera aan- of uitzetten, in elke scène",
@@ -36520,6 +36676,10 @@
     "text": "Bron weergeven: het hele bericht zoals het binnenkwam",
     "source": "ef7bfa45a232"
   },
+  "broadcast.comments.viewers-and-comments-from-youtube": {
+    "text": "Kijkers en opmerkingen van YouTube",
+    "source": "8f6200ae36e7"
+  },
   "common.views": {
     "text": "Weergaven",
     "source": "69c404591e99"
@@ -36863,6 +37023,10 @@
   "common.what-you-will-say-it-scrolls": {
     "text": "Wat je gaat zeggen. Het rolt boven de camera tijdens de opname.",
     "source": "57bfa5385cbf"
+  },
+  "broadcast.comments.what-your-google-account-allows": {
+    "text": "Wat je Google-account toestaat",
+    "source": "5919263a23b6"
   },
   "contacts.what-column-holds": {
     "text": "Wat {column} bevat",
@@ -37761,9 +37925,17 @@
     "text": "YouTube",
     "source": "fb7accfff8c6"
   },
+  "broadcast.comments.youtube-lets-rutba-office-ask-only": {
+    "text": "YouTube laat Rutba Office per dag maar een beperkt aantal verzoeken doen, en dat van vandaag is op. Kijkers en opmerkingen komen vanzelf terug.",
+    "source": "a21ab09d44cb"
+  },
   "video.export.youtube-16-9-at-1080p": {
     "text": "YouTube, 16:9 in 1080p",
     "source": "bf54ca280807"
+  },
+  "broadcast.comments.youtubes-terms": {
+    "text": "Voorwaarden van YouTube",
+    "source": "87467c85455c"
   },
   "locker.your-locker-folder-is-ready-put": {
     "text": "Je Kluis-map (Locker) is klaar. Zet er bestanden in en vergrendel ze hier.",
@@ -37776,6 +37948,10 @@
   "talk.server-share.your-talk-servers": {
     "text": "Je Talk Servers",
     "source": "c93442a99df0"
+  },
+  "broadcast.comments.your-youtube-sign-in-has-ended": {
+    "text": "Je aanmelding bij YouTube is verlopen. Meld je opnieuw aan onder Mijn streams.",
+    "source": "ca6566fc3c26"
   },
   "base.trust.your-answer-is-kept-for-this": {
     "text": "Je antwoord wordt voor dit bestand op deze computer bewaard. Tot je ze toestaat, houden de tabellen de kopieën die ze hebben en worden ze niet gelezen.",
@@ -37816,6 +37992,14 @@
   "locker.your-cloud-sees-random-names-folder": {
     "text": "Je cloud ziet willekeurige namen. Mapnamen blijven zichtbaar.",
     "source": "02099b933215"
+  },
+  "talk.your-connection-is-poor": {
+    "text": "Je verbinding is slecht.",
+    "source": "fa249f88232a"
+  },
+  "talk.your-connection-is-poor-only-your": {
+    "text": "Je verbinding is slecht. Alleen je stem wordt verstuurd.",
+    "source": "56193279e4a0"
   },
   "talk.settings.your-contacts-see-you-as-available": {
     "text": "Je contactpersonen zien je als beschikbaar en kunnen je bellen en schrijven zolang Rutba Office open is, zonder dat Talk eerst wordt geopend. Staat dit uit, dan maakt Talk pas verbinding als je het opent, vanaf de volgende keer dat Rutba Office start.",
@@ -37936,6 +38120,10 @@
   "video.your-web-address": {
     "text": "Je webadres",
     "source": "0bceb158232c"
+  },
+  "studio.before-live.your-whole-screen-is-shown": {
+    "text": "Je hele scherm wordt getoond.",
+    "source": "0c9ffb1eb9b9"
   },
   "video.library.your-words": {
     "text": "Je eigen woorden",
@@ -39292,6 +39480,10 @@
   "mail.dialogs.the-provider": {
     "text": "de provider",
     "source": "42658b9223ba"
+  },
+  "studio.program.the-recorder-did-not-answer-in": {
+    "text": "de recorder reageerde niet op tijd",
+    "source": "b32e4dbe4ade"
   },
   "video.the-scene-picked-laid-out-this": {
     "text": "de gekozen scène, zo ingedeeld; een opgenomen scène houdt zijn take",
@@ -41537,6 +41729,10 @@
     "text": "{name} heeft de vergadering beëindigd.",
     "source": "68a9df35664b"
   },
+  "studio.before-live.name-has-a-camera-in-it": {
+    "text": "In {name} zit een camera, en de camera staat uit. Kijkers zien die niet.",
+    "source": "b37c61a68306"
+  },
   "studio.guests.name-has-left-the-meeting-their": {
     "text": "{name} heeft de vergadering verlaten. De plek is nu leeg.",
     "source": "7ff12fec0c3b"
@@ -42275,6 +42471,10 @@
   "mail.sender-added-to-safe-senders": {
     "text": "{sender} toegevoegd aan Veilige afzenders",
     "source": "ba44aad0cc85"
+  },
+  "mail.sender-is-a-safe-sender-but-4": {
+    "text": "{sender} is een veilige afzender, maar E-mail leert nog welke controles je mailserver doet, dus Beveiliging blijft voorlopig aan.",
+    "source": "39a9242b2da4"
   },
   "mail.sender-is-a-safe-sender-but": {
     "text": "{sender} is een veilige afzender, maar de mailserver heeft geen controle vastgelegd dat dit bericht daarvandaan komt, dus Beveiliging blijft aan.",

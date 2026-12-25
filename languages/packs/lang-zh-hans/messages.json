@@ -1187,10 +1187,6 @@
     "text": "照片，{size} 厘米",
     "source": "20c3407f04b2"
   },
-  "engine.a-picture-cannot-go-inside-a": {
-    "text": "图片暂时不能放在表格单元格中：请将插入点移出表格。",
-    "source": "ad601b2cb4ed"
-  },
   "pdf.redact.a-picture-under-a-mark-that": {
     "text": "标记下无法涂掉的图片会从其页面中整体移除：",
     "source": "3787cb4cb2c3"
@@ -2167,6 +2163,10 @@
     "text": "添加地址",
     "source": "8be5aa33840b"
   },
+  "studio.web-list-props.add-addresses": {
+    "text": "添加网址",
+    "source": "b846cd718f50"
+  },
   "video.library.add-after-the-clips-on-the": {
     "text": "添加到所选轨道上的剪辑之后",
     "source": "d05424b541d9"
@@ -2562,6 +2562,10 @@
   "common.address-2": {
     "text": "地址：",
     "source": "fa0882e21637"
+  },
+  "studio.web-list-props.addresses": {
+    "text": "网址",
+    "source": "76179aafc43c"
   },
   "calendar.addresses-separated-by-commas-or-people": {
     "text": "地址（以逗号分隔），或“联系人”中的人员。“发送”会从 {address} 向每个人发送邀请邮件。",
@@ -4346,6 +4350,10 @@
   "mail.before-a-day": {
     "text": "某天之前…",
     "source": "7e1b6710aa3c"
+  },
+  "broadcast.live-dialog.before-each-broadcast-open-your-live": {
+    "text": "每次直播前，先在平台上打开你的直播页面，再在此处按“开始直播”。该页面会显示观众何时能看到你。",
+    "source": "5fdb48d013f6"
   },
   "protect.before-sharing-this-file-check-it": {
     "text": "共享此文件前，检查其中是否有你不希望他人看到的内容：批注、更改、隐藏文字和个人信息。",
@@ -6711,6 +6719,10 @@
     "text": "批注位于幻灯片上：先关闭母版视图。",
     "source": "242d491f2367"
   },
+  "broadcast.comments.comments-from-youtube": {
+    "text": "来自 YouTube 的评论",
+    "source": "7615ea49ea84"
+  },
   "pdf.comments-the-pane-listing-every-comment": {
     "text": "批注：列出所有批注的窗格，可答复、解决或删除",
     "source": "cd8c76f47f63"
@@ -7301,6 +7313,10 @@
     "text": "倒计时",
     "source": "a9b7f3f14fe3"
   },
+  "studio.read-again.counted-from-the-end-of-the": {
+    "text": "从上次朗读结束时开始计时，直到你结束直播。朗读其他行时会等待，朗读期间会降低麦克风音量。",
+    "source": "cb1cc49b0f8a"
+  },
   "base.counter-stock-by-batch-and-expiry": {
     "text": "按批次和有效期管理的柜台库存、取药、为行动不便者送药以及收银。",
     "source": "a745bac9a858"
@@ -7656,6 +7672,10 @@
   "word.dialogs.cut-copy-paste": {
     "text": "剪切 / 复制 / 粘贴",
     "source": "73e855a4e7c4"
+  },
+  "video.ribbon.cut-and-trim": {
+    "text": "剪切和剪裁",
+    "source": "22a1724bd5b8"
   },
   "engine.cut-cells-are-moved-with-paste": {
     "text": "剪切的单元格通过“粘贴”移动；“选择性粘贴”适用于复制的单元格",
@@ -9359,6 +9379,10 @@
     "text": "每个勾选的字段都会获得一个按钮面板，每项一个按钮，用于筛选该表。",
     "source": "931c839d6e11"
   },
+  "studio.web-list-props.each-time-it-comes-on-air": {
+    "text": "每次播出时",
+    "source": "4516b0295b94"
+  },
   "base.reports.each-total-is-worked-out-for": {
     "text": "每项合计会针对每个组和整个报表计算。",
     "source": "07b13fba75e3"
@@ -10239,6 +10263,14 @@
     "text": "每年",
     "source": "828ca0e45f14"
   },
+  "studio.read-again.every-n-minutes": {
+    "text": "每 {n} 分钟",
+    "source": "ed11518ae8cd"
+  },
+  "studio.web-list-props.every-n-seconds": {
+    "text": "每 {n} 秒",
+    "source": "eb1e22c3a701"
+  },
   "talk.server-share.everybody-in-my-organisation": {
     "text": "我的组织中的所有人",
     "source": "0fe9dfd1fb93"
@@ -10586,6 +10618,10 @@
   "video.fade-out": {
     "text": "淡出",
     "source": "7d680202a523"
+  },
+  "common.fade-between": {
+    "text": "交叉淡化",
+    "source": "402f263eb8b0"
   },
   "video.layer-names.fade-in-and-out": {
     "text": "淡入淡出",
@@ -12233,6 +12269,14 @@
     "text": "在 {platform} 上开始直播",
     "source": "7d2c21203b97"
   },
+  "studio.before-live.go-live-with-a-new-session": {
+    "text": "用新会话开始直播吗？",
+    "source": "7fc038be85b9"
+  },
+  "studio.before-live.go-live-without-the-camera": {
+    "text": "不开摄像头就开始直播吗？",
+    "source": "ca0e09b9cf30"
+  },
   "home.go-live-to-the-places-you": {
     "text": "开始直播：从“直播”（Live Broadcast）推送到你的直播平台",
     "source": "77b987635721"
@@ -12268,6 +12312,10 @@
   "slides.revisions.go-to-slide-number": {
     "text": "转到第 {number} 张幻灯片",
     "source": "6ab1f4d114b6"
+  },
+  "studio.web-list-props.go-to-the-next-by-itself": {
+    "text": "自动转到下一个",
+    "source": "3f7b74d8549c"
   },
   "word.ribbon.go-to-the-next-footnote-reference": {
     "text": "转到下一个脚注引用",
@@ -12332,6 +12380,10 @@
   "common.good-until-date": {
     "text": "有效期至 {date}",
     "source": "69c386cc4562"
+  },
+  "broadcast.comments.googles-privacy-policy": {
+    "text": "Google 隐私权政策",
+    "source": "9f02c215bd29"
   },
   "template-gallery.grade-book": {
     "text": "成绩册",
@@ -14821,6 +14873,10 @@
     "text": "在 Rutba Office 中加入会议：{link}",
     "source": "c9c01f7d52fd"
   },
+  "talk.meeting.joining-again": {
+    "text": "正在重新加入…",
+    "source": "3738db029e95"
+  },
   "calendar.joining-needs-talk-which-is-not": {
     "text": "加入需要“通话”（Talk），但这台电脑上未安装。",
     "source": "7870dcf0080c"
@@ -16433,6 +16489,10 @@
     "text": "正在查找这台电脑上已有的邮件…",
     "source": "3c24e6f72457"
   },
+  "broadcast.comments.looking-for-this-broadcast-in-your": {
+    "text": "正在你的 YouTube 帐户中查找本场直播。可能需要一分钟。",
+    "source": "01fe727ed197"
+  },
   "mail.dialogs.looking-up-where-domain-keeps-its": {
     "text": "正在查找 {domain} 的邮件存放位置…",
     "source": "2da3a9528dfa"
@@ -17187,6 +17247,10 @@
     "text": "即将开始的会议",
     "source": "5e5c76090b99"
   },
+  "broadcast.comments.member": {
+    "text": "会员",
+    "source": "7c968fb71f50"
+  },
   "base.members-and-plans-payments-classes-and": {
     "text": "会员和套餐、付款、课程和预约、私教和到访。",
     "source": "f18bf557e0d7"
@@ -17490,6 +17554,10 @@
   "word.ribbon.moderate": {
     "text": "适中",
     "source": "5c42afc7a230"
+  },
+  "broadcast.comments.moderator": {
+    "text": "管理员",
+    "source": "6748ec8b7668"
   },
   "pictures.modified": {
     "text": "修改日期",
@@ -17868,6 +17936,14 @@
   "common.move-name": {
     "text": "移动 {name}",
     "source": "1b03e9d88da7"
+  },
+  "studio.web-list-props.move-name-down": {
+    "text": "下移 {name}",
+    "source": "1e94688825c7"
+  },
+  "studio.web-list-props.move-name-up": {
+    "text": "上移 {name}",
+    "source": "d1332175b89d"
   },
   "studio.window.move-size-and-add-what-is": {
     "text": "移动、缩放和添加画面中的内容 (Ctrl+1)",
@@ -18695,9 +18771,9 @@
     "text": "下一条：此演示文稿中没有批注",
     "source": "c7107bc05455"
   },
-  "studio.more-panel.next-take-cut-or-fade-and": {
-    "text": "下一个、切换、剪切或淡化、自动：在场景播出前先查看",
-    "source": "3e303ef79617"
+  "studio.more-panel.next-take-straight-cut-or-fade": {
+    "text": "下一个、切换、直接切换或交叉淡化、自动：在场景播出前先查看",
+    "source": "2a6a270cfe6b"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "下一步：第 {step} 次单击，共 {clicks} 次",
@@ -19455,6 +19531,10 @@
     "text": "无语音，保留其他声音",
     "source": "fc477103f544"
   },
+  "studio.unset-window.no-window-is-chosen-for-this": {
+    "text": "尚未为此场景选择窗口。观众会看到黑屏。",
+    "source": "50d1c67007bd"
+  },
   "shell.no-window-of-this-app-is": {
     "text": "此应用没有隐藏的窗口。",
     "source": "b5a7641a8630"
@@ -19498,6 +19578,10 @@
   "common.nobody-else-has-this": {
     "text": "其他人都没有。",
     "source": "dd148b138112"
+  },
+  "broadcast.comments.nobody-has-written-yet": {
+    "text": "还没有人留言。",
+    "source": "79fb5997d30d"
   },
   "studio.guests.nobody-here-yet": {
     "text": "尚无人到场",
@@ -19622,6 +19706,10 @@
   "sheets.ribbon.normal-the-sheet-as-a-grid": {
     "text": "普通：以网格显示工作表",
     "source": "7d6eedd7f7a3"
+  },
+  "studio.web-list-props.not-a-page-that-starts-https": {
+    "text": "不是以 https:// 开头的页面：{address}",
+    "source": "37a55c34b849"
   },
   "voices-dialog.not-added": {
     "text": "未添加",
@@ -20289,6 +20377,10 @@
     "text": "Office 文档",
     "source": "dc7d0a6b33ff"
   },
+  "studio.live-bar.office-is-sending-the-broadcast-the": {
+    "text": "Office 正在发送直播。观众何时能看到由平台决定。",
+    "source": "edc9e7903060"
+  },
   "locker.offices-profile-is-on-a-drive": {
     "text": "Office 的配置文件位于格式化为 exFAT 或 FAT 的驱动器上，这类驱动器不保留权限。如果某个文件从临时明文副本打开，保险箱（Locker）会告知你；在该文件打开期间，副本会存放在该驱动器上，任何拥有此驱动器的人都可以读取它。已锁定的文件仍保持锁定。",
     "source": "7b0eaf19f91c"
@@ -20658,6 +20750,10 @@
   "mail.only-this-message-is-marked-safe": {
     "text": "仅此邮件标记为安全。它未通过邮件服务器的发件人检查，因此 {sender} 不会添加到安全发件人。",
     "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-4": {
+    "text": "仅将此邮件标记为安全。“邮件”仍在了解你的邮件服务器会做哪些检查，因此尚未将 {sender} 添加到“安全发件人”列表。",
+    "source": "250e9f682370"
   },
   "mail.only-this-message-is-marked-safe-2": {
     "text": "仅此邮件标记为安全。邮件服务器没有记录任何确认它来自 {sender} 的检查，因此该发件人不会添加到安全发件人。",
@@ -22143,6 +22239,10 @@
     "text": "饼形",
     "source": "fe7f1d2f7644"
   },
+  "studio.end-card.pieces-of-sound-dropped-n": {
+    "text": "丢失的声音片段：{n}",
+    "source": "4b993c2bfc3a"
+  },
   "common.pill": {
     "text": "药丸形",
     "source": "9945c78b5f89"
@@ -22438,6 +22538,10 @@
   "common.polygon": {
     "text": "多边形",
     "source": "0ef705dd99da"
+  },
+  "talk.meeting.poor-connection": {
+    "text": "连接不佳",
+    "source": "60a167f0b0d3"
   },
   "video.pop": {
     "text": "弹出声",
@@ -23384,6 +23488,10 @@
   "base.read-again": {
     "text": "重新读取",
     "source": "d8cb92fa7b9e"
+  },
+  "studio.read-again.read-again-while-live": {
+    "text": "直播时重复朗读",
+    "source": "cb6378960805"
   },
   "base.links.read-all-of-it": {
     "text": "全部读取",
@@ -27207,6 +27315,10 @@
     "text": "正在发送",
     "source": "e595f17fac1d"
   },
+  "studio.live-bar.sending-to-names-check-there-that": {
+    "text": "正在发送到 {names}。请在那里确认观众能看到。",
+    "source": "2fa8ce2d8aef"
+  },
   "mail.sending-to-to": {
     "text": "正在发送给 {to}",
     "source": "2f86b939bc18"
@@ -28083,6 +28195,10 @@
     "text": "正在展示：{name}",
     "source": "d7f4ff2d6517"
   },
+  "studio.web-list-props.shown-one-at-a-time-in": {
+    "text": "按此顺序逐个显示。没有响应的页面会被跳过。",
+    "source": "8dd7fca1ca24"
+  },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "仅显示：文字以标准速度逐字显示。",
     "source": "25a457d9d675"
@@ -28182,6 +28298,10 @@
   "common.sign-in": {
     "text": "登录",
     "source": "bfd402b2f6f3"
+  },
+  "broadcast.comments.sign-in-once-and-they-show": {
+    "text": "只需登录一次，以后直播时评论都会显示在这里。Rutba Office 只读取评论。",
+    "source": "121988f58ce0"
   },
   "base.links.sign-in-there": {
     "text": "在那里登录…",
@@ -29772,6 +29892,10 @@
   "image.straight-again": {
     "text": "恢复水平",
     "source": "dd4bcc4473a1"
+  },
+  "common.straight-cut": {
+    "text": "直接切换",
+    "source": "0e20bec110d4"
   },
   "image.straight-line": {
     "text": "直线",
@@ -31379,6 +31503,10 @@
     "text": "摄像头没有响应。正在重试。",
     "source": "0e5b2592941f"
   },
+  "studio.before-live.the-camera-is-off-so-this": {
+    "text": "摄像头已关闭，因此显示此场景时不含摄像头画面。",
+    "source": "b333fa744cc0"
+  },
   "studio.net-camera-words.the-camera-refused-to-give-this": {
     "text": "摄像头拒绝提供此视频流。",
     "source": "58a3f51cddf5"
@@ -31525,9 +31653,17 @@
     "text": "连接未加密。请在你信任的网络上使用，或通过安全隧道访问。工具开启时，任何拥有密钥的人都可以使用它们。",
     "source": "d47063f9f70e"
   },
+  "talk.the-connection-to-name-is-poor": {
+    "text": "与 {name} 的连接不佳。",
+    "source": "ffd1d1407e4c"
+  },
   "talk-words.the-connection-was-lost-and-the": {
     "text": "连接已断开，无法重新加入会议。",
     "source": "ecc583f6d5d1"
+  },
+  "talk.the-connection-was-lost-joining-again": {
+    "text": "连接已断开。正在重新加入…",
+    "source": "9bc5f49af630"
   },
   "mail.print.the-conversation-count-message": {
     "forms": {
@@ -32176,6 +32312,10 @@
   "mail.the-next-message": {
     "text": "下一封邮件",
     "source": "698b6714b353"
+  },
+  "studio.web-list-props.the-next-page-or-the-next": {
+    "text": "下一个页面，或包含多项内容的页面中的下一项，与按“下一个”相同。",
+    "source": "c919e63cee72"
   },
   "sheets.dialogs.the-note-on-cell": {
     "text": "{cell} 上的备注",
@@ -33224,6 +33364,10 @@
   "engine.there-is-no-invitation-to-answer": {
     "text": "没有可答复的邀请。",
     "source": "b7683ce5d6aa"
+  },
+  "voices-dialog.there-is-no-list-of-voices": {
+    "text": "此版本的 Rutba Office 还没有语音和语言列表。下方已添加的内容仍可使用。",
+    "source": "ef1131f4affd"
   },
   "engine.there-is-no-mail-account-to": {
     "text": "没有可用于发送的邮件帐户。在“邮件”的“帐户”中添加一个。",
@@ -34815,6 +34959,10 @@
     "text": "终止记录",
     "source": "bf976779613b"
   },
+  "studio.flip-strip.to-show-several-pages-one-at": {
+    "text": "要逐个显示多个页面，请粘贴它们的网址，每行一个。",
+    "source": "1315b318dbed"
+  },
   "sheets.dialogs.to-value": {
     "text": "目标值",
     "source": "bfd105814a9c"
@@ -35131,6 +35279,10 @@
     "text": "已删除邮件",
     "source": "c560122ac470"
   },
+  "common.trash-can": {
+    "text": "回收站",
+    "source": "30081d9ac468"
+  },
   "common.treatises": {
     "text": "论文",
     "source": "5ece5a8b5620"
@@ -35346,6 +35498,10 @@
   "apps-choice.turn-on-the-apps-and-add": {
     "text": "现在或任何时候开启你需要的应用和加载项。已关闭的应用不会显示，也不会打开其类型的文件；它仍保持安装状态，因此可以在此重新开启。",
     "source": "863ca47e37e4"
+  },
+  "studio.before-live.turn-the-camera-on": {
+    "text": "打开摄像头",
+    "source": "248a0abd049d"
   },
   "studio.bottom-bar.turn-the-camera-on-or-off": {
     "text": "在所有场景中打开或关闭摄像头",
@@ -36437,6 +36593,10 @@
     "text": "查看源：按原样显示整封邮件",
     "source": "ef7bfa45a232"
   },
+  "broadcast.comments.viewers-and-comments-from-youtube": {
+    "text": "来自 YouTube 的观众和评论",
+    "source": "8f6200ae36e7"
+  },
   "common.views": {
     "text": "视图",
     "source": "69c404591e99"
@@ -36780,6 +36940,10 @@
   "common.what-you-will-say-it-scrolls": {
     "text": "你要说的话。录制时它会在相机上方滚动显示。",
     "source": "57bfa5385cbf"
+  },
+  "broadcast.comments.what-your-google-account-allows": {
+    "text": "你的 Google 帐户允许的内容",
+    "source": "5919263a23b6"
   },
   "contacts.what-column-holds": {
     "text": "{column} 包含的内容",
@@ -37675,9 +37839,17 @@
     "text": "YouTube",
     "source": "fb7accfff8c6"
   },
+  "broadcast.comments.youtube-lets-rutba-office-ask-only": {
+    "text": "YouTube 限制 Rutba Office 每天的查询次数，今天的次数已用完。观众人数和评论会自行恢复。",
+    "source": "a21ab09d44cb"
+  },
   "video.export.youtube-16-9-at-1080p": {
     "text": "YouTube，16:9，1080p",
     "source": "bf54ca280807"
+  },
+  "broadcast.comments.youtubes-terms": {
+    "text": "YouTube 服务条款",
+    "source": "87467c85455c"
   },
   "locker.your-locker-folder-is-ready-put": {
     "text": "你的 Locker 文件夹已准备就绪。将文件放入其中，然后在此处锁定它们。",
@@ -37690,6 +37862,10 @@
   "talk.server-share.your-talk-servers": {
     "text": "你的通话服务器（Talk Server）",
     "source": "c93442a99df0"
+  },
+  "broadcast.comments.your-youtube-sign-in-has-ended": {
+    "text": "你的 YouTube 登录已失效。请在“我的直播流”中重新登录。",
+    "source": "ca6566fc3c26"
   },
   "base.trust.your-answer-is-kept-for-this": {
     "text": "你的选择会针对这台电脑上的此文件保存。在你允许之前，其表保留现有副本，不会读取。",
@@ -37730,6 +37906,14 @@
   "locker.your-cloud-sees-random-names-folder": {
     "text": "你的云看到的是随机名称。文件夹名称仍然可见。",
     "source": "02099b933215"
+  },
+  "talk.your-connection-is-poor": {
+    "text": "你的连接不佳。",
+    "source": "fa249f88232a"
+  },
+  "talk.your-connection-is-poor-only-your": {
+    "text": "你的连接不佳。仅发送你的声音。",
+    "source": "56193279e4a0"
   },
   "talk.settings.your-contacts-see-you-as-available": {
     "text": "只要 Rutba Office 处于打开状态，联系人就会看到你在线，并可随时呼叫你或给你发消息，无需先打开“通话”（Talk）。关闭后，从下次启动 Rutba Office 起，“通话”只在你打开它时才连接。",
@@ -37850,6 +38034,10 @@
   "video.your-web-address": {
     "text": "你的网址",
     "source": "0bceb158232c"
+  },
+  "studio.before-live.your-whole-screen-is-shown": {
+    "text": "正在显示你的整个屏幕。",
+    "source": "0c9ffb1eb9b9"
   },
   "video.library.your-words": {
     "text": "你的文字",
@@ -39198,6 +39386,10 @@
   "mail.dialogs.the-provider": {
     "text": "提供商",
     "source": "42658b9223ba"
+  },
+  "studio.program.the-recorder-did-not-answer-in": {
+    "text": "录制器未及时响应",
+    "source": "b32e4dbe4ade"
   },
   "video.the-scene-picked-laid-out-this": {
     "text": "所选场景按此方式布局；已录制的场景保留其镜头",
@@ -41255,6 +41447,10 @@
     "text": "{name} 已结束会议。",
     "source": "68a9df35664b"
   },
+  "studio.before-live.name-has-a-camera-in-it": {
+    "text": "{name} 中有摄像头，但摄像头已关闭。观众将看不到摄像头画面。",
+    "source": "b37c61a68306"
+  },
   "studio.guests.name-has-left-the-meeting-their": {
     "text": "{name} 已离开会议。其位置现已空出。",
     "source": "7ff12fec0c3b"
@@ -41988,6 +42184,10 @@
   "mail.sender-added-to-safe-senders": {
     "text": "已将 {sender} 添加到“安全发件人”列表",
     "source": "ba44aad0cc85"
+  },
+  "mail.sender-is-a-safe-sender-but-4": {
+    "text": "{sender} 是安全发件人，但“邮件”仍在了解你的邮件服务器会做哪些检查，因此安全保护暂时保持开启。",
+    "source": "39a9242b2da4"
   },
   "mail.sender-is-a-safe-sender-but": {
     "text": "{sender} 是安全发件人，但邮件服务器没有记录任何确认此邮件来自对方的检查，因此安全保护保持开启。",

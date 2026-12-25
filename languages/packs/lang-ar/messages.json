@@ -1197,10 +1197,6 @@
     "text": "صورة فوتوغرافية، {size} cm",
     "source": "20c3407f04b2"
   },
-  "engine.a-picture-cannot-go-inside-a": {
-    "text": "لا يمكن وضع صورة داخل خلية جدول بعد. انقل علامة الإدراج خارج الجدول.",
-    "source": "ad601b2cb4ed"
-  },
   "pdf.redact.a-picture-under-a-mark-that": {
     "text": "الصورة الواقعة تحت علامة التي يتعذّر طمسها تُزال من صفحتها كاملة:",
     "source": "3787cb4cb2c3"
@@ -2187,6 +2183,10 @@
     "text": "إضافة عنوان",
     "source": "8be5aa33840b"
   },
+  "studio.web-list-props.add-addresses": {
+    "text": "إضافة عناوين",
+    "source": "b846cd718f50"
+  },
   "video.library.add-after-the-clips-on-the": {
     "text": "إضافة بعد المقاطع على المسار المحدد",
     "source": "d05424b541d9"
@@ -2602,6 +2602,10 @@
   "common.address-2": {
     "text": "العنوان:",
     "source": "fa0882e21637"
+  },
+  "studio.web-list-props.addresses": {
+    "text": "العناوين",
+    "source": "76179aafc43c"
   },
   "calendar.addresses-separated-by-commas-or-people": {
     "text": "عناوين تفصل بينها فواصل، أو أشخاص من جهات الاتصال. يرسل «إرسال» الدعوة إلى كل منهم من {address}.",
@@ -4396,6 +4400,10 @@
   "mail.before-a-day": {
     "text": "قبل يوم…",
     "source": "7e1b6710aa3c"
+  },
+  "broadcast.live-dialog.before-each-broadcast-open-your-live": {
+    "text": "قبل كل بث، افتح صفحة البث المباشر على المنصة، ثم انقر هنا على «بدء البث المباشر». تُظهر تلك الصفحة متى يمكن للمشاهدين رؤيتك.",
+    "source": "5fdb48d013f6"
   },
   "protect.before-sharing-this-file-check-it": {
     "text": "قبل مشاركة هذا الملف، افحصه بحثًا عن محتوى قد لا تريد أن يراه الآخرون: التعليقات والتغييرات والكلمات المخفية والمعلومات الشخصية.",
@@ -6791,6 +6799,10 @@
     "text": "التعليقات موجودة على الشرائح. انقر فوق «إغلاق طريقة العرض الرئيسية» أولاً.",
     "source": "242d491f2367"
   },
+  "broadcast.comments.comments-from-youtube": {
+    "text": "التعليقات من YouTube",
+    "source": "7615ea49ea84"
+  },
   "pdf.comments-the-pane-listing-every-comment": {
     "text": "التعليقات: الجزء الذي يسرد كل تعليق، للرد عليه أو حله أو حذفه",
     "source": "cd8c76f47f63"
@@ -7386,6 +7398,10 @@
     "text": "العد التنازلي",
     "source": "a9b7f3f14fe3"
   },
+  "studio.read-again.counted-from-the-end-of-the": {
+    "text": "يبدأ العد من نهاية آخر قراءة حتى تنهي البث. تنتظر القراءة أثناء قراءة سطر آخر، ويُخفَض صوت الميكروفون في أثنائها.",
+    "source": "cb1cc49b0f8a"
+  },
   "base.counter-stock-by-batch-and-expiry": {
     "text": "مخزون المنضدة حسب الدفعة وتاريخ الانتهاء، والاستلامات، والتوصيل لمن لا يغادرون منازلهم، والصندوق.",
     "source": "a745bac9a858"
@@ -7741,6 +7757,10 @@
   "word.dialogs.cut-copy-paste": {
     "text": "قص / نسخ / لصق",
     "source": "73e855a4e7c4"
+  },
+  "video.ribbon.cut-and-trim": {
+    "text": "قص واقتطاع",
+    "source": "22a1724bd5b8"
   },
   "engine.cut-cells-are-moved-with-paste": {
     "text": "تُنقل الخلايا المقصوصة بأمر «لصق»؛ أما «لصق خاص» فيعمل على الخلايا المنسوخة فقط",
@@ -9459,6 +9479,10 @@
     "text": "يحصل كل حقل محدد على لوحة أزرار، زر لكل عنصر، تقوم بتصفية الجدول.",
     "source": "931c839d6e11"
   },
+  "studio.web-list-props.each-time-it-comes-on-air": {
+    "text": "في كل مرة يظهر فيها على الهواء",
+    "source": "4516b0295b94"
+  },
   "base.reports.each-total-is-worked-out-for": {
     "text": "يُحسب كل إجمالي لكل مجموعة وللتقرير كله.",
     "source": "07b13fba75e3"
@@ -10349,6 +10373,14 @@
     "text": "كل سنة",
     "source": "828ca0e45f14"
   },
+  "studio.read-again.every-n-minutes": {
+    "text": "كل {n} دقيقة",
+    "source": "ed11518ae8cd"
+  },
+  "studio.web-list-props.every-n-seconds": {
+    "text": "كل {n} ثانية",
+    "source": "eb1e22c3a701"
+  },
   "talk.server-share.everybody-in-my-organisation": {
     "text": "كل من في مؤسستي",
     "source": "0fe9dfd1fb93"
@@ -10716,6 +10748,10 @@
   "video.fade-out": {
     "text": "تلاشٍ تدريجي",
     "source": "7d680202a523"
+  },
+  "common.fade-between": {
+    "text": "تلاشٍ بين المشاهد",
+    "source": "402f263eb8b0"
   },
   "video.layer-names.fade-in-and-out": {
     "text": "ظهور واختفاء تدريجي",
@@ -12368,6 +12404,14 @@
     "text": "البث المباشر على {platform}",
     "source": "7d2c21203b97"
   },
+  "studio.before-live.go-live-with-a-new-session": {
+    "text": "بدء البث المباشر بجلسة جديدة؟",
+    "source": "7fc038be85b9"
+  },
+  "studio.before-live.go-live-without-the-camera": {
+    "text": "بدء البث المباشر من دون الكاميرا؟",
+    "source": "ca0e09b9cf30"
+  },
   "home.go-live-to-the-places-you": {
     "text": "ابدأ البث المباشر: إلى الأماكن التي تبث إليها، من Live Broadcast",
     "source": "77b987635721"
@@ -12403,6 +12447,10 @@
   "slides.revisions.go-to-slide-number": {
     "text": "الانتقال إلى الشريحة {number}",
     "source": "6ab1f4d114b6"
+  },
+  "studio.web-list-props.go-to-the-next-by-itself": {
+    "text": "الانتقال إلى التالي تلقائيًا",
+    "source": "3f7b74d8549c"
   },
   "word.ribbon.go-to-the-next-footnote-reference": {
     "text": "الانتقال إلى مرجع الحاشية السفلية التالي",
@@ -12467,6 +12515,10 @@
   "common.good-until-date": {
     "text": "صالح حتى {date}",
     "source": "69c386cc4562"
+  },
+  "broadcast.comments.googles-privacy-policy": {
+    "text": "سياسة خصوصية Google",
+    "source": "9f02c215bd29"
   },
   "template-gallery.grade-book": {
     "text": "سجل الدرجات",
@@ -15006,6 +15058,10 @@
     "text": "انضم إلى الاجتماع في رتبة أوفيس (Rutba Office): {link}",
     "source": "c9c01f7d52fd"
   },
+  "talk.meeting.joining-again": {
+    "text": "جارٍ الانضمام من جديد…",
+    "source": "3738db029e95"
+  },
   "calendar.joining-needs-talk-which-is-not": {
     "text": "يتطلب الانضمام توك (Talk)، وهو غير مثبت على هذا الحاسوب.",
     "source": "7870dcf0080c"
@@ -16628,6 +16684,10 @@
     "text": "جارٍ البحث عن بريد موجود على هذا الحاسوب…",
     "source": "3c24e6f72457"
   },
+  "broadcast.comments.looking-for-this-broadcast-in-your": {
+    "text": "جارٍ البحث عن هذا البث في حسابك على YouTube. قد يستغرق ذلك دقيقة.",
+    "source": "01fe727ed197"
+  },
   "mail.dialogs.looking-up-where-domain-keeps-its": {
     "text": "جارٍ البحث عن المكان الذي يحفظ فيه {domain} بريده…",
     "source": "2da3a9528dfa"
@@ -17387,6 +17447,10 @@
     "text": "الاجتماعات التي ستبدأ قريبًا",
     "source": "5e5c76090b99"
   },
+  "broadcast.comments.member": {
+    "text": "عضو",
+    "source": "7c968fb71f50"
+  },
   "base.members-and-plans-payments-classes-and": {
     "text": "الأعضاء والخطط والمدفوعات والحصص والحجوزات والتدريب الشخصي والزيارات.",
     "source": "f18bf557e0d7"
@@ -17690,6 +17754,10 @@
   "word.ribbon.moderate": {
     "text": "معتدل",
     "source": "5c42afc7a230"
+  },
+  "broadcast.comments.moderator": {
+    "text": "مشرف",
+    "source": "6748ec8b7668"
   },
   "pictures.modified": {
     "text": "تاريخ التعديل",
@@ -18073,6 +18141,14 @@
   "common.move-name": {
     "text": "نقل {name}",
     "source": "1b03e9d88da7"
+  },
+  "studio.web-list-props.move-name-down": {
+    "text": "نقل {name} لأسفل",
+    "source": "1e94688825c7"
+  },
+  "studio.web-list-props.move-name-up": {
+    "text": "نقل {name} لأعلى",
+    "source": "d1332175b89d"
   },
   "studio.window.move-size-and-add-what-is": {
     "text": "انقل ما في الصورة وغيّر حجمه وأضف إليها (Ctrl+1)",
@@ -18915,9 +18991,9 @@
     "text": "التالي: لا توجد تعليقات في هذا العرض التقديمي",
     "source": "c7107bc05455"
   },
-  "studio.more-panel.next-take-cut-or-fade-and": {
-    "text": "التالي، وبث، وقص أو تلاشي، وتلقائي: شاهد المشهد قبل أن يظهر على الهواء",
-    "source": "3e303ef79617"
+  "studio.more-panel.next-take-straight-cut-or-fade": {
+    "text": "التالي، وبث، وقطع مباشر أو تلاشٍ بين المشاهد، وتلقائي: شاهد المشهد قبل أن يظهر على الهواء",
+    "source": "2a6a270cfe6b"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "التالي: النقرة {step} من {clicks}",
@@ -19675,6 +19751,10 @@
     "text": "بلا تعليق صوتي، مع بقية الصوت",
     "source": "fc477103f544"
   },
+  "studio.unset-window.no-window-is-chosen-for-this": {
+    "text": "لم يتم اختيار نافذة لهذا المشهد. سيرى المشاهدون شاشة سوداء.",
+    "source": "50d1c67007bd"
+  },
   "shell.no-window-of-this-app-is": {
     "text": "لا توجد نافذة مخفية لهذا التطبيق.",
     "source": "b5a7641a8630"
@@ -19718,6 +19798,10 @@
   "common.nobody-else-has-this": {
     "text": "لا يملكه أحد غيرك.",
     "source": "dd148b138112"
+  },
+  "broadcast.comments.nobody-has-written-yet": {
+    "text": "لم يكتب أحد شيئًا بعد.",
+    "source": "79fb5997d30d"
   },
   "studio.guests.nobody-here-yet": {
     "text": "لا أحد هنا بعد",
@@ -19842,6 +19926,10 @@
   "sheets.ribbon.normal-the-sheet-as-a-grid": {
     "text": "عادي: الورقة كشبكة",
     "source": "7d6eedd7f7a3"
+  },
+  "studio.web-list-props.not-a-page-that-starts-https": {
+    "text": "ليست صفحة تبدأ بـ https://: {address}",
+    "source": "37a55c34b849"
   },
   "voices-dialog.not-added": {
     "text": "غير مُضاف",
@@ -20514,6 +20602,10 @@
     "text": "مستندات Office",
     "source": "dc7d0a6b33ff"
   },
+  "studio.live-bar.office-is-sending-the-broadcast-the": {
+    "text": "يرسل Office البث. المنصة هي التي تقرر متى يراه المشاهدون.",
+    "source": "edc9e7903060"
+  },
   "locker.offices-profile-is-on-a-drive": {
     "text": "ملف Office الشخصي موجود على محرك أقراص مهيأ بنظام exFAT أو FAT، وهو لا يحفظ أي أذونات. الملف الذي يُفتح من نسخة عادية مؤقتة (وتخبرك الخزانة متى يحدث ذلك) تبقى نسخته هناك ما دام مفتوحًا، ويستطيع أي شخص لديه هذا المحرك قراءتها. تبقى الملفات المقفلة مقفلة.",
     "source": "7b0eaf19f91c"
@@ -20888,6 +20980,10 @@
   "mail.only-this-message-is-marked-safe": {
     "text": "هذه الرسالة وحدها عُلِّمت آمنة. لم تجتز فحوص المرسل في خادم البريد، لذا لن يُضاف {sender} إلى المرسلين الآمنين.",
     "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-4": {
+    "text": "تم وضع علامة آمنة على هذه الرسالة فقط. ما زال «البريد» يتعلم أي فحوص يجريها خادم بريدك، لذا لم تتم إضافة {sender} إلى «المرسلون الآمنون» بعد.",
+    "source": "250e9f682370"
   },
   "mail.only-this-message-is-marked-safe-2": {
     "text": "هذه الرسالة وحدها عُلِّمت آمنة. لم يسجّل خادم البريد أي فحص يؤكد أنها من {sender}، لذا لن يُضاف المرسل إلى المرسلين الآمنين.",
@@ -22373,6 +22469,10 @@
     "text": "شريحة دائرية",
     "source": "fe7f1d2f7644"
   },
+  "studio.end-card.pieces-of-sound-dropped-n": {
+    "text": "مقاطع الصوت المفقودة: {n}",
+    "source": "4b993c2bfc3a"
+  },
   "common.pill": {
     "text": "كبسولة",
     "source": "9945c78b5f89"
@@ -22668,6 +22768,10 @@
   "common.polygon": {
     "text": "مضلع",
     "source": "0ef705dd99da"
+  },
+  "talk.meeting.poor-connection": {
+    "text": "اتصال ضعيف",
+    "source": "60a167f0b0d3"
   },
   "video.pop": {
     "text": "ظهور مفاجئ",
@@ -23619,6 +23723,10 @@
   "base.read-again": {
     "text": "القراءة مجددًا",
     "source": "d8cb92fa7b9e"
+  },
+  "studio.read-again.read-again-while-live": {
+    "text": "إعادة القراءة أثناء البث المباشر",
+    "source": "cb6378960805"
   },
   "base.links.read-all-of-it": {
     "text": "قراءته كله",
@@ -27477,6 +27585,10 @@
     "text": "الإرسال",
     "source": "e595f17fac1d"
   },
+  "studio.live-bar.sending-to-names-check-there-that": {
+    "text": "جارٍ الإرسال إلى {names}. تحقق هناك من أن المشاهدين يرونه.",
+    "source": "2fa8ce2d8aef"
+  },
   "mail.sending-to-to": {
     "text": "جارٍ الإرسال إلى {to}",
     "source": "2f86b939bc18"
@@ -28373,6 +28485,10 @@
     "text": "معروض: {name}",
     "source": "d7f4ff2d6517"
   },
+  "studio.web-list-props.shown-one-at-a-time-in": {
+    "text": "تُعرض واحدة تلو الأخرى بهذا الترتيب. يتم تخطي الصفحة التي لا تستجيب.",
+    "source": "8dd7fca1ca24"
+  },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "عند الإظهار فقط، تُكتب الكلمات بالسرعة العادية.",
     "source": "25a457d9d675"
@@ -28472,6 +28588,10 @@
   "common.sign-in": {
     "text": "تسجيل الدخول",
     "source": "bfd402b2f6f3"
+  },
+  "broadcast.comments.sign-in-once-and-they-show": {
+    "text": "سجّل الدخول مرة واحدة لتظهر هنا كلما كنت في بث مباشر. يكتفي Rutba Office بقراءتها.",
+    "source": "121988f58ce0"
   },
   "base.links.sign-in-there": {
     "text": "تسجيل الدخول هناك…",
@@ -30067,6 +30187,10 @@
   "image.straight-again": {
     "text": "استقامة من جديد",
     "source": "dd4bcc4473a1"
+  },
+  "common.straight-cut": {
+    "text": "قطع مباشر",
+    "source": "0e20bec110d4"
   },
   "image.straight-line": {
     "text": "خط مستقيم",
@@ -31699,6 +31823,10 @@
     "text": "الكاميرا لا تستجيب. جارٍ إعادة المحاولة.",
     "source": "0e5b2592941f"
   },
+  "studio.before-live.the-camera-is-off-so-this": {
+    "text": "الكاميرا متوقفة، لذا يُعرض هذا المشهد من دونها.",
+    "source": "b333fa744cc0"
+  },
   "studio.net-camera-words.the-camera-refused-to-give-this": {
     "text": "رفضت الكاميرا تقديم هذا البث.",
     "source": "58a3f51cddf5"
@@ -31850,9 +31978,17 @@
     "text": "الاتصال غير مشفر. استخدمه على شبكة تثق بها، أو صِل إليه عبر نفق آمن. يمكن لأي شخص لديه المفتاح استخدام الأدوات ما دامت تعمل.",
     "source": "d47063f9f70e"
   },
+  "talk.the-connection-to-name-is-poor": {
+    "text": "الاتصال مع {name} ضعيف.",
+    "source": "ffd1d1407e4c"
+  },
   "talk-words.the-connection-was-lost-and-the": {
     "text": "انقطع الاتصال وتعذر الانضمام إلى الاجتماع مرة أخرى.",
     "source": "ecc583f6d5d1"
+  },
+  "talk.the-connection-was-lost-joining-again": {
+    "text": "انقطع الاتصال. جارٍ الانضمام من جديد…",
+    "source": "9bc5f49af630"
   },
   "mail.print.the-conversation-count-message": {
     "forms": {
@@ -32521,6 +32657,10 @@
   "mail.the-next-message": {
     "text": "الرسالة التالية",
     "source": "698b6714b353"
+  },
+  "studio.web-list-props.the-next-page-or-the-next": {
+    "text": "الصفحة التالية، أو العنصر التالي في صفحة تضم عدة عناصر، كما لو ضغطت على «التالي».",
+    "source": "c919e63cee72"
   },
   "sheets.dialogs.the-note-on-cell": {
     "text": "الملاحظة الموجودة في {cell}",
@@ -33599,6 +33739,10 @@
   "engine.there-is-no-invitation-to-answer": {
     "text": "لا توجد دعوة للرد عليها.",
     "source": "b7683ce5d6aa"
+  },
+  "voices-dialog.there-is-no-list-of-voices": {
+    "text": "لا توجد بعد قائمة أصوات ولغات لهذا الإصدار من Rutba Office. ما تمت إضافته أدناه يظل يعمل.",
+    "source": "ef1131f4affd"
   },
   "engine.there-is-no-mail-account-to": {
     "text": "لا يوجد حساب بريد للإرسال منه. أضف حسابًا من البريد، الحسابات.",
@@ -35225,6 +35369,10 @@
     "text": "إلى السجل",
     "source": "bf976779613b"
   },
+  "studio.flip-strip.to-show-several-pages-one-at": {
+    "text": "لعرض عدة صفحات واحدة تلو الأخرى، الصق عناوينها، كل عنوان في سطر.",
+    "source": "1315b318dbed"
+  },
   "sheets.dialogs.to-value": {
     "text": "إلى القيمة",
     "source": "bfd105814a9c"
@@ -35541,6 +35689,10 @@
     "text": "المحذوفات",
     "source": "c560122ac470"
   },
+  "common.trash-can": {
+    "text": "سلة المحذوفات",
+    "source": "30081d9ac468"
+  },
   "common.treatises": {
     "text": "الأطروحات",
     "source": "5ece5a8b5620"
@@ -35756,6 +35908,10 @@
   "apps-choice.turn-on-the-apps-and-add": {
     "text": "فعّل التطبيقات والإضافات التي تريدها، الآن أو في أي وقت. التطبيق الموقوف لا يظهر ولا يفتح أنواع ملفاته؛ ويبقى مثبّتًا فيمكن تفعيله هنا من جديد.",
     "source": "863ca47e37e4"
+  },
+  "studio.before-live.turn-the-camera-on": {
+    "text": "تشغيل الكاميرا",
+    "source": "248a0abd049d"
   },
   "studio.bottom-bar.turn-the-camera-on-or-off": {
     "text": "تشغيل الكاميرا أو إيقافها في كل مشهد",
@@ -36852,6 +37008,10 @@
     "text": "عرض المصدر: الرسالة كاملة كما وصلت",
     "source": "ef7bfa45a232"
   },
+  "broadcast.comments.viewers-and-comments-from-youtube": {
+    "text": "المشاهدون والتعليقات من YouTube",
+    "source": "8f6200ae36e7"
+  },
   "common.views": {
     "text": "طرق العرض",
     "source": "69c404591e99"
@@ -37195,6 +37355,10 @@
   "common.what-you-will-say-it-scrolls": {
     "text": "ما ستقوله. يمرّ فوق الكاميرا أثناء التسجيل.",
     "source": "57bfa5385cbf"
+  },
+  "broadcast.comments.what-your-google-account-allows": {
+    "text": "ما يسمح به حسابك على Google",
+    "source": "5919263a23b6"
   },
   "contacts.what-column-holds": {
     "text": "ما يحويه {column}",
@@ -38105,9 +38269,17 @@
     "text": "يوتيوب",
     "source": "fb7accfff8c6"
   },
+  "broadcast.comments.youtube-lets-rutba-office-ask-only": {
+    "text": "يحدد YouTube عدد طلبات Rutba Office في اليوم، وقد نفد عدد اليوم. سيعود المشاهدون والتعليقات تلقائيًا.",
+    "source": "a21ab09d44cb"
+  },
   "video.export.youtube-16-9-at-1080p": {
     "text": "يوتيوب، 16:9 بدقة 1080p",
     "source": "bf54ca280807"
+  },
+  "broadcast.comments.youtubes-terms": {
+    "text": "شروط YouTube",
+    "source": "87467c85455c"
   },
   "locker.your-locker-folder-is-ready-put": {
     "text": "مجلد خزانتك جاهز. ضع فيه الملفات، ثم اقفلها هنا.",
@@ -38120,6 +38292,10 @@
   "talk.server-share.your-talk-servers": {
     "text": "خوادم توك (Talk Servers) لديك",
     "source": "c93442a99df0"
+  },
+  "broadcast.comments.your-youtube-sign-in-has-ended": {
+    "text": "انتهى تسجيل دخولك إلى YouTube. سجّل الدخول من جديد في «بثوثي».",
+    "source": "ca6566fc3c26"
   },
   "base.trust.your-answer-is-kept-for-this": {
     "text": "تُحفظ إجابتك لهذا الملف على هذا الحاسوب. وإلى أن تسمح بها، تحتفظ جداوله بالنسخ التي لديها ولا تُقرأ.",
@@ -38160,6 +38336,14 @@
   "locker.your-cloud-sees-random-names-folder": {
     "text": "ترى سحابتك أسماء عشوائية. تبقى أسماء المجلدات ظاهرة.",
     "source": "02099b933215"
+  },
+  "talk.your-connection-is-poor": {
+    "text": "اتصالك ضعيف.",
+    "source": "fa249f88232a"
+  },
+  "talk.your-connection-is-poor-only-your": {
+    "text": "اتصالك ضعيف. يُرسَل صوتك فقط.",
+    "source": "56193279e4a0"
   },
   "talk.settings.your-contacts-see-you-as-available": {
     "text": "تظهر حالتك متاحة لجهات اتصالك، ويمكنهم الاتصال بك ومراسلتك متى كان رتبة أوفيس (Rutba Office) مفتوحًا، دون فتح توك (Talk) أولًا. عند إيقاف هذا الخيار، يتصل توك فقط عند فتحه، بدءًا من المرة التالية التي يبدأ فيها رتبة أوفيس.",
@@ -38280,6 +38464,10 @@
   "video.your-web-address": {
     "text": "عنوان موقعك على الويب",
     "source": "0bceb158232c"
+  },
+  "studio.before-live.your-whole-screen-is-shown": {
+    "text": "شاشتك كلها معروضة.",
+    "source": "0c9ffb1eb9b9"
   },
   "video.library.your-words": {
     "text": "كلماتك",
@@ -39668,6 +39856,10 @@
   "mail.dialogs.the-provider": {
     "text": "المزوّد",
     "source": "42658b9223ba"
+  },
+  "studio.program.the-recorder-did-not-answer-in": {
+    "text": "لم يستجب المسجّل في الوقت المناسب",
+    "source": "b32e4dbe4ade"
   },
   "video.the-scene-picked-laid-out-this": {
     "text": "المشهد المختار بهذا التخطيط؛ يحتفظ المسجَّل بلقطته",
@@ -42665,6 +42857,10 @@
     "text": "تم إنهاء الاجتماع بواسطة {name}.",
     "source": "68a9df35664b"
   },
+  "studio.before-live.name-has-a-camera-in-it": {
+    "text": "يحتوي المشهد {name} على كاميرا، والكاميرا متوقفة. لن يراها المشاهدون.",
+    "source": "b37c61a68306"
+  },
   "studio.guests.name-has-left-the-meeting-their": {
     "text": "انتهت مشاركة {name} في الاجتماع. مقعد الضيف فارغ الآن.",
     "source": "7ff12fec0c3b"
@@ -43423,6 +43619,10 @@
   "mail.sender-added-to-safe-senders": {
     "text": "تمت إضافة {sender} إلى المرسلين الآمنين",
     "source": "ba44aad0cc85"
+  },
+  "mail.sender-is-a-safe-sender-but-4": {
+    "text": "{sender} مرسل آمن، لكن «البريد» ما زال يتعلم أي فحوص يجريها خادم بريدك، لذا يبقى الأمان مفعّلًا حاليًا.",
+    "source": "39a9242b2da4"
   },
   "mail.sender-is-a-safe-sender-but": {
     "text": "{sender} مرسل آمن، لكن خادم البريد لم يسجّل أي فحص يؤكد أن هذه الرسالة منه، لذا يبقى الأمان مفعّلًا.",

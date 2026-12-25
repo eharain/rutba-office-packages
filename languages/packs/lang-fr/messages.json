@@ -1191,10 +1191,6 @@
     "text": "Une photo, {size} cm",
     "source": "20c3407f04b2"
   },
-  "engine.a-picture-cannot-go-inside-a": {
-    "text": "Une image ne peut pas encore être placée dans une cellule de tableau : sortez le point d'insertion du tableau.",
-    "source": "ad601b2cb4ed"
-  },
   "pdf.redact.a-picture-under-a-mark-that": {
     "text": "Une image sous une marque qui ne peut pas être masquée est entièrement retirée de sa page :",
     "source": "3787cb4cb2c3"
@@ -2175,6 +2171,10 @@
     "text": "Ajouter une adresse",
     "source": "8be5aa33840b"
   },
+  "studio.web-list-props.add-addresses": {
+    "text": "Ajouter des adresses",
+    "source": "b846cd718f50"
+  },
   "video.library.add-after-the-clips-on-the": {
     "text": "Ajouter après les clips de la piste choisie",
     "source": "d05424b541d9"
@@ -2578,6 +2578,10 @@
   "common.address-2": {
     "text": "Adresse :",
     "source": "fa0882e21637"
+  },
+  "studio.web-list-props.addresses": {
+    "text": "Adresses",
+    "source": "76179aafc43c"
   },
   "calendar.addresses-separated-by-commas-or-people": {
     "text": "Adresses séparées par des virgules, ou personnes issues de Contacts. Envoyer adresse l'invitation à chacune d'elles depuis {address}.",
@@ -4366,6 +4370,10 @@
   "mail.before-a-day": {
     "text": "Avant une date…",
     "source": "7e1b6710aa3c"
+  },
+  "broadcast.live-dialog.before-each-broadcast-open-your-live": {
+    "text": "Avant chaque diffusion, ouvrez votre page de direct sur la plateforme, puis cliquez ici sur Passer en direct. Cette page indique quand les spectateurs peuvent vous voir.",
+    "source": "5fdb48d013f6"
   },
   "protect.before-sharing-this-file-check-it": {
     "text": "Avant de partager ce fichier, vérifiez qu'il ne contient pas de contenu que vous ne souhaitez pas montrer : commentaires, modifications, texte masqué et informations personnelles.",
@@ -6743,6 +6751,10 @@
     "text": "Les commentaires se placent sur les diapositives : fermez d'abord le mode Masque.",
     "source": "242d491f2367"
   },
+  "broadcast.comments.comments-from-youtube": {
+    "text": "Commentaires YouTube",
+    "source": "7615ea49ea84"
+  },
   "pdf.comments-the-pane-listing-every-comment": {
     "text": "Commentaires : le volet qui liste tous les commentaires, pour y répondre, les résoudre ou les supprimer",
     "source": "cd8c76f47f63"
@@ -7335,6 +7347,10 @@
     "text": "Compte à rebours",
     "source": "a9b7f3f14fe3"
   },
+  "studio.read-again.counted-from-the-end-of-the": {
+    "text": "Compté à partir de la fin de la dernière lecture, jusqu'à ce que vous arrêtiez la diffusion. La lecture attend si une autre ligne est en cours, et le micro est baissé pendant qu'elle parle.",
+    "source": "cb1cc49b0f8a"
+  },
   "base.counter-stock-by-batch-and-expiry": {
     "text": "Stock du comptoir par lot et date de péremption, retraits, livraisons aux personnes à domicile et caisse.",
     "source": "a745bac9a858"
@@ -7690,6 +7706,10 @@
   "word.dialogs.cut-copy-paste": {
     "text": "Couper / Copier / Coller",
     "source": "73e855a4e7c4"
+  },
+  "video.ribbon.cut-and-trim": {
+    "text": "Couper, découper",
+    "source": "22a1724bd5b8"
   },
   "engine.cut-cells-are-moved-with-paste": {
     "text": "Les cellules coupées sont déplacées avec Coller ; Collage spécial fonctionne sur les cellules copiées",
@@ -9399,6 +9419,10 @@
     "text": "Chaque champ coché reçoit un panneau de boutons, un par élément, qui filtre le tableau.",
     "source": "931c839d6e11"
   },
+  "studio.web-list-props.each-time-it-comes-on-air": {
+    "text": "À chaque passage à l'antenne",
+    "source": "4516b0295b94"
+  },
   "base.reports.each-total-is-worked-out-for": {
     "text": "Chaque total est calculé pour chaque groupe et pour l'ensemble de l'état.",
     "source": "07b13fba75e3"
@@ -10283,6 +10307,14 @@
     "text": "Tous les ans",
     "source": "828ca0e45f14"
   },
+  "studio.read-again.every-n-minutes": {
+    "text": "Toutes les {n} minutes",
+    "source": "ed11518ae8cd"
+  },
+  "studio.web-list-props.every-n-seconds": {
+    "text": "Toutes les {n} secondes",
+    "source": "eb1e22c3a701"
+  },
   "talk.server-share.everybody-in-my-organisation": {
     "text": "Tous les membres de mon organisation",
     "source": "0fe9dfd1fb93"
@@ -10638,6 +10670,10 @@
   "video.fade-out": {
     "text": "Fondu en fermeture",
     "source": "7d680202a523"
+  },
+  "common.fade-between": {
+    "text": "Fondu enchaîné",
+    "source": "402f263eb8b0"
   },
   "video.layer-names.fade-in-and-out": {
     "text": "Fondu en ouverture et en fermeture",
@@ -12287,6 +12323,14 @@
     "text": "Passer en direct sur {platform}",
     "source": "7d2c21203b97"
   },
+  "studio.before-live.go-live-with-a-new-session": {
+    "text": "Passer en direct avec une nouvelle session ?",
+    "source": "7fc038be85b9"
+  },
+  "studio.before-live.go-live-without-the-camera": {
+    "text": "Passer en direct sans la caméra ?",
+    "source": "ca0e09b9cf30"
+  },
   "home.go-live-to-the-places-you": {
     "text": "Passer en direct : vers les services où vous diffusez, depuis Diffusion (Live Broadcast)",
     "source": "77b987635721"
@@ -12322,6 +12366,10 @@
   "slides.revisions.go-to-slide-number": {
     "text": "Atteindre la diapositive {number}",
     "source": "6ab1f4d114b6"
+  },
+  "studio.web-list-props.go-to-the-next-by-itself": {
+    "text": "Passer à la suivante automatiquement",
+    "source": "3f7b74d8549c"
   },
   "word.ribbon.go-to-the-next-footnote-reference": {
     "text": "Atteindre l'appel de note de bas de page suivant",
@@ -12386,6 +12434,10 @@
   "common.good-until-date": {
     "text": "Valable jusqu'au {date}",
     "source": "69c386cc4562"
+  },
+  "broadcast.comments.googles-privacy-policy": {
+    "text": "Règles de confidentialité de Google",
+    "source": "9f02c215bd29"
   },
   "template-gallery.grade-book": {
     "text": "Carnet de notes",
@@ -14895,6 +14947,10 @@
     "text": "Rejoindre la réunion dans Rutba Office : {link}",
     "source": "c9c01f7d52fd"
   },
+  "talk.meeting.joining-again": {
+    "text": "Nouvelle connexion…",
+    "source": "3738db029e95"
+  },
   "calendar.joining-needs-talk-which-is-not": {
     "text": "Il faut Talk pour rejoindre, et il n'est pas installé ici.",
     "source": "7870dcf0080c"
@@ -16511,6 +16567,10 @@
     "text": "Recherche du courrier déjà présent sur cet ordinateur…",
     "source": "3c24e6f72457"
   },
+  "broadcast.comments.looking-for-this-broadcast-in-your": {
+    "text": "Recherche de cette diffusion dans votre compte YouTube. Cela peut prendre une minute.",
+    "source": "01fe727ed197"
+  },
   "mail.dialogs.looking-up-where-domain-keeps-its": {
     "text": "Recherche des serveurs de messagerie du domaine {domain}…",
     "source": "2da3a9528dfa"
@@ -17267,6 +17327,10 @@
     "text": "Réunions sur le point de commencer",
     "source": "5e5c76090b99"
   },
+  "broadcast.comments.member": {
+    "text": "Membre",
+    "source": "7c968fb71f50"
+  },
   "base.members-and-plans-payments-classes-and": {
     "text": "Membres et formules, paiements, cours et réservations, coaching personnel et visites.",
     "source": "f18bf557e0d7"
@@ -17570,6 +17634,10 @@
   "word.ribbon.moderate": {
     "text": "Modérée",
     "source": "5c42afc7a230"
+  },
+  "broadcast.comments.moderator": {
+    "text": "Modérateur",
+    "source": "6748ec8b7668"
   },
   "pictures.modified": {
     "text": "Modifié",
@@ -17950,6 +18018,14 @@
   "common.move-name": {
     "text": "Déplacer {name}",
     "source": "1b03e9d88da7"
+  },
+  "studio.web-list-props.move-name-down": {
+    "text": "Descendre {name}",
+    "source": "1e94688825c7"
+  },
+  "studio.web-list-props.move-name-up": {
+    "text": "Monter {name}",
+    "source": "d1332175b89d"
   },
   "studio.window.move-size-and-add-what-is": {
     "text": "Déplacer, dimensionner et ajouter ce qui est dans l'image (Ctrl+1)",
@@ -18783,9 +18859,9 @@
     "text": "Suivant : il n'y a aucun commentaire dans cette présentation",
     "source": "c7107bc05455"
   },
-  "studio.more-panel.next-take-cut-or-fade-and": {
-    "text": "Suivant, Envoyer, Couper ou Fondu, et Auto : voir une scène avant qu'elle passe à l'antenne",
-    "source": "3e303ef79617"
+  "studio.more-panel.next-take-straight-cut-or-fade": {
+    "text": "Suivant, Envoyer, Coupe franche ou Fondu enchaîné, et Auto : voir une scène avant qu'elle passe à l'antenne",
+    "source": "2a6a270cfe6b"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "Suivant : clic {step} sur {clicks}",
@@ -19543,6 +19619,10 @@
     "text": "Sans voix, le reste du son",
     "source": "fc477103f544"
   },
+  "studio.unset-window.no-window-is-chosen-for-this": {
+    "text": "Aucune fenêtre n'est choisie pour cette scène. Les spectateurs verraient un écran noir.",
+    "source": "50d1c67007bd"
+  },
   "shell.no-window-of-this-app-is": {
     "text": "Aucune fenêtre de cette application n'est masquée.",
     "source": "b5a7641a8630"
@@ -19586,6 +19666,10 @@
   "common.nobody-else-has-this": {
     "text": "Personne d'autre n'a cela.",
     "source": "dd148b138112"
+  },
+  "broadcast.comments.nobody-has-written-yet": {
+    "text": "Personne n'a encore écrit.",
+    "source": "79fb5997d30d"
   },
   "studio.guests.nobody-here-yet": {
     "text": "Personne pour l'instant",
@@ -19710,6 +19794,10 @@
   "sheets.ribbon.normal-the-sheet-as-a-grid": {
     "text": "Normal : la feuille sous forme de grille",
     "source": "7d6eedd7f7a3"
+  },
+  "studio.web-list-props.not-a-page-that-starts-https": {
+    "text": "Cette page ne commence pas par https:// : {address}",
+    "source": "37a55c34b849"
   },
   "voices-dialog.not-added": {
     "text": "Non ajouté",
@@ -20379,6 +20467,10 @@
     "text": "Documents Office",
     "source": "dc7d0a6b33ff"
   },
+  "studio.live-bar.office-is-sending-the-broadcast-the": {
+    "text": "Office envoie la diffusion. La plateforme décide du moment où les spectateurs la voient.",
+    "source": "edc9e7903060"
+  },
   "locker.offices-profile-is-on-a-drive": {
     "text": "Le profil d'Office se trouve sur un lecteur formaté en exFAT ou FAT, qui ne conserve aucune autorisation. Un fichier qui s'ouvre à partir d'une copie temporaire en clair, ce que le Coffre (Locker) signale, laisse cette copie sur le lecteur pendant qu'il est ouvert, et toute personne qui dispose de ce lecteur peut la lire. Les fichiers verrouillés restent verrouillés.",
     "source": "7b0eaf19f91c"
@@ -20750,6 +20842,10 @@
   "mail.only-this-message-is-marked-safe": {
     "text": "Seul ce message est marqué comme sûr. Il n'a pas passé les contrôles d'expéditeur du serveur de messagerie, {sender} n'est donc pas ajouté aux Expéditeurs approuvés.",
     "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-4": {
+    "text": "Seul ce message est marqué comme sûr. Courrier apprend encore quels contrôles effectue votre serveur de messagerie : {sender} n'est donc pas encore ajouté aux Expéditeurs approuvés.",
+    "source": "250e9f682370"
   },
   "mail.only-this-message-is-marked-safe-2": {
     "text": "Seul ce message est marqué comme sûr. Le serveur de messagerie n'a noté aucun contrôle indiquant qu'il vient de {sender}, cet expéditeur n'est donc pas ajouté aux Expéditeurs approuvés.",
@@ -22235,6 +22331,10 @@
     "text": "Part de secteur",
     "source": "fe7f1d2f7644"
   },
+  "studio.end-card.pieces-of-sound-dropped-n": {
+    "text": "Morceaux de son perdus : {n}",
+    "source": "4b993c2bfc3a"
+  },
   "common.pill": {
     "text": "Pilule",
     "source": "9945c78b5f89"
@@ -22530,6 +22630,10 @@
   "common.polygon": {
     "text": "Polygone",
     "source": "0ef705dd99da"
+  },
+  "talk.meeting.poor-connection": {
+    "text": "Mauvaise connexion",
+    "source": "60a167f0b0d3"
   },
   "video.pop": {
     "text": "Pop",
@@ -23478,6 +23582,10 @@
   "base.read-again": {
     "text": "Relire",
     "source": "d8cb92fa7b9e"
+  },
+  "studio.read-again.read-again-while-live": {
+    "text": "Relire pendant le direct",
+    "source": "cb6378960805"
   },
   "base.links.read-all-of-it": {
     "text": "Tout lire",
@@ -27315,6 +27423,10 @@
     "text": "Envoi",
     "source": "e595f17fac1d"
   },
+  "studio.live-bar.sending-to-names-check-there-that": {
+    "text": "Envoi vers {names}. Vérifiez là-bas que les spectateurs peuvent la voir.",
+    "source": "2fa8ce2d8aef"
+  },
   "mail.sending-to-to": {
     "text": "Envoi à {to}",
     "source": "2f86b939bc18"
@@ -28199,6 +28311,10 @@
     "text": "À l'écran : {name}",
     "source": "d7f4ff2d6517"
   },
+  "studio.web-list-props.shown-one-at-a-time-in": {
+    "text": "Affichées l'une après l'autre, dans cet ordre. Une page qui ne répond pas est ignorée.",
+    "source": "8dd7fca1ca24"
+  },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "Affichage seul : saisie à la vitesse standard.",
     "source": "25a457d9d675"
@@ -28298,6 +28414,10 @@
   "common.sign-in": {
     "text": "Se connecter",
     "source": "bfd402b2f6f3"
+  },
+  "broadcast.comments.sign-in-once-and-they-show": {
+    "text": "Connectez-vous une fois, et ils s'affichent ici dès que vous êtes en direct. Rutba Office ne fait que les lire.",
+    "source": "121988f58ce0"
   },
   "base.links.sign-in-there": {
     "text": "Se connecter au service…",
@@ -29890,6 +30010,10 @@
   "image.straight-again": {
     "text": "Remettre droit",
     "source": "dd4bcc4473a1"
+  },
+  "common.straight-cut": {
+    "text": "Coupe franche",
+    "source": "0e20bec110d4"
   },
   "image.straight-line": {
     "text": "Ligne droite",
@@ -31507,6 +31631,10 @@
     "text": "La caméra ne répond pas. Nouvelle tentative.",
     "source": "0e5b2592941f"
   },
+  "studio.before-live.the-camera-is-off-so-this": {
+    "text": "La caméra est désactivée : cette scène est donc affichée sans elle.",
+    "source": "b333fa744cc0"
+  },
   "studio.net-camera-words.the-camera-refused-to-give-this": {
     "text": "La caméra a refusé de fournir ce flux.",
     "source": "58a3f51cddf5"
@@ -31655,9 +31783,17 @@
     "text": "La connexion n'est pas chiffrée. Utilisez-la sur un réseau de confiance, ou passez par un tunnel sécurisé. Toute personne qui dispose de la clé peut utiliser les outils tant qu'ils sont activés.",
     "source": "d47063f9f70e"
   },
+  "talk.the-connection-to-name-is-poor": {
+    "text": "La connexion avec {name} est mauvaise.",
+    "source": "ffd1d1407e4c"
+  },
   "talk-words.the-connection-was-lost-and-the": {
     "text": "La connexion a été perdue et la réunion n'a pas pu être rejointe.",
     "source": "ecc583f6d5d1"
+  },
+  "talk.the-connection-was-lost-joining-again": {
+    "text": "La connexion a été perdue. Nouvelle connexion à l'appel…",
+    "source": "9bc5f49af630"
   },
   "mail.print.the-conversation-count-message": {
     "forms": {
@@ -32314,6 +32450,10 @@
   "mail.the-next-message": {
     "text": "Message suivant",
     "source": "698b6714b353"
+  },
+  "studio.web-list-props.the-next-page-or-the-next": {
+    "text": "La page suivante, ou l'élément suivant d'une page qui en contient plusieurs, comme si vous cliquiez sur Suivant.",
+    "source": "c919e63cee72"
   },
   "sheets.dialogs.the-note-on-cell": {
     "text": "La note sur {cell}",
@@ -33374,6 +33514,10 @@
   "engine.there-is-no-invitation-to-answer": {
     "text": "Il n'y a aucune invitation à laquelle répondre.",
     "source": "b7683ce5d6aa"
+  },
+  "voices-dialog.there-is-no-list-of-voices": {
+    "text": "Il n'y a pas encore de liste de voix et de langues pour cette version de Rutba Office. Ce qui est ajouté ci-dessous fonctionne toujours.",
+    "source": "ef1131f4affd"
   },
   "engine.there-is-no-mail-account-to": {
     "text": "Aucun compte de messagerie ne permet d'envoyer. Ajoutez-en un dans Courrier, Comptes.",
@@ -34979,6 +35123,10 @@
     "text": "À l'enregistrement",
     "source": "bf976779613b"
   },
+  "studio.flip-strip.to-show-several-pages-one-at": {
+    "text": "Pour afficher plusieurs pages l'une après l'autre, collez leurs adresses, une par ligne.",
+    "source": "1315b318dbed"
+  },
   "sheets.dialogs.to-value": {
     "text": "Valeur à atteindre",
     "source": "bfd105814a9c"
@@ -35295,6 +35443,10 @@
     "text": "Corbeille",
     "source": "c560122ac470"
   },
+  "common.trash-can": {
+    "text": "Corbeille",
+    "source": "30081d9ac468"
+  },
   "common.treatises": {
     "text": "Traités",
     "source": "5ece5a8b5620"
@@ -35510,6 +35662,10 @@
   "apps-choice.turn-on-the-apps-and-add": {
     "text": "Activez les applications et les compléments souhaités, maintenant ou à tout moment. Une application désactivée n'est pas affichée et n'ouvre pas ses types de fichiers ; elle reste installée et peut donc être réactivée ici.",
     "source": "863ca47e37e4"
+  },
+  "studio.before-live.turn-the-camera-on": {
+    "text": "Activer la caméra",
+    "source": "248a0abd049d"
   },
   "studio.bottom-bar.turn-the-camera-on-or-off": {
     "text": "Activer ou désactiver la caméra, dans toutes les scènes",
@@ -36603,6 +36759,10 @@
     "text": "Afficher la source : le message entier tel qu'il est arrivé",
     "source": "ef7bfa45a232"
   },
+  "broadcast.comments.viewers-and-comments-from-youtube": {
+    "text": "Spectateurs et commentaires YouTube",
+    "source": "8f6200ae36e7"
+  },
   "common.views": {
     "text": "Vues",
     "source": "69c404591e99"
@@ -36946,6 +37106,10 @@
   "common.what-you-will-say-it-scrolls": {
     "text": "Ce que vous allez dire. Le texte défile au-dessus de la caméra pendant l'enregistrement.",
     "source": "57bfa5385cbf"
+  },
+  "broadcast.comments.what-your-google-account-allows": {
+    "text": "Ce que votre compte Google autorise",
+    "source": "5919263a23b6"
   },
   "contacts.what-column-holds": {
     "text": "Contenu de la colonne {column}",
@@ -37847,9 +38011,17 @@
     "text": "YouTube",
     "source": "fb7accfff8c6"
   },
+  "broadcast.comments.youtube-lets-rutba-office-ask-only": {
+    "text": "YouTube limite le nombre de demandes de Rutba Office par jour, et celui d'aujourd'hui est atteint. Les spectateurs et les commentaires reviendront d'eux-mêmes.",
+    "source": "a21ab09d44cb"
+  },
   "video.export.youtube-16-9-at-1080p": {
     "text": "YouTube, 16:9 en 1080p",
     "source": "bf54ca280807"
+  },
+  "broadcast.comments.youtubes-terms": {
+    "text": "Conditions d'utilisation de YouTube",
+    "source": "87467c85455c"
   },
   "locker.your-locker-folder-is-ready-put": {
     "text": "Votre dossier Coffre (Locker) est prêt. Placez-y des fichiers, puis verrouillez-les ici.",
@@ -37862,6 +38034,10 @@
   "talk.server-share.your-talk-servers": {
     "text": "Vos Talk Servers",
     "source": "c93442a99df0"
+  },
+  "broadcast.comments.your-youtube-sign-in-has-ended": {
+    "text": "Votre connexion à YouTube a pris fin. Reconnectez-vous dans Mes flux.",
+    "source": "ca6566fc3c26"
   },
   "base.trust.your-answer-is-kept-for-this": {
     "text": "Votre réponse est conservée pour ce fichier sur cet ordinateur. Tant que vous ne les autorisez pas, ses tables gardent leurs copies actuelles et ne sont pas lues.",
@@ -37902,6 +38078,14 @@
   "locker.your-cloud-sees-random-names-folder": {
     "text": "Votre cloud voit des noms aléatoires. Les noms de dossiers restent visibles.",
     "source": "02099b933215"
+  },
+  "talk.your-connection-is-poor": {
+    "text": "Votre connexion est mauvaise.",
+    "source": "fa249f88232a"
+  },
+  "talk.your-connection-is-poor-only-your": {
+    "text": "Votre connexion est mauvaise. Seule votre voix est envoyée.",
+    "source": "56193279e4a0"
   },
   "talk.settings.your-contacts-see-you-as-available": {
     "text": "Vos contacts vous voient disponible et peuvent vous appeler et vous écrire dès que Rutba Office est ouvert, sans ouvrir Talk d'abord. Si cette option est désactivée, Talk se connecte seulement quand vous l'ouvrez, à partir du prochain démarrage de Rutba Office.",
@@ -38022,6 +38206,10 @@
   "video.your-web-address": {
     "text": "Votre adresse web",
     "source": "0bceb158232c"
+  },
+  "studio.before-live.your-whole-screen-is-shown": {
+    "text": "Tout votre écran est affiché.",
+    "source": "0c9ffb1eb9b9"
   },
   "video.library.your-words": {
     "text": "Votre texte",
@@ -39386,6 +39574,10 @@
   "mail.dialogs.the-provider": {
     "text": "le fournisseur",
     "source": "42658b9223ba"
+  },
+  "studio.program.the-recorder-did-not-answer-in": {
+    "text": "l'enregistreur n'a pas répondu à temps",
+    "source": "b32e4dbe4ade"
   },
   "video.the-scene-picked-laid-out-this": {
     "text": "la scène choisie, disposée de cette façon ; une scène enregistrée conserve sa prise",
@@ -41819,6 +42011,10 @@
     "text": "{name} a mis fin à la réunion.",
     "source": "68a9df35664b"
   },
+  "studio.before-live.name-has-a-camera-in-it": {
+    "text": "{name} contient une caméra, et la caméra est désactivée. Les spectateurs ne la verront pas.",
+    "source": "b37c61a68306"
+  },
   "studio.guests.name-has-left-the-meeting-their": {
     "text": "{name} a quitté la réunion. Sa place est maintenant vide.",
     "source": "7ff12fec0c3b"
@@ -42562,6 +42758,10 @@
   "mail.sender-added-to-safe-senders": {
     "text": "{sender} ajouté à la liste Expéditeurs approuvés",
     "source": "ba44aad0cc85"
+  },
+  "mail.sender-is-a-safe-sender-but-4": {
+    "text": "{sender} est un expéditeur approuvé, mais Courrier apprend encore quels contrôles effectue votre serveur de messagerie : la protection reste donc activée pour l'instant.",
+    "source": "39a9242b2da4"
   },
   "mail.sender-is-a-safe-sender-but": {
     "text": "{sender} est un expéditeur approuvé, mais le serveur de messagerie n'a noté aucun contrôle indiquant que ce message vient de lui : la protection reste donc activée.",

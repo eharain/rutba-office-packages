@@ -1193,10 +1193,6 @@
     "text": "Fotografie {size} cm",
     "source": "20c3407f04b2"
   },
-  "engine.a-picture-cannot-go-inside-a": {
-    "text": "Obrázek zatím nelze vložit do buňky tabulky. Přesuňte kurzor mimo tabulku.",
-    "source": "ad601b2cb4ed"
-  },
   "pdf.redact.a-picture-under-a-mark-that": {
     "text": "Obrázek pod značkou, který nelze zamalovat, se ze stránky vynechá celý:",
     "source": "3787cb4cb2c3"
@@ -2179,6 +2175,10 @@
     "text": "Přidat adresu",
     "source": "8be5aa33840b"
   },
+  "studio.web-list-props.add-addresses": {
+    "text": "Přidat adresy",
+    "source": "b846cd718f50"
+  },
   "video.library.add-after-the-clips-on-the": {
     "text": "Přidat za klipy na vybrané stopě",
     "source": "d05424b541d9"
@@ -2586,6 +2586,10 @@
   "common.address-2": {
     "text": "Adresa:",
     "source": "fa0882e21637"
+  },
+  "studio.web-list-props.addresses": {
+    "text": "Adresy",
+    "source": "76179aafc43c"
   },
   "calendar.addresses-separated-by-commas-or-people": {
     "text": "Adresy oddělené čárkami nebo lidé z Kontaktů. Odeslat pošle každému z nich pozvánku z {address}.",
@@ -4376,6 +4380,10 @@
   "mail.before-a-day": {
     "text": "Před datem…",
     "source": "7e1b6710aa3c"
+  },
+  "broadcast.live-dialog.before-each-broadcast-open-your-live": {
+    "text": "Před každým vysíláním otevřete na platformě svou stránku živého vysílání a pak zde stiskněte Spustit živé vysílání. Ta stránka ukáže, kdy vás diváci vidí.",
+    "source": "5fdb48d013f6"
   },
   "protect.before-sharing-this-file-check-it": {
     "text": "Před sdílením tohoto souboru zkontrolujte, zda neobsahuje obsah, který ostatní nemají vidět: komentáře, změny, skrytá slova a osobní údaje.",
@@ -6759,6 +6767,10 @@
     "text": "Komentáře patří ke snímkům. Nejprve zavřete zobrazení předlohy.",
     "source": "242d491f2367"
   },
+  "broadcast.comments.comments-from-youtube": {
+    "text": "Komentáře z YouTube",
+    "source": "7615ea49ea84"
+  },
   "pdf.comments-the-pane-listing-every-comment": {
     "text": "Komentáře: podokno se všemi komentáři, k odpovídání, vyřešení nebo odstranění",
     "source": "cd8c76f47f63"
@@ -7352,6 +7364,10 @@
     "text": "Odpočet",
     "source": "a9b7f3f14fe3"
   },
+  "studio.read-again.counted-from-the-end-of-the": {
+    "text": "Počítá se od konce posledního čtení, dokud vysílání neukončíte. Čtení počká, dokud se čte jiný řádek, a mikrofon se během něj ztlumí.",
+    "source": "cb1cc49b0f8a"
+  },
   "base.counter-stock-by-batch-and-expiry": {
     "text": "Zásoby u pultu podle šarže a data expirace, výdej, rozvoz imobilním pacientům a pokladna.",
     "source": "a745bac9a858"
@@ -7707,6 +7723,10 @@
   "word.dialogs.cut-copy-paste": {
     "text": "Vyjmout / Kopírovat / Vložit",
     "source": "73e855a4e7c4"
+  },
+  "video.ribbon.cut-and-trim": {
+    "text": "Střih a ořez",
+    "source": "22a1724bd5b8"
   },
   "engine.cut-cells-are-moved-with-paste": {
     "text": "Vyjmuté buňky se přesouvají příkazem Vložit; Vložit jinak funguje u zkopírovaných buněk",
@@ -9419,6 +9439,10 @@
     "text": "Každé zaškrtnuté pole dostane panel tlačítek, jedno pro každou položku, které filtrují tabulku.",
     "source": "931c839d6e11"
   },
+  "studio.web-list-props.each-time-it-comes-on-air": {
+    "text": "Pokaždé, když jde do vysílání",
+    "source": "4516b0295b94"
+  },
   "base.reports.each-total-is-worked-out-for": {
     "text": "Každý souhrn se počítá pro každou skupinu i pro celou sestavu.",
     "source": "07b13fba75e3"
@@ -10305,6 +10329,14 @@
     "text": "Každý rok",
     "source": "828ca0e45f14"
   },
+  "studio.read-again.every-n-minutes": {
+    "text": "Každých {n} min",
+    "source": "ed11518ae8cd"
+  },
+  "studio.web-list-props.every-n-seconds": {
+    "text": "Každých {n} s",
+    "source": "eb1e22c3a701"
+  },
   "talk.server-share.everybody-in-my-organisation": {
     "text": "Všichni v mé organizaci",
     "source": "0fe9dfd1fb93"
@@ -10664,6 +10696,10 @@
   "video.fade-out": {
     "text": "Stmívání",
     "source": "7d680202a523"
+  },
+  "common.fade-between": {
+    "text": "Prolnutí",
+    "source": "402f263eb8b0"
   },
   "video.layer-names.fade-in-and-out": {
     "text": "Roztmívání a stmívání",
@@ -12314,6 +12350,14 @@
     "text": "Spustit vysílání na {platform}",
     "source": "7d2c21203b97"
   },
+  "studio.before-live.go-live-with-a-new-session": {
+    "text": "Spustit živé vysílání s novou relací?",
+    "source": "7fc038be85b9"
+  },
+  "studio.before-live.go-live-without-the-camera": {
+    "text": "Spustit živé vysílání bez kamery?",
+    "source": "ca0e09b9cf30"
+  },
   "home.go-live-to-the-places-you": {
     "text": "Spustit živé vysílání: tam, kam streamujete, z aplikace Vysílání (Live Broadcast)",
     "source": "77b987635721"
@@ -12349,6 +12393,10 @@
   "slides.revisions.go-to-slide-number": {
     "text": "Přejít na snímek {number}",
     "source": "6ab1f4d114b6"
+  },
+  "studio.web-list-props.go-to-the-next-by-itself": {
+    "text": "Přecházet na další automaticky",
+    "source": "3f7b74d8549c"
   },
   "word.ribbon.go-to-the-next-footnote-reference": {
     "text": "Přejít na další odkaz na poznámku pod čarou",
@@ -12413,6 +12461,10 @@
   "common.good-until-date": {
     "text": "Platí do {date}",
     "source": "69c386cc4562"
+  },
+  "broadcast.comments.googles-privacy-policy": {
+    "text": "Zásady ochrany soukromí Google",
+    "source": "9f02c215bd29"
   },
   "template-gallery.grade-book": {
     "text": "Přehled známek",
@@ -14932,6 +14984,10 @@
     "text": "Připojte se ke schůzce v Rutba Office: {link}",
     "source": "c9c01f7d52fd"
   },
+  "talk.meeting.joining-again": {
+    "text": "Opětovné připojování…",
+    "source": "3738db029e95"
+  },
   "calendar.joining-needs-talk-which-is-not": {
     "text": "Připojení vyžaduje aplikaci Hovory (Talk), která tu chybí.",
     "source": "7870dcf0080c"
@@ -16550,6 +16606,10 @@
     "text": "Hledání pošty, která už je v tomto počítači…",
     "source": "3c24e6f72457"
   },
+  "broadcast.comments.looking-for-this-broadcast-in-your": {
+    "text": "Hledání tohoto vysílání ve vašem účtu YouTube. Může to trvat minutu.",
+    "source": "01fe727ed197"
+  },
   "mail.dialogs.looking-up-where-domain-keeps-its": {
     "text": "Zjišťování, kde má {domain} poštu…",
     "source": "2da3a9528dfa"
@@ -17307,6 +17367,10 @@
     "text": "Blížící se schůzky",
     "source": "5e5c76090b99"
   },
+  "broadcast.comments.member": {
+    "text": "Člen",
+    "source": "7c968fb71f50"
+  },
   "base.members-and-plans-payments-classes-and": {
     "text": "Členové a tarify, platby, lekce a rezervace, osobní tréninky a návštěvy.",
     "source": "f18bf557e0d7"
@@ -17610,6 +17674,10 @@
   "word.ribbon.moderate": {
     "text": "Střední",
     "source": "5c42afc7a230"
+  },
+  "broadcast.comments.moderator": {
+    "text": "Moderátor",
+    "source": "6748ec8b7668"
   },
   "pictures.modified": {
     "text": "Změněno",
@@ -17991,6 +18059,14 @@
   "common.move-name": {
     "text": "Přesunout {name}",
     "source": "1b03e9d88da7"
+  },
+  "studio.web-list-props.move-name-down": {
+    "text": "Přesunout dolů: {name}",
+    "source": "1e94688825c7"
+  },
+  "studio.web-list-props.move-name-up": {
+    "text": "Přesunout nahoru: {name}",
+    "source": "d1332175b89d"
   },
   "studio.window.move-size-and-add-what-is": {
     "text": "Přesouvat, měnit velikost a přidávat do obrazu (Ctrl+1)",
@@ -18827,9 +18903,9 @@
     "text": "Další: v této prezentaci nejsou komentáře",
     "source": "c7107bc05455"
   },
-  "studio.more-panel.next-take-cut-or-fade-and": {
-    "text": "Další, Střih, Vyjmout nebo Zeslabení a Automaticky: vidět scénu před vysíláním",
-    "source": "3e303ef79617"
+  "studio.more-panel.next-take-straight-cut-or-fade": {
+    "text": "Další, Střih, Ostrý střih nebo Prolnutí a Automaticky: vidět scénu před vysíláním",
+    "source": "2a6a270cfe6b"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "Další: kliknutí {step} z {clicks}",
@@ -19587,6 +19663,10 @@
     "text": "Bez hlasu, ostatní zvuk",
     "source": "fc477103f544"
   },
+  "studio.unset-window.no-window-is-chosen-for-this": {
+    "text": "Pro tuto scénu není vybráno žádné okno. Diváci by viděli černou.",
+    "source": "50d1c67007bd"
+  },
   "shell.no-window-of-this-app-is": {
     "text": "Žádné okno této aplikace není skryté.",
     "source": "b5a7641a8630"
@@ -19630,6 +19710,10 @@
   "common.nobody-else-has-this": {
     "text": "Nikdo další to nemá.",
     "source": "dd148b138112"
+  },
+  "broadcast.comments.nobody-has-written-yet": {
+    "text": "Zatím nikdo nic nenapsal.",
+    "source": "79fb5997d30d"
   },
   "studio.guests.nobody-here-yet": {
     "text": "Zatím tu nikdo není",
@@ -19754,6 +19838,10 @@
   "sheets.ribbon.normal-the-sheet-as-a-grid": {
     "text": "Normální: list jako mřížka",
     "source": "7d6eedd7f7a3"
+  },
+  "studio.web-list-props.not-a-page-that-starts-https": {
+    "text": "Adresa nezačíná https://: {address}",
+    "source": "37a55c34b849"
   },
   "voices-dialog.not-added": {
     "text": "Nepřidáno",
@@ -20424,6 +20512,10 @@
     "text": "Dokumenty Office",
     "source": "dc7d0a6b33ff"
   },
+  "studio.live-bar.office-is-sending-the-broadcast-the": {
+    "text": "Office odesílá vysílání. O tom, kdy ho diváci uvidí, rozhoduje platforma.",
+    "source": "edc9e7903060"
+  },
   "locker.offices-profile-is-on-a-drive": {
     "text": "Profil Office je na jednotce naformátované jako exFAT nebo FAT, která neukládá oprávnění. Když se soubor otevírá z dočasné nezamčené kopie, na což Trezor (Locker) upozorní, je tato kopie na jednotce, dokud je soubor otevřený, a kdokoli s touto jednotkou ji může přečíst. Zamčené soubory zůstávají zamčené.",
     "source": "7b0eaf19f91c"
@@ -20796,6 +20888,10 @@
   "mail.only-this-message-is-marked-safe": {
     "text": "Jako bezpečná je označena jen tato zpráva. Neprošla kontrolou odesílatele na poštovním serveru, takže {sender} se mezi bezpečné odesílatele nepřidá.",
     "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-4": {
+    "text": "Jako bezpečná je označena jen tato zpráva. Pošta se stále učí, jaké kontroly váš poštovní server provádí, takže {sender} zatím není v seznamu Bezpeční odesílatelé.",
+    "source": "250e9f682370"
   },
   "mail.only-this-message-is-marked-safe-2": {
     "text": "Jako bezpečná je označena jen tato zpráva. Poštovní server nezaznamenal kontrolu, že přišla od {sender}, takže se odesílatel mezi bezpečné nepřidá.",
@@ -22281,6 +22377,10 @@
     "text": "Dílek výseče",
     "source": "fe7f1d2f7644"
   },
+  "studio.end-card.pieces-of-sound-dropped-n": {
+    "text": "Vynechané úseky zvuku: {n}",
+    "source": "4b993c2bfc3a"
+  },
   "common.pill": {
     "text": "Kapsle",
     "source": "9945c78b5f89"
@@ -22576,6 +22676,10 @@
   "common.polygon": {
     "text": "Mnohoúhelník",
     "source": "0ef705dd99da"
+  },
+  "talk.meeting.poor-connection": {
+    "text": "Slabé připojení",
+    "source": "60a167f0b0d3"
   },
   "video.pop": {
     "text": "Výskok",
@@ -23525,6 +23629,10 @@
   "base.read-again": {
     "text": "Načíst znovu",
     "source": "d8cb92fa7b9e"
+  },
+  "studio.read-again.read-again-while-live": {
+    "text": "Číst znovu během vysílání",
+    "source": "cb6378960805"
   },
   "base.links.read-all-of-it": {
     "text": "Číst vše",
@@ -27369,6 +27477,10 @@
     "text": "Odesílání",
     "source": "e595f17fac1d"
   },
+  "studio.live-bar.sending-to-names-check-there-that": {
+    "text": "Odesílá se na: {names}. Ověřte tam, že vysílání diváci vidí.",
+    "source": "2fa8ce2d8aef"
+  },
   "mail.sending-to-to": {
     "text": "Odesílání na {to}",
     "source": "2f86b939bc18"
@@ -28257,6 +28369,10 @@
     "text": "Zobrazeno: {name}",
     "source": "d7f4ff2d6517"
   },
+  "studio.web-list-props.shown-one-at-a-time-in": {
+    "text": "Zobrazují se po jedné v tomto pořadí. Stránka, která neodpoví, se přeskočí.",
+    "source": "8dd7fca1ca24"
+  },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "Pouze zobrazit: vypisování standardní rychlostí.",
     "source": "25a457d9d675"
@@ -28356,6 +28472,10 @@
   "common.sign-in": {
     "text": "Přihlásit se",
     "source": "bfd402b2f6f3"
+  },
+  "broadcast.comments.sign-in-once-and-they-show": {
+    "text": "Přihlaste se jednou a budou se tu zobrazovat při každém živém vysílání. Rutba Office je jen čte.",
+    "source": "121988f58ce0"
   },
   "base.links.sign-in-there": {
     "text": "Přihlásit se tam…",
@@ -29949,6 +30069,10 @@
   "image.straight-again": {
     "text": "Znovu rovně",
     "source": "dd4bcc4473a1"
+  },
+  "common.straight-cut": {
+    "text": "Ostrý střih",
+    "source": "0e20bec110d4"
   },
   "image.straight-line": {
     "text": "Rovná čára",
@@ -31571,6 +31695,10 @@
     "text": "Kamera neodpovídá. Zkouší se znovu.",
     "source": "0e5b2592941f"
   },
+  "studio.before-live.the-camera-is-off-so-this": {
+    "text": "Kamera je vypnutá, takže se tato scéna zobrazuje bez ní.",
+    "source": "b333fa744cc0"
+  },
   "studio.net-camera-words.the-camera-refused-to-give-this": {
     "text": "Kamera odmítla tento stream poskytnout.",
     "source": "58a3f51cddf5"
@@ -31720,9 +31848,17 @@
     "text": "Připojení není šifrované. Používejte ho v síti, které důvěřujete, nebo se k němu připojujte přes zabezpečený tunel. Kdokoli s klíčem může nástroje používat, dokud jsou zapnuté.",
     "source": "d47063f9f70e"
   },
+  "talk.the-connection-to-name-is-poor": {
+    "text": "Spojení s účastníkem {name} je slabé.",
+    "source": "ffd1d1407e4c"
+  },
   "talk-words.the-connection-was-lost-and-the": {
     "text": "Spojení se přerušilo a ke schůzce se nepodařilo znovu připojit.",
     "source": "ecc583f6d5d1"
+  },
+  "talk.the-connection-was-lost-joining-again": {
+    "text": "Připojení bylo přerušeno. Opětovné připojování…",
+    "source": "9bc5f49af630"
   },
   "mail.print.the-conversation-count-message": {
     "forms": {
@@ -32383,6 +32519,10 @@
   "mail.the-next-message": {
     "text": "Další zpráva",
     "source": "698b6714b353"
+  },
+  "studio.web-list-props.the-next-page-or-the-next": {
+    "text": "Další stránka, nebo další položka stránky, která jich má několik, jako po stisknutí Další.",
+    "source": "c919e63cee72"
   },
   "sheets.dialogs.the-note-on-cell": {
     "text": "Poznámka v buňce {cell}",
@@ -33449,6 +33589,10 @@
   "engine.there-is-no-invitation-to-answer": {
     "text": "Není žádná pozvánka, na kterou by šlo odpovědět.",
     "source": "b7683ce5d6aa"
+  },
+  "voices-dialog.there-is-no-list-of-voices": {
+    "text": "Pro tuto verzi Rutba Office zatím není seznam hlasů a jazyků. To, co je přidáno níže, dál funguje.",
+    "source": "ef1131f4affd"
   },
   "engine.there-is-no-mail-account-to": {
     "text": "Neexistuje poštovní účet, ze kterého by šlo odesílat. Přidejte ho v aplikaci Pošta v části Účty.",
@@ -35061,6 +35205,10 @@
     "text": "Do záznamu",
     "source": "bf976779613b"
   },
+  "studio.flip-strip.to-show-several-pages-one-at": {
+    "text": "Chcete-li ukazovat více stránek po jedné, vložte jejich adresy, každou na samostatný řádek.",
+    "source": "1315b318dbed"
+  },
   "sheets.dialogs.to-value": {
     "text": "Cílová hodnota",
     "source": "bfd105814a9c"
@@ -35377,6 +35525,10 @@
     "text": "Koš",
     "source": "c560122ac470"
   },
+  "common.trash-can": {
+    "text": "Koš",
+    "source": "30081d9ac468"
+  },
   "common.treatises": {
     "text": "Pojednání",
     "source": "5ece5a8b5620"
@@ -35592,6 +35744,10 @@
   "apps-choice.turn-on-the-apps-and-add": {
     "text": "Zapněte aplikace a doplňky, které chcete, nyní nebo kdykoli později. Vypnutá aplikace se nezobrazuje a neotevírá své typy souborů; zůstává nainstalovaná, takže ji zde lze znovu zapnout.",
     "source": "863ca47e37e4"
+  },
+  "studio.before-live.turn-the-camera-on": {
+    "text": "Zapnout kameru",
+    "source": "248a0abd049d"
   },
   "studio.bottom-bar.turn-the-camera-on-or-off": {
     "text": "Zapnout nebo vypnout kameru ve všech scénách",
@@ -36686,6 +36842,10 @@
     "text": "Zobrazit zdroj: celá zpráva, jak přišla",
     "source": "ef7bfa45a232"
   },
+  "broadcast.comments.viewers-and-comments-from-youtube": {
+    "text": "Diváci a komentáře z YouTube",
+    "source": "8f6200ae36e7"
+  },
   "common.views": {
     "text": "Zobrazení",
     "source": "69c404591e99"
@@ -37029,6 +37189,10 @@
   "common.what-you-will-say-it-scrolls": {
     "text": "Co budete říkat. Text se posouvá nad kamerou během nahrávání.",
     "source": "57bfa5385cbf"
+  },
+  "broadcast.comments.what-your-google-account-allows": {
+    "text": "Co povoluje váš účet Google",
+    "source": "5919263a23b6"
   },
   "contacts.what-column-holds": {
     "text": "Obsah sloupce {column}",
@@ -37933,9 +38097,17 @@
     "text": "YouTube",
     "source": "fb7accfff8c6"
   },
+  "broadcast.comments.youtube-lets-rutba-office-ask-only": {
+    "text": "YouTube omezuje, kolik dotazů může Rutba Office za den poslat, a dnešní počet je vyčerpán. Diváci a komentáře se vrátí samy.",
+    "source": "a21ab09d44cb"
+  },
   "video.export.youtube-16-9-at-1080p": {
     "text": "YouTube, 16:9 při 1080p",
     "source": "bf54ca280807"
+  },
+  "broadcast.comments.youtubes-terms": {
+    "text": "Podmínky služby YouTube",
+    "source": "87467c85455c"
   },
   "locker.your-locker-folder-is-ready-put": {
     "text": "Vaše složka Trezoru (Locker) je připravena. Vložte do ní soubory a pak je zde zamkněte.",
@@ -37948,6 +38120,10 @@
   "talk.server-share.your-talk-servers": {
     "text": "Vaše servery Hovory (Talk Servers)",
     "source": "c93442a99df0"
+  },
+  "broadcast.comments.your-youtube-sign-in-has-ended": {
+    "text": "Vaše přihlášení k YouTube vypršelo. Přihlaste se znovu v části Moje streamy.",
+    "source": "ca6566fc3c26"
   },
   "base.trust.your-answer-is-kept-for-this": {
     "text": "Vaše odpověď se uloží pro tento soubor na tomto počítači. Dokud je nepovolíte, jeho tabulky si ponechají své kopie a nečtou se.",
@@ -37988,6 +38164,14 @@
   "locker.your-cloud-sees-random-names-folder": {
     "text": "Váš cloud vidí náhodné názvy. Názvy složek zůstávají viditelné.",
     "source": "02099b933215"
+  },
+  "talk.your-connection-is-poor": {
+    "text": "Vaše připojení je slabé.",
+    "source": "fa249f88232a"
+  },
+  "talk.your-connection-is-poor-only-your": {
+    "text": "Vaše připojení je slabé. Odesílá se jen váš hlas.",
+    "source": "56193279e4a0"
   },
   "talk.settings.your-contacts-see-you-as-available": {
     "text": "Vaše kontakty vidí, že jste k dispozici, a mohou vám volat a psát, kdykoli je Rutba Office otevřený, aniž by bylo nutné nejprve otevřít aplikaci Hovory (Talk). Po vypnutí se Hovory připojí, až když je otevřete, a to od příštího spuštění Rutba Office.",
@@ -38108,6 +38292,10 @@
   "video.your-web-address": {
     "text": "Vaše webová adresa",
     "source": "0bceb158232c"
+  },
+  "studio.before-live.your-whole-screen-is-shown": {
+    "text": "Zobrazuje se celá vaše obrazovka.",
+    "source": "0c9ffb1eb9b9"
   },
   "video.library.your-words": {
     "text": "Vlastní text",
@@ -39480,6 +39668,10 @@
   "mail.dialogs.the-provider": {
     "text": "poskytovatel",
     "source": "42658b9223ba"
+  },
+  "studio.program.the-recorder-did-not-answer-in": {
+    "text": "záznamník neodpověděl včas",
+    "source": "b32e4dbe4ade"
   },
   "video.the-scene-picked-laid-out-this": {
     "text": "vybraná scéna, rozvržená tímto způsobem; nahraná scéna si ponechá svůj záběr",
@@ -42101,6 +42293,10 @@
     "text": "{name}: schůzka byla ukončena.",
     "source": "68a9df35664b"
   },
+  "studio.before-live.name-has-a-camera-in-it": {
+    "text": "Scéna {name} obsahuje kameru a kamera je vypnutá. Diváci ji neuvidí.",
+    "source": "b37c61a68306"
+  },
   "studio.guests.name-has-left-the-meeting-their": {
     "text": "{name} už ve schůzce není. Místo hosta je teď prázdné.",
     "source": "7ff12fec0c3b"
@@ -42849,6 +43045,10 @@
   "mail.sender-added-to-safe-senders": {
     "text": "Přidáno do seznamu Bezpeční odesílatelé: {sender}",
     "source": "ba44aad0cc85"
+  },
+  "mail.sender-is-a-safe-sender-but-4": {
+    "text": "{sender} je bezpečný odesílatel, ale Pošta se stále učí, jaké kontroly váš poštovní server provádí, takže Ochrana zatím zůstává zapnutá.",
+    "source": "39a9242b2da4"
   },
   "mail.sender-is-a-safe-sender-but": {
     "text": "{sender} je bezpečný odesílatel, ale poštovní server nezaznamenal kontrolu, že zpráva přišla od něj, takže Ochrana zůstává zapnutá.",

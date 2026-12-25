@@ -1193,10 +1193,6 @@
     "text": "Фотография, {size} см",
     "source": "20c3407f04b2"
   },
-  "engine.a-picture-cannot-go-inside-a": {
-    "text": "Рисунок пока нельзя вставить в ячейку таблицы. Выведите курсор из таблицы.",
-    "source": "ad601b2cb4ed"
-  },
   "pdf.redact.a-picture-under-a-mark-that": {
     "text": "Рисунок под отметкой, если его нельзя закрасить, убирается целиком:",
     "source": "3787cb4cb2c3"
@@ -2179,6 +2175,10 @@
     "text": "Добавить адрес",
     "source": "8be5aa33840b"
   },
+  "studio.web-list-props.add-addresses": {
+    "text": "Добавить адреса",
+    "source": "b846cd718f50"
+  },
   "video.library.add-after-the-clips-on-the": {
     "text": "Добавить после клипов на выбранной дорожке",
     "source": "d05424b541d9"
@@ -2586,6 +2586,10 @@
   "common.address-2": {
     "text": "Адрес:",
     "source": "fa0882e21637"
+  },
+  "studio.web-list-props.addresses": {
+    "text": "Адреса",
+    "source": "76179aafc43c"
   },
   "calendar.addresses-separated-by-commas-or-people": {
     "text": "Адреса через запятую или люди из «Контактов». «Отправить» отправляет каждому из них приглашение с адреса {address}.",
@@ -4376,6 +4380,10 @@
   "mail.before-a-day": {
     "text": "До даты…",
     "source": "7e1b6710aa3c"
+  },
+  "broadcast.live-dialog.before-each-broadcast-open-your-live": {
+    "text": "Перед каждой трансляцией откройте страницу эфира на платформе, затем нажмите здесь «Начать трансляцию». Та страница показывает, когда вас видят зрители.",
+    "source": "5fdb48d013f6"
   },
   "protect.before-sharing-this-file-check-it": {
     "text": "Перед тем как поделиться этим файлом, проверьте, нет ли в нем содержимого, которое не должны видеть другие: комментариев, исправлений, скрытого текста и личных данных.",
@@ -6759,6 +6767,10 @@
     "text": "Комментарии находятся на слайдах. Сначала закройте режим образца.",
     "source": "242d491f2367"
   },
+  "broadcast.comments.comments-from-youtube": {
+    "text": "Комментарии с YouTube",
+    "source": "7615ea49ea84"
+  },
   "pdf.comments-the-pane-listing-every-comment": {
     "text": "Комментарии: область со всеми комментариями, чтобы отвечать, разрешать или удалять их",
     "source": "cd8c76f47f63"
@@ -7352,6 +7364,10 @@
     "text": "Обратный отсчет",
     "source": "a9b7f3f14fe3"
   },
+  "studio.read-again.counted-from-the-end-of-the": {
+    "text": "Отсчет идет от конца последнего чтения, пока вы не завершите трансляцию. Чтение ждет, пока читается другая строка, а микрофон в это время приглушается.",
+    "source": "cb1cc49b0f8a"
+  },
   "base.counter-stock-by-batch-and-expiry": {
     "text": "Запасы по партиям и срокам годности, выдача заказов, доставка маломобильным людям и касса.",
     "source": "a745bac9a858"
@@ -7707,6 +7723,10 @@
   "word.dialogs.cut-copy-paste": {
     "text": "Вырезать / Копировать / Вставить",
     "source": "73e855a4e7c4"
+  },
+  "video.ribbon.cut-and-trim": {
+    "text": "Резка и обрезка",
+    "source": "22a1724bd5b8"
   },
   "engine.cut-cells-are-moved-with-paste": {
     "text": "Вырезанные ячейки вставляются через «Вставить»; «Специальная вставка» только для скопированных",
@@ -9419,6 +9439,10 @@
     "text": "Каждое отмеченное поле получает панель кнопок, по одной на элемент, которые фильтруют таблицу.",
     "source": "931c839d6e11"
   },
+  "studio.web-list-props.each-time-it-comes-on-air": {
+    "text": "Каждый раз при выходе в эфир",
+    "source": "4516b0295b94"
+  },
   "base.reports.each-total-is-worked-out-for": {
     "text": "Каждый итог вычисляется для каждой группы и для всего отчета.",
     "source": "07b13fba75e3"
@@ -10305,6 +10329,14 @@
     "text": "Каждый год",
     "source": "828ca0e45f14"
   },
+  "studio.read-again.every-n-minutes": {
+    "text": "Каждые {n} мин",
+    "source": "ed11518ae8cd"
+  },
+  "studio.web-list-props.every-n-seconds": {
+    "text": "Каждые {n} с",
+    "source": "eb1e22c3a701"
+  },
   "talk.server-share.everybody-in-my-organisation": {
     "text": "Все в моей организации",
     "source": "0fe9dfd1fb93"
@@ -10664,6 +10696,10 @@
   "video.fade-out": {
     "text": "Исчезание",
     "source": "7d680202a523"
+  },
+  "common.fade-between": {
+    "text": "Перекрестное затухание",
+    "source": "402f263eb8b0"
   },
   "video.layer-names.fade-in-and-out": {
     "text": "Появление и исчезание",
@@ -12314,6 +12350,14 @@
     "text": "Начать эфир на {platform}",
     "source": "7d2c21203b97"
   },
+  "studio.before-live.go-live-with-a-new-session": {
+    "text": "Начать трансляцию с новым сеансом?",
+    "source": "7fc038be85b9"
+  },
+  "studio.before-live.go-live-without-the-camera": {
+    "text": "Начать трансляцию без камеры?",
+    "source": "ca0e09b9cf30"
+  },
   "home.go-live-to-the-places-you": {
     "text": "Начать трансляцию: на ваши площадки, из приложения «Трансляция» (Live Broadcast)",
     "source": "77b987635721"
@@ -12349,6 +12393,10 @@
   "slides.revisions.go-to-slide-number": {
     "text": "Перейти к слайду {number}",
     "source": "6ab1f4d114b6"
+  },
+  "studio.web-list-props.go-to-the-next-by-itself": {
+    "text": "Переходить к следующей автоматически",
+    "source": "3f7b74d8549c"
   },
   "word.ribbon.go-to-the-next-footnote-reference": {
     "text": "Перейти к следующей ссылке на сноску",
@@ -12413,6 +12461,10 @@
   "common.good-until-date": {
     "text": "Действует до {date}",
     "source": "69c386cc4562"
+  },
+  "broadcast.comments.googles-privacy-policy": {
+    "text": "Политика конфиденциальности Google",
+    "source": "9f02c215bd29"
   },
   "template-gallery.grade-book": {
     "text": "Журнал оценок",
@@ -14932,6 +14984,10 @@
     "text": "Подключиться к собранию в Rutba Office: {link}",
     "source": "c9c01f7d52fd"
   },
+  "talk.meeting.joining-again": {
+    "text": "Повторное подключение…",
+    "source": "3738db029e95"
+  },
   "calendar.joining-needs-talk-which-is-not": {
     "text": "Нужно приложение «Разговоры» (Talk), но оно здесь не установлено.",
     "source": "7870dcf0080c"
@@ -16550,6 +16606,10 @@
     "text": "Поиск почты, уже имеющейся на этом компьютере…",
     "source": "3c24e6f72457"
   },
+  "broadcast.comments.looking-for-this-broadcast-in-your": {
+    "text": "Поиск этой трансляции в вашем аккаунте YouTube. Это может занять минуту.",
+    "source": "01fe727ed197"
+  },
   "mail.dialogs.looking-up-where-domain-keeps-its": {
     "text": "Поиск почтовых серверов {domain}…",
     "source": "2da3a9528dfa"
@@ -17307,6 +17367,10 @@
     "text": "Собрания, которые скоро начнутся",
     "source": "5e5c76090b99"
   },
+  "broadcast.comments.member": {
+    "text": "Участник",
+    "source": "7c968fb71f50"
+  },
   "base.members-and-plans-payments-classes-and": {
     "text": "Участники и тарифы, платежи, занятия и записи, персональные тренировки и посещения.",
     "source": "f18bf557e0d7"
@@ -17610,6 +17674,10 @@
   "word.ribbon.moderate": {
     "text": "Средние",
     "source": "5c42afc7a230"
+  },
+  "broadcast.comments.moderator": {
+    "text": "Модератор",
+    "source": "6748ec8b7668"
   },
   "pictures.modified": {
     "text": "Дата изменения",
@@ -17991,6 +18059,14 @@
   "common.move-name": {
     "text": "Переместить {name}",
     "source": "1b03e9d88da7"
+  },
+  "studio.web-list-props.move-name-down": {
+    "text": "Переместить вниз: {name}",
+    "source": "1e94688825c7"
+  },
+  "studio.web-list-props.move-name-up": {
+    "text": "Переместить вверх: {name}",
+    "source": "d1332175b89d"
   },
   "studio.window.move-size-and-add-what-is": {
     "text": "Перемещать, менять размер и добавлять элементы кадра (Ctrl+1)",
@@ -18827,9 +18903,9 @@
     "text": "Далее: в этой презентации нет комментариев",
     "source": "c7107bc05455"
   },
-  "studio.more-panel.next-take-cut-or-fade-and": {
-    "text": "Далее, В эфир, Вырезать или Выцветание и Авто: увидеть сцену до эфира",
-    "source": "3e303ef79617"
+  "studio.more-panel.next-take-straight-cut-or-fade": {
+    "text": "Далее, В эфир, Прямая склейка или Перекрестное затухание и Авто: увидеть сцену до эфира",
+    "source": "2a6a270cfe6b"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "Далее: щелчок {step} из {clicks}",
@@ -19587,6 +19663,10 @@
     "text": "Без голоса, с остальным звуком",
     "source": "fc477103f544"
   },
+  "studio.unset-window.no-window-is-chosen-for-this": {
+    "text": "Для этой сцены не выбрано окно. Зрители увидели бы черный экран.",
+    "source": "50d1c67007bd"
+  },
   "shell.no-window-of-this-app-is": {
     "text": "Нет скрытых окон этого приложения.",
     "source": "b5a7641a8630"
@@ -19630,6 +19710,10 @@
   "common.nobody-else-has-this": {
     "text": "Ни у кого другого этого нет.",
     "source": "dd148b138112"
+  },
+  "broadcast.comments.nobody-has-written-yet": {
+    "text": "Пока никто не написал.",
+    "source": "79fb5997d30d"
   },
   "studio.guests.nobody-here-yet": {
     "text": "Пока никого нет",
@@ -19754,6 +19838,10 @@
   "sheets.ribbon.normal-the-sheet-as-a-grid": {
     "text": "Обычный: лист в виде сетки",
     "source": "7d6eedd7f7a3"
+  },
+  "studio.web-list-props.not-a-page-that-starts-https": {
+    "text": "Страница не начинается с https://: {address}",
+    "source": "37a55c34b849"
   },
   "voices-dialog.not-added": {
     "text": "Не добавлено",
@@ -20424,6 +20512,10 @@
     "text": "Документы Office",
     "source": "dc7d0a6b33ff"
   },
+  "studio.live-bar.office-is-sending-the-broadcast-the": {
+    "text": "Office отправляет трансляцию. Когда ее увидят зрители, решает платформа.",
+    "source": "edc9e7903060"
+  },
   "locker.offices-profile-is-on-a-drive": {
     "text": "Профиль Office находится на диске с файловой системой exFAT или FAT, которая не хранит разрешения. Если файл открывается из временной незаблокированной копии («Сейф» (Locker) сообщает об этом), копия лежит там, пока файл открыт, и ее может прочитать любой, у кого есть этот диск. Заблокированные файлы остаются заблокированными.",
     "source": "7b0eaf19f91c"
@@ -20796,6 +20888,10 @@
   "mail.only-this-message-is-marked-safe": {
     "text": "Надежным помечено только это письмо. Оно не прошло проверки отправителя на почтовом сервере, поэтому {sender} не добавлен в надежные отправители.",
     "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-4": {
+    "text": "Безопасным отмечено только это сообщение. Почта еще изучает, какие проверки выполняет ваш почтовый сервер, поэтому {sender} пока не добавляется в «Надежные отправители».",
+    "source": "250e9f682370"
   },
   "mail.only-this-message-is-marked-safe-2": {
     "text": "Надежным помечено только это письмо. Почтовый сервер не записал проверку, что оно пришло от {sender}, поэтому отправитель не добавлен в надежные.",
@@ -22281,6 +22377,10 @@
     "text": "Кусок круга",
     "source": "fe7f1d2f7644"
   },
+  "studio.end-card.pieces-of-sound-dropped-n": {
+    "text": "Потеряно фрагментов звука: {n}",
+    "source": "4b993c2bfc3a"
+  },
   "common.pill": {
     "text": "Капсула",
     "source": "9945c78b5f89"
@@ -22576,6 +22676,10 @@
   "common.polygon": {
     "text": "Многоугольник",
     "source": "0ef705dd99da"
+  },
+  "talk.meeting.poor-connection": {
+    "text": "Плохая связь",
+    "source": "60a167f0b0d3"
   },
   "video.pop": {
     "text": "Хлоп",
@@ -23525,6 +23629,10 @@
   "base.read-again": {
     "text": "Прочитать снова",
     "source": "d8cb92fa7b9e"
+  },
+  "studio.read-again.read-again-while-live": {
+    "text": "Повторять чтение во время трансляции",
+    "source": "cb6378960805"
   },
   "base.links.read-all-of-it": {
     "text": "Читать полностью",
@@ -27369,6 +27477,10 @@
     "text": "Отправка",
     "source": "e595f17fac1d"
   },
+  "studio.live-bar.sending-to-names-check-there-that": {
+    "text": "Отправляется: {names}. Проверьте там, видят ли ее зрители.",
+    "source": "2fa8ce2d8aef"
+  },
   "mail.sending-to-to": {
     "text": "Отправка получателю {to}",
     "source": "2f86b939bc18"
@@ -28257,6 +28369,10 @@
     "text": "Показывается: {name}",
     "source": "d7f4ff2d6517"
   },
+  "studio.web-list-props.shown-one-at-a-time-in": {
+    "text": "Показываются по очереди в этом порядке. Страница, которая не отвечает, пропускается.",
+    "source": "8dd7fca1ca24"
+  },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "Только показ: вывод с обычной скоростью.",
     "source": "25a457d9d675"
@@ -28356,6 +28472,10 @@
   "common.sign-in": {
     "text": "Войти",
     "source": "bfd402b2f6f3"
+  },
+  "broadcast.comments.sign-in-once-and-they-show": {
+    "text": "Войдите один раз, и они будут появляться здесь во время каждой трансляции. Rutba Office их только читает.",
+    "source": "121988f58ce0"
   },
   "base.links.sign-in-there": {
     "text": "Войти там…",
@@ -29949,6 +30069,10 @@
   "image.straight-again": {
     "text": "Сбросить наклон",
     "source": "dd4bcc4473a1"
+  },
+  "common.straight-cut": {
+    "text": "Прямая склейка",
+    "source": "0e20bec110d4"
   },
   "image.straight-line": {
     "text": "Прямая линия",
@@ -31571,6 +31695,10 @@
     "text": "Камера не отвечает. Повторная попытка.",
     "source": "0e5b2592941f"
   },
+  "studio.before-live.the-camera-is-off-so-this": {
+    "text": "Камера выключена, поэтому эта сцена показывается без нее.",
+    "source": "b333fa744cc0"
+  },
   "studio.net-camera-words.the-camera-refused-to-give-this": {
     "text": "Камера отказалась передавать этот поток.",
     "source": "58a3f51cddf5"
@@ -31720,9 +31848,17 @@
     "text": "Подключение не зашифровано. Используйте его в доверенной сети или через защищенный туннель. Любой, у кого есть ключ, может использовать инструменты, пока они включены.",
     "source": "d47063f9f70e"
   },
+  "talk.the-connection-to-name-is-poor": {
+    "text": "Плохая связь с участником {name}.",
+    "source": "ffd1d1407e4c"
+  },
   "talk-words.the-connection-was-lost-and-the": {
     "text": "Соединение потеряно, и снова подключиться к собранию не удалось.",
     "source": "ecc583f6d5d1"
+  },
+  "talk.the-connection-was-lost-joining-again": {
+    "text": "Соединение потеряно. Повторное подключение…",
+    "source": "9bc5f49af630"
   },
   "mail.print.the-conversation-count-message": {
     "forms": {
@@ -32383,6 +32519,10 @@
   "mail.the-next-message": {
     "text": "Следующее сообщение",
     "source": "698b6714b353"
+  },
+  "studio.web-list-props.the-next-page-or-the-next": {
+    "text": "Следующая страница или следующий элемент страницы, где их несколько, как при нажатии «Далее».",
+    "source": "c919e63cee72"
   },
   "sheets.dialogs.the-note-on-cell": {
     "text": "Примечание к ячейке {cell}",
@@ -33449,6 +33589,10 @@
   "engine.there-is-no-invitation-to-answer": {
     "text": "Нет приглашения для ответа.",
     "source": "b7683ce5d6aa"
+  },
+  "voices-dialog.there-is-no-list-of-voices": {
+    "text": "Для этой версии Rutba Office пока нет списка голосов и языков. То, что добавлено ниже, продолжает работать.",
+    "source": "ef1131f4affd"
   },
   "engine.there-is-no-mail-account-to": {
     "text": "Нет учетной записи почты для отправки. Добавьте ее в разделе «Почта», «Учетные записи».",
@@ -35061,6 +35205,10 @@
     "text": "До записи",
     "source": "bf976779613b"
   },
+  "studio.flip-strip.to-show-several-pages-one-at": {
+    "text": "Чтобы показывать несколько страниц по очереди, вставьте их адреса, по одному в строке.",
+    "source": "1315b318dbed"
+  },
   "sheets.dialogs.to-value": {
     "text": "Значение",
     "source": "bfd105814a9c"
@@ -35377,6 +35525,10 @@
     "text": "Корзина",
     "source": "c560122ac470"
   },
+  "common.trash-can": {
+    "text": "Корзина",
+    "source": "30081d9ac468"
+  },
   "common.treatises": {
     "text": "Трактаты",
     "source": "5ece5a8b5620"
@@ -35592,6 +35744,10 @@
   "apps-choice.turn-on-the-apps-and-add": {
     "text": "Включите нужные приложения и надстройки сейчас или в любое время. Выключенное приложение не показывается и не открывает свои типы файлов; оно остается установленным, поэтому его можно снова включить здесь.",
     "source": "863ca47e37e4"
+  },
+  "studio.before-live.turn-the-camera-on": {
+    "text": "Включить камеру",
+    "source": "248a0abd049d"
   },
   "studio.bottom-bar.turn-the-camera-on-or-off": {
     "text": "Включить или выключить камеру во всех сценах",
@@ -36686,6 +36842,10 @@
     "text": "Показать источник: все сообщение в исходном виде",
     "source": "ef7bfa45a232"
   },
+  "broadcast.comments.viewers-and-comments-from-youtube": {
+    "text": "Зрители и комментарии с YouTube",
+    "source": "8f6200ae36e7"
+  },
   "common.views": {
     "text": "Режимы",
     "source": "69c404591e99"
@@ -37029,6 +37189,10 @@
   "common.what-you-will-say-it-scrolls": {
     "text": "Что вы скажете. Текст прокручивается над камерой при записи.",
     "source": "57bfa5385cbf"
+  },
+  "broadcast.comments.what-your-google-account-allows": {
+    "text": "Что разрешает ваш аккаунт Google",
+    "source": "5919263a23b6"
   },
   "contacts.what-column-holds": {
     "text": "Что содержит {column}",
@@ -37933,9 +38097,17 @@
     "text": "YouTube",
     "source": "fb7accfff8c6"
   },
+  "broadcast.comments.youtube-lets-rutba-office-ask-only": {
+    "text": "YouTube ограничивает число запросов Rutba Office в день, и на сегодня оно исчерпано. Зрители и комментарии вернутся сами.",
+    "source": "a21ab09d44cb"
+  },
   "video.export.youtube-16-9-at-1080p": {
     "text": "YouTube, 16:9, 1080p",
     "source": "bf54ca280807"
+  },
+  "broadcast.comments.youtubes-terms": {
+    "text": "Условия использования YouTube",
+    "source": "87467c85455c"
   },
   "locker.your-locker-folder-is-ready-put": {
     "text": "Папка «Сейфа» (Locker) готова. Поместите в нее файлы, затем заблокируйте их здесь.",
@@ -37948,6 +38120,10 @@
   "talk.server-share.your-talk-servers": {
     "text": "Ваши серверы «Разговоров»",
     "source": "c93442a99df0"
+  },
+  "broadcast.comments.your-youtube-sign-in-has-ended": {
+    "text": "Вход в YouTube больше не действует. Войдите снова в разделе «Мои трансляции».",
+    "source": "ca6566fc3c26"
   },
   "base.trust.your-answer-is-kept-for-this": {
     "text": "Ваш ответ хранится для этого файла на этом компьютере. Пока вы их не разрешите, его таблицы сохраняют имеющиеся копии и не читаются.",
@@ -37988,6 +38164,14 @@
   "locker.your-cloud-sees-random-names-folder": {
     "text": "Облако видит случайные имена. Имена папок остаются видимыми.",
     "source": "02099b933215"
+  },
+  "talk.your-connection-is-poor": {
+    "text": "У вас плохая связь.",
+    "source": "fa249f88232a"
+  },
+  "talk.your-connection-is-poor-only-your": {
+    "text": "У вас плохая связь. Передается только голос.",
+    "source": "56193279e4a0"
   },
   "talk.settings.your-contacts-see-you-as-available": {
     "text": "Ваши контакты видят, что вы доступны, и могут звонить и писать вам, когда открыт Rutba Office, даже если «Разговоры» (Talk) не открыты. Если это выключить, «Разговоры» подключаются только при открытии, начиная со следующего запуска Rutba Office.",
@@ -38108,6 +38292,10 @@
   "video.your-web-address": {
     "text": "Ваш веб-адрес",
     "source": "0bceb158232c"
+  },
+  "studio.before-live.your-whole-screen-is-shown": {
+    "text": "Показан весь ваш экран.",
+    "source": "0c9ffb1eb9b9"
   },
   "video.library.your-words": {
     "text": "Свой текст",
@@ -39480,6 +39668,10 @@
   "mail.dialogs.the-provider": {
     "text": "поставщик",
     "source": "42658b9223ba"
+  },
+  "studio.program.the-recorder-did-not-answer-in": {
+    "text": "средство записи не ответило вовремя",
+    "source": "b32e4dbe4ade"
   },
   "video.the-scene-picked-laid-out-this": {
     "text": "выбранная сцена в такой раскладке; записанная сохраняет свой дубль",
@@ -42101,6 +42293,10 @@
     "text": "Собрание завершено пользователем {name}.",
     "source": "68a9df35664b"
   },
+  "studio.before-live.name-has-a-camera-in-it": {
+    "text": "В сцене {name} есть камера, и она выключена. Зрители ее не увидят.",
+    "source": "b37c61a68306"
+  },
   "studio.guests.name-has-left-the-meeting-their": {
     "text": "{name}: выход из собрания. Место гостя теперь свободно.",
     "source": "7ff12fec0c3b"
@@ -42849,6 +43045,10 @@
   "mail.sender-added-to-safe-senders": {
     "text": "{sender} добавлен в «Надежные отправители»",
     "source": "ba44aad0cc85"
+  },
+  "mail.sender-is-a-safe-sender-but-4": {
+    "text": "{sender} в списке надежных отправителей, но Почта еще изучает, какие проверки выполняет ваш почтовый сервер, поэтому Защита пока остается включенной.",
+    "source": "39a9242b2da4"
   },
   "mail.sender-is-a-safe-sender-but": {
     "text": "{sender} в списке надежных, но почтовый сервер не записал проверку, что письмо от этого адреса, поэтому Защита остается включенной.",

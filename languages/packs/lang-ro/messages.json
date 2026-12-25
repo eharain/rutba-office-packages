@@ -1191,10 +1191,6 @@
     "text": "O fotografie, {size} cm",
     "source": "20c3407f04b2"
   },
-  "engine.a-picture-cannot-go-inside-a": {
-    "text": "O imagine nu poate fi inserată încă într-o celulă de tabel. Mutați cursorul în afara tabelului.",
-    "source": "ad601b2cb4ed"
-  },
   "pdf.redact.a-picture-under-a-mark-that": {
     "text": "O imagine sub o marcare, care nu poate fi acoperită, este scoasă întreagă:",
     "source": "3787cb4cb2c3"
@@ -2175,6 +2171,10 @@
     "text": "Adăugare adresă",
     "source": "8be5aa33840b"
   },
+  "studio.web-list-props.add-addresses": {
+    "text": "Adăugare adrese",
+    "source": "b846cd718f50"
+  },
   "video.library.add-after-the-clips-on-the": {
     "text": "Adăugare după clipurile de pe pista selectată",
     "source": "d05424b541d9"
@@ -2578,6 +2578,10 @@
   "common.address-2": {
     "text": "Adresă:",
     "source": "fa0882e21637"
+  },
+  "studio.web-list-props.addresses": {
+    "text": "Adrese",
+    "source": "76179aafc43c"
   },
   "calendar.addresses-separated-by-commas-or-people": {
     "text": "Adrese, separate prin virgule, sau persoane din Contacte. Butonul Trimitere îi trimite fiecăruia invitația de la {address}.",
@@ -4366,6 +4370,10 @@
   "mail.before-a-day": {
     "text": "Înainte de o zi…",
     "source": "7e1b6710aa3c"
+  },
+  "broadcast.live-dialog.before-each-broadcast-open-your-live": {
+    "text": "Înainte de fiecare transmisiune, deschideți pagina live pe platformă, apoi apăsați aici Transmitere live. Pagina respectivă arată când vă pot vedea spectatorii.",
+    "source": "5fdb48d013f6"
   },
   "protect.before-sharing-this-file-check-it": {
     "text": "Înainte de a partaja acest fișier, verificați dacă are conținut pe care poate nu doriți să-l vadă alții: comentarii, modificări, cuvinte ascunse și informații personale.",
@@ -6743,6 +6751,10 @@
     "text": "Comentariile sunt pe diapozitive. Închideți întâi Vizualizare coordonator.",
     "source": "242d491f2367"
   },
+  "broadcast.comments.comments-from-youtube": {
+    "text": "Comentarii de pe YouTube",
+    "source": "7615ea49ea84"
+  },
   "pdf.comments-the-pane-listing-every-comment": {
     "text": "Comentarii: panoul cu toate comentariile, pentru răspuns, rezolvare sau ștergere",
     "source": "cd8c76f47f63"
@@ -7335,6 +7347,10 @@
     "text": "Numărătoare inversă",
     "source": "a9b7f3f14fe3"
   },
+  "studio.read-again.counted-from-the-end-of-the": {
+    "text": "Se numără de la sfârșitul ultimei citiri, până încheiați transmisiunea. Așteaptă cât se citește alt rând, iar microfonul este atenuat cât vorbește.",
+    "source": "cb1cc49b0f8a"
+  },
   "base.counter-stock-by-batch-and-expiry": {
     "text": "Stocul de la tejghea pe loturi și date de expirare, ridicări, livrări la persoanele imobilizate și casa de marcat.",
     "source": "a745bac9a858"
@@ -7690,6 +7706,10 @@
   "word.dialogs.cut-copy-paste": {
     "text": "Decupare / Copiere / Lipire",
     "source": "73e855a4e7c4"
+  },
+  "video.ribbon.cut-and-trim": {
+    "text": "Tăiere, scurtare",
+    "source": "22a1724bd5b8"
   },
   "engine.cut-cells-are-moved-with-paste": {
     "text": "Celulele decupate se mută cu Lipire; Lipire specială funcționează pe celulele copiate.",
@@ -9399,6 +9419,10 @@
     "text": "Fiecare câmp bifat primește un panou de butoane, unul pentru fiecare element, care filtrează tabelul.",
     "source": "931c839d6e11"
   },
+  "studio.web-list-props.each-time-it-comes-on-air": {
+    "text": "De fiecare dată când intră în emisie",
+    "source": "4516b0295b94"
+  },
   "base.reports.each-total-is-worked-out-for": {
     "text": "Fiecare total se calculează pentru fiecare grup și pentru întregul raport.",
     "source": "07b13fba75e3"
@@ -10283,6 +10307,14 @@
     "text": "Anual",
     "source": "828ca0e45f14"
   },
+  "studio.read-again.every-n-minutes": {
+    "text": "La fiecare {n} min",
+    "source": "ed11518ae8cd"
+  },
+  "studio.web-list-props.every-n-seconds": {
+    "text": "La fiecare {n} s",
+    "source": "eb1e22c3a701"
+  },
   "talk.server-share.everybody-in-my-organisation": {
     "text": "Toată lumea din organizația mea",
     "source": "0fe9dfd1fb93"
@@ -10638,6 +10670,10 @@
   "video.fade-out": {
     "text": "Estompare ieșire",
     "source": "7d680202a523"
+  },
+  "common.fade-between": {
+    "text": "Fondu încrucișat",
+    "source": "402f263eb8b0"
   },
   "video.layer-names.fade-in-and-out": {
     "text": "Estompare la intrare și ieșire",
@@ -12287,6 +12323,14 @@
     "text": "Transmitere live pe {platform}",
     "source": "7d2c21203b97"
   },
+  "studio.before-live.go-live-with-a-new-session": {
+    "text": "Transmiteți live cu o sesiune nouă?",
+    "source": "7fc038be85b9"
+  },
+  "studio.before-live.go-live-without-the-camera": {
+    "text": "Transmiteți live fără cameră?",
+    "source": "ca0e09b9cf30"
+  },
   "home.go-live-to-the-places-you": {
     "text": "Începere transmisiune live: către platformele unde transmiteți, din Transmisiune live (Live Broadcast)",
     "source": "77b987635721"
@@ -12322,6 +12366,10 @@
   "slides.revisions.go-to-slide-number": {
     "text": "Salt la diapozitivul {number}",
     "source": "6ab1f4d114b6"
+  },
+  "studio.web-list-props.go-to-the-next-by-itself": {
+    "text": "Trecere automată la următoarea",
+    "source": "3f7b74d8549c"
   },
   "word.ribbon.go-to-the-next-footnote-reference": {
     "text": "Salt la următoarea referință de notă de subsol",
@@ -12386,6 +12434,10 @@
   "common.good-until-date": {
     "text": "Valabil până la {date}",
     "source": "69c386cc4562"
+  },
+  "broadcast.comments.googles-privacy-policy": {
+    "text": "Politica de confidențialitate Google",
+    "source": "9f02c215bd29"
   },
   "template-gallery.grade-book": {
     "text": "Catalog de note",
@@ -14895,6 +14947,10 @@
     "text": "Participați la întâlnire în Rutba Office: {link}",
     "source": "c9c01f7d52fd"
   },
+  "talk.meeting.joining-again": {
+    "text": "Se intră din nou…",
+    "source": "3738db029e95"
+  },
   "calendar.joining-needs-talk-which-is-not": {
     "text": "Participarea necesită Talk, neinstalat pe acest computer.",
     "source": "7870dcf0080c"
@@ -16511,6 +16567,10 @@
     "text": "Se caută e-mailul existent pe acest computer…",
     "source": "3c24e6f72457"
   },
+  "broadcast.comments.looking-for-this-broadcast-in-your": {
+    "text": "Se caută această transmisiune în contul dvs. YouTube. Poate dura un minut.",
+    "source": "01fe727ed197"
+  },
   "mail.dialogs.looking-up-where-domain-keeps-its": {
     "text": "Se caută unde își ține {domain} e-mailul…",
     "source": "2da3a9528dfa"
@@ -17267,6 +17327,10 @@
     "text": "Întâlniri care încep curând",
     "source": "5e5c76090b99"
   },
+  "broadcast.comments.member": {
+    "text": "Membru",
+    "source": "7c968fb71f50"
+  },
   "base.members-and-plans-payments-classes-and": {
     "text": "Membri și abonamente, plăți, cursuri și rezervări, antrenamente personale și vizite.",
     "source": "f18bf557e0d7"
@@ -17570,6 +17634,10 @@
   "word.ribbon.moderate": {
     "text": "Moderat",
     "source": "5c42afc7a230"
+  },
+  "broadcast.comments.moderator": {
+    "text": "Moderator",
+    "source": "6748ec8b7668"
   },
   "pictures.modified": {
     "text": "Modificat",
@@ -17950,6 +18018,14 @@
   "common.move-name": {
     "text": "Mutare {name}",
     "source": "1b03e9d88da7"
+  },
+  "studio.web-list-props.move-name-down": {
+    "text": "Mutare {name} în jos",
+    "source": "1e94688825c7"
+  },
+  "studio.web-list-props.move-name-up": {
+    "text": "Mutare {name} în sus",
+    "source": "d1332175b89d"
   },
   "studio.window.move-size-and-add-what-is": {
     "text": "Mutați, redimensionați și adăugați în imagine (Ctrl+1)",
@@ -18783,9 +18859,9 @@
     "text": "Următorul: nu există comentarii în prezentare",
     "source": "c7107bc05455"
   },
-  "studio.more-panel.next-take-cut-or-fade-and": {
-    "text": "Următorul, Preluare, Decupare sau Estompare și Auto: vedeți scena înainte să intre în emisie",
-    "source": "3e303ef79617"
+  "studio.more-panel.next-take-straight-cut-or-fade": {
+    "text": "Următorul, Preluare, Tăietură directă sau Fondu încrucișat și Auto: vedeți scena înainte să intre în emisie",
+    "source": "2a6a270cfe6b"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "Următorul: clicul {step} din {clicks}",
@@ -19543,6 +19619,10 @@
     "text": "Fără voce, restul sunetului",
     "source": "fc477103f544"
   },
+  "studio.unset-window.no-window-is-chosen-for-this": {
+    "text": "Nicio fereastră aleasă pentru această scenă. Spectatorii ar vedea negru.",
+    "source": "50d1c67007bd"
+  },
   "shell.no-window-of-this-app-is": {
     "text": "Nicio fereastră a acestei aplicații nu este ascunsă.",
     "source": "b5a7641a8630"
@@ -19586,6 +19666,10 @@
   "common.nobody-else-has-this": {
     "text": "Nimeni altcineva nu are asta.",
     "source": "dd148b138112"
+  },
+  "broadcast.comments.nobody-has-written-yet": {
+    "text": "Nu a scris nimeni încă.",
+    "source": "79fb5997d30d"
   },
   "studio.guests.nobody-here-yet": {
     "text": "Încă nu este nimeni aici",
@@ -19710,6 +19794,10 @@
   "sheets.ribbon.normal-the-sheet-as-a-grid": {
     "text": "Normal: foaia afișată ca grilă",
     "source": "7d6eedd7f7a3"
+  },
+  "studio.web-list-props.not-a-page-that-starts-https": {
+    "text": "Pagina nu începe cu https://: {address}",
+    "source": "37a55c34b849"
   },
   "voices-dialog.not-added": {
     "text": "Neadăugat",
@@ -20379,6 +20467,10 @@
     "text": "Documente Office",
     "source": "dc7d0a6b33ff"
   },
+  "studio.live-bar.office-is-sending-the-broadcast-the": {
+    "text": "Office trimite transmisiunea. Platforma decide când o văd spectatorii.",
+    "source": "edc9e7903060"
+  },
   "locker.offices-profile-is-on-a-drive": {
     "text": "Profilul Office se află pe o unitate formatată exFAT sau FAT, care nu păstrează permisiuni. Un fișier care se deschide dintr-o copie temporară neblocată are acea copie acolo cât timp este deschis, iar oricine are această unitate o poate citi; Seif (Locker) vă anunță când se întâmplă acest lucru. Fișierele blocate rămân blocate.",
     "source": "7b0eaf19f91c"
@@ -20750,6 +20842,10 @@
   "mail.only-this-message-is-marked-safe": {
     "text": "Numai acest mesaj este marcat ca sigur. Nu a trecut verificările de expeditor ale serverului de e-mail, așa că {sender} nu este adăugat la expeditorii siguri.",
     "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-4": {
+    "text": "Doar acest mesaj este marcat ca sigur. E-mail încă învață ce verificări face serverul dvs. de e-mail, așa că {sender} nu este adăugat încă la Expeditori siguri.",
+    "source": "250e9f682370"
   },
   "mail.only-this-message-is-marked-safe-2": {
     "text": "Numai acest mesaj este marcat ca sigur. Serverul de e-mail nu a consemnat nicio verificare că vine de la {sender}, așa că expeditorul nu este adăugat la cei siguri.",
@@ -22235,6 +22331,10 @@
     "text": "Sector de cerc",
     "source": "fe7f1d2f7644"
   },
+  "studio.end-card.pieces-of-sound-dropped-n": {
+    "text": "Fragmente de sunet pierdute: {n}",
+    "source": "4b993c2bfc3a"
+  },
   "common.pill": {
     "text": "Capsulă",
     "source": "9945c78b5f89"
@@ -22530,6 +22630,10 @@
   "common.polygon": {
     "text": "Poligon",
     "source": "0ef705dd99da"
+  },
+  "talk.meeting.poor-connection": {
+    "text": "Conexiune slabă",
+    "source": "60a167f0b0d3"
   },
   "video.pop": {
     "text": "Salt",
@@ -23478,6 +23582,10 @@
   "base.read-again": {
     "text": "Citire din nou",
     "source": "d8cb92fa7b9e"
+  },
+  "studio.read-again.read-again-while-live": {
+    "text": "Recitire în timpul transmisiunii",
+    "source": "cb6378960805"
   },
   "base.links.read-all-of-it": {
     "text": "Citire integrală",
@@ -27315,6 +27423,10 @@
     "text": "Trimitere",
     "source": "e595f17fac1d"
   },
+  "studio.live-bar.sending-to-names-check-there-that": {
+    "text": "Se trimite către {names}. Verificați acolo că spectatorii o pot vedea.",
+    "source": "2fa8ce2d8aef"
+  },
   "mail.sending-to-to": {
     "text": "Se trimite la {to}",
     "source": "2f86b939bc18"
@@ -28199,6 +28311,10 @@
     "text": "Se arată: {name}",
     "source": "d7f4ff2d6517"
   },
+  "studio.web-list-props.shown-one-at-a-time-in": {
+    "text": "Afișate pe rând, în această ordine. O pagină care nu răspunde este omisă.",
+    "source": "8dd7fca1ca24"
+  },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "Doar afișare: se scriu la viteza standard.",
     "source": "25a457d9d675"
@@ -28298,6 +28414,10 @@
   "common.sign-in": {
     "text": "Conectare",
     "source": "bfd402b2f6f3"
+  },
+  "broadcast.comments.sign-in-once-and-they-show": {
+    "text": "Conectați-vă o dată și vor apărea aici ori de câte ori transmiteți live. Rutba Office doar le citește.",
+    "source": "121988f58ce0"
   },
   "base.links.sign-in-there": {
     "text": "Conectare acolo…",
@@ -29890,6 +30010,10 @@
   "image.straight-again": {
     "text": "Din nou drept",
     "source": "dd4bcc4473a1"
+  },
+  "common.straight-cut": {
+    "text": "Tăietură directă",
+    "source": "0e20bec110d4"
   },
   "image.straight-line": {
     "text": "Linie dreaptă",
@@ -31507,6 +31631,10 @@
     "text": "Camera nu răspunde. Se reîncearcă.",
     "source": "0e5b2592941f"
   },
+  "studio.before-live.the-camera-is-off-so-this": {
+    "text": "Camera este oprită, așa că această scenă este afișată fără ea.",
+    "source": "b333fa744cc0"
+  },
   "studio.net-camera-words.the-camera-refused-to-give-this": {
     "text": "Camera a refuzat să furnizeze acest flux.",
     "source": "58a3f51cddf5"
@@ -31655,9 +31783,17 @@
     "text": "Conexiunea nu este criptată. Folosiți-o într-o rețea în care aveți încredere sau accesați-o printr-un tunel securizat. Oricine are cheia poate folosi instrumentele cât timp sunt activate.",
     "source": "d47063f9f70e"
   },
+  "talk.the-connection-to-name-is-poor": {
+    "text": "Conexiunea cu {name} este slabă.",
+    "source": "ffd1d1407e4c"
+  },
   "talk-words.the-connection-was-lost-and-the": {
     "text": "Conexiunea s-a pierdut și nu s-a putut reintra în întâlnire.",
     "source": "ecc583f6d5d1"
+  },
+  "talk.the-connection-was-lost-joining-again": {
+    "text": "Conexiunea s-a pierdut. Se intră din nou…",
+    "source": "9bc5f49af630"
   },
   "mail.print.the-conversation-count-message": {
     "forms": {
@@ -32314,6 +32450,10 @@
   "mail.the-next-message": {
     "text": "Mesajul următor",
     "source": "698b6714b353"
+  },
+  "studio.web-list-props.the-next-page-or-the-next": {
+    "text": "Pagina următoare sau elementul următor al unei pagini care conține mai multe, ca și cum ați apăsa Următorul.",
+    "source": "c919e63cee72"
   },
   "sheets.dialogs.the-note-on-cell": {
     "text": "Nota din {cell}",
@@ -33374,6 +33514,10 @@
   "engine.there-is-no-invitation-to-answer": {
     "text": "Nu există nicio invitație la care să răspundeți.",
     "source": "b7683ce5d6aa"
+  },
+  "voices-dialog.there-is-no-list-of-voices": {
+    "text": "Nu există încă o listă de voci și limbi pentru această versiune de Rutba Office. Ce este adăugat mai jos funcționează în continuare.",
+    "source": "ef1131f4affd"
   },
   "engine.there-is-no-mail-account-to": {
     "text": "Nu există niciun cont de e-mail de pe care să trimiteți. Adăugați unul în E-mail, Conturi.",
@@ -34979,6 +35123,10 @@
     "text": "Până la înregistrarea",
     "source": "bf976779613b"
   },
+  "studio.flip-strip.to-show-several-pages-one-at": {
+    "text": "Pentru a afișa mai multe pagini pe rând, lipiți adresele lor, câte una pe fiecare rând.",
+    "source": "1315b318dbed"
+  },
   "sheets.dialogs.to-value": {
     "text": "La valoarea",
     "source": "bfd105814a9c"
@@ -35295,6 +35443,10 @@
     "text": "Coș de gunoi",
     "source": "c560122ac470"
   },
+  "common.trash-can": {
+    "text": "Coș de gunoi",
+    "source": "30081d9ac468"
+  },
   "common.treatises": {
     "text": "Tratate",
     "source": "5ece5a8b5620"
@@ -35510,6 +35662,10 @@
   "apps-choice.turn-on-the-apps-and-add": {
     "text": "Activați aplicațiile și suplimentele dorite, acum sau oricând. O aplicație dezactivată nu este afișată și nu își deschide tipurile de fișiere; rămâne instalată, deci poate fi activată din nou aici.",
     "source": "863ca47e37e4"
+  },
+  "studio.before-live.turn-the-camera-on": {
+    "text": "Pornire cameră",
+    "source": "248a0abd049d"
   },
   "studio.bottom-bar.turn-the-camera-on-or-off": {
     "text": "Porniți sau opriți camera, în fiecare scenă",
@@ -36603,6 +36759,10 @@
     "text": "Vizualizare sursă: întregul mesaj așa cum a sosit",
     "source": "ef7bfa45a232"
   },
+  "broadcast.comments.viewers-and-comments-from-youtube": {
+    "text": "Spectatori și comentarii de pe YouTube",
+    "source": "8f6200ae36e7"
+  },
   "common.views": {
     "text": "Vizualizări",
     "source": "69c404591e99"
@@ -36946,6 +37106,10 @@
   "common.what-you-will-say-it-scrolls": {
     "text": "Ce veți spune. Derulează deasupra camerei cât înregistrați.",
     "source": "57bfa5385cbf"
+  },
+  "broadcast.comments.what-your-google-account-allows": {
+    "text": "Ce permite contul dvs. Google",
+    "source": "5919263a23b6"
   },
   "contacts.what-column-holds": {
     "text": "Ce conține {column}",
@@ -37847,9 +38011,17 @@
     "text": "YouTube",
     "source": "fb7accfff8c6"
   },
+  "broadcast.comments.youtube-lets-rutba-office-ask-only": {
+    "text": "YouTube limitează câte cereri poate trimite Rutba Office într-o zi, iar cele de azi s-au epuizat. Spectatorii și comentariile revin de la sine.",
+    "source": "a21ab09d44cb"
+  },
   "video.export.youtube-16-9-at-1080p": {
     "text": "YouTube, 16:9 la 1080p",
     "source": "bf54ca280807"
+  },
+  "broadcast.comments.youtubes-terms": {
+    "text": "Termenii YouTube",
+    "source": "87467c85455c"
   },
   "locker.your-locker-folder-is-ready-put": {
     "text": "Folderul dvs. pentru Seif (Locker) este gata. Puneți fișiere în el, apoi blocați-le aici.",
@@ -37862,6 +38034,10 @@
   "talk.server-share.your-talk-servers": {
     "text": "Serverele dvs. Talk Server",
     "source": "c93442a99df0"
+  },
+  "broadcast.comments.your-youtube-sign-in-has-ended": {
+    "text": "Conectarea la YouTube a expirat. Conectați-vă din nou în Fluxurile mele.",
+    "source": "ca6566fc3c26"
   },
   "base.trust.your-answer-is-kept-for-this": {
     "text": "Răspunsul dvs. se păstrează pentru acest fișier pe acest computer. Până când le permiteți, tabelele lui își păstrează copiile pe care le au și nu sunt citite.",
@@ -37902,6 +38078,14 @@
   "locker.your-cloud-sees-random-names-folder": {
     "text": "Cloudul dvs. vede nume aleatorii. Numele folderelor rămân vizibile.",
     "source": "02099b933215"
+  },
+  "talk.your-connection-is-poor": {
+    "text": "Conexiunea dvs. este slabă.",
+    "source": "fa249f88232a"
+  },
+  "talk.your-connection-is-poor-only-your": {
+    "text": "Conexiunea dvs. este slabă. Se trimite doar vocea.",
+    "source": "56193279e4a0"
   },
   "talk.settings.your-contacts-see-you-as-available": {
     "text": "Persoanele de contact vă văd cu starea Disponibil și vă pot apela și scrie oricând Rutba Office este deschis, fără să deschideți mai întâi Talk. Dezactivat, Talk se conectează doar când îl deschideți, de la următoarea pornire a Rutba Office.",
@@ -38022,6 +38206,10 @@
   "video.your-web-address": {
     "text": "Adresa dvs. web",
     "source": "0bceb158232c"
+  },
+  "studio.before-live.your-whole-screen-is-shown": {
+    "text": "Este afișat întregul ecran.",
+    "source": "0c9ffb1eb9b9"
   },
   "video.library.your-words": {
     "text": "Cuvintele dvs.",
@@ -39386,6 +39574,10 @@
   "mail.dialogs.the-provider": {
     "text": "furnizorul",
     "source": "42658b9223ba"
+  },
+  "studio.program.the-recorder-did-not-answer-in": {
+    "text": "înregistratorul nu a răspuns la timp",
+    "source": "b32e4dbe4ade"
   },
   "video.the-scene-picked-laid-out-this": {
     "text": "scena selectată, așezată în acest mod; una înregistrată își păstrează dubla",
@@ -41819,6 +42011,10 @@
     "text": "{name} a încheiat întâlnirea.",
     "source": "68a9df35664b"
   },
+  "studio.before-live.name-has-a-camera-in-it": {
+    "text": "Scena {name} conține o cameră, iar camera este oprită. Spectatorii nu o vor vedea.",
+    "source": "b37c61a68306"
+  },
   "studio.guests.name-has-left-the-meeting-their": {
     "text": "{name} a părăsit întâlnirea. Locul său este acum liber.",
     "source": "7ff12fec0c3b"
@@ -42562,6 +42758,10 @@
   "mail.sender-added-to-safe-senders": {
     "text": "Adăugat la Expeditori siguri: {sender}",
     "source": "ba44aad0cc85"
+  },
+  "mail.sender-is-a-safe-sender-but-4": {
+    "text": "{sender} este un expeditor sigur, dar E-mail încă învață ce verificări face serverul dvs. de e-mail, așa că Siguranța rămâne deocamdată pornită.",
+    "source": "39a9242b2da4"
   },
   "mail.sender-is-a-safe-sender-but": {
     "text": "{sender} este un expeditor sigur, dar serverul de e-mail nu a consemnat nicio verificare că mesajul vine de la el, așa că Siguranța rămâne pornită.",

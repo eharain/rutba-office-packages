@@ -1189,10 +1189,6 @@
     "text": "ایک فوٹو، {size} cm",
     "source": "20c3407f04b2"
   },
-  "engine.a-picture-cannot-go-inside-a": {
-    "text": "تصویر ابھی ٹیبل کے سیل کے اندر نہیں جا سکتی۔ کرسر کو ٹیبل سے باہر لے جائیں۔",
-    "source": "ad601b2cb4ed"
-  },
   "pdf.redact.a-picture-under-a-mark-that": {
     "text": "نشان کے نیچے جو تصویر رنگ کر چھپائی نہ جا سکے وہ پوری کی پوری صفحے سے نکال دی جاتی ہے:",
     "source": "3787cb4cb2c3"
@@ -2171,6 +2167,10 @@
     "text": "پتہ شامل کریں",
     "source": "8be5aa33840b"
   },
+  "studio.web-list-props.add-addresses": {
+    "text": "پتے شامل کریں",
+    "source": "b846cd718f50"
+  },
   "video.library.add-after-the-clips-on-the": {
     "text": "چنے گئے ٹریک پر کلپس کے بعد شامل کریں",
     "source": "d05424b541d9"
@@ -2570,6 +2570,10 @@
   "common.address-2": {
     "text": "پتہ:",
     "source": "fa0882e21637"
+  },
+  "studio.web-list-props.addresses": {
+    "text": "پتے",
+    "source": "76179aafc43c"
   },
   "calendar.addresses-separated-by-commas-or-people": {
     "text": "پتے، کوموں سے الگ کیے ہوئے، یا روابط سے لوگ۔ بھیجیں ان میں سے ہر ایک کو {address} سے دعوت نامہ بھیجتا ہے۔",
@@ -4356,6 +4360,10 @@
   "mail.before-a-day": {
     "text": "کسی دن سے پہلے…",
     "source": "7e1b6710aa3c"
+  },
+  "broadcast.live-dialog.before-each-broadcast-open-your-live": {
+    "text": "ہر نشریات سے پہلے پلیٹ فارم پر اپنا لائیو صفحہ کھولیں، پھر یہاں \"لائیو جائیں\" دبائیں۔ وہ صفحہ بتاتا ہے کہ ناظرین آپ کو کب دیکھ سکتے ہیں۔",
+    "source": "5fdb48d013f6"
   },
   "protect.before-sharing-this-file-check-it": {
     "text": "یہ فائل شیئر کرنے سے پہلے اس میں ایسا مواد جانچ لیں جو آپ دوسروں کو نہ دکھانا چاہیں: تبصرے، تبدیلیاں، چھپے الفاظ اور ذاتی معلومات۔",
@@ -6727,6 +6735,10 @@
     "text": "تبصرے سلائیڈز پر ہوتے ہیں۔ پہلے ماسٹر منظر بند کریں۔",
     "source": "242d491f2367"
   },
+  "broadcast.comments.comments-from-youtube": {
+    "text": "YouTube کے تبصرے",
+    "source": "7615ea49ea84"
+  },
   "pdf.comments-the-pane-listing-every-comment": {
     "text": "تبصرے: ہر تبصرے کی فہرست والا پین، جواب دینے، حل کرنے یا حذف کرنے کے لیے",
     "source": "cd8c76f47f63"
@@ -7318,6 +7330,10 @@
     "text": "الٹی گنتی",
     "source": "a9b7f3f14fe3"
   },
+  "studio.read-again.counted-from-the-end-of-the": {
+    "text": "پچھلی بار پڑھنا ختم ہونے سے گنا جاتا ہے، جب تک آپ نشریات ختم نہ کریں۔ کوئی اور سطر پڑھی جا رہی ہو تو یہ انتظار کرتا ہے، اور بولتے وقت مائیکروفون کی آواز کم رہتی ہے۔",
+    "source": "cb1cc49b0f8a"
+  },
   "base.counter-stock-by-batch-and-expiry": {
     "text": "کھیپ اور میعاد کی تاریخ کے حساب سے کاؤنٹر اسٹاک، وصولیاں، گھر تک محدود افراد کو ترسیل اور کیش کاؤنٹر۔",
     "source": "a745bac9a858"
@@ -7673,6 +7689,10 @@
   "word.dialogs.cut-copy-paste": {
     "text": "کاٹیں / کاپی کریں / پیسٹ کریں",
     "source": "73e855a4e7c4"
+  },
+  "video.ribbon.cut-and-trim": {
+    "text": "کاٹیں اور تراشیں",
+    "source": "22a1724bd5b8"
   },
   "engine.cut-cells-are-moved-with-paste": {
     "text": "کاٹے گئے سیلز پیسٹ سے منتقل ہوتے ہیں؛ خصوصی پیسٹ کاپی کیے گئے سیلز پر کام کرتا ہے",
@@ -9379,6 +9399,10 @@
     "text": "ہر ٹک کیے گئے فیلڈ کو بٹنوں کا ایک پینل ملتا ہے، ہر آئٹم کے لیے ایک بٹن، جو ٹیبل کو فلٹر کرتا ہے۔",
     "source": "931c839d6e11"
   },
+  "studio.web-list-props.each-time-it-comes-on-air": {
+    "text": "ہر بار جب یہ نشر ہو",
+    "source": "4516b0295b94"
+  },
   "base.reports.each-total-is-worked-out-for": {
     "text": "ہر میزان ہر گروپ کے لیے اور پوری رپورٹ کے لیے نکالا جاتا ہے۔",
     "source": "07b13fba75e3"
@@ -10261,6 +10285,14 @@
     "text": "ہر سال",
     "source": "828ca0e45f14"
   },
+  "studio.read-again.every-n-minutes": {
+    "text": "ہر {n} منٹ",
+    "source": "ed11518ae8cd"
+  },
+  "studio.web-list-props.every-n-seconds": {
+    "text": "ہر {n} سیکنڈ",
+    "source": "eb1e22c3a701"
+  },
   "talk.server-share.everybody-in-my-organisation": {
     "text": "میری تنظیم کے سب لوگ",
     "source": "0fe9dfd1fb93"
@@ -10612,6 +10644,10 @@
   "video.fade-out": {
     "text": "آہستہ مدھم ہونا",
     "source": "7d680202a523"
+  },
+  "common.fade-between": {
+    "text": "درمیان میں مدھم",
+    "source": "402f263eb8b0"
   },
   "video.layer-names.fade-in-and-out": {
     "text": "ابھرنا اور مدھم ہونا",
@@ -12260,6 +12296,14 @@
     "text": "{platform} پر لائیو جائیں",
     "source": "7d2c21203b97"
   },
+  "studio.before-live.go-live-with-a-new-session": {
+    "text": "نئے سیشن کے ساتھ لائیو جائیں؟",
+    "source": "7fc038be85b9"
+  },
+  "studio.before-live.go-live-without-the-camera": {
+    "text": "کیمرے کے بغیر لائیو جائیں؟",
+    "source": "ca0e09b9cf30"
+  },
   "home.go-live-to-the-places-you": {
     "text": "لائیو جائیں: Live Broadcast سے ان جگہوں پر جہاں آپ نشر کرتے ہیں",
     "source": "77b987635721"
@@ -12295,6 +12339,10 @@
   "slides.revisions.go-to-slide-number": {
     "text": "سلائیڈ {number} پر جائیں",
     "source": "6ab1f4d114b6"
+  },
+  "studio.web-list-props.go-to-the-next-by-itself": {
+    "text": "خود بخود اگلے پر جائیں",
+    "source": "3f7b74d8549c"
   },
   "word.ribbon.go-to-the-next-footnote-reference": {
     "text": "اگلے حاشیہ نوٹ کے حوالے پر جائیں",
@@ -12359,6 +12407,10 @@
   "common.good-until-date": {
     "text": "{date} تک کارآمد",
     "source": "69c386cc4562"
+  },
+  "broadcast.comments.googles-privacy-policy": {
+    "text": "Google کی رازداری کی پالیسی",
+    "source": "9f02c215bd29"
   },
   "template-gallery.grade-book": {
     "text": "گریڈ بک",
@@ -14858,6 +14910,10 @@
     "text": "رتبہ آفس (Rutba Office) میں میٹنگ میں شامل ہوں: {link}",
     "source": "c9c01f7d52fd"
   },
+  "talk.meeting.joining-again": {
+    "text": "دوبارہ شمولیت جاری ہے…",
+    "source": "3738db029e95"
+  },
   "calendar.joining-needs-talk-which-is-not": {
     "text": "شامل ہونے کے لیے ٹاک (Talk) درکار ہے، جو اس کمپیوٹر پر انسٹال نہیں ہے۔",
     "source": "7870dcf0080c"
@@ -16472,6 +16528,10 @@
     "text": "اس کمپیوٹر پر پہلے سے موجود میل تلاش کی جا رہی ہے…",
     "source": "3c24e6f72457"
   },
+  "broadcast.comments.looking-for-this-broadcast-in-your": {
+    "text": "آپ کے YouTube اکاؤنٹ میں یہ نشریات تلاش کی جا رہی ہیں۔ اس میں ایک منٹ لگ سکتا ہے۔",
+    "source": "01fe727ed197"
+  },
   "mail.dialogs.looking-up-where-domain-keeps-its": {
     "text": "معلوم کیا جا رہا ہے کہ {domain} اپنی میل کہاں رکھتا ہے…",
     "source": "2da3a9528dfa"
@@ -17227,6 +17287,10 @@
     "text": "شروع ہونے والی میٹنگز",
     "source": "5e5c76090b99"
   },
+  "broadcast.comments.member": {
+    "text": "رکن",
+    "source": "7c968fb71f50"
+  },
   "base.members-and-plans-payments-classes-and": {
     "text": "اراکین اور منصوبے، ادائیگیاں، کلاسیں اور بکنگز، ذاتی تربیت اور آمد۔",
     "source": "f18bf557e0d7"
@@ -17530,6 +17594,10 @@
   "word.ribbon.moderate": {
     "text": "معتدل",
     "source": "5c42afc7a230"
+  },
+  "broadcast.comments.moderator": {
+    "text": "منتظم",
+    "source": "6748ec8b7668"
   },
   "pictures.modified": {
     "text": "ترمیم شدہ",
@@ -17909,6 +17977,14 @@
   "common.move-name": {
     "text": "{name} منتقل کریں",
     "source": "1b03e9d88da7"
+  },
+  "studio.web-list-props.move-name-down": {
+    "text": "{name} کو نیچے منتقل کریں",
+    "source": "1e94688825c7"
+  },
+  "studio.web-list-props.move-name-up": {
+    "text": "{name} کو اوپر منتقل کریں",
+    "source": "d1332175b89d"
   },
   "studio.window.move-size-and-add-what-is": {
     "text": "تصویر کی چیزیں ہلائیں، سائز بدلیں اور نئی شامل کریں (Ctrl+1)",
@@ -18739,9 +18815,9 @@
     "text": "اگلا: اس پریزنٹیشن میں کوئی تبصرہ نہیں",
     "source": "c7107bc05455"
   },
-  "studio.more-panel.next-take-cut-or-fade-and": {
-    "text": "اگلا، نشر کریں، کاٹیں یا مدھم، اور خودکار: منظر کے نشر ہونے سے پہلے اسے دیکھیں",
-    "source": "3e303ef79617"
+  "studio.more-panel.next-take-straight-cut-or-fade": {
+    "text": "اگلا، نشر کریں، سیدھا کٹ یا درمیان میں مدھم، اور خودکار: منظر کے نشر ہونے سے پہلے اسے دیکھیں",
+    "source": "2a6a270cfe6b"
   },
   "slides.presenter.next-click-step-of-clicks": {
     "text": "اگلا: {clicks} میں سے کلک {step}",
@@ -19499,6 +19575,10 @@
     "text": "آواز کے بغیر، باقی آڈیو",
     "source": "fc477103f544"
   },
+  "studio.unset-window.no-window-is-chosen-for-this": {
+    "text": "اس منظر کے لیے کوئی ونڈو منتخب نہیں کی گئی۔ ناظرین کو سیاہ اسکرین دکھے گی۔",
+    "source": "50d1c67007bd"
+  },
   "shell.no-window-of-this-app-is": {
     "text": "اس ایپ کی کوئی ونڈو چھپی ہوئی نہیں۔",
     "source": "b5a7641a8630"
@@ -19542,6 +19622,10 @@
   "common.nobody-else-has-this": {
     "text": "یہ کسی اور کے پاس نہیں۔",
     "source": "dd148b138112"
+  },
+  "broadcast.comments.nobody-has-written-yet": {
+    "text": "ابھی تک کسی نے کچھ نہیں لکھا۔",
+    "source": "79fb5997d30d"
   },
   "studio.guests.nobody-here-yet": {
     "text": "ابھی یہاں کوئی نہیں",
@@ -19666,6 +19750,10 @@
   "sheets.ribbon.normal-the-sheet-as-a-grid": {
     "text": "عام: شیٹ بطور گرڈ",
     "source": "7d6eedd7f7a3"
+  },
+  "studio.web-list-props.not-a-page-that-starts-https": {
+    "text": "یہ https:// سے شروع ہونے والا صفحہ نہیں: {address}",
+    "source": "37a55c34b849"
   },
   "voices-dialog.not-added": {
     "text": "شامل نہیں",
@@ -20334,6 +20422,10 @@
     "text": "Office دستاویزات",
     "source": "dc7d0a6b33ff"
   },
+  "studio.live-bar.office-is-sending-the-broadcast-the": {
+    "text": "Office نشریات بھیج رہا ہے۔ ناظرین اسے کب دیکھیں گے، یہ پلیٹ فارم طے کرتا ہے۔",
+    "source": "edc9e7903060"
+  },
   "locker.offices-profile-is-on-a-drive": {
     "text": "آفس کا پروفائل exFAT یا FAT فارمیٹ والی ڈرائیو پر ہے، جو کوئی اجازتیں نہیں رکھتی۔ جو فائل عارضی سادہ نقل سے کھلتی ہے (لاکر بتاتا ہے کہ کب)، اس کی وہ نقل کھلی رہنے تک وہیں رہتی ہے، اور یہ ڈرائیو جس کے پاس بھی ہو وہ اسے پڑھ سکتا ہے۔ لاک فائلیں لاک رہیں گی۔",
     "source": "7b0eaf19f91c"
@@ -20704,6 +20796,10 @@
   "mail.only-this-message-is-marked-safe": {
     "text": "صرف اس پیغام کو محفوظ نشان زد کیا گیا ہے۔ یہ میل سرور کی مرسل جانچ میں کامیاب نہیں ہوا، اس لیے {sender} کو محفوظ مرسلین میں شامل نہیں کیا گیا۔",
     "source": "b4c1f2d31f76"
+  },
+  "mail.only-this-message-is-marked-safe-4": {
+    "text": "صرف یہ پیغام محفوظ نشان زد ہے۔ میل ابھی سیکھ رہا ہے کہ آپ کا میل سرور کون سی جانچ کرتا ہے، اس لیے {sender} کو ابھی محفوظ مرسلین میں شامل نہیں کیا گیا۔",
+    "source": "250e9f682370"
   },
   "mail.only-this-message-is-marked-safe-2": {
     "text": "صرف اس پیغام کو محفوظ نشان زد کیا گیا ہے۔ میل سرور نے ایسی کوئی جانچ درج نہیں کی کہ یہ {sender} ہی سے آیا، اس لیے مرسل کو محفوظ مرسلین میں شامل نہیں کیا گیا۔",
@@ -22189,6 +22285,10 @@
     "text": "پائی کا ٹکڑا",
     "source": "fe7f1d2f7644"
   },
+  "studio.end-card.pieces-of-sound-dropped-n": {
+    "text": "آواز کے چھوٹے ہوئے ٹکڑے: {n}",
+    "source": "4b993c2bfc3a"
+  },
   "common.pill": {
     "text": "گولی نما",
     "source": "9945c78b5f89"
@@ -22484,6 +22584,10 @@
   "common.polygon": {
     "text": "کثیر الاضلاع",
     "source": "0ef705dd99da"
+  },
+  "talk.meeting.poor-connection": {
+    "text": "کمزور رابطہ",
+    "source": "60a167f0b0d3"
   },
   "video.pop": {
     "text": "اچانک ابھار",
@@ -23431,6 +23535,10 @@
   "base.read-again": {
     "text": "دوبارہ پڑھیں",
     "source": "d8cb92fa7b9e"
+  },
+  "studio.read-again.read-again-while-live": {
+    "text": "لائیو رہتے ہوئے دوبارہ پڑھیں",
+    "source": "cb6378960805"
   },
   "base.links.read-all-of-it": {
     "text": "سب کچھ پڑھیں",
@@ -27261,6 +27369,10 @@
     "text": "بھیجا جا رہا ہے",
     "source": "e595f17fac1d"
   },
+  "studio.live-bar.sending-to-names-check-there-that": {
+    "text": "{names} کو بھیجا جا رہا ہے۔ وہاں جانچیں کہ ناظرین اسے دیکھ سکتے ہیں۔",
+    "source": "2fa8ce2d8aef"
+  },
   "mail.sending-to-to": {
     "text": "{to} کو بھیجا جا رہا ہے",
     "source": "2f86b939bc18"
@@ -28141,6 +28253,10 @@
     "text": "دکھایا جا رہا ہے: {name}",
     "source": "d7f4ff2d6517"
   },
+  "studio.web-list-props.shown-one-at-a-time-in": {
+    "text": "اسی ترتیب سے ایک ایک کر کے دکھائے جاتے ہیں۔ جو صفحہ جواب نہ دے اسے چھوڑ دیا جاتا ہے۔",
+    "source": "8dd7fca1ca24"
+  },
   "studio.spoken-run.shown-only-the-words-type-at": {
     "text": "صرف دکھانے پر، الفاظ معیاری رفتار سے ٹائپ ہوتے ہیں۔",
     "source": "25a457d9d675"
@@ -28240,6 +28356,10 @@
   "common.sign-in": {
     "text": "سائن ان کریں",
     "source": "bfd402b2f6f3"
+  },
+  "broadcast.comments.sign-in-once-and-they-show": {
+    "text": "ایک بار سائن ان کریں، پھر جب بھی آپ لائیو ہوں گے یہ یہاں دکھائی دیں گے۔ Rutba Office انہیں صرف پڑھتا ہے۔",
+    "source": "121988f58ce0"
   },
   "base.links.sign-in-there": {
     "text": "وہاں سائن ان کریں…",
@@ -29831,6 +29951,10 @@
   "image.straight-again": {
     "text": "دوبارہ سیدھا کریں",
     "source": "dd4bcc4473a1"
+  },
+  "common.straight-cut": {
+    "text": "سیدھا کٹ",
+    "source": "0e20bec110d4"
   },
   "image.straight-line": {
     "text": "سیدھی لکیر",
@@ -31443,6 +31567,10 @@
     "text": "کیمرہ جواب نہیں دے رہا۔ دوبارہ کوشش کی جا رہی ہے۔",
     "source": "0e5b2592941f"
   },
+  "studio.before-live.the-camera-is-off-so-this": {
+    "text": "کیمرا بند ہے، اس لیے یہ منظر اس کے بغیر دکھایا جا رہا ہے۔",
+    "source": "b333fa744cc0"
+  },
   "studio.net-camera-words.the-camera-refused-to-give-this": {
     "text": "کیمرے نے یہ اسٹریم دینے سے انکار کر دیا۔",
     "source": "58a3f51cddf5"
@@ -31590,9 +31718,17 @@
     "text": "یہ رابطہ خفیہ کاری شدہ نہیں ہے۔ اسے ایسے نیٹ ورک پر استعمال کریں جس پر آپ کو بھروسا ہو، یا کسی محفوظ ٹنل کے ذریعے پہنچیں۔ کلید رکھنے والا کوئی بھی ٹولز استعمال کر سکتا ہے جب تک یہ آن ہیں۔",
     "source": "d47063f9f70e"
   },
+  "talk.the-connection-to-name-is-poor": {
+    "text": "{name} سے رابطہ کمزور ہے۔",
+    "source": "ffd1d1407e4c"
+  },
   "talk-words.the-connection-was-lost-and-the": {
     "text": "کنکشن ٹوٹ گیا اور میٹنگ میں دوبارہ شامل نہیں ہوا جا سکا۔",
     "source": "ecc583f6d5d1"
+  },
+  "talk.the-connection-was-lost-joining-again": {
+    "text": "رابطہ ٹوٹ گیا۔ دوبارہ شمولیت جاری ہے…",
+    "source": "9bc5f49af630"
   },
   "mail.print.the-conversation-count-message": {
     "forms": {
@@ -32245,6 +32381,10 @@
   "mail.the-next-message": {
     "text": "اگلا پیغام",
     "source": "698b6714b353"
+  },
+  "studio.web-list-props.the-next-page-or-the-next": {
+    "text": "اگلا صفحہ، یا کئی آئٹمز والے صفحے کا اگلا آئٹم، جیسے آپ نے \"اگلا\" دبایا ہو۔",
+    "source": "c919e63cee72"
   },
   "sheets.dialogs.the-note-on-cell": {
     "text": "{cell} پر نوٹ",
@@ -33299,6 +33439,10 @@
   "engine.there-is-no-invitation-to-answer": {
     "text": "جواب دینے کے لیے کوئی دعوت نامہ نہیں۔",
     "source": "b7683ce5d6aa"
+  },
+  "voices-dialog.there-is-no-list-of-voices": {
+    "text": "Rutba Office کے اس ورژن کے لیے ابھی آوازوں اور زبانوں کی فہرست نہیں ہے۔ نیچے جو شامل کیا گیا ہے وہ پھر بھی کام کرتا ہے۔",
+    "source": "ef1131f4affd"
   },
   "engine.there-is-no-mail-account-to": {
     "text": "بھیجنے کے لیے کوئی میل اکاؤنٹ نہیں ہے۔ میل، اکاؤنٹس میں ایک شامل کریں۔",
@@ -34897,6 +35041,10 @@
     "text": "ریکارڈ تک",
     "source": "bf976779613b"
   },
+  "studio.flip-strip.to-show-several-pages-one-at": {
+    "text": "کئی صفحات ایک ایک کر کے دکھانے کے لیے ان کے پتے پیسٹ کریں، ہر سطر میں ایک۔",
+    "source": "1315b318dbed"
+  },
   "sheets.dialogs.to-value": {
     "text": "ہدف قدر",
     "source": "bfd105814a9c"
@@ -35213,6 +35361,10 @@
     "text": "ردی",
     "source": "c560122ac470"
   },
+  "common.trash-can": {
+    "text": "ردی",
+    "source": "30081d9ac468"
+  },
   "common.treatises": {
     "text": "تصانیف",
     "source": "5ece5a8b5620"
@@ -35428,6 +35580,10 @@
   "apps-choice.turn-on-the-apps-and-add": {
     "text": "جو ایپس اور اضافے چاہیں انہیں ابھی یا کسی بھی وقت آن کریں۔ بند ایپ دکھائی نہیں دیتی اور اپنی قسم کی فائلیں نہیں کھولتی؛ وہ انسٹال رہتی ہے، اس لیے یہاں دوبارہ آن کی جا سکتی ہے۔",
     "source": "863ca47e37e4"
+  },
+  "studio.before-live.turn-the-camera-on": {
+    "text": "کیمرا آن کریں",
+    "source": "248a0abd049d"
   },
   "studio.bottom-bar.turn-the-camera-on-or-off": {
     "text": "ہر منظر میں کیمرا چالو یا بند کریں",
@@ -36520,6 +36676,10 @@
     "text": "سورس دیکھیں: پورا پیغام جیسا آیا",
     "source": "ef7bfa45a232"
   },
+  "broadcast.comments.viewers-and-comments-from-youtube": {
+    "text": "YouTube کے ناظرین اور تبصرے",
+    "source": "8f6200ae36e7"
+  },
   "common.views": {
     "text": "مناظر",
     "source": "69c404591e99"
@@ -36863,6 +37023,10 @@
   "common.what-you-will-say-it-scrolls": {
     "text": "آپ کیا کہیں گے۔ ریکارڈنگ کے دوران یہ کیمرے کے اوپر چلتا ہے۔",
     "source": "57bfa5385cbf"
+  },
+  "broadcast.comments.what-your-google-account-allows": {
+    "text": "آپ کا Google اکاؤنٹ کس چیز کی اجازت دیتا ہے",
+    "source": "5919263a23b6"
   },
   "contacts.what-column-holds": {
     "text": "{column} میں کیا ہے",
@@ -37761,9 +37925,17 @@
     "text": "یوٹیوب",
     "source": "fb7accfff8c6"
   },
+  "broadcast.comments.youtube-lets-rutba-office-ask-only": {
+    "text": "YouTube ایک دن میں Rutba Office کو محدود درخواستیں ہی کرنے دیتا ہے، اور آج کی پوری ہو چکی ہیں۔ ناظرین اور تبصرے خود واپس آ جائیں گے۔",
+    "source": "a21ab09d44cb"
+  },
   "video.export.youtube-16-9-at-1080p": {
     "text": "یوٹیوب، 1080p پر 16:9",
     "source": "bf54ca280807"
+  },
+  "broadcast.comments.youtubes-terms": {
+    "text": "YouTube کی شرائط",
+    "source": "87467c85455c"
   },
   "locker.your-locker-folder-is-ready-put": {
     "text": "آپ کا لاکر (Locker) فولڈر تیار ہے۔ اس میں فائلیں رکھیں، پھر یہاں لاک کریں۔",
@@ -37776,6 +37948,10 @@
   "talk.server-share.your-talk-servers": {
     "text": "آپ کے ٹاک سرورز (Talk Servers)",
     "source": "c93442a99df0"
+  },
+  "broadcast.comments.your-youtube-sign-in-has-ended": {
+    "text": "آپ کا YouTube سائن ان ختم ہو گیا ہے۔ \"میری اسٹریمز\" میں دوبارہ سائن ان کریں۔",
+    "source": "ca6566fc3c26"
   },
   "base.trust.your-answer-is-kept-for-this": {
     "text": "آپ کا جواب اس کمپیوٹر پر اس فائل کے لیے محفوظ رہتا ہے۔ جب تک آپ اجازت نہ دیں، اس کے جدول اپنی موجودہ کاپیاں رکھتے ہیں اور پڑھے نہیں جاتے۔",
@@ -37816,6 +37992,14 @@
   "locker.your-cloud-sees-random-names-folder": {
     "text": "آپ کا کلاؤڈ بے ترتیب نام دیکھتا ہے۔ فولڈروں کے نام نظر آتے رہیں گے۔",
     "source": "02099b933215"
+  },
+  "talk.your-connection-is-poor": {
+    "text": "آپ کا رابطہ کمزور ہے۔",
+    "source": "fa249f88232a"
+  },
+  "talk.your-connection-is-poor-only-your": {
+    "text": "آپ کا رابطہ کمزور ہے۔ صرف آپ کی آواز بھیجی جا رہی ہے۔",
+    "source": "56193279e4a0"
   },
   "talk.settings.your-contacts-see-you-as-available": {
     "text": "آپ کے رابطے آپ کو دستیاب دیکھتے ہیں، اور جب بھی رتبہ آفس (Rutba Office) کھلا ہو، ٹاک (Talk) کو پہلے کھولے بغیر آپ کو کال کر سکتے ہیں اور لکھ سکتے ہیں۔ بند کرنے پر، اگلی بار رتبہ آفس شروع ہونے سے، ٹاک صرف تب جڑتا ہے جب آپ اسے کھولیں۔",
@@ -37936,6 +38120,10 @@
   "video.your-web-address": {
     "text": "آپ کا ویب پتہ",
     "source": "0bceb158232c"
+  },
+  "studio.before-live.your-whole-screen-is-shown": {
+    "text": "آپ کی پوری اسکرین دکھائی جا رہی ہے۔",
+    "source": "0c9ffb1eb9b9"
   },
   "video.library.your-words": {
     "text": "آپ کے الفاظ",
@@ -39292,6 +39480,10 @@
   "mail.dialogs.the-provider": {
     "text": "فراہم کنندہ",
     "source": "42658b9223ba"
+  },
+  "studio.program.the-recorder-did-not-answer-in": {
+    "text": "ریکارڈر نے وقت پر جواب نہیں دیا",
+    "source": "b32e4dbe4ade"
   },
   "video.the-scene-picked-laid-out-this": {
     "text": "منتخب منظر، اس ترتیب میں؛ ریکارڈ شدہ منظر اپنا ٹیک رکھتا ہے",
@@ -41537,6 +41729,10 @@
     "text": "{name} نے میٹنگ ختم کر دی۔",
     "source": "68a9df35664b"
   },
+  "studio.before-live.name-has-a-camera-in-it": {
+    "text": "منظر {name} میں کیمرا ہے، اور کیمرا بند ہے۔ ناظرین اسے نہیں دیکھ سکیں گے۔",
+    "source": "b37c61a68306"
+  },
   "studio.guests.name-has-left-the-meeting-their": {
     "text": "{name} نے میٹنگ چھوڑ دی ہے۔ ان کی نشست اب خالی ہے۔",
     "source": "7ff12fec0c3b"
@@ -42275,6 +42471,10 @@
   "mail.sender-added-to-safe-senders": {
     "text": "{sender} کو محفوظ بھیجنے والوں میں شامل کیا گیا",
     "source": "ba44aad0cc85"
+  },
+  "mail.sender-is-a-safe-sender-but-4": {
+    "text": "{sender} محفوظ مرسل ہے، لیکن میل ابھی سیکھ رہا ہے کہ آپ کا میل سرور کون سی جانچ کرتا ہے، اس لیے حفاظت فی الحال آن رہتی ہے۔",
+    "source": "39a9242b2da4"
   },
   "mail.sender-is-a-safe-sender-but": {
     "text": "{sender} محفوظ مرسل ہے، مگر میل سرور نے ایسی کوئی جانچ درج نہیں کی کہ یہ پیغام اسی سے آیا، اس لیے حفاظت آن رہتی ہے۔",
