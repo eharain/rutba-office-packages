@@ -17,8 +17,15 @@
 //   - the MIT notice of Nawa, whose Urdu number words text/ur.mjs uses;
 //   - no install scripts: onnxruntime-node's postinstall and its tar and
 //     global-agent dependencies are not taken.
+//   - only when asked (--runtime), the Visual C++ runtime files ONNX Runtime
+//     needs, beside it, where Windows looks first (Office's B270). Microsoft
+//     lets a licensed user of Visual Studio pass them on, unchanged, from its
+//     VC\Redist folder and nowhere else, to people who agree to terms that
+//     protect them: so they are taken from there alone, and only once those
+//     terms are written in licences/Microsoft-Visual-C-Runtime.txt. Without
+//     them the build says which files the PC must have.
 //
-//   node tools/build-engine.mjs
+//   node tools/build-engine.mjs [--runtime <VC\Redist\MSVC\n\x64\Microsoft.VCn.CRT>]
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -28,6 +35,7 @@ import { builtinModules } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { checkManifest, checkFiles, officePin, ownLicence, writeLicence, checkLicence } from '../../tools/pack-core.mjs';
 import { fetchFile, CACHE } from './fetch-sources.mjs';
+import { addRuntime, libraryNeeds } from './native.mjs';
 
 const SPEECH = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ENGINE = path.join(SPEECH, 'engine');
@@ -177,7 +185,13 @@ function copyTree(from, to, keep = () => true) {
   }
 }
 
-export async function buildEngine(out, version) {
+/** The terms the runtime files are passed on under: written before any of them is. */
+export const RUNTIME_TERMS = 'Microsoft-Visual-C-Runtime.txt';
+
+/** @param {{ runtime?: string|null }} [o]  Visual Studio's x64 runtime folder, to bring those files with the engine */
+export async function buildEngine(out, version, { runtime = null } = {}) {
+  const terms = path.join(SPEECH, 'licences', RUNTIME_TERMS);
+  if (runtime && !fs.existsSync(terms)) throw new Error(`speech-engine: the runtime files go in only with their terms, speech/licences/${RUNTIME_TERMS}, which is not written yet`);
   const dir = path.join(out, 'speech-engine');
   fs.rmSync(dir, { recursive: true, force: true });
   for (const f of OUR_FILES) copy(path.join(ENGINE, ...f.split('/')), path.join(dir, ...f.split('/')));
@@ -201,6 +215,10 @@ export async function buildEngine(out, version) {
   fs.writeFileSync(path.join(nm, 'onnxruntime-common', 'package.json'), `${JSON.stringify(commonPkg, null, 2)}\n`);
   copyTree(path.join(common, 'dist', 'cjs'), path.join(nm, 'onnxruntime-common', 'dist', 'cjs'), (f) => f.endsWith('.js') || f.endsWith('.json'));
   fs.rmSync(work, { recursive: true, force: true });
+  if (runtime) {
+    addRuntime(dir, path.join(nm, 'onnxruntime-node', 'bin', 'napi-v3', 'win32', 'x64'), runtime);
+    copy(terms, path.join(dir, `LICENSE-${RUNTIME_TERMS}`));
+  }
 
   for (const f of ORT.files.slice(2)) {
     const { dest } = await fetchFile(ORT, f);
@@ -228,20 +246,24 @@ export async function buildEngine(out, version) {
     host: HOST_API,
     reads: READS,
     platform: 'win32-x64',
-    licence: ownLicence({ spdx: 'MIT', files: ['LICENSE-nawa-tts.txt', 'LICENSE-onnxruntime.txt', 'ThirdPartyNotices-onnxruntime.txt'] }),
+    licence: ownLicence({ spdx: 'MIT', files: ['LICENSE-nawa-tts.txt', 'LICENSE-onnxruntime.txt', 'ThirdPartyNotices-onnxruntime.txt', ...(runtime ? [`LICENSE-${RUNTIME_TERMS}`] : [])] }),
   };
   fs.writeFileSync(path.join(dir, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
   const allowed = (f) => /\.(mjs|js|json|node|dll|txt)$/.test(f) && !/DirectML/i.test(f);
-  const faults = [...checkManifest(manifest, { office: version }), ...checkFiles(dir, manifest, allowed), ...checkLicence(dir, manifest), ...bareImportFaults(dir), ...localImportFaults(dir)];
+  const needs = libraryNeeds(dir);
+  const faults = [...needs.faults, ...checkManifest(manifest, { office: version }), ...checkFiles(dir, manifest, allowed), ...checkLicence(dir, manifest), ...bareImportFaults(dir), ...localImportFaults(dir)];
   if (faults.length) throw new Error(`speech-engine: ${faults.join('; ')}`);
-  return { dir, manifest };
+  return { dir, manifest, needs: needs.runtime };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const { version } = officePin();
-  const { dir } = await buildEngine(path.join(SPEECH, 'dist', `v${version}`), version);
+  const asked = process.argv.indexOf('--runtime');
+  if (asked > 0 && !process.argv[asked + 1]) throw new Error('--runtime needs the folder of the runtime files');
+  const { dir, needs } = await buildEngine(path.join(SPEECH, 'dist', `v${version}`), version, { runtime: asked > 0 ? process.argv[asked + 1] : null });
   let bytes = 0;
   const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else bytes += fs.statSync(p).size; } };
   walk(dir);
   console.log(`speech-engine for Office ${version}: ${(bytes / 1048576).toFixed(1)} MB in ${dir}; sign it with Office's release key`);
+  if (needs.length) console.log(`It does not bring ${needs.join(', ')}: a PC without Microsoft's Visual C++ runtime cannot use it, and Office says so there (from the release after 2.31.1).`);
 }

@@ -47,3 +47,21 @@ find it, but the feed's signature is not what Office trusts for it: Office
 checks the engine's own release-key signature before it runs anything. Model,
 pronunciation and voice packs are data only and are signed with the packages
 keys, which Office never trusts for code.
+
+## Microsoft's Visual C++ runtime
+
+ONNX Runtime's native files need `MSVCP140.dll`, `MSVCP140_1.dll`,
+`VCRUNTIME140.dll` and `VCRUNTIME140_1.dll`. A freshly installed Windows has
+none of them, and a PC that builds packs has them all, so an ordinary run
+proves nothing about a new PC. Two tools do:
+
+- `node tools/build-engine.mjs` reads what every native file asks for, says
+  which runtime files the PC must have, and stops at any other library that is
+  neither in the pack nor part of Windows. `--runtime <folder>` puts the
+  runtime files in: only from a licensed Visual Studio's `VC\Redist` folder,
+  unchanged and signed by Microsoft, and only once the terms they are passed
+  on under are in `licences/Microsoft-Visual-C-Runtime.txt`.
+- `node tools/no-runtime.mjs <built speech-engine folder>` loads the engine
+  and says where each runtime file came from, and shows, in a throw-away copy,
+  what happens where there is none. It ends with 0 only when the pack brings
+  its own. It changes nothing on the PC.
