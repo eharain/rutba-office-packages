@@ -65,3 +65,7 @@ proves nothing about a new PC. Two tools do:
   and says where each runtime file came from, and shows, in a throw-away copy,
   what happens where there is none. It ends with 0 only when the pack brings
   its own. It changes nothing on the PC.
+- `node tools/engine-trial.mjs` compares an ONNX Runtime built from source
+  with the one in a published engine: what its files ask for, the sound, the
+  speed and the events Windows records. The workflow `engine-trial.yml` makes
+  that build, with the changes `tools/engine-source.mjs` lists.
