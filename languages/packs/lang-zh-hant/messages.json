@@ -13403,6 +13403,10 @@
     "text": "我已妥善保存",
     "source": "ea23c1944a54"
   },
+  "studio.live-bar.i-have-seen-it-live": {
+    "text": "我已看到直播",
+    "source": "2b6e6c8c4685"
+  },
   "talk.invite-email.i-would-like-to-talk-with": {
     "text": "我想在 Rutba 通話 (Talk) 上與您交談，我的通話和訊息都在那裡。",
     "source": "b99c4fd6cca9"
@@ -16821,6 +16825,10 @@
     "text": "建立資料夾",
     "source": "596068fa57c3"
   },
+  "studio.spoken-run.make-the-lines-ready": {
+    "text": "準備好各行",
+    "source": "68f3539c8b04"
+  },
   "ai-tools.make-the-link": {
     "text": "建立連結",
     "source": "7fc4275c264a"
@@ -16844,6 +16852,10 @@
   "locker.make-your-locker": {
     "text": "建立您的保險箱",
     "source": "5928f42234d2"
+  },
+  "studio.spoken-run.makes-the-voice-of-every-line": {
+    "text": "現在就產生每一行的語音，錄製或直播時便無需再產生",
+    "source": "c77878bbcbbb"
   },
   "studio.spoken-run.making-line-n-of-count": {
     "text": "正在產生第 {n} 行，共 {count} 行…",
@@ -20188,6 +20200,10 @@
   "broadcast.live-dialog.nothing-set-up-yet-add-the": {
     "text": "尚未設定任何項目。請新增您要串流到的第一個位置。",
     "source": "5f9872ff16e5"
+  },
+  "studio.live-bar.nothing-there-the-stream-key-may": {
+    "text": "那裡什麼都沒有？串流金鑰可能過期或有誤。",
+    "source": "b176cb9f1471"
   },
   "mail.rules.nothing-to-check-against": {
     "text": "沒有可供比對的內容。",
@@ -41359,6 +41375,10 @@
     "text": "{made} 封面為 {name}。",
     "source": "c9a78f78b938"
   },
+  "studio.end-card.made-of-asked-pictures-a-second": {
+    "text": "每秒 {asked} 個畫格中產生了 {made} 個",
+    "source": "88bce6bd76fa"
+  },
   "video.made-the-first-go-came-out": {
     "text": "{made}。第一次輸出超過 {limit}，因此已以較低品質重新編碼。",
     "source": "17043b2efde8"
@@ -42144,6 +42164,10 @@
   "video.player.n-of-count-in-this-folder": {
     "text": "此資料夾中第 {n} 個，共 {count} 個",
     "source": "c22f4c3cbd75"
+  },
+  "studio.spoken-run.n-of-count-lines-ready": {
+    "text": "已就緒 {n} 行，共 {count} 行",
+    "source": "fdcace0cae0e"
   },
   "apps-choice.n-of-total-apps-on": {
     "text": "已開啟 {n} 個應用程式，共 {total} 個",

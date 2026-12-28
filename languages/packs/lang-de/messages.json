@@ -13431,6 +13431,10 @@
     "text": "Ich habe ihn aufbewahrt",
     "source": "ea23c1944a54"
   },
+  "studio.live-bar.i-have-seen-it-live": {
+    "text": "Ich habe es live gesehen",
+    "source": "2b6e6c8c4685"
+  },
   "talk.invite-email.i-would-like-to-talk-with": {
     "text": "Ich würde gern mit dir über Rutba Talk sprechen, wo ich meine Anrufe und Nachrichten führe.",
     "source": "b99c4fd6cca9"
@@ -16860,6 +16864,10 @@
     "text": "Ordner erstellen",
     "source": "596068fa57c3"
   },
+  "studio.spoken-run.make-the-lines-ready": {
+    "text": "Zeilen vorbereiten",
+    "source": "68f3539c8b04"
+  },
   "ai-tools.make-the-link": {
     "text": "Link erstellen",
     "source": "7fc4275c264a"
@@ -16883,6 +16891,10 @@
   "locker.make-your-locker": {
     "text": "Deinen Tresor anlegen",
     "source": "5928f42234d2"
+  },
+  "studio.spoken-run.makes-the-voice-of-every-line": {
+    "text": "Erstellt jetzt die Stimme für jede Zeile, damit bei Aufnahme oder Livesendung nichts mehr zu erstellen ist",
+    "source": "c77878bbcbbb"
   },
   "studio.spoken-run.making-line-n-of-count": {
     "text": "Zeile {n} von {count} wird erstellt…",
@@ -20233,6 +20245,10 @@
   "broadcast.live-dialog.nothing-set-up-yet-add-the": {
     "text": "Noch nichts eingerichtet. Füge das erste Ziel hinzu, an das du streamst.",
     "source": "5f9872ff16e5"
+  },
+  "studio.live-bar.nothing-there-the-stream-key-may": {
+    "text": "Nichts zu sehen? Der Streamschlüssel ist eventuell alt oder falsch.",
+    "source": "b176cb9f1471"
   },
   "mail.rules.nothing-to-check-against": {
     "text": "Nichts zum Abgleichen.",
@@ -41639,6 +41655,10 @@
     "text": "{made} Das Titelbild ist {name}.",
     "source": "c9a78f78b938"
   },
+  "studio.end-card.made-of-asked-pictures-a-second": {
+    "text": "{made} von {asked} Bildern pro Sekunde wurden erstellt",
+    "source": "88bce6bd76fa"
+  },
   "video.made-the-first-go-came-out": {
     "text": "{made}. Der erste Durchgang lag über {limit}, daher wurde er mit geringerer Qualität neu codiert.",
     "source": "17043b2efde8"
@@ -42431,6 +42451,10 @@
   "video.player.n-of-count-in-this-folder": {
     "text": "{n} von {count} in diesem Ordner",
     "source": "c22f4c3cbd75"
+  },
+  "studio.spoken-run.n-of-count-lines-ready": {
+    "text": "{n} von {count} Zeilen bereit",
+    "source": "fdcace0cae0e"
   },
   "apps-choice.n-of-total-apps-on": {
     "text": "{n} von {total} Apps eingeschaltet",

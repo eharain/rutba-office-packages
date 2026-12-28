@@ -13543,6 +13543,10 @@
     "text": "احتفظت به",
     "source": "ea23c1944a54"
   },
+  "studio.live-bar.i-have-seen-it-live": {
+    "text": "رأيته في البث المباشر",
+    "source": "2b6e6c8c4685"
+  },
   "talk.invite-email.i-would-like-to-talk-with": {
     "text": "أود التحدث معك على رتبة توك (Rutba Talk)، حيث مكالماتي ورسائلي.",
     "source": "b99c4fd6cca9"
@@ -17016,6 +17020,10 @@
     "text": "إنشاء المجلد",
     "source": "596068fa57c3"
   },
+  "studio.spoken-run.make-the-lines-ready": {
+    "text": "تجهيز السطور",
+    "source": "68f3539c8b04"
+  },
   "ai-tools.make-the-link": {
     "text": "إنشاء الرابط",
     "source": "7fc4275c264a"
@@ -17039,6 +17047,10 @@
   "locker.make-your-locker": {
     "text": "أنشئ خزانتك",
     "source": "5928f42234d2"
+  },
+  "studio.spoken-run.makes-the-voice-of-every-line": {
+    "text": "ينشئ صوت كل سطر الآن، فلا يبقى شيء لإنشائه أثناء التسجيل أو البث المباشر",
+    "source": "c77878bbcbbb"
   },
   "studio.spoken-run.making-line-n-of-count": {
     "text": "جارٍ إنشاء السطر {n} من {count}…",
@@ -20413,6 +20425,10 @@
   "broadcast.live-dialog.nothing-set-up-yet-add-the": {
     "text": "لم يُعدّ شيء بعد. أضف أول مكان تبث إليه.",
     "source": "5f9872ff16e5"
+  },
+  "studio.live-bar.nothing-there-the-stream-key-may": {
+    "text": "لا شيء هناك؟ ربما مفتاح البث قديم أو خاطئ.",
+    "source": "b176cb9f1471"
   },
   "mail.rules.nothing-to-check-against": {
     "text": "لا توجد رسائل للتحقق منها.",
@@ -42759,6 +42775,10 @@
     "text": "{made} صورة الغلاف هي {name}.",
     "source": "c9a78f78b938"
   },
+  "studio.end-card.made-of-asked-pictures-a-second": {
+    "text": "أُنشئت {made} من {asked} صورة في الثانية",
+    "source": "88bce6bd76fa"
+  },
   "video.made-the-first-go-came-out": {
     "text": "{made}. جاءت المحاولة الأولى أكبر من {limit}، فأُعيد ترميزها بمعدل أقل.",
     "source": "17043b2efde8"
@@ -43579,6 +43599,10 @@
   "video.player.n-of-count-in-this-folder": {
     "text": "{n} من {count} في هذا المجلد",
     "source": "c22f4c3cbd75"
+  },
+  "studio.spoken-run.n-of-count-lines-ready": {
+    "text": "السطور الجاهزة: {n} من {count}",
+    "source": "fdcace0cae0e"
   },
   "apps-choice.n-of-total-apps-on": {
     "text": "{n} من {total} تطبيقات مفعّلة",

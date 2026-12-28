@@ -13459,6 +13459,10 @@
     "text": "Je l'ai en lieu sûr",
     "source": "ea23c1944a54"
   },
+  "studio.live-bar.i-have-seen-it-live": {
+    "text": "Je l'ai vu en direct",
+    "source": "2b6e6c8c4685"
+  },
   "talk.invite-email.i-would-like-to-talk-with": {
     "text": "J'aimerais échanger avec vous sur Rutba Talk, où je regroupe mes appels et mes messages.",
     "source": "b99c4fd6cca9"
@@ -16899,6 +16903,10 @@
     "text": "Créer le dossier",
     "source": "596068fa57c3"
   },
+  "studio.spoken-run.make-the-lines-ready": {
+    "text": "Préparer les lignes",
+    "source": "68f3539c8b04"
+  },
   "ai-tools.make-the-link": {
     "text": "Créer le lien",
     "source": "7fc4275c264a"
@@ -16922,6 +16930,10 @@
   "locker.make-your-locker": {
     "text": "Créez votre coffre",
     "source": "5928f42234d2"
+  },
+  "studio.spoken-run.makes-the-voice-of-every-line": {
+    "text": "Crée maintenant la voix de chaque ligne : il ne reste rien à créer pendant l'enregistrement ou le direct",
+    "source": "c77878bbcbbb"
   },
   "studio.spoken-run.making-line-n-of-count": {
     "text": "Création de la ligne {n} sur {count}…",
@@ -20278,6 +20290,10 @@
   "broadcast.live-dialog.nothing-set-up-yet-add-the": {
     "text": "Rien n'est encore configuré. Ajoutez le premier service vers lequel vous diffusez.",
     "source": "5f9872ff16e5"
+  },
+  "studio.live-bar.nothing-there-the-stream-key-may": {
+    "text": "Rien là-bas ? La clé de stream est peut-être ancienne ou incorrecte.",
+    "source": "b176cb9f1471"
   },
   "mail.rules.nothing-to-check-against": {
     "text": "Rien à comparer.",
@@ -41919,6 +41935,10 @@
     "text": "{made} Image de couverture : {name}.",
     "source": "c9a78f78b938"
   },
+  "studio.end-card.made-of-asked-pictures-a-second": {
+    "text": "{made} images par seconde créées sur {asked}",
+    "source": "88bce6bd76fa"
+  },
   "video.made-the-first-go-came-out": {
     "text": "{made}. Le premier essai dépassait {limit} : la vidéo a donc été encodée de nouveau avec un débit inférieur.",
     "source": "17043b2efde8"
@@ -42718,6 +42738,10 @@
   "video.player.n-of-count-in-this-folder": {
     "text": "{n} sur {count} dans ce dossier",
     "source": "c22f4c3cbd75"
+  },
+  "studio.spoken-run.n-of-count-lines-ready": {
+    "text": "Lignes prêtes : {n} sur {count}",
+    "source": "fdcace0cae0e"
   },
   "apps-choice.n-of-total-apps-on": {
     "text": "{n} applications activées sur {total}",

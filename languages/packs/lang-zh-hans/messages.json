@@ -13403,6 +13403,10 @@
     "text": "我已保存好",
     "source": "ea23c1944a54"
   },
+  "studio.live-bar.i-have-seen-it-live": {
+    "text": "我已看到直播",
+    "source": "2b6e6c8c4685"
+  },
   "talk.invite-email.i-would-like-to-talk-with": {
     "text": "我想在 Rutba 通话（Rutba Talk）上与你交流，我的通话和消息都在那里。",
     "source": "b99c4fd6cca9"
@@ -16821,6 +16825,10 @@
     "text": "创建文件夹",
     "source": "596068fa57c3"
   },
+  "studio.spoken-run.make-the-lines-ready": {
+    "text": "准备好各行",
+    "source": "68f3539c8b04"
+  },
   "ai-tools.make-the-link": {
     "text": "创建链接",
     "source": "7fc4275c264a"
@@ -16844,6 +16852,10 @@
   "locker.make-your-locker": {
     "text": "创建你的保险箱",
     "source": "5928f42234d2"
+  },
+  "studio.spoken-run.makes-the-voice-of-every-line": {
+    "text": "现在就生成每一行的语音，录制或直播时便无需再生成",
+    "source": "c77878bbcbbb"
   },
   "studio.spoken-run.making-line-n-of-count": {
     "text": "正在生成第 {n} 行，共 {count} 行…",
@@ -20188,6 +20200,10 @@
   "broadcast.live-dialog.nothing-set-up-yet-add-the": {
     "text": "尚未设置任何内容。添加你要直播的第一个平台。",
     "source": "5f9872ff16e5"
+  },
+  "studio.live-bar.nothing-there-the-stream-key-may": {
+    "text": "那里什么都没有？推流密钥可能已过期或有误。",
+    "source": "b176cb9f1471"
   },
   "mail.rules.nothing-to-check-against": {
     "text": "没有可供检查的内容。",
@@ -41359,6 +41375,10 @@
     "text": "{made} 封面为 {name}。",
     "source": "c9a78f78b938"
   },
+  "studio.end-card.made-of-asked-pictures-a-second": {
+    "text": "每秒 {asked} 帧中生成了 {made} 帧",
+    "source": "88bce6bd76fa"
+  },
   "video.made-the-first-go-came-out": {
     "text": "{made}。首次生成的文件超过 {limit}，因此已降低码率重新编码。",
     "source": "17043b2efde8"
@@ -42144,6 +42164,10 @@
   "video.player.n-of-count-in-this-folder": {
     "text": "此文件夹中的第 {n} 个，共 {count} 个",
     "source": "c22f4c3cbd75"
+  },
+  "studio.spoken-run.n-of-count-lines-ready": {
+    "text": "已就绪 {n} 行，共 {count} 行",
+    "source": "fdcace0cae0e"
   },
   "apps-choice.n-of-total-apps-on": {
     "text": "已开启 {n} 个应用，共 {total} 个",

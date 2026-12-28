@@ -13487,6 +13487,10 @@
     "text": "Klíč mám uložený",
     "source": "ea23c1944a54"
   },
+  "studio.live-bar.i-have-seen-it-live": {
+    "text": "Vysílání tam vidím živě",
+    "source": "2b6e6c8c4685"
+  },
   "talk.invite-email.i-would-like-to-talk-with": {
     "text": "Pojďme spolu mluvit v Rutba Talk, kde mám své hovory a zprávy.",
     "source": "b99c4fd6cca9"
@@ -16938,6 +16942,10 @@
     "text": "Vytvořit složku",
     "source": "596068fa57c3"
   },
+  "studio.spoken-run.make-the-lines-ready": {
+    "text": "Připravit řádky",
+    "source": "68f3539c8b04"
+  },
   "ai-tools.make-the-link": {
     "text": "Vytvořit odkaz",
     "source": "7fc4275c264a"
@@ -16961,6 +16969,10 @@
   "locker.make-your-locker": {
     "text": "Vytvořit trezor",
     "source": "5928f42234d2"
+  },
+  "studio.spoken-run.makes-the-voice-of-every-line": {
+    "text": "Vytvoří hlas všech řádků hned, takže při nahrávání ani živém vysílání nezbude nic k vytvoření",
+    "source": "c77878bbcbbb"
   },
   "studio.spoken-run.making-line-n-of-count": {
     "text": "Vytváření řádku {n} z {count}…",
@@ -20323,6 +20335,10 @@
   "broadcast.live-dialog.nothing-set-up-yet-add-the": {
     "text": "Zatím není nic nastaveno. Přidejte první místo, kam streamujete.",
     "source": "5f9872ff16e5"
+  },
+  "studio.live-bar.nothing-there-the-stream-key-may": {
+    "text": "Nic tam není? Klíč streamu může být starý nebo chybný.",
+    "source": "b176cb9f1471"
   },
   "mail.rules.nothing-to-check-against": {
     "text": "Není s čím porovnávat.",
@@ -42199,6 +42215,10 @@
     "text": "{made} Titulní obrázek: {name}.",
     "source": "c9a78f78b938"
   },
+  "studio.end-card.made-of-asked-pictures-a-second": {
+    "text": "Vytvořeno {made} z {asked} snímků za sekundu",
+    "source": "88bce6bd76fa"
+  },
   "video.made-the-first-go-came-out": {
     "text": "{made}. První pokus přesáhl {limit}, proto se kódovalo znovu s nižší kvalitou.",
     "source": "17043b2efde8"
@@ -43005,6 +43025,10 @@
   "video.player.n-of-count-in-this-folder": {
     "text": "{n} z {count} v této složce",
     "source": "c22f4c3cbd75"
+  },
+  "studio.spoken-run.n-of-count-lines-ready": {
+    "text": "Připravené řádky: {n} z {count}",
+    "source": "fdcace0cae0e"
   },
   "apps-choice.n-of-total-apps-on": {
     "text": "Zapnuto {n} z {total} aplikací",

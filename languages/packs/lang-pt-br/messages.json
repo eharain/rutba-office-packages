@@ -13459,6 +13459,10 @@
     "text": "Já guardei",
     "source": "ea23c1944a54"
   },
+  "studio.live-bar.i-have-seen-it-live": {
+    "text": "Eu já vi ao vivo",
+    "source": "2b6e6c8c4685"
+  },
   "talk.invite-email.i-would-like-to-talk-with": {
     "text": "Gostaria de conversar com você no Rutba Talk, onde faço minhas chamadas e troco mensagens.",
     "source": "b99c4fd6cca9"
@@ -16899,6 +16903,10 @@
     "text": "Criar a pasta",
     "source": "596068fa57c3"
   },
+  "studio.spoken-run.make-the-lines-ready": {
+    "text": "Preparar as linhas",
+    "source": "68f3539c8b04"
+  },
   "ai-tools.make-the-link": {
     "text": "Criar o link",
     "source": "7fc4275c264a"
@@ -16922,6 +16930,10 @@
   "locker.make-your-locker": {
     "text": "Criar seu Locker",
     "source": "5928f42234d2"
+  },
+  "studio.spoken-run.makes-the-voice-of-every-line": {
+    "text": "Gera agora a voz de cada linha, para que nada precise ser gerado durante a gravação ou ao vivo",
+    "source": "c77878bbcbbb"
   },
   "studio.spoken-run.making-line-n-of-count": {
     "text": "Gerando a linha {n} de {count}…",
@@ -20278,6 +20290,10 @@
   "broadcast.live-dialog.nothing-set-up-yet-add-the": {
     "text": "Nada configurado ainda. Adicione o primeiro lugar para onde você transmite.",
     "source": "5f9872ff16e5"
+  },
+  "studio.live-bar.nothing-there-the-stream-key-may": {
+    "text": "Nada lá? A chave de transmissão pode estar antiga ou errada.",
+    "source": "b176cb9f1471"
   },
   "mail.rules.nothing-to-check-against": {
     "text": "Nada com que comparar.",
@@ -41919,6 +41935,10 @@
     "text": "{made} A capa é {name}.",
     "source": "c9a78f78b938"
   },
+  "studio.end-card.made-of-asked-pictures-a-second": {
+    "text": "{made} de {asked} quadros por segundo foram gerados",
+    "source": "88bce6bd76fa"
+  },
   "video.made-the-first-go-came-out": {
     "text": "{made}. A primeira tentativa passou de {limit}, então foi codificada novamente com qualidade menor.",
     "source": "17043b2efde8"
@@ -42718,6 +42738,10 @@
   "video.player.n-of-count-in-this-folder": {
     "text": "{n} de {count} nesta pasta",
     "source": "c22f4c3cbd75"
+  },
+  "studio.spoken-run.n-of-count-lines-ready": {
+    "text": "{n} de {count} linhas prontas",
+    "source": "fdcace0cae0e"
   },
   "apps-choice.n-of-total-apps-on": {
     "text": "{n} de {total} aplicativos ativados",

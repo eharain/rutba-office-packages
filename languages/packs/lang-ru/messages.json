@@ -13487,6 +13487,10 @@
     "text": "Ключ сохранен",
     "source": "ea23c1944a54"
   },
+  "studio.live-bar.i-have-seen-it-live": {
+    "text": "Вижу трансляцию в эфире",
+    "source": "2b6e6c8c4685"
+  },
   "talk.invite-email.i-would-like-to-talk-with": {
     "text": "Давайте общаться в Rutba Talk, где я веду свои звонки и сообщения.",
     "source": "b99c4fd6cca9"
@@ -16938,6 +16942,10 @@
     "text": "Создать папку",
     "source": "596068fa57c3"
   },
+  "studio.spoken-run.make-the-lines-ready": {
+    "text": "Подготовить строки",
+    "source": "68f3539c8b04"
+  },
   "ai-tools.make-the-link": {
     "text": "Создать ссылку",
     "source": "7fc4275c264a"
@@ -16961,6 +16969,10 @@
   "locker.make-your-locker": {
     "text": "Создание сейфа",
     "source": "5928f42234d2"
+  },
+  "studio.spoken-run.makes-the-voice-of-every-line": {
+    "text": "Создает голос всех строк сейчас, чтобы при записи или в эфире ничего не пришлось создавать",
+    "source": "c77878bbcbbb"
   },
   "studio.spoken-run.making-line-n-of-count": {
     "text": "Создание строки {n} из {count}…",
@@ -20323,6 +20335,10 @@
   "broadcast.live-dialog.nothing-set-up-yet-add-the": {
     "text": "Пока ничего не настроено. Добавьте первое место, куда вы ведете трансляцию.",
     "source": "5f9872ff16e5"
+  },
+  "studio.live-bar.nothing-there-the-stream-key-may": {
+    "text": "Там ничего нет? Ключ трансляции мог устареть или быть неверным.",
+    "source": "b176cb9f1471"
   },
   "mail.rules.nothing-to-check-against": {
     "text": "Не с чем сравнивать.",
@@ -42199,6 +42215,10 @@
     "text": "{made} Обложка: {name}.",
     "source": "c9a78f78b938"
   },
+  "studio.end-card.made-of-asked-pictures-a-second": {
+    "text": "Создано кадров в секунду: {made} из {asked}",
+    "source": "88bce6bd76fa"
+  },
   "video.made-the-first-go-came-out": {
     "text": "{made}. Первая попытка превысила {limit}, файл сжат сильнее.",
     "source": "17043b2efde8"
@@ -43005,6 +43025,10 @@
   "video.player.n-of-count-in-this-folder": {
     "text": "{n} из {count} в этой папке",
     "source": "c22f4c3cbd75"
+  },
+  "studio.spoken-run.n-of-count-lines-ready": {
+    "text": "Готово строк: {n} из {count}",
+    "source": "fdcace0cae0e"
   },
   "apps-choice.n-of-total-apps-on": {
     "text": "{n} из {total} включено",

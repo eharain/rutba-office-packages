@@ -13431,6 +13431,10 @@
     "text": "मैंने रख ली है",
     "source": "ea23c1944a54"
   },
+  "studio.live-bar.i-have-seen-it-live": {
+    "text": "मैंने इसे लाइव देख लिया",
+    "source": "2b6e6c8c4685"
+  },
   "talk.invite-email.i-would-like-to-talk-with": {
     "text": "आइए रुतबा टॉक (Rutba Talk) पर बात करें, जहाँ मेरी कॉल और संदेश रहते हैं।",
     "source": "b99c4fd6cca9"
@@ -16860,6 +16864,10 @@
     "text": "फ़ोल्डर बनाएँ",
     "source": "596068fa57c3"
   },
+  "studio.spoken-run.make-the-lines-ready": {
+    "text": "पंक्तियाँ तैयार करें",
+    "source": "68f3539c8b04"
+  },
   "ai-tools.make-the-link": {
     "text": "लिंक बनाएँ",
     "source": "7fc4275c264a"
@@ -16883,6 +16891,10 @@
   "locker.make-your-locker": {
     "text": "अपना लॉकर बनाएँ",
     "source": "5928f42234d2"
+  },
+  "studio.spoken-run.makes-the-voice-of-every-line": {
+    "text": "हर पंक्ति की आवाज़ अभी बनाता है, ताकि रिकॉर्डिंग या लाइव के समय कुछ बनाना बाकी न रहे",
+    "source": "c77878bbcbbb"
   },
   "studio.spoken-run.making-line-n-of-count": {
     "text": "{count} में से पंक्ति {n} बनाई जा रही है…",
@@ -20233,6 +20245,10 @@
   "broadcast.live-dialog.nothing-set-up-yet-add-the": {
     "text": "अभी कुछ सेट अप नहीं है। पहली जगह जोड़ें जहाँ आप स्ट्रीम करते हैं।",
     "source": "5f9872ff16e5"
+  },
+  "studio.live-bar.nothing-there-the-stream-key-may": {
+    "text": "वहाँ कुछ नहीं? स्ट्रीम कुंजी पुरानी या गलत हो सकती है।",
+    "source": "b176cb9f1471"
   },
   "mail.rules.nothing-to-check-against": {
     "text": "मिलान करने के लिए कुछ नहीं है।",
@@ -41639,6 +41655,10 @@
     "text": "{made} कवर {name} है।",
     "source": "c9a78f78b938"
   },
+  "studio.end-card.made-of-asked-pictures-a-second": {
+    "text": "{asked} में से {made} चित्र प्रति सेकंड बने",
+    "source": "88bce6bd76fa"
+  },
   "video.made-the-first-go-came-out": {
     "text": "{made}। पहली बार यह {limit} से ज़्यादा निकली, इसलिए इसे कम पर दोबारा एन्कोड किया गया।",
     "source": "17043b2efde8"
@@ -42431,6 +42451,10 @@
   "video.player.n-of-count-in-this-folder": {
     "text": "इस फ़ोल्डर में {count} में से {n}",
     "source": "c22f4c3cbd75"
+  },
+  "studio.spoken-run.n-of-count-lines-ready": {
+    "text": "{count} में से {n} पंक्तियाँ तैयार",
+    "source": "fdcace0cae0e"
   },
   "apps-choice.n-of-total-apps-on": {
     "text": "{total} में से {n} ऐप चालू",
