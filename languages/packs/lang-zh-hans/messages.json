@@ -20879,6 +20879,10 @@
     "text": "打开 Live Studio",
     "source": "9304b204a856"
   },
+  "read-aloud.runtime-note.open-microsofts-download-page": {
+    "text": "打开 Microsoft 下载页面",
+    "source": "a33ae26a7d0f"
+  },
   "shell.open-recent": {
     "text": "打开最近使用的文件",
     "source": "d2b9f8f8baec"
@@ -31470,6 +31474,10 @@
   "read-aloud.reader.the-added-voice-stopped-working-so": {
     "text": "添加的语音已停止工作，因此其余内容将使用系统语音朗读。",
     "source": "f0f998b2a82a"
+  },
+  "read-aloud.runtime-note.the-added-voices-need-the-microsoft": {
+    "text": "添加的语音需要 Microsoft Visual C++ Runtime (X64)，而这台电脑上没有。",
+    "source": "c013a61eb710"
   },
   "word.mailings.the-address-book-is-empty-add": {
     "text": "通讯簿为空。请先在“联系人”中添加人员，或键入新列表。",

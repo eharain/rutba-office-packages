@@ -20925,6 +20925,10 @@
     "text": "Open Live Studio",
     "source": "9304b204a856"
   },
+  "read-aloud.runtime-note.open-microsofts-download-page": {
+    "text": "Open Microsoft's download page",
+    "source": "a33ae26a7d0f"
+  },
   "shell.open-recent": {
     "text": "Open Recent",
     "source": "d2b9f8f8baec"
@@ -31534,6 +31538,10 @@
   "read-aloud.reader.the-added-voice-stopped-working-so": {
     "text": "The added voice stopped working, so the rest is read with the system's voice.",
     "source": "f0f998b2a82a"
+  },
+  "read-aloud.runtime-note.the-added-voices-need-the-microsoft": {
+    "text": "The added voices need the Microsoft Visual C++ Runtime (X64), which this computer does not have.",
+    "source": "c013a61eb710"
   },
   "word.mailings.the-address-book-is-empty-add": {
     "text": "The address book is empty. Add people in Contacts first, or type a new list.",
